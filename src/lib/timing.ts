@@ -9,7 +9,7 @@ const fmt = (d: Date) => `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 type Hit = { label: string; t: number };
 
 /**
- * Real, calculated periods over the next ~7 years when the slow planets (Jupiter, Saturn) activate
+ * Real, calculated periods over the next ~7 years when the slow planets (Jupiter, Saturn) and the progressed Moon, Sun and Venus activate
  * the partnership points of a natal chart. These are windows of emphasis, not predictions of events.
  */
 export function relationshipWindows(utc: Date, lat: number, lon: number, hasTime: boolean, years = 7): string[] {
@@ -49,6 +49,36 @@ export function relationshipWindows(utc: Date, lat: number, lon: number, hasTime
     const push = () => lines.push({ start: s, text: `${label}: ${fmt(new Date(s))}${fmt(new Date(e)) === fmt(new Date(s)) ? "" : " to " + fmt(new Date(e))}` });
     for (let i = 1; i < ts.length; i++) {
       if (ts[i] - e <= 44 * 7 * 86400000) e = ts[i]; else { push(); s = ts[i]; e = ts[i]; }
+    }
+    push();
+  }
+  // Secondary progressions (a day-for-a-year): the progressed Moon, Sun and Venus reaching partnership points.
+  const pg = new Map<string, number[]>();
+  const monthStep = 30.44 * 86400000;
+  for (let t = start; t <= start + years * 365.25 * 86400000; t += monthStep) {
+    const prog = new Date(utc.getTime() + ((t - utc.getTime()) / 365.2422));
+    for (const body of ["Moon", "Sun", "Venus"] as const) {
+      const l = longitudeOf(body, prog);
+      const orb = body === "Moon" ? 3 : 1.5;
+      for (const tg of targets) {
+        if (body === "Moon" && tg.name === "Moon") continue;
+        if (body === "Venus" && tg.name === "Venus") continue;
+        if (sep(l, tg.lon) <= orb) {
+          const k = `Progressed ${body} conjunct your natal ${tg.name}`;
+          pg.set(k, [...(pg.get(k) || []), t]);
+        }
+      }
+      if (hasTime && body === "Moon" && houseIn(N, l) === 7) {
+        const k = "Progressed Moon moving through your 7th house of partnership";
+        pg.set(k, [...(pg.get(k) || []), t]);
+      }
+    }
+  }
+  for (const [label, ts] of pg) {
+    let s0 = ts[0], e0 = ts[0];
+    const push = () => lines.push({ start: s0, text: `${label}: ${fmt(new Date(s0))}${fmt(new Date(e0)) === fmt(new Date(s0)) ? "" : " to " + fmt(new Date(e0))}` });
+    for (let i = 1; i < ts.length; i++) {
+      if (ts[i] - e0 <= 4 * monthStep) e0 = ts[i]; else { push(); s0 = ts[i]; e0 = ts[i]; }
     }
     push();
   }
