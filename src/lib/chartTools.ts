@@ -2,9 +2,10 @@
 import type { ToolMode } from "@/components/BirthChartTool";
 import { FOCUS_DEFS, MISC_DEFS } from "./chartTools2";
 import { WAVE3_DEFS } from "./chartTools3";
+import { WAVE4_DEFS } from "./chartTools4";
 
 export type ToolPageDef = {
-  path: string; mode: ToolMode | "none"; focus?: string; widget?: "synastry" | "saturn" | "solar" | "transits" | "retro-mercury" | "retro-all" | "sky" | "sunsign" | "hours" | "moonphases" | "voc" | "eclipses" | "return-jupiter" | "return-chiron" | "return-node"; title: string; h1: string; description: string; eyebrow: string; lead: string;
+  path: string; mode: ToolMode | "none"; focus?: string; widget?: "synastry" | "saturn" | "solar" | "transits" | "retro-mercury" | "retro-all" | "sky" | "sunsign" | "hours" | "moonphases" | "voc" | "eclipses" | "return-jupiter" | "return-chiron" | "return-node" | "lunar" | "progress" | "astromap"; title: string; h1: string; description: string; eyebrow: string; lead: string;
   short: { q: string; a: string };
   sections: { h: string; p: string[] }[];
   faq: { q: string; a: string }[];
@@ -17,6 +18,7 @@ export const TOOL_PATHS: string[] = [
   "/birth-chart", "/big-3", "/rising-sign", "/moon-sign", "/compatibility-calculator", "/transit-calculator", "/todays-sky", "/mercury-retrograde", "/retrograde-calendar",
   "/saturn-return-calculator", "/solar-return-calculator", "/venus-sign", "/mars-sign", "/mercury-sign", "/north-node-calculator", "/lilith-calculator", "/chiron-calculator", "/midheaven-calculator",
   "/sun-sign-calculator", "/moon-phase-calendar", "/void-of-course-moon", "/eclipse-calendar", "/planetary-hours-calculator", "/chart-ruler-calculator", "/element-balance-calculator", "/natal-retrograde-calculator", "/decan-calculator", "/composite-chart-calculator", "/draconic-chart-calculator", "/jupiter-return-calculator", "/chiron-return-calculator", "/north-node-return-calculator", "/vertex-calculator", "/part-of-fortune-calculator", "/ceres-sign", "/pallas-sign", "/juno-sign", "/vesta-sign",
+  "/lunar-return-calculator", "/secondary-progressions-calculator", "/aspect-calculator", "/house-calculator", "/astrocartography-calculator",
 ];
 export const TOOL_NAMES: Record<string, string> = {
   "/birth-chart": "Free birth chart calculator", "/big-3": "Big 3 calculator", "/rising-sign": "Rising sign calculator", "/moon-sign": "Moon sign calculator",
@@ -25,6 +27,7 @@ export const TOOL_NAMES: Record<string, string> = {
   "/venus-sign": "Venus sign calculator", "/mars-sign": "Mars sign calculator", "/mercury-sign": "Mercury sign calculator", "/north-node-calculator": "North Node calculator",
   "/lilith-calculator": "Black Moon Lilith calculator", "/chiron-calculator": "Chiron calculator", "/midheaven-calculator": "Midheaven calculator",
   "/sun-sign-calculator": "Sun sign calculator", "/moon-phase-calendar": "Moon phase calendar", "/void-of-course-moon": "Void-of-course Moon", "/eclipse-calendar": "Eclipse calendar", "/planetary-hours-calculator": "Planetary hours calculator", "/chart-ruler-calculator": "Chart ruler calculator", "/element-balance-calculator": "Element balance calculator", "/natal-retrograde-calculator": "Natal retrograde calculator", "/decan-calculator": "Decan calculator", "/composite-chart-calculator": "Composite chart calculator", "/draconic-chart-calculator": "Draconic chart calculator", "/jupiter-return-calculator": "Jupiter return calculator", "/chiron-return-calculator": "Chiron return calculator", "/north-node-return-calculator": "North Node return calculator", "/vertex-calculator": "Vertex calculator", "/part-of-fortune-calculator": "Part of Fortune calculator", "/ceres-sign": "Ceres calculator", "/pallas-sign": "Pallas calculator", "/juno-sign": "Juno calculator", "/vesta-sign": "Vesta calculator",
+  "/lunar-return-calculator": "Lunar return calculator", "/secondary-progressions-calculator": "Secondary progressions calculator", "/aspect-calculator": "Aspect calculator", "/house-calculator": "House calculator", "/astrocartography-calculator": "Astrocartography calculator",
 };
 export const TOOL_BLURB: Record<string, string> = {
   "/birth-chart": "Full natal chart with wheel, houses, aspects and readings.",
@@ -42,6 +45,7 @@ export const TOOL_BLURB: Record<string, string> = {
   "/north-node-calculator": "Your growth direction, with the South Node opposite.", "/lilith-calculator": "Your Black Moon Lilith sign.", "/chiron-calculator": "Your wounded healer sign.",
   "/midheaven-calculator": "Your MC sign: public image and career direction.",
   "/sun-sign-calculator": "Your zodiac sign from your birth date, with a cusp check.", "/moon-phase-calendar": "Full and New Moon dates for the next 12 months.", "/void-of-course-moon": "Is the Moon void of course now? Exact times.", "/eclipse-calendar": "Solar and lunar eclipse dates with zodiac signs.", "/planetary-hours-calculator": "The ruling planet of every hour, for your city.", "/chart-ruler-calculator": "The planet that rules your Rising sign, and where it sits.", "/element-balance-calculator": "Fire, earth, air and water counts and your dominant element.", "/natal-retrograde-calculator": "Which planets were retrograde at your birth.", "/decan-calculator": "The decan and decan ruler of every placement.", "/composite-chart-calculator": "The midpoint chart of two people.", "/draconic-chart-calculator": "Your planets measured from the North Node.", "/jupiter-return-calculator": "The exact dates of your Jupiter returns.", "/chiron-return-calculator": "The date of your Chiron return, around age 50.", "/north-node-return-calculator": "Your nodal returns, about every 18.6 years.", "/vertex-calculator": "Your Vertex sign, the point of fated meetings.", "/part-of-fortune-calculator": "Your Lot of Fortune sign and house.", "/ceres-sign": "Your Ceres sign: nurturing and care.", "/pallas-sign": "Your Pallas sign: strategy and pattern.", "/juno-sign": "Your Juno sign: commitment and partnership.", "/vesta-sign": "Your Vesta sign: devotion and focus.",
+  "/lunar-return-calculator": "Your monthly Moon return chart, with Rising sign and Moon house.", "/secondary-progressions-calculator": "Your progressed Sun, Moon and Ascendant, with progressed aspects.", "/aspect-calculator": "Every aspect in your chart, in a grid with orbs.", "/house-calculator": "Your twelve houses, rulers and planet placements.", "/astrocartography-calculator": "Your planetary lines on a world map, and the cities near them.",
 };
 
 const METHOD =
@@ -187,4 +191,4 @@ export const RISE_MINUTES: Record<string, number[]> = {
   "Sydney": [143,145,139,118,93,80,80,94,118,139,145,142],
 };
 
-Object.assign(TOOLS, FOCUS_DEFS, MISC_DEFS, WAVE3_DEFS);
+Object.assign(TOOLS, FOCUS_DEFS, MISC_DEFS, WAVE3_DEFS, WAVE4_DEFS);

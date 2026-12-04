@@ -31,6 +31,8 @@ export default function Footer() {
           <Link className="block text-[var(--muted)] hover:text-white" href="/solar-return-calculator">Solar return calculator</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/moon-phase-calendar">Moon phase calendar</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/sun-sign-calculator">Sun sign calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/astrocartography-calculator">Astrocartography calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/lunar-return-calculator">Lunar return calculator</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/astrology">All astrology tools</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/angel-numbers">Angel numbers</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/dreams">Dream meanings</Link>

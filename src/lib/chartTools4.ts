@@ -1,0 +1,114 @@
+// Copy for the fourth wave of free tools: lunar return, secondary progressions, aspects, houses, astrocartography. Western tropical astrology only.
+import type { ToolPageDef } from "./chartTools";
+
+const OK = "Astrology is offered for entertainment and self-reflection and is not scientifically validated.";
+const std = (extra: { q: string; a: string }[]) => [
+  ...extra,
+  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. The sidereal zodiac used in Vedic astrology is about 24 degrees behind, so many placements fall in a different sign." },
+  { q: "Is this calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+];
+
+export const WAVE4_DEFS: Record<string, ToolPageDef> = {
+  "/lunar-return-calculator": {
+    path: "/lunar-return-calculator", mode: "none", widget: "lunar",
+    title: "Lunar Return Calculator: Your Monthly Moon Return Chart (Free)", h1: "Lunar return calculator", eyebrow: "Monthly forecast",
+    description: "Free lunar return calculator. Enter your birth details to get the exact date and time of your next lunar return, with the chart, Rising sign and Moon house for the month.",
+    lead: "Your lunar return happens about every 27 days, when the Moon comes back to the exact degree it held at your birth. Enter your birth details to get the exact moment and the chart for that month.",
+    short: { q: "What is a lunar return?", a: "A lunar return is the moment the transiting Moon returns to the exact zodiac degree it occupied when you were born. It happens about every 27.3 days. Astrologers cast a chart for that moment and read its Rising sign, Moon house and aspects as the emotional theme of the month ahead." },
+    sections: [
+      { h: "What a lunar return is", p: ["The Moon travels around the whole zodiac in about 27.3 days. Each time it reaches the position it held at your birth, it is back at your natal Moon, and astrologers call that your lunar return. It comes a little more than twelve times a year, which is why this calculator shows your next 13.", `The chart for that moment is read the way a solar return is, but on a one-month scale. The Moon rules mood, habits and needs, so a lunar return chart is mostly used to look at how you are likely to feel and what will occupy your attention until the next one. ${OK}`] },
+      { h: "How to read your lunar return chart", p: ["Start with the Rising sign of the chart. It sets the tone of the month, in the same way your natal Rising sign shapes how you meet life. Next look at the house the Moon falls in, because that house is where your feelings and attention tend to gather. A Moon in the 6th house points to routines, work and health. A Moon in the 7th points to partners, and so on. The tool lists the theme of each house.", "Then look at the other planets by house and at their aspects to the Moon. Planets on the angles (the Ascendant, Midheaven, Descendant and IC) are the loudest. You can compare the lunar return chart with your natal chart in the birth chart calculator to see which natal placements the month activates."] },
+      { h: "Why the place matters", p: ["The Moon's position at the return moment is the same everywhere, but the houses and the Rising sign depend on where you are standing. Most astrologers cast a lunar return for the place you are in at that time, so this calculator lets you enter a different city. Choose where you will be, not where you were born, if you are travelling.", "The exact moment also depends on your birth time. The Moon moves about half a degree an hour, so an error of an hour in your birth time moves the return by about an hour and can change the Rising sign. That is why this tool asks for an exact birth time."] },
+      { h: "Lunar return, solar return and the monthly New Moon", p: ["A solar return is the yearly chart for the day the Sun returns to its natal degree, and it sets a theme for the year. A lunar return is the monthly chart, and it is more personal and more changeable. The New Moon in the sky each month is a different event: it is the same for everyone, while your lunar return is calculated for your own natal Moon. Use the solar return calculator and the moon phase calendar together with this tool."] },
+    ],
+    faq: std([
+      { q: "How often is a lunar return?", a: "About every 27.3 days, so a little more than once a month and a little over 13 times a year." },
+      { q: "Do I need my exact birth time?", a: "Yes. The Moon moves about half a degree an hour, so the return moment and the Rising sign both depend on your birth time." },
+      { q: "Which city should I use for the chart?", a: "The city you will be in when the lunar return happens. Tick the box above to enter it. If you are at home, leave it unticked and your birth city is used." },
+      { q: "Is the lunar return the same as a New Moon?", a: "No. A New Moon is the same for everyone. Your lunar return is when the Moon reaches your own natal Moon degree, and it can fall in any phase." },
+    ]),
+    related: ["/solar-return-calculator", "/moon-phase-calendar", "/transit-calculator"],
+  },
+
+  "/secondary-progressions-calculator": {
+    path: "/secondary-progressions-calculator", mode: "none", widget: "progress",
+    title: "Secondary Progressions Calculator: Progressed Chart (Free)", h1: "Secondary progressions calculator", eyebrow: "Progressed chart",
+    description: "Free secondary progressions calculator. See your progressed Sun, Moon, Ascendant and planets for any date, progressed aspects to your natal chart, and upcoming sign changes.",
+    lead: "Secondary progressions show how your inner life develops over the years. Enter your birth details and a date to see your progressed Sun, Moon and planets, the aspects they make to your natal chart, and when they change sign.",
+    short: { q: "What are secondary progressions?", a: "Secondary progressions move your birth chart forward using a day-for-a-year rule: the sky on the 30th day after your birth is read as your chart at age 30. The progressed Moon changes sign about every two and a half years and the progressed Sun about every 30 years, so progressions track slow personal development." },
+    sections: [
+      { h: "How secondary progressions work", p: ["The method assumes that the first days of life symbolise the years that follow. To progress your chart to age 30, astrologers look at where the planets were 30 days after your birth. This calculator uses the tropical year (365.2422 days) as the length of a progressed day.", "Because planets move slowly, most of the progressed chart looks like your natal chart. The progressed Moon is the exception. It travels about 12 to 13 degrees a year in progressed time, so it changes sign roughly every 2.5 years and completes the zodiac in about 27 years."] },
+      { h: "The progressed Sun, Moon and Ascendant", p: ["The progressed Sun changes sign only about once in 30 years, and a change is read as a shift in how you express yourself. The progressed Moon sets the emotional climate for the current stretch of life, and its phase, measured from the progressed Sun, gives a 29.5-year cycle that starts at your natal phase. The progressed Ascendant and Midheaven, which need a birth time, are advanced here by the progressed Sun's movement in right ascension (the solar arc in RA method) at your birth latitude.", "A progressed Moon in a house of your natal chart shows where your emotional attention is placed at that time. Mercury, Venus and Mars progress fast enough to change sign during a lifetime and mark smaller changes in thinking, love and drive."] },
+      { h: "Which progressed aspects matter", p: ["Progressed planets are compared with your natal planets using a tight orb. This calculator lists progressed Sun, Moon, Mercury, Venus, Mars, Ascendant and Midheaven that sit within 1 degree of a natal planet or angle. A progressed Sun conjunct a natal planet or a progressed Moon conjunct a natal angle are the classic markers of a turning point.", "Use the sign change table to see what is coming over the next 30 years. Progressions describe inner development, so read them together with the outer timing of your transit calculator and your Saturn return."] },
+      { h: "Birth time and accuracy", p: ["Sign-change dates are calculated to the day, but they depend on your birth time. A one-hour error moves the progressed Moon by about half a degree, which shifts its sign changes by roughly two weeks. A missing birth time means the Moon is taken at noon, which can move it by up to about 6 degrees, or about six months of real time. For a precise progressed Moon, and for the Ascendant and Midheaven, use your exact birth time."] },
+    ],
+    faq: std([
+      { q: "What is the difference between secondary progressions and transits?", a: "Transits are today's real planets touching your chart. Progressions are a symbolic, slow-moving version of your own chart. Astrologers use transits for outer events and progressions for inner development." },
+      { q: "How often does the progressed Moon change sign?", a: "About every 2.5 years, and it completes the zodiac in about 27 years." },
+      { q: "Do I need a birth time for progressions?", a: "Not for the planets, but the progressed Moon is more accurate with one, and the progressed Ascendant, Midheaven and houses need it." },
+      { q: "What is the difference between progressions and solar arc directions?", a: "Solar arc directions move every point forward by the same amount, the progressed Sun's movement. Secondary progressions use each planet's own movement, so the progressed Moon moves much faster than the Sun." },
+    ]),
+    related: ["/transit-calculator", "/solar-return-calculator", "/saturn-return-calculator"],
+  },
+
+  "/aspect-calculator": {
+    path: "/aspect-calculator", mode: "aspects", title: "Birth Chart Aspects Calculator: Natal Aspects & Orbs (Free)", h1: "Birth chart aspect calculator", eyebrow: "Natal aspects",
+    description: "Free natal aspect calculator. See every major aspect in your birth chart with orbs, an aspect grid, applying or separating motion and a plain-language reading.",
+    lead: "Aspects are the angles between the planets in your chart. Enter your birth details to see every conjunction, sextile, square, trine and opposition, in a grid and a sorted list with exact orbs.",
+    short: { q: "What is an aspect in astrology?", a: "An aspect is the angle between two planets or points in a chart. The five major aspects are the conjunction (0 degrees), sextile (60), square (90), trine (120) and opposition (180). The smaller the orb, the distance from the exact angle, the stronger the aspect." },
+    sections: [
+      { h: "The five major aspects", p: ["A conjunction merges two planets into one theme. A sextile is an easy opening that rewards effort. A square is friction that pushes you to act. A trine is natural flow. An opposition sets two sides against each other and asks for balance. Astrologers group the sextile and trine as harmonious, the square and opposition as tense, and the conjunction as depending on the planets involved.", "Tense does not mean bad. Squares and oppositions are usually where people feel driven to grow, and a chart with only easy aspects can be comfortable but unmotivated."] },
+      { h: "Orbs, applying and separating", p: ["No aspect is exact to the arc minute, so astrologers allow an orb. This calculator allows up to 8 degrees for conjunctions and oppositions, 7 for squares and trines and 5 for sextiles. The orb is reduced to 6 degrees for Uranus, Neptune and Pluto, 5 for the angles and the lunar nodes and 4 for Chiron. An aspect inside 1 degree is called exact and is usually the one you feel most.", "An aspect is applying when the faster planet is still approaching the exact angle and separating when it has passed it. Many astrologers read applying aspects as stronger and more active."] },
+      { h: "How to read the aspect grid", p: ["The grid (an aspectarian) lists every planet along the sides and marks a symbol where two of them form an aspect. Look for the rows and columns with the most symbols, because a planet with many aspects is a busy, central part of your chart. A planet with no major aspects is called unaspected and is often described as acting on its own in a very direct way.", "The Ascendant and Midheaven are included when you give a birth time, since an aspect to an angle is felt in daily life."] },
+      { h: "Aspect patterns", p: ["When several aspects connect, they form patterns. A Grand Trine links three planets in the same element, a T-square links an opposition with a planet squaring both ends, and a stellium is three or more planets in one sign or house. This tool lists the patterns it finds. Use the birth chart calculator to see the wheel with all of these drawn together. " + OK] },
+    ],
+    faq: std([
+      { q: "What orbs does this calculator use?", a: "8 degrees for conjunctions and oppositions, 7 for squares and trines, 5 for sextiles, reduced to 6 for the outer planets, 5 for the angles and nodes and 4 for Chiron." },
+      { q: "Do I need my birth time?", a: "Not for aspects between planets, but the Moon is taken at noon without a time, so Moon aspects can be off, and aspects to the Ascendant and Midheaven need it." },
+      { q: "What does an exact aspect mean?", a: "One within about 1 degree. Astrologers read it as the strongest and most noticeable connection in the chart." },
+      { q: "What are minor aspects?", a: "Angles such as the semi-sextile (30 degrees), quincunx (150) and semi-square (45). This calculator shows the five major aspects only." },
+    ]),
+    related: ["/birth-chart", "/natal-retrograde-calculator", "/element-balance-calculator"],
+  },
+
+  "/house-calculator": {
+    path: "/house-calculator", mode: "houses", title: "Astrology House Calculator: Find Your 12 Houses (Free)", h1: "Astrology house calculator", eyebrow: "Houses",
+    description: "Free astrology house calculator. Find your 12 houses, cusps, house rulers and which planets are in each house, in Placidus or Whole Sign.",
+    lead: "Houses show which area of life each part of your chart speaks to. Enter your birth date, exact time and city to see your twelve houses, their rulers and the planets in each one.",
+    short: { q: "What are the houses in astrology?", a: "The houses divide your birth chart into twelve areas of life, such as money, home, relationships and career. They depend on your exact birth time and place. Signs show how a planet behaves, planets show what is acting and houses show where in life it happens." },
+    sections: [
+      { h: "What each house covers", p: ["The 1st house is the self and first impressions, the 2nd money and values, the 3rd communication and learning, the 4th home and roots, the 5th creativity and romance and the 6th work and health. The 7th is partnerships, the 8th shared resources and depth, the 9th beliefs and travel, the 10th career and reputation, the 11th friends and hopes and the 12th solitude, the unconscious and endings.", "A planet in a house brings its energy to that part of life. Your Venus in the 7th, for example, puts love and balance into partnerships. An empty house is normal and is read through the sign on its cusp and the planet that rules that sign."] },
+      { h: "Placidus and Whole Sign houses", p: ["Placidus is the most common house system in modern Western astrology. It divides the time it takes each degree of the zodiac to rise, so houses can be larger or smaller than 30 degrees and the cusps do not fall at the start of a sign. Whole Sign is much older and simpler: the sign of your Ascendant is the 1st house, the next sign is the 2nd, and so on.", "The two systems often agree on most planets but can differ for a few. This calculator shows both so you can compare. Placidus cannot be calculated in the polar regions, where Whole Sign houses are shown instead."] },
+      { h: "Angular, succedent and cadent houses", p: ["Houses 1, 4, 7 and 10 are angular and are the most active, because they sit on the Ascendant, IC, Descendant and Midheaven. Houses 2, 5, 8 and 11 are succedent and are about building and keeping. Houses 3, 6, 9 and 12 are cadent and are about learning and adjusting. The tool counts your planets in each group, and also in the top and bottom and east and west halves of the chart, to show where your emphasis lies."] },
+      { h: "Why the house calculator needs your birth time", p: ["Your Ascendant changes sign about every two hours, so the houses, which are built from it, change with your birth time. Without a birth time only the signs of the planets can be known, which is why the Big 3 and planet sign calculators still work. For houses, check your birth certificate for the time. If you only have an approximate time, see how long your Rising sign stays the same with the Rising sign calculator."] },
+    ],
+    faq: std([
+      { q: "How are my houses calculated?", a: "From your birth time and the latitude and longitude of your birth city. We calculate the Ascendant and Midheaven and then divide the sky into twelve houses with the Swiss Ephemeris." },
+      { q: "Which house system should I use?", a: "Placidus is the most common in modern Western astrology and Whole Sign is the oldest. If you work with an astrologer, use their system. You can switch between them above." },
+      { q: "Can I find my houses without a birth time?", a: "No. Houses depend on the time of day, because they rotate around the chart as the Earth turns." },
+      { q: "What does an empty house mean?", a: "Nothing is missing. Read the house through the sign on its cusp and the position of the planet that rules that sign." },
+    ]),
+    related: ["/birth-chart", "/rising-sign", "/chart-ruler-calculator"],
+  },
+
+  "/astrocartography-calculator": {
+    path: "/astrocartography-calculator", mode: "none", widget: "astromap",
+    title: "Astrocartography Calculator: Free Astro Map & Planet Lines", h1: "Astrocartography calculator", eyebrow: "Astro map",
+    description: "Free astrocartography calculator. Draw your planetary lines on a world map and see which cities sit near your Venus, Jupiter, Sun, Moon and other lines.",
+    lead: "Astrocartography maps where each planet was rising, setting or overhead for you at birth. Enter your birth details to draw your lines on a world map and see which cities they pass near.",
+    short: { q: "What is astrocartography?", a: "Astrocartography is an astrological technique, developed in the 1970s, that maps where on Earth each planet in your birth chart was on one of the four angles (rising, setting, overhead or underfoot) at the moment you were born. Astrologers read a line passing near a place as a theme that place emphasises for you. It is not scientifically validated." },
+    sections: [
+      { h: "The four lines of each planet", p: ["Each planet has four lines. The Ascendant (ASC) line passes through places where the planet was rising when you were born, and is read as identity and how you come across. The Descendant (DSC) line is where it was setting and is read as partnerships. The Midheaven (MC) line is where it was at its highest point and is read as career and reputation. The Imum Coeli (IC) line is the opposite of the MC and is read as home, family and inner life.", "The MC and IC lines are vertical, because they depend only on the planet's position and your birth moment. The ASC and DSC lines curve, because the rising and setting of a planet depends on latitude."] },
+      { h: "What the planets add", p: ["Astrocartography readings combine a planet with an angle. Venus on a DSC line is traditionally read as love and harmony in relationships, and Jupiter on an MC line as luck and recognition in work. The Sun brings vitality and visibility, the Moon emotional belonging, Mercury communication and learning, and the North Node a sense of direction. Mars, Saturn and Pluto lines are read as demanding: competition, pressure and intensity. Uranus, Neptune and Chiron lines are mixed and are usually read as change, dreaminess and healing.", "A challenging line is not a warning sign. Many people report that their hardest lines were the most formative places. Treat the lines as themes to reflect on, not forecasts."] },
+      { h: "How to use your map", p: ["Look first at the cities where you live, have lived or are thinking about and use the place check above. Most astrocartographers use an orb of about 300 to 700 km, and the effect is read as strongest nearest the line. This calculator measures the distance east to west along the parallel, and lists every city in its set within 700 km of a line.", "You can also browse the lists of places that stand out for love, career, home, growth and challenge. Move the lines on the map using the planet and angle buttons. Because each line is tied to your natal chart, read it together with your birth chart and your solar return, which is cast for where you are on your birthday."] },
+      { h: "Accuracy and limits", p: ["Line positions depend on your birth time. The lines move about one degree of longitude, roughly 100 km, for every four minutes of time error, so use an exact time from a birth certificate. This tool draws the classic planet lines only. It does not draw parans, local space lines or a relocated chart with new houses. " + OK] },
+    ],
+    faq: std([
+      { q: "Do I need an exact birth time?", a: "Yes. A line moves about one degree of longitude, roughly 100 km, for every four minutes of error." },
+      { q: "Which line is best for love?", a: "Astrologers usually look at Venus and Jupiter lines, most often on the Descendant or Ascendant. A place with both close together is read as especially favourable." },
+      { q: "What is the difference between astrocartography and a relocation chart?", a: "Astrocartography draws the lines on a world map. A relocation chart recasts your whole chart for one city, with new houses and a new Rising sign. They are related but not the same." },
+      { q: "How close to a line do I need to be?", a: "Astrologers usually allow about 300 to 700 km, with the effect strongest nearest the line. This calculator uses 700 km." },
+    ]),
+    related: ["/solar-return-calculator", "/birth-chart", "/transit-calculator"],
+  },
+};

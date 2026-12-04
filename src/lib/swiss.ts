@@ -64,3 +64,22 @@ export function swissHouses(date: Date, lat: number, lon: number, system: "P" | 
     return null;
   }
 }
+
+/** Equatorial position (right ascension and declination of date, degrees). Used for astrocartography lines. */
+export function swissEquatorial(body: SwBody, date: Date): { ra: number; dec: number } | null {
+  const m = load();
+  if (!m) return null;
+  const c = m.constants;
+  const ids: Record<SwBody, number> = {
+    Sun: c.SE_SUN, Moon: c.SE_MOON, Mercury: c.SE_MERCURY, Venus: c.SE_VENUS, Mars: c.SE_MARS, Jupiter: c.SE_JUPITER, Saturn: c.SE_SATURN,
+    Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG,
+    Chiron: c.SE_CHIRON, Juno: c.SE_JUNO, Ceres: c.SE_CERES, Pallas: c.SE_PALLAS, Vesta: c.SE_VESTA,
+  };
+  try {
+    const r = m.calc_ut(jdUT(date), ids[body], c.SEFLG_SWIEPH | c.SEFLG_EQUATORIAL);
+    if (r.flag < 0 || !Number.isFinite(r.data[0]) || !Number.isFinite(r.data[1])) return null;
+    return { ra: ((r.data[0] % 360) + 360) % 360, dec: r.data[1] };
+  } catch {
+    return null;
+  }
+}

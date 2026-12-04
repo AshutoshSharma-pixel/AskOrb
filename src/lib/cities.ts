@@ -1,0 +1,32 @@
+// Major cities for the astrocartography tool: [name, country code, latitude, longitude]. Server only, about 130 entries.
+export type City = { name: string; cc: string; lat: number; lon: number };
+const RAW: [string, string, number, number][] = [
+  ["New York", "US", 40.71, -74.01], ["Los Angeles", "US", 34.05, -118.24], ["Chicago", "US", 41.88, -87.63], ["Houston", "US", 29.76, -95.37], ["Phoenix", "US", 33.45, -112.07],
+  ["Philadelphia", "US", 39.95, -75.17], ["San Diego", "US", 32.72, -117.16], ["Dallas", "US", 32.78, -96.8], ["San Francisco", "US", 37.77, -122.42], ["Seattle", "US", 47.61, -122.33],
+  ["Denver", "US", 39.74, -104.99], ["Boston", "US", 42.36, -71.06], ["Washington DC", "US", 38.91, -77.04], ["Miami", "US", 25.76, -80.19], ["Atlanta", "US", 33.75, -84.39],
+  ["Las Vegas", "US", 36.17, -115.14], ["Austin", "US", 30.27, -97.74], ["Nashville", "US", 36.16, -86.78], ["New Orleans", "US", 29.95, -90.07], ["Portland", "US", 45.52, -122.68],
+  ["Minneapolis", "US", 44.98, -93.27], ["Detroit", "US", 42.33, -83.05], ["Honolulu", "US", 21.31, -157.86], ["Anchorage", "US", 61.22, -149.9], ["Salt Lake City", "US", 40.76, -111.89],
+  ["Toronto", "CA", 43.65, -79.38], ["Vancouver", "CA", 49.28, -123.12], ["Montreal", "CA", 45.5, -73.57], ["Calgary", "CA", 51.05, -114.07], ["Mexico City", "MX", 19.43, -99.13],
+  ["Cancun", "MX", 21.16, -86.85], ["Havana", "CU", 23.11, -82.37], ["Panama City", "PA", 8.98, -79.52], ["San Jose", "CR", 9.93, -84.08],
+  ["Bogota", "CO", 4.71, -74.07], ["Medellin", "CO", 6.24, -75.58], ["Lima", "PE", -12.05, -77.04], ["Quito", "EC", -0.18, -78.47], ["Santiago", "CL", -33.45, -70.67],
+  ["Buenos Aires", "AR", -34.6, -58.38], ["Montevideo", "UY", -34.9, -56.16], ["Sao Paulo", "BR", -23.55, -46.63], ["Rio de Janeiro", "BR", -22.91, -43.17], ["Caracas", "VE", 10.48, -66.9],
+  ["London", "GB", 51.51, -0.13], ["Manchester", "GB", 53.48, -2.24], ["Edinburgh", "GB", 55.95, -3.19], ["Dublin", "IE", 53.35, -6.26], ["Birmingham", "GB", 52.49, -1.89],
+  ["Paris", "FR", 48.86, 2.35], ["Lyon", "FR", 45.76, 4.84], ["Nice", "FR", 43.7, 7.27], ["Marseille", "FR", 43.3, 5.37], ["Madrid", "ES", 40.42, -3.7], ["Barcelona", "ES", 41.39, 2.17],
+  ["Seville", "ES", 37.39, -5.98], ["Lisbon", "PT", 38.72, -9.14], ["Porto", "PT", 41.15, -8.61], ["Rome", "IT", 41.9, 12.5], ["Milan", "IT", 45.46, 9.19], ["Florence", "IT", 43.77, 11.26],
+  ["Venice", "IT", 45.44, 12.33], ["Naples", "IT", 40.85, 14.27], ["Berlin", "DE", 52.52, 13.41], ["Munich", "DE", 48.14, 11.58], ["Hamburg", "DE", 53.55, 9.99], ["Frankfurt", "DE", 50.11, 8.68],
+  ["Amsterdam", "NL", 52.37, 4.9], ["Brussels", "BE", 50.85, 4.35], ["Zurich", "CH", 47.38, 8.54], ["Geneva", "CH", 46.2, 6.14], ["Vienna", "AT", 48.21, 16.37], ["Prague", "CZ", 50.08, 14.44],
+  ["Budapest", "HU", 47.5, 19.04], ["Warsaw", "PL", 52.23, 21.01], ["Krakow", "PL", 50.06, 19.94], ["Copenhagen", "DK", 55.68, 12.57], ["Stockholm", "SE", 59.33, 18.07], ["Oslo", "NO", 59.91, 10.75],
+  ["Helsinki", "FI", 60.17, 24.94], ["Reykjavik", "IS", 64.15, -21.94], ["Athens", "GR", 37.98, 23.73], ["Istanbul", "TR", 41.01, 28.98], ["Bucharest", "RO", 44.43, 26.1], ["Kyiv", "UA", 50.45, 30.52],
+  ["Moscow", "RU", 55.76, 37.62], ["Tallinn", "EE", 59.44, 24.75], ["Valletta", "MT", 35.9, 14.51], ["Dubrovnik", "HR", 42.65, 18.09],
+  ["Cairo", "EG", 30.04, 31.24], ["Marrakech", "MA", 31.63, -8.0], ["Casablanca", "MA", 33.57, -7.59], ["Tunis", "TN", 36.81, 10.18], ["Lagos", "NG", 6.52, 3.38], ["Accra", "GH", 5.6, -0.19],
+  ["Nairobi", "KE", -1.29, 36.82], ["Addis Ababa", "ET", 9.03, 38.74], ["Cape Town", "ZA", -33.92, 18.42], ["Johannesburg", "ZA", -26.2, 28.05], ["Dakar", "SN", 14.72, -17.47], ["Zanzibar", "TZ", -6.16, 39.2],
+  ["Dubai", "AE", 25.2, 55.27], ["Abu Dhabi", "AE", 24.45, 54.38], ["Doha", "QA", 25.29, 51.53], ["Riyadh", "SA", 24.71, 46.68], ["Tel Aviv", "IL", 32.09, 34.78], ["Amman", "JO", 31.95, 35.93],
+  ["Tehran", "IR", 35.69, 51.39], ["Mumbai", "IN", 19.08, 72.88], ["Delhi", "IN", 28.61, 77.21], ["Bangalore", "IN", 12.97, 77.59], ["Kolkata", "IN", 22.57, 88.36], ["Goa", "IN", 15.5, 73.83],
+  ["Colombo", "LK", 6.93, 79.86], ["Kathmandu", "NP", 27.72, 85.32], ["Karachi", "PK", 24.86, 67.0], ["Dhaka", "BD", 23.81, 90.41],
+  ["Bangkok", "TH", 13.76, 100.5], ["Phuket", "TH", 7.88, 98.39], ["Bali", "ID", -8.34, 115.09], ["Jakarta", "ID", -6.21, 106.85], ["Singapore", "SG", 1.35, 103.82], ["Kuala Lumpur", "MY", 3.14, 101.69],
+  ["Hanoi", "VN", 21.03, 105.85], ["Ho Chi Minh City", "VN", 10.82, 106.63], ["Manila", "PH", 14.6, 120.98], ["Hong Kong", "HK", 22.32, 114.17], ["Shanghai", "CN", 31.23, 121.47], ["Beijing", "CN", 39.9, 116.41],
+  ["Taipei", "TW", 25.03, 121.57], ["Seoul", "KR", 37.57, 126.98], ["Tokyo", "JP", 35.68, 139.69], ["Kyoto", "JP", 35.01, 135.77], ["Osaka", "JP", 34.69, 135.5],
+  ["Sydney", "AU", -33.87, 151.21], ["Melbourne", "AU", -37.81, 144.96], ["Brisbane", "AU", -27.47, 153.03], ["Perth", "AU", -31.95, 115.86], ["Auckland", "NZ", -36.85, 174.76], ["Wellington", "NZ", -41.29, 174.78],
+  ["Fiji (Suva)", "FJ", -18.14, 178.44], ["Tahiti (Papeete)", "PF", -17.54, -149.57],
+];
+export const CITIES: City[] = RAW.map(([name, cc, lat, lon]) => ({ name, cc, lat, lon }));

@@ -27,6 +27,7 @@ const calcGroups: { title: string; items: { href: string; label: string }[] }[] 
     { href: "/moon-sign", label: "Moon sign" }, { href: "/rising-sign", label: "Rising sign" }, { href: "/midheaven-calculator", label: "Midheaven" },
     { href: "/chart-ruler-calculator", label: "Chart ruler" }, { href: "/element-balance-calculator", label: "Element balance" },
     { href: "/natal-retrograde-calculator", label: "Natal retrogrades" }, { href: "/decan-calculator", label: "Decans" }, { href: "/draconic-chart-calculator", label: "Draconic chart" },
+    { href: "/aspect-calculator", label: "Aspects" }, { href: "/house-calculator", label: "Houses" },
   ] },
   { title: "Planets and points", items: [
     { href: "/venus-sign", label: "Venus sign" }, { href: "/mars-sign", label: "Mars sign" }, { href: "/mercury-sign", label: "Mercury sign" },
@@ -39,6 +40,7 @@ const calcGroups: { title: string; items: { href: string; label: string }[] }[] 
     { href: "/transit-calculator", label: "Transits to my chart" }, { href: "/solar-return-calculator", label: "Solar return" },
     { href: "/saturn-return-calculator", label: "Saturn return" }, { href: "/jupiter-return-calculator", label: "Jupiter return" },
     { href: "/chiron-return-calculator", label: "Chiron return" }, { href: "/north-node-return-calculator", label: "North Node return" },
+    { href: "/lunar-return-calculator", label: "Lunar return" }, { href: "/secondary-progressions-calculator", label: "Secondary progressions" }, { href: "/astrocartography-calculator", label: "Astrocartography" },
   ] },
   { title: "Sky today", items: [
     { href: "/todays-sky", label: "Today's sky" }, { href: "/moon-phase-calendar", label: "Moon phase calendar" }, { href: "/void-of-course-moon", label: "Void-of-course Moon" },

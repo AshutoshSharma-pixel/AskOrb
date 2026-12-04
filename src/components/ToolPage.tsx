@@ -7,6 +7,9 @@ import TransitsTool from "@/components/TransitsTool";
 import { MercuryRetroWidget, RetroCalendarWidget, SkyWidget, MoonPhasesWidget, VocWidget, EclipseWidget } from "@/components/SkyWidgets";
 import SunSignTool from "@/components/SunSignTool";
 import PlanetaryHoursTool from "@/components/PlanetaryHoursTool";
+import LunarReturnTool from "@/components/LunarReturnTool";
+import ProgressionsTool from "@/components/ProgressionsTool";
+import AstroMapTool from "@/components/AstroMapTool";
 import { linkify } from "@/lib/linkify";
 import ReportCTA from "@/components/ReportCTA";
 import JsonLd from "@/components/JsonLd";
@@ -40,6 +43,7 @@ export default function ToolPage({ path }: { path: string }) {
       <div className="mt-8">
         {t.widget === "synastry" ? <SynastryTool /> : t.widget === "saturn" ? <SaturnReturnTool /> : t.widget === "solar" ? <SolarReturnTool /> : t.widget === "transits" ? <TransitsTool />
           : t.widget === "sunsign" ? <SunSignTool /> : t.widget === "hours" ? <PlanetaryHoursTool /> : t.widget === "moonphases" ? <MoonPhasesWidget /> : t.widget === "voc" ? <VocWidget /> : t.widget === "eclipses" ? <EclipseWidget />
+          : t.widget === "lunar" ? <LunarReturnTool /> : t.widget === "progress" ? <ProgressionsTool /> : t.widget === "astromap" ? <AstroMapTool />
           : t.widget === "return-jupiter" ? <SaturnReturnTool planet="Jupiter" /> : t.widget === "return-chiron" ? <SaturnReturnTool planet="Chiron" /> : t.widget === "return-node" ? <SaturnReturnTool planet="North Node" />
           : t.widget === "retro-mercury" ? <MercuryRetroWidget /> : t.widget === "retro-all" ? <RetroCalendarWidget /> : t.widget === "sky" ? <SkyWidget />
           : t.mode !== "none" ? <BirthChartTool mode={t.mode} focus={t.focus} /> : null}

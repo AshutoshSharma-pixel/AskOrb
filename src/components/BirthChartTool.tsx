@@ -8,7 +8,7 @@ import { GLYPH, HOUSES, ELEMENT_TEXT, MODALITY_TEXT, PHASE_TEXT, DIGNITY_NOTE, n
 import { bySign } from "@/lib/zodiac";
 import type { ChartResult, PointOut } from "@/lib/birthChartTypes";
 
-export type ToolMode = "chart" | "big3" | "rising" | "moon" | "focus" | "ruler" | "elements" | "retro" | "draconic" | "decans";
+export type ToolMode = "chart" | "big3" | "rising" | "moon" | "focus" | "ruler" | "elements" | "retro" | "draconic" | "decans" | "aspects" | "houses";
 const NEED_TIME = new Set(["Midheaven", "Vertex", "Part of Fortune"]);
 const CHALDEAN = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"];
 const SIGN_ORDER = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"];
@@ -29,7 +29,8 @@ const fmt = (p: { deg: number; min: number; sign: string }) => `${p.deg}°${Stri
 const joinList = (a: string[]) => (a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
 
 export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?: string }) {
-  const needTime = (!!focus && NEED_TIME.has(focus)) || mode === "ruler";
+  const needTime = (!!focus && NEED_TIME.has(focus)) || mode === "ruler" || mode === "houses";
+  const [aspFilter, setAspFilter] = useState<"all" | "planets" | "harmonious" | "tense" | "tight">("all");
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
   const [unknown, setUnknown] = useState(false);
@@ -108,7 +109,7 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
         <label className="block sm:col-span-2"><span className="eyebrow">Birth city</span>
           <div className="mt-2"><CityInput value={place} onChange={setPlace} onGeo={setGeo} placeholder="Start typing, then pick your city" /></div></label>
         <div className="sm:col-span-2 flex flex-wrap items-center gap-4">
-          <button className="btn btn-primary" disabled={loading}>{loading ? "Reading the sky..." : mode === "chart" ? "Calculate my birth chart" : mode === "big3" ? "Find my Big 3" : mode === "rising" ? "Find my rising sign" : mode === "moon" ? "Find my Moon sign" : mode === "ruler" ? "Find my chart ruler" : mode === "elements" ? "Show my element balance" : mode === "retro" ? "Show my retrograde planets" : mode === "draconic" ? "Calculate my draconic chart" : mode === "decans" ? "Find my decans" : `Find my ${focus === "North Node" ? "North Node" : focus === "Lilith" ? "Black Moon Lilith" : focus}`}</button>
+          <button className="btn btn-primary" disabled={loading}>{loading ? "Reading the sky..." : mode === "chart" ? "Calculate my birth chart" : mode === "big3" ? "Find my Big 3" : mode === "rising" ? "Find my rising sign" : mode === "moon" ? "Find my Moon sign" : mode === "ruler" ? "Find my chart ruler" : mode === "elements" ? "Show my element balance" : mode === "retro" ? "Show my retrograde planets" : mode === "draconic" ? "Calculate my draconic chart" : mode === "decans" ? "Find my decans" : mode === "aspects" ? "Find my aspects" : mode === "houses" ? "Show my houses" : `Find my ${focus === "North Node" ? "North Node" : focus === "Lilith" ? "Black Moon Lilith" : focus}`}</button>
           <span className="text-xs text-[var(--muted)]">Free. No sign-up. Your details are used to calculate and are not saved to our database.</span>
         </div>
         {err && <p role="alert" className="sm:col-span-2 text-sm text-[#ff9aa8]">{err}</p>}
@@ -223,6 +224,88 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
               );
             })()}
 
+
+            {mode === "aspects" && (() => {
+              const SYM: Record<string, string> = { conjunction: "☌", sextile: "⚹", square: "□", trine: "△", opposition: "☍" };
+              const COL: Record<string, string> = { conjunction: "#e6c77a", sextile: "#7fd6ff", square: "#ff8a8a", trine: "#8cf0a0", opposition: "#ff8a8a" };
+              const bodyKeys = [...MAIN, "North Node", "Chiron", ...(res.hasTime ? ["Ascendant", "Midheaven"] : [])].filter((k) => P(k));
+              const all = res.aspects.filter((a) => !a.approx && bodyKeys.includes(a.a) && bodyKeys.includes(a.b));
+              const find = (x: string, y: string) => all.find((a) => (a.a === x && a.b === y) || (a.a === y && a.b === x));
+              const list = all.filter((a) => aspFilter === "all" ? true : aspFilter === "planets" ? MAIN.includes(a.a) && MAIN.includes(a.b) : aspFilter === "harmonious" ? a.tone === "harmonious" : aspFilter === "tense" ? a.tone === "tense" : a.orb <= 1.5);
+              const count = (n: string) => all.filter((a) => a.aspect === n).length;
+              const tight = all[0];
+              const chips: [typeof aspFilter, string][] = [["all", "All"], ["planets", "Planets only"], ["tight", "Tight (1.5° or less)"], ["harmonious", "Harmonious"], ["tense", "Tense"]];
+              return (
+                <section className="space-y-5" aria-label="Aspects">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Your aspects</div>
+                    <div className="font-display mt-2 text-3xl">{all.length} aspects found</div>
+                    <p className="mt-2 text-sm leading-relaxed">{(["conjunction", "sextile", "square", "trine", "opposition"] as const).map((n) => `${count(n)} ${n}${count(n) === 1 ? "" : "s"}`).join(", ")}.{tight ? ` The tightest is ${nameOf(tight.a)} ${tight.aspect} ${nameOf(tight.b)} at ${tight.orb.toFixed(2)}°, which is usually the aspect you feel most.` : ""} {res.insights.patterns.length ? `Patterns: ${res.insights.patterns.join("; ")}.` : ""}</p>
+                  </div>
+                  <div className="overflow-x-auto"><table className="mx-auto text-center text-sm" aria-label="Aspect grid">
+                    <thead><tr><th className="p-1" />{bodyKeys.slice(0, -1).map((k) => <th key={k} className="p-1 font-normal text-[var(--gold)]" title={nameOf(k)}><span aria-hidden>{GLYPH[k]}</span><span className="sr-only">{nameOf(k)}</span></th>)}</tr></thead>
+                    <tbody>{bodyKeys.slice(1).map((r, ri) => (
+                      <tr key={r}><th className="p-1 pr-2 text-right font-normal text-[var(--gold)]" title={nameOf(r)}><span aria-hidden>{GLYPH[r]}</span><span className="sr-only">{nameOf(r)}</span></th>
+                        {bodyKeys.slice(0, -1).map((c, ci) => {
+                          if (ci > ri) return <td key={c} className="p-1" />;
+                          const a = find(r, c);
+                          return <td key={c} className="h-8 w-8 border border-white/10 p-0" title={a ? `${nameOf(r)} ${a.aspect} ${nameOf(c)}, orb ${a.orb.toFixed(1)}°` : `${nameOf(r)} and ${nameOf(c)}: no aspect`}>{a ? <span style={{ color: COL[a.aspect] }}>{SYM[a.aspect]}</span> : ""}</td>;
+                        })}</tr>))}</tbody></table></div>
+                  <p className="text-center text-xs text-[var(--muted)]">☌ conjunction · ⚹ sextile · □ square · △ trine · ☍ opposition. Hover a cell for the orb.</p>
+                  <div className="no-print flex flex-wrap gap-2" role="group" aria-label="Filter aspects">{chips.map(([k, l]) => <button key={k} type="button" aria-pressed={aspFilter === k} onClick={() => setAspFilter(k)} className={`rounded-full border border-white/15 px-3.5 py-1.5 text-sm ${aspFilter === k ? "bg-white/15" : ""}`}>{l}</button>)}</div>
+                  <div className="overflow-x-auto"><table className="w-full min-w-[480px] text-sm"><thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Aspect</th><th className="pr-3 font-normal">Orb</th><th className="pr-3 font-normal">Motion</th><th className="font-normal">Type</th></tr></thead>
+                    <tbody>{list.map((a, i) => <tr key={i} className="border-t border-white/10"><td className="py-2 pr-3"><span style={{ color: COL[a.aspect] }} aria-hidden>{SYM[a.aspect]}</span> {nameOf(a.a)} {a.aspect} {nameOf(a.b)}</td><td className="pr-3">{a.orb.toFixed(2)}°</td><td className="pr-3 text-[var(--muted)]">{a.applying === true ? "applying" : a.applying === false ? "separating" : "-"}</td><td className="text-[var(--muted)]">{a.tone}</td></tr>)}
+                      {!list.length && <tr><td colSpan={4} className="py-3 text-[var(--muted)]">No aspects match this filter.</td></tr>}</tbody></table></div>
+                  <div className="space-y-3"><h3 className="font-display text-xl">The tightest aspects, in plain language</h3>
+                    {all.filter((a) => MAIN.includes(a.a) && MAIN.includes(a.b)).slice(0, 8).map((a, i) => <article key={i} className="glass p-4"><h4 className="font-display text-lg">{nameOf(a.a)} {a.aspect} {nameOf(a.b)} <span className="text-sm text-[var(--muted)]">({a.orb.toFixed(1)}°)</span></h4><p className="mt-1 text-sm leading-relaxed">{aspectReading(a.a, a.b, a.aspect, a.orb)}</p></article>)}</div>
+                  <p className="text-xs text-[var(--muted)]">Major aspects only (conjunction, sextile, square, trine, opposition) between the planets, North Node, Chiron and, with a birth time, the Ascendant and Midheaven. Orbs are the exact distance from the perfect angle. Without a birth time the Moon is taken at noon.</p>
+                </section>
+              );
+            })()}
+
+            {mode === "houses" && (() => {
+              if (!res.houses) return <section className="glass p-6"><p className="text-sm">Houses need an exact birth time and place. Add your birth time above and calculate again.</p></section>;
+              const hs = system === "placidus" && res.houses.placidus ? res.houses.placidus : res.houses.whole;
+              const occ = hs.flatMap((h) => h.occupants.map((k) => [k, h.n] as const));
+              const nIn = (ns: number[]) => occ.filter(([k, n]) => MAIN.includes(k) && ns.includes(n)).length;
+              const above = nIn([7, 8, 9, 10, 11, 12]), east = nIn([10, 11, 12, 1, 2, 3]);
+              const ang = nIn([1, 4, 7, 10]), suc = nIn([2, 5, 8, 11]), cad = nIn([3, 6, 9, 12]);
+              const top = [...hs].sort((a, b) => b.occupants.length - a.occupants.length)[0];
+              const empty = hs.filter((h) => !h.occupants.length).length;
+              return (
+                <section className="space-y-5" aria-label="Houses">
+                  <div className="no-print flex flex-wrap items-center gap-3">
+                    <h3 className="font-display text-2xl">Your twelve houses</h3>
+                    <div role="group" aria-label="House system" className="ml-auto inline-flex overflow-hidden rounded-full border border-white/15 text-sm">
+                      <button type="button" aria-pressed={system === "placidus"} disabled={!res.placidusAvailable} onClick={() => setSystem("placidus")} className={`px-4 py-1.5 ${system === "placidus" ? "bg-white/15" : ""} disabled:opacity-40`}>Placidus</button>
+                      <button type="button" aria-pressed={system === "whole"} onClick={() => setSystem("whole")} className={`px-4 py-1.5 ${system === "whole" ? "bg-white/15" : ""}`}>Whole Sign</button>
+                    </div>
+                  </div>
+                  <BirthChartWheel chart={res} system={system} />
+                  <div className="glass p-6">
+                    <div className="eyebrow">Where your planets gather</div>
+                    <p className="mt-2 text-sm leading-relaxed">
+                      {top && top.occupants.length >= 2 ? `The ${ord(top.n)} house is your busiest (${joinList(top.occupants.map(nameOf))}), so ${HOUSES[top.n - 1].topics} get a lot of your attention. ` : "No house holds more than one planet, so your energy is spread evenly. "}
+                      {above > 5 ? `${above} of your ten planets are above the horizon, a more outward, public orientation.` : above < 5 ? `${10 - above} of your ten planets are below the horizon, a more private, inward orientation.` : "Your planets are split evenly above and below the horizon."} {east > 5 ? `${east} planets in the eastern half point to self-direction and initiative.` : east < 5 ? `${10 - east} planets in the western half point to learning through other people and circumstances.` : ""} By house type: {ang} angular (action), {suc} succedent (building), {cad} cadent (adapting). {empty > 0 ? `${empty} houses are empty, which is normal: an empty house is read through its ruler.` : ""}
+                    </p>
+                  </div>
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {hs.map((h) => {
+                      const rp = P(h.ruler.split(" ")[0]), rh = hOf(rp);
+                      return (
+                        <div key={h.n} className="glass p-4 text-sm">
+                          <div className="font-display text-lg">{ord(h.n)} house <span className="text-[var(--muted)]">· {HOUSES[h.n - 1].theme}</span></div>
+                          <div className="mt-1">Cusp {fmt(h)}. Ruler: {h.ruler}{rp ? `, in ${rp.sign}${rh ? ` in the ${ord(rh)} house` : ""}` : ""}.</div>
+                          <div className="mt-1 text-[var(--muted)]">{h.occupants.length ? `Contains ${joinList(h.occupants.map(nameOf))}.` : "Empty."} Topics: {HOUSES[h.n - 1].topics}.</div>
+                          {rp && rh && <div className="mt-1 text-xs text-[var(--muted)]">{rh === h.n ? "The ruler sits in its own house, which focuses this area." : `Your ${ord(h.n)} house themes are linked to your ${ord(rh)} house through the ruler.`}</div>}
+                        </div>);
+                    })}
+                  </div>
+                  <p className="text-xs text-[var(--muted)]">Placidus is the most common Western house system. Whole Sign gives each sign a house. If your two systems disagree, read the one your astrologer uses. Counts use the ten planets Sun to Pluto.</p>
+                </section>
+              );
+            })()}
+
             {mode === "focus" && focus ? (() => {
               const fp = P(focus);
               if (!fp) return <section className="glass p-6"><p className="text-sm">The {focus} needs an exact birth time and place. Add your birth time above and calculate again.</p></section>;
@@ -238,7 +321,7 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
                   <div className="no-print mt-5 flex flex-wrap gap-3"><Link href={`/birth-chart?${shareUrl.split("?")[1]}`} className="btn btn-primary !py-2.5 text-sm">See my full birth chart</Link><Link href={`/big-3?${shareUrl.split("?")[1]}`} className="btn !py-2.5 text-sm">My Big 3</Link></div>
                 </section>
               );
-            })() : (["ruler", "elements", "retro", "draconic", "decans"] as string[]).includes(mode) ? null : <section aria-label="Big 3">
+            })() : (["ruler", "elements", "retro", "draconic", "decans", "aspects", "houses"] as string[]).includes(mode) ? null : <section aria-label="Big 3">
               <div className="grid gap-4 sm:grid-cols-3">
                 {big.map((k) => {
                   const p = P(k);
