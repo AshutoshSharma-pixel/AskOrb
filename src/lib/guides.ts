@@ -1429,6 +1429,195 @@ export const GUIDES: Guide[] = [
     "ctaTitle": "Describe your dream and get a personal reading",
     "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
   },
+  {
+    "slug": "dream-about-being-chased",
+    "section": "dreams",
+    "title": "Dream About Being Chased: What It Means (Stranger, Animal, Ex, Can't Run)",
+    "description": "Why you dream about being chased. What the chaser, the place and the way it ends can mean, why your legs will not move, and how to stop the dream from repeating.",
+    "keywords": [
+      "dream about being chased",
+      "being chased in a dream meaning",
+      "dream about being chased by a stranger",
+      "dream about being chased by an animal",
+      "dream about being chased but can't run",
+      "dream about being chased by someone you know",
+      "dream about being chased and hiding",
+      "recurring dream of being chased",
+      "why do I dream about being chased",
+      "dream about being chased by a man"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "16 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "Your heart is pounding before you even know what is behind you. Someone, or something, is closing in. You run through corridors, streets, fields, a house that is not quite your own. Your legs feel heavy, or the door will not lock, or the phone will not dial. Then you wake up breathless, and for a few seconds the room feels unsafe.",
+      "Being chased is one of the most common dreams people have, in every culture where dreams have been studied. It sits alongside falling, losing your teeth and turning up somewhere unprepared as a classic typical dream. It also tends to come back, which is why so many people search for what it means.",
+      "This guide covers what the research says about why we dream of being chased, what the identity of the chaser can tell you, what changes when you cannot run, hide, escape or get caught, and what to do when the dream keeps repeating. It is written for everyday readers and is not a substitute for professional help if the dreams are tied to something frightening that happened to you."
+    ],
+    "sections": [
+      {
+        "id": "why-we-dream-chase",
+        "h": "Why do we dream about being chased at all?",
+        "p": [
+          "There is no single proven answer, but two explanations have the most support and they fit together well.",
+          "The first is emotional processing. Dreaming seems to be one way the brain works through feelings, especially anxious ones. A chase is the simplest story a mind can build around fear: something is coming, and you need to get away. Whatever you are anxious about, the dream turns it into pursuit.",
+          "The second is a theory that dreaming rehearses threats. Some researchers suggest that rehearsing danger in a safe setting was useful to our ancestors, and that threat dreams like chases may be a leftover of that. It is a theory, not a fact, but it helps explain why chases are so common across people who have never been chased in real life.",
+          "The practical point is the same either way. The dream is usually less about the figure behind you and more about what you are avoiding, dreading or trying to outrun in daily life."
+        ]
+      },
+      {
+        "id": "core-meaning",
+        "h": "The core meaning: what are you running from?",
+        "p": [
+          "The most widely held reading is avoidance. If you are being chased in a dream, ask what you have been putting off. It might be a conversation, a decision, a bill, a diagnosis you have not followed up on, a feeling you will not look at, or a person you do not want to face.",
+          "The dream tends to appear when avoidance has become tiring. Many people notice that it arrives in a busy or stressful season, when the list of things they are not dealing with is longest.",
+          "That does not mean the dream is scolding you. It is closer to a pressure gauge. If the dream is frequent, the pressure is building, and the helpful response is to find the one thing you have been avoiding and take a small step toward it."
+        ]
+      },
+      {
+        "id": "who-chases",
+        "h": "Who or what is chasing you",
+        "p": [
+          "The chaser is the main clue. Different chasers tend to point to different sources of pressure.",
+          "A stranger. An unknown pursuer usually represents a threat you feel but cannot name: general anxiety, an uneasy sense that something is wrong, or a worry you have not looked at directly. People who feel safe in their daily life but still have this dream often find the stranger stands for a vague, unfocused stress.",
+          "Someone you know. If you recognise the chaser, ask what that person stands for in your life. It could be a real conflict with them, or a quality you associate with them such as criticism, control or anger. A boss often points to performance pressure, a parent to expectation or judgement, a partner to relationship tension.",
+          "An ex. Being chased by a former partner often concerns unfinished business, guilt or a pattern you are afraid of repeating. It does not necessarily mean you want them back. Our guide to dreaming about your ex explores this in depth.",
+          "An animal. Animals tend to stand for instinct, anger or something raw. A dog may link to loyalty or conflict, a snake to a hidden worry or someone you do not trust, a bear or lion to a powerful pressure you feel is too big to handle.",
+          "A monster or shadowy figure. Faceless or monstrous chasers usually represent a feeling, not a person: fear itself, shame, grief, an anxiety you have not named. These dreams are common in childhood and during stressful times.",
+          "A crowd or a group. Being chased by many people often points to social pressure, fear of judgement, or feeling overwhelmed by demands from several directions.",
+          "Yourself. Occasionally the chaser turns out to be you, or a version of you. This is often read as running from a part of yourself you do not accept, or from a change you know you need to make."
+        ]
+      },
+      {
+        "id": "cant-run",
+        "h": "Why you cannot run in the dream",
+        "p": [
+          "Many chase dreams include heavy legs, slow motion or a complete failure to move. This has a physical explanation as well as a symbolic one.",
+          "During REM sleep, when most vivid dreaming happens, your brain keeps your muscles largely switched off so you do not act out your dreams. When your dreaming mind tries to run, the body is in fact still, and the mismatch can feel like running through mud. So the sensation is in part your body doing its normal job.",
+          "Symbolically, being unable to run is read as feeling stuck or powerless in a real situation. You know something needs to move, and you cannot make it. If you have this version often, ask where in your life you feel trapped or blocked.",
+          "It can also be a sign that running is the wrong strategy. Dream researchers and therapists often point out that if you cannot escape the chase, the dream may be inviting you to turn around."
+        ]
+      },
+      {
+        "id": "endings",
+        "h": "How the dream ends matters",
+        "p": [
+          "The ending carries a lot of information, and it is the part people forget to look at.",
+          "You escape. This usually reflects a sense that you can cope, or that the problem has passed or will pass. If you wake up relieved, the dream may be rehearsing a successful escape.",
+          "You are caught. Being caught is less frightening than people expect once they look at it. It often represents the moment of facing something you have avoided. Many people find the dream shifts after being caught, and the chaser turns out to be harmless or even helpful.",
+          "You hide. Hiding in a chase dream often links to wanting to withdraw, to avoid being seen, or to feel safe while a problem passes. It is a natural coping instinct, and the dream may be showing that you need rest as well as action.",
+          "You turn and face the chaser. This is the version therapists like. Facing the chaser tends to dissolve the fear, and many people report that the figure changes or disappears. If you have a recurring chase dream, this is the ending to practise.",
+          "You wake before anything happens. This is the most common ending. It means the dream is stuck at the point of tension, which matches the real-life tension of something unresolved."
+        ]
+      },
+      {
+        "id": "settings",
+        "h": "Where the chase happens",
+        "p": [
+          "The setting adds context. A chase through your childhood home may point to old family patterns. A chase at work links to work stress. A chase through a city or unfamiliar streets suggests you feel lost or unsure of direction. A chase through water, fog or darkness suggests uncertainty and unclear emotions.",
+          "Chases up stairs or through narrow corridors often signal a feeling of being cornered, while chases through open land suggest a general, free-floating anxiety.",
+          "If the same place appears again and again, pay attention. A place in a dream often stands for an area of life, so ask which part of your life it resembles."
+        ]
+      },
+      {
+        "id": "gender-chasers",
+        "h": "Being chased by a man or a woman, and what it can say about safety",
+        "p": [
+          "Many people, especially women, report dreams of being chased by a man. These dreams do not predict anything and they do not mean something will happen. They can reflect real-world safety awareness, such as walking home at night, and the way those worries sit in the background of daily life.",
+          "If a man in the dream is someone you know, the usual advice applies: ask what he represents. If he is a stranger, the dream may express a general sense of threat, vulnerability or a wish for more control over your safety.",
+          "If these dreams are linked to something frightening that actually happened to you, the dreams may be part of how your mind is processing it. That is a good reason to talk to a professional rather than try to interpret it alone, and we cover how to find support below."
+        ]
+      },
+      {
+        "id": "stress-trauma",
+        "h": "Stress, nightmares and when it is more than a dream",
+        "p": [
+          "Ordinary chase dreams come and go with stress. If they become frequent, extremely vivid, or leave you dreading sleep, they may be nightmares in the clinical sense, and these respond well to treatment.",
+          "Recurring nightmares are common after frightening or traumatic events. If your chase dreams started after something like an accident, an assault, a loss or a period of fear, or if you also have flashbacks, jumpiness or avoidance during the day, speak to your doctor or a therapist. Trauma-focused therapy and nightmare-specific treatments have good evidence behind them.",
+          "Certain medications, alcohol, sleep deprivation, and sleep disorders can also increase nightmares. If you snore loudly or wake gasping, mention it to your doctor."
+        ]
+      },
+      {
+        "id": "stop-it",
+        "h": "How to stop or change a recurring chase dream",
+        "p": [
+          "Start with the daytime, because that is where the pressure comes from. Write down the three things you have been avoiding most. Choose one and take a small step this week: send the email, book the appointment, have the first sentence of the conversation.",
+          "Use imagery rehearsal. While you are awake, write out the dream, then change the ending in a way you like. Perhaps you turn around and the chaser stops, or you find a door that locks, or you wake up safe. Spend five minutes a day imagining the new version in detail. Clinical research on recurring nightmares suggests this can reduce them, and therapists commonly teach it.",
+          "Improve your sleep. Keep regular hours, avoid heavy meals, alcohol and large amounts of caffeine in the evening, and give yourself a calming wind-down without screens. A cool, dark room helps.",
+          "Keep a dream journal. Write down the chaser, the place, the feeling and the ending as soon as you wake. After a couple of weeks you will usually see a pattern linked to certain days or events."
+        ]
+      },
+      {
+        "id": "how-to-read",
+        "h": "A quick way to read your own chase dream",
+        "p": [
+          "Ask yourself five things. Who or what was chasing me? What did I feel most strongly? Where did it happen? How did it end? And what in my life am I avoiding, dreading or feeling pressured by right now?",
+          "Put the answers together in a sentence, for example: I was chased by a faceless figure through my old school and I woke up before it caught me, and this week I have a performance review I am dreading. That sentence is your interpretation.",
+          "If you want help, describe the dream to the free AskOrb dream interpreter. It asks about the chaser, the setting and the feelings, then gives a reading based on what you tell it."
+        ]
+      },
+      {
+        "id": "when-help",
+        "h": "When to get support",
+        "p": [
+          "Speak to your doctor or a therapist if the dreams are frequent and frightening, if they follow a trauma, or if they come with persistent anxiety, low mood or poor sleep. If you feel unsafe in real life, contact local support services or the police. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988. If you are in immediate danger, call your local emergency number.",
+          "For most people, though, a chase dream is a sign of ordinary pressure and it settles when the pressure does."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about being chased?",
+        "a": "It usually means you are avoiding or anxious about something in waking life. The chaser, the setting and the ending give clues about what it is."
+      },
+      {
+        "q": "Why do I keep dreaming that I am being chased?",
+        "a": "A recurring chase dream often means a source of stress or avoidance has not been dealt with. Identify what you have been putting off, take a small step, and the dream often fades."
+      },
+      {
+        "q": "What does it mean to be chased by a stranger in a dream?",
+        "a": "An unknown chaser usually represents a vague threat or worry you feel but cannot name, such as general anxiety or an unresolved stress."
+      },
+      {
+        "q": "Why can't I run in dreams when I am being chased?",
+        "a": "During REM sleep your muscles are largely switched off, which can feel like heavy legs. Symbolically it often reflects feeling stuck or powerless in a real situation."
+      },
+      {
+        "q": "What does being chased by an animal mean in a dream?",
+        "a": "Animals often stand for instinct, anger or a raw pressure. The type of animal and your feelings about it point to what it represents."
+      },
+      {
+        "q": "What does it mean to dream of being chased by someone you know?",
+        "a": "Ask what that person represents to you. It could be a real conflict, or a quality such as criticism, control or pressure that you link with them."
+      },
+      {
+        "q": "Does dreaming of being chased mean someone is after me?",
+        "a": "No. Dreams do not predict danger. Chase dreams reflect stress, avoidance and emotion, not real pursuit."
+      },
+      {
+        "q": "What should I do when I am being chased in a dream?",
+        "a": "Some therapists suggest practising turning to face the chaser. Rehearsing a calmer ending while awake, known as imagery rehearsal, can help recurring dreams."
+      },
+      {
+        "q": "Are chase dreams a sign of anxiety or trauma?",
+        "a": "They are often linked to everyday stress. If they are frequent, frightening or began after a traumatic event, speak to a doctor or therapist."
+      },
+      {
+        "q": "When should I get help for chase dreams?",
+        "a": "If they are frequent, distressing or tied to trauma, see your doctor or a therapist. In the UK you can call Samaritans on 116 123, and in the US call or text 988."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-teeth-falling-out",
+      "/dreams/dream-about-your-ex",
+      "/blog/how-to-remember-your-dreams"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
