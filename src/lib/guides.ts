@@ -1823,6 +1823,194 @@ export const GUIDES: Guide[] = [
     "ctaTitle": "Describe your dream and get a personal reading",
     "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
   },
+  {
+    "slug": "recurring-dreams-meaning",
+    "section": "dreams",
+    "title": "Recurring Dreams: Why You Keep Having the Same Dream and What It Means",
+    "description": "Why the same dream keeps coming back. What recurring dreams mean, the most common themes (exams, falling, being late, a hidden room), how to read yours and how to make them stop.",
+    "keywords": [
+      "recurring dreams",
+      "recurring dreams meaning",
+      "why do I keep having the same dream",
+      "same dream over and over",
+      "recurring dream about the same person",
+      "recurring dream about school",
+      "recurring nightmares",
+      "how to stop recurring dreams",
+      "recurring dream about a house",
+      "repeating dreams meaning"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "17 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "It is the same corridor again. Or the same exam you did not revise for, the same staircase, the same face, the same stretch of dark water. You have been here before, perhaps dozens of times, perhaps for years. Even inside the dream there is a flicker of recognition: oh, this one again.",
+      "Recurring dreams are among the most searched dream topics, and with good reason. A dream you have once is a curiosity. A dream that keeps returning feels like a message that is not getting through.",
+      "This guide explains what recurring dreams are, why they happen, what the most common ones tend to mean, how they differ from nightmares and from trauma dreams, and what actually helps them stop. It is based on what sleep and dream researchers have found, and it is honest about what is still unknown."
+    ],
+    "sections": [
+      {
+        "id": "what-are",
+        "h": "What counts as a recurring dream?",
+        "p": [
+          "A recurring dream is one where the same story, setting or theme appears again and again over days, months or years. Some are near-identical replays. Others keep the same core, such as being lost or late, and change the details each time.",
+          "They are common. Surveys of adults regularly find that a large share of people have had at least one recurring dream at some point, and many have had the same one since childhood.",
+          "They differ from a dream series, where a dream picks up the story from the night before, and from the occasional repeat of a theme, like falling, that nearly everyone has now and then. A true recurring dream feels specific and familiar."
+        ]
+      },
+      {
+        "id": "why",
+        "h": "Why do recurring dreams happen?",
+        "p": [
+          "Nobody has a complete answer, but there is solid agreement on the main explanation. Recurring dreams tend to be linked to unresolved problems and difficult emotions. The mind seems to return to something it has not finished working through.",
+          "Researchers have also found that people whose basic psychological needs are not being met, such as feeling competent, connected or in control, are more likely to have recurring dreams with negative themes like failing, falling or being attacked.",
+          "A second idea is rehearsal. Threat-based dreams may be a practice scenario in which the mind tries out responses to danger. This would explain why chase and falling dreams are so common and so repetitive.",
+          "A third is memory. A past experience that was painful, embarrassing or frightening may keep replaying until it is processed. This is especially true after trauma.",
+          "Importantly, health and medical sources are cautious. There is no evidence that recurring dreams predict the future or carry hidden supernatural messages. What the research supports is the idea that they point to areas of stress and unmet needs."
+        ]
+      },
+      {
+        "id": "common-themes",
+        "h": "The most common recurring dreams and what they tend to mean",
+        "p": [
+          "These are the repeats that people report most. Use them as starting points, then check them against your own life.",
+          "Being in an exam you did not prepare for, or back at school. Usually about performance pressure, being evaluated, or feeling unready for a task. It is common in adults decades after leaving school and tends to appear before a big challenge.",
+          "Being late or missing something: a train, a flight, a meeting. This is about time pressure, fear of letting people down, or a sense that life is moving faster than you.",
+          "Falling. Linked to loss of control, insecurity or a situation with no support underneath you. Often accompanied by a jolt on waking.",
+          "Being chased. About avoidance. Something you are not facing is catching up. See our full guide to dreams of being chased.",
+          "Teeth falling out or crumbling. About stress, control, appearance and transition. See our full guide to teeth dreams.",
+          "A house with hidden rooms. Discovering extra rooms in a familiar home is often about untapped potential, parts of yourself you have not explored, or memories and feelings in the background of your life.",
+          "Being naked or unprepared in public. About vulnerability, exposure and fear of judgement.",
+          "Losing your car brakes or being unable to steer. About feeling out of control of the direction your life is taking.",
+          "Being lost or unable to find your way home. About uncertainty, a feeling of not belonging, or being at a crossroads.",
+          "Flooding, tidal waves or rising water. About emotions that feel overwhelming or building up.",
+          "Being unable to scream, call out or dial a phone. About feeling unheard or powerless to ask for help.",
+          "Meeting someone from your past, such as an ex, a deceased relative or an old friend. See our guides to dreaming about your ex and about someone who has died."
+        ]
+      },
+      {
+        "id": "same-person",
+        "h": "Recurring dreams about the same person",
+        "p": [
+          "People who matter to us emotionally tend to appear more often in dreams, so a repeat visitor is often just someone important in your emotional life, past or present.",
+          "If the same person keeps appearing, ask what they stand for. It could be unresolved feelings toward them, a quality you associate with them such as security, criticism or freedom, or a part of your life they belong to, such as a former job or a stage of life.",
+          "If the person has died, recurring dreams are a common part of grief and often change as time passes. Our guide to dreaming about someone who has died goes into this.",
+          "If it is a stranger who keeps returning, treat the figure as a symbol and ask what feeling they bring. The feeling is usually the key."
+        ]
+      },
+      {
+        "id": "childhood",
+        "h": "Recurring dreams since childhood",
+        "p": [
+          "Many adults have a dream they have had since they were small, such as a monster, a particular house or a flight. Childhood recurring dreams often reflect early fears, formative memories or themes that have stayed with the person across their life.",
+          "These dreams do not always mean something is wrong. Sometimes they are a familiar pattern that the mind simply keeps using, like a groove. What changes with age is how you react. Some people find that as they understand the dream, it fades or becomes less frightening.",
+          "If a childhood dream still frightens you and is frequent, a therapist can help. Dream work is a recognised part of some forms of therapy."
+        ]
+      },
+      {
+        "id": "vs-nightmares",
+        "h": "Recurring dreams, nightmares and trauma",
+        "p": [
+          "Not every recurring dream is a nightmare, and not every nightmare is a recurring dream. A recurring dream can be neutral, odd or even pleasant. The difference matters, because frightening, repeated dreams that follow a trauma are treated differently.",
+          "After a frightening or traumatic event, many people have repetitive nightmares that replay the event or its themes. These are very common in the weeks after trauma and usually ease. If they last longer than a month or two, come with flashbacks, avoidance, being constantly on edge, or interfere with sleep and daily life, see a doctor or therapist. Effective treatments exist, including trauma-focused therapy and specific nightmare treatments.",
+          "Recurring nightmares can also be linked to certain medications, alcohol, withdrawal, sleep apnoea and other sleep disorders. If you have loud snoring, wake gasping, or feel exhausted despite a full night in bed, mention it to your doctor."
+        ]
+      },
+      {
+        "id": "when-start-stop",
+        "h": "Why they start, and why they sometimes stop",
+        "p": [
+          "Many recurring dreams start during a particular period: a move, a break-up, a bereavement, a new job, a stressful relationship. They persist as long as the issue is unresolved.",
+          "They often stop when something in your life shifts: you make the decision, have the conversation, leave the situation, or simply come to terms with it. Many people notice the dream fading or changing without having consciously worked on it.",
+          "If you can think back to when your dream began, you often find the key to what it is about. Ask what was happening in your life that month."
+        ]
+      },
+      {
+        "id": "read-yours",
+        "h": "How to read your own recurring dream",
+        "p": [
+          "Use this routine. Write down the dream in as much detail as you can, with the strongest feeling first. Note the date each time it returns. Look for patterns: stress, a particular person, a time of the month, an event.",
+          "Then ask five questions. What am I feeling most strongly in the dream? What is the situation, and what does it resemble in my waking life? Who is there and what do they represent? What am I trying to do, and what stops me? And what is unresolved or unmet in my life right now?",
+          "The answers usually converge on a single theme. Once you have named it, the dream often loses some of its pull.",
+          "If you want help, describe the dream to the free AskOrb dream interpreter. It asks about the details and feelings and gives a reading based on what you tell it."
+        ]
+      },
+      {
+        "id": "stop",
+        "h": "How to stop a recurring dream",
+        "p": [
+          "There is no guaranteed method, but several approaches have evidence or strong clinical support.",
+          "Deal with the daytime cause. Identify the source of stress or unmet need and take one small step. Recurring dreams often ease when the real issue moves.",
+          "Imagery rehearsal. While awake, write the dream, change the ending to one you prefer, and rehearse the new version for a few minutes each day. This is a well-studied technique for recurring nightmares, and many therapists teach it.",
+          "Lucid dreaming. Some people learn to recognise they are dreaming and change the dream from within. Reality checks during the day, a dream journal and a good sleep routine can help. It takes practice and does not work for everyone.",
+          "Dream journaling. Writing down each occurrence helps you spot triggers and often reduces the dream's emotional charge.",
+          "Sleep hygiene. Keep regular hours, limit alcohol and caffeine, avoid heavy late meals, and keep the bedroom cool and dark. Poor and fragmented sleep tends to make dreams more vivid and more frequent.",
+          "Relaxation before bed. Slow breathing, a warm shower, gentle stretching or reading can lower the anxiety that feeds frightening dreams."
+        ]
+      },
+      {
+        "id": "help",
+        "h": "When to get help",
+        "p": [
+          "See your doctor or a therapist if the dreams are distressing, frequent, or follow a trauma, if you are afraid to sleep, or if they are accompanied by persistent low mood, anxiety or exhaustion.",
+          "If you are struggling, you do not have to manage alone. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988. If you are in immediate danger, call your local emergency number.",
+          "For most people, a recurring dream is a sign of an ordinary unresolved worry, and it settles with attention and time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What do recurring dreams mean?",
+        "a": "Most often they point to an unresolved problem, difficult emotion or unmet need. The mind seems to return to what it has not finished processing."
+      },
+      {
+        "q": "Why do I keep having the same dream over and over?",
+        "a": "Usually because the issue behind it, such as stress, avoidance or an unmet need, is still active. The dream often changes or stops when the issue does."
+      },
+      {
+        "q": "Do recurring dreams predict the future?",
+        "a": "No. There is no evidence that recurring dreams predict events. They reflect your emotional life and stress."
+      },
+      {
+        "q": "What is the most common recurring dream?",
+        "a": "Being chased, falling, being late, being in an exam you did not prepare for, and teeth falling out are among the most reported."
+      },
+      {
+        "q": "What does it mean to keep dreaming about the same person?",
+        "a": "That person likely matters emotionally, or represents a quality or part of your life. Ask what feeling they bring."
+      },
+      {
+        "q": "Are recurring dreams a sign of trauma?",
+        "a": "Not usually, but repetitive nightmares after a frightening event can be. If they persist for more than a month or two, see a doctor or therapist."
+      },
+      {
+        "q": "How do I stop recurring dreams?",
+        "a": "Address the waking cause, rehearse a new ending while awake, keep a dream journal, improve sleep habits and try relaxation. Lucid dreaming helps some people."
+      },
+      {
+        "q": "Can recurring dreams go away on their own?",
+        "a": "Yes. Many fade when the issue behind them is resolved or when circumstances change."
+      },
+      {
+        "q": "Why do I have the same dream since childhood?",
+        "a": "Childhood recurring dreams can reflect early fears or familiar mental patterns. They often lose their charge as you understand them. A therapist can help if they still distress you."
+      },
+      {
+        "q": "When should I get help for recurring dreams?",
+        "a": "If they are frequent, frightening or follow a trauma, see a doctor or therapist. In the UK you can call Samaritans on 116 123, and in the US call or text 988."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-being-chased",
+      "/dreams/dream-about-teeth-falling-out",
+      "/blog/how-to-remember-your-dreams"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
