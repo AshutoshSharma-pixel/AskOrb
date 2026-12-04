@@ -194,6 +194,167 @@ export const GUIDES: Guide[] = [
     ctaTitle: "See the two of you in one reading",
     ctaSub: "Compare both real charts: synastry, composite, the Nodes, Venus and Mars, and the hard aspects, in plain language.",
   },
+  {
+    slug: "when-will-i-get-lucky-astrology",
+    title: "When Will I Get Lucky? Jupiter, Your Houses and the Timing of Good Fortune",
+    description:
+      "A western astrology guide to luck: what Jupiter does in each house, how to find your Jupiter return and your next lucky window, where Jupiter is now, and why luck needs preparation as much as timing.",
+    keywords: ["when will i get lucky astrology", "jupiter transit luck", "jupiter return", "lucky period astrology", "jupiter in houses transit", "when will my luck change"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "14 min read",
+    tag: "Timing and Luck",
+    intro: [
+      "When will my luck change? It is one of the most common things people ask astrology, usually after a long stretch of waiting. A job that has not come through, a relationship that has not started, money that never seems to settle.",
+      "In western astrology the answer starts with one planet. Jupiter is the traditional planet of expansion, opportunity, generosity and belief. It does not hand out prizes, but it does mark the periods when doors tend to open, when people say yes more often and when risks are more likely to pay off. Because Jupiter moves slowly, taking about 12 years to circle the whole chart, you can read its timing years in advance.",
+      "This guide explains how to find your own luck windows. You will see where Jupiter is today, what it does in each of the twelve houses of your chart, how the Jupiter return works, which other planets help or hinder, and the honest limits of the method. Astrology can show when the sky favours growth. It cannot guarantee a result, and the people who do best in a Jupiter period are almost always the ones who were already preparing.",
+    ],
+    sections: [
+      {
+        id: "what-jupiter-does",
+        h: "What Jupiter actually does in a chart",
+        p: [
+          "Jupiter rules growth. In a birth chart it shows where you are optimistic, where you tend to receive help and where you are inclined to over-extend. Its sign describes the style of your luck: a warm, generous, adventurous Jupiter in Leo or Sagittarius, a careful, practical one in Virgo or Capricorn, a social, idealistic one in Libra or Aquarius.",
+          "The house Jupiter sits in shows the life area where opportunity feels most natural. Jupiter in the 2nd house tends to link luck with earning and values. In the 7th it shows luck through partnerships. In the 10th it points toward career recognition. These are tendencies, and many people find their strongest Jupiter themes are not the ones they would have guessed.",
+          "It helps to remember that Jupiter amplifies. In a good setup, that means more opportunity. In a careless one, it can mean more spending, more promises and more weight. The planet of luck is also the planet of excess, and a Jupiter period without limits often ends in a hangover.",
+        ],
+      },
+      {
+        id: "where-is-jupiter-now",
+        h: "Where is Jupiter now?",
+        p: [
+          "Jupiter moves into a new zodiac sign about once every 12 to 13 months. It entered Leo at the end of June 2026 and is expected to remain there until late July 2027, when it moves into Virgo. After that it enters Libra in August 2028, Scorpio in September 2029 and Sagittarius in October 2030. Exact dates and times depend on the ephemeris and on your time zone, so check a current ephemeris before planning around a specific day.",
+          "What matters for you is which house of your chart Jupiter is moving through, because that is the area of life being widened. To find it, you need your rising sign, or better, your full house chart. If Leo is your 10th house, for example, this Jupiter period leans toward career and public visibility. If Leo is your 5th house, it leans toward creativity, romance and children. A free chart will show you which house contains Leo.",
+          "While Jupiter is in Leo, the general tone is generous, creative and confidence-building. Leo likes recognition and warmth, so people often find this a good time to be seen, to launch something personal, to be more generous with praise and to take pride in their work. The risk is vanity or overspending on appearances.",
+        ],
+      },
+      {
+        id: "jupiter-houses",
+        h: "Jupiter transiting each house: where your luck lands",
+        p: [
+          "As Jupiter passes through each house of your natal chart, it highlights that area for about a year. Here is what astrologers typically look for.",
+          "1st house: a year of fresh starts, confidence and visibility. People often change their look, take on a new role or feel more optimistic about who they are. Watch for taking on too much or gaining weight.",
+          "2nd house: money, income and self-worth. Earnings can rise, and you may find new ways to use your skills. The caution is overspending in step with your income.",
+          "3rd house: learning, writing, short trips, siblings and neighbours. It is a good period for courses, content, pitching ideas and meeting useful contacts.",
+          "4th house: home, family and roots. People move, renovate, buy property or reconnect with family. It can also bring a deeper sense of belonging.",
+          "5th house: creativity, romance, play and children. This is a classic window for falling in love, starting a creative project or having a child. It is also a time for risk-taking, so keep an eye on gambling instincts.",
+          "6th house: work routines, health and service. Opportunities come through daily work, and improving habits tends to be rewarded. It is a strong period for building sustainable routines.",
+          "7th house: partnerships. This is the transit most linked with meeting a partner, committing or strengthening a relationship, and forming key business partnerships. People often ask about marriage timing here, and the 7th house Jupiter is among the first things astrologers check.",
+          "8th house: shared resources, debt, inheritance and deep change. Loans, investments and joint finances can improve. It is also a period of emotional depth and intimacy.",
+          "9th house: travel, higher education, publishing and belief. Jupiter is at home here, and many people find the strongest sense of expansion, from long trips to a new worldview.",
+          "10th house: career and reputation. Promotions, recognition and a clearer direction are common. It is one of the best transits for professional visibility.",
+          "11th house: friends, communities and long-term goals. New networks, supportive allies and the fulfilment of an older wish often arrive now.",
+          "12th house: rest, endings and the unseen. It is often a quieter period, a time to heal, to prepare and to clear space before Jupiter crosses your Ascendant and begins a new cycle. Opportunity at this stage tends to come from behind the scenes.",
+        ],
+      },
+      {
+        id: "jupiter-return",
+        h: "The Jupiter return: your 12-year luck reset",
+        p: [
+          "Every 11.86 years, Jupiter returns to the sign and degree it occupied when you were born. Astrologers call this the Jupiter return, and it happens at roughly ages 12, 24, 36, 48, 60 and 72. It marks the start of a new growth cycle, and many people look back and recognise these ages as turning points.",
+          "The effects are usually felt over a window of about a year around the exact date, not on one day. In practice this can look like a significant new job, a move, a relationship beginning or deepening, or a clear shift in what you want from life. Because it returns to your own natal Jupiter, the theme tends to match the house and sign of your birth Jupiter.",
+          "To find yours, you need your natal chart. Check where your Jupiter sits, then look for the year Jupiter returns to that sign and degree. It sits within about 12 months of your 24th, 36th or 48th birthday, depending on your Jupiter's position and whether retrograde motion has made it cross the degree more than once.",
+          "If your return is a few years away, treat the time before as preparation. Skills, savings and relationships built beforehand tend to compound when the return arrives. If you are in it now, look for the invitations that match your strengths and be ready to say yes to a few of them.",
+        ],
+      },
+      {
+        id: "aspects-to-natal",
+        h: "Jupiter aspects to your natal planets",
+        p: [
+          "Besides houses, astrologers watch the angles that transiting Jupiter makes to your natal planets. These aspects, especially conjunctions, trines and sextiles, are often associated with the more noticeable lucky periods.",
+          "Jupiter conjunct your Sun tends to bring confidence and visibility. Conjunct the Moon, it supports emotional wellbeing, family life and home. Conjunct Mercury, it is helpful for study, travel, writing and negotiations. Conjunct Venus, it is one of the more favourable periods for love, money, art and enjoyment. Conjunct Mars, it can mean energy and ambition, with a risk of overreaching. Conjunct the Midheaven or the 10th house ruler, it is a classic career signature.",
+          "Jupiter to Saturn natal contacts are especially interesting. They show the balance between opportunity and responsibility. When Jupiter transits Saturn, ideas have a chance to become structures. When Jupiter squares or opposes a natal planet, the opportunities tend to be uneven and demand more judgment, but they can still be productive.",
+          "Remember that these windows are rarely single days. A transit passing over a natal point can touch it three times when Jupiter turns retrograde and direct, so a lucky period may unfold in three waves across about a year.",
+        ],
+      },
+      {
+        id: "other-planets",
+        h: "When luck is delayed: Saturn, Pluto and the outer planets",
+        p: [
+          "Jupiter is not the only planet that shapes timing. If you feel stuck while Jupiter is supposedly helping, look at what the slower planets are doing.",
+          "Saturn rewards patience and structure. A hard Saturn transit can feel like delay, but it often builds the foundation that Jupiter later expands. Many people notice that their best Jupiter periods come after a long Saturn effort.",
+          "Pluto transits can dismantle old structures, and Uranus brings sudden shifts. Neptune can blur things and cloud judgment. If you are in the middle of one of these, the best use of a Jupiter window is often to be practical, to verify details and to avoid decisions made purely on hope.",
+          "Eclipses also matter. Eclipse seasons, about twice a year, tend to coincide with sudden changes and new information. If Jupiter supports the same area of your chart that an eclipse is activating, the changes may feel more fortunate. If they are in tension, expect a messier but still useful process.",
+        ],
+      },
+      {
+        id: "natal-luck",
+        h: "Lucky signatures in the birth chart",
+        p: [
+          "Some charts show luck more easily than others. A well-placed natal Jupiter, in its own sign Sagittarius or Pisces, in Cancer where it is traditionally strong, or on an angle of the chart, often gives a person a sense of being supported. Easy trines and sextiles from Jupiter to the Sun, Moon or Venus can add to that.",
+          "Venus, the other traditional benefic, also matters. A strong Venus often points to pleasant circumstances, charm and ease in relationships and finances. The Part of Fortune, a calculated point based on the Sun, Moon and Ascendant, is used in traditional astrology to describe where fortune tends to flow. Its sign and house are worth a look.",
+          "None of this means a chart without these features lacks luck. Many people with challenging charts build remarkable lives, and many with fortunate charts squander them. The chart describes the weather, not the journey.",
+        ],
+      },
+      {
+        id: "how-to-use",
+        h: "How to use a Jupiter window well",
+        p: [
+          "The people who benefit most from Jupiter are those who act on its energy. A few practical ideas work across all the houses.",
+          "Prepare early. If you know Jupiter will move into your 10th house next year, update your portfolio, build skills and strengthen connections now. If it is heading into your 7th house, work on your own habits in relationships rather than waiting for a partner to appear.",
+          "Say yes to invitations, but verify details. Jupiter tends to bring more offers, and some of them are inflated. Read the contract, check the numbers and ask questions.",
+          "Keep a record. Write down what opens during the transit. When you look back a year later, you will have a clearer picture of how Jupiter works in your own life.",
+          "Set limits. Jupiter's excess is real. Decide in advance how much you will spend, how many commitments you will take on and how you will avoid overextending.",
+          "Do not wait passively. Luck is partly timing and partly readiness. Astrology can help with the first, but only you can do the second.",
+        ],
+      },
+      {
+        id: "limits",
+        h: "The honest limits of astrological timing",
+        p: [
+          "No astrologer can promise that a specific date will bring a particular outcome. Transits describe favourable conditions, and the same sky produces very different results for different people. Your circumstances, choices, health and the actions of others all play a part.",
+          "Be cautious about predictions that name an exact date for a windfall, a marriage or a job offer. Be even more cautious about anyone who asks for money to unlock your luck. Astrology is best used to plan, to reflect and to prepare, not to replace practical decisions.",
+          "If you are facing financial hardship or serious stress, please combine any astrological reflection with real-world help. Citizens Advice in the UK and 211 in the US can connect you with local support, and a crisis line is available if you are struggling: call or text 988 in the US or 116 123 for Samaritans in the UK.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "How do I find out when my luck will change?",
+        a: "Look at where Jupiter is moving through your birth chart. The house it transits shows the area of life expanding, and aspects from Jupiter to your Sun, Moon, Venus or Midheaven often mark noticeable good periods. You need your birth date, time and place to see which house Jupiter is in.",
+      },
+      {
+        q: "How long does Jupiter stay in each sign?",
+        a: "About 12 to 13 months. Jupiter takes roughly 12 years to circle the zodiac. It is in Leo from the end of June 2026 to late July 2027, then moves into Virgo.",
+      },
+      {
+        q: "What is a Jupiter return?",
+        a: "A Jupiter return happens when transiting Jupiter comes back to the position it held at your birth, about every 12 years at ages 12, 24, 36, 48, 60 and 72. It is seen as the beginning of a new growth cycle, and the effects usually show over a year around the exact date.",
+      },
+      {
+        q: "Is Jupiter always lucky?",
+        a: "No. Jupiter expands whatever it touches. That can mean opportunity, but also overspending, overpromising and overconfidence. The best results come from preparation and good judgment.",
+      },
+      {
+        q: "Which house is best for Jupiter to transit?",
+        a: "It depends on what you want. The 2nd and 8th are linked with money, the 5th with romance and creativity, the 7th with partnerships, the 10th with career and the 11th with networks and goals. The 9th is Jupiter's natural home and often brings the strongest feeling of expansion.",
+      },
+      {
+        q: "Can Saturn block Jupiter's luck?",
+        a: "Saturn can delay or slow things, but it also builds the foundation for lasting results. Many people find their best Jupiter periods follow a hard Saturn one. Look at both when assessing timing.",
+      },
+      {
+        q: "Does Jupiter retrograde cancel the luck?",
+        a: "No. Jupiter is retrograde about four months each year, and it is generally read as a time to review and refine rather than as a cancellation. A retrograde can cause a transit to touch the same point three times, spreading the effect over a longer window.",
+      },
+      {
+        q: "Can I predict a lottery win with astrology?",
+        a: "No. Astrology cannot predict random outcomes, and it should not be used for gambling decisions. It is better used for career, relationships and personal planning.",
+      },
+      {
+        q: "What if I do not know my birth time?",
+        a: "You can still see Jupiter's sign and the aspects it makes to your natal planets. Without a birth time you cannot identify the exact house, so house-based timing will be less precise. Use the Sun-sign house system as a rough guide only.",
+      },
+      {
+        q: "Can I speed up my luck?",
+        a: "You cannot change the sky, but you can increase your chances by preparing, building skills and relationships, and acting when opportunities come. Many people find that luck feels like timing meeting readiness.",
+      },
+    ],
+    related: ["/oracle", "/life-report", "/astrology", "/guides/will-my-ex-come-back-astrology"],
+    cta: ["marriage", "soulmate"],
+    ctaTitle: "Find your own timing windows",
+    ctaSub: "Real charts, real planetary positions: see when love and partnership themes open up for you.",
+  },
 ];
 
 export const bySlugGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
