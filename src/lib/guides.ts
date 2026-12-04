@@ -355,6 +355,181 @@ export const GUIDES: Guide[] = [
     ctaTitle: "Find your own timing windows",
     ctaSub: "Real charts, real planetary positions: see when love and partnership themes open up for you.",
   },
+  {
+    slug: "north-node-astrology-soul-purpose",
+    title: "North Node Astrology: Your Soul Purpose by Sign and House",
+    description:
+      "What your North Node says about your life direction in western astrology: how to find it, what each of the 12 North Node signs and houses means, the South Node, node aspects, and the 18.6-year nodal return.",
+    keywords: ["north node astrology", "north node soul purpose", "what is my north node", "north node in aquarius", "south node meaning", "north node by house", "nodal return"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "17 min read",
+    tag: "Purpose and Growth",
+    intro: [
+      "Many people eventually ask the same question: what am I here to do? Western astrology has a specific answer to look for. It is not your Sun sign, and it is not a job title. It is a point in your birth chart called the North Node.",
+      "The North Node is one of the two lunar nodes, the points where the Moon's path crosses the Sun's path across the sky. Astrologers read it as the direction of growth. It points to the qualities and experiences that feel awkward at first and become more rewarding the more you practise them. Its opposite, the South Node, describes what is already familiar and easy, and what you may lean on too heavily.",
+      "This guide explains how to find your nodes, what each sign and house means, how to read aspects to the nodes, what the nodal return is, and where the idea is often over-sold. As with all astrology, the nodes describe a direction and a tension, not a fixed destiny, and they work best as a prompt for honest reflection.",
+    ],
+    sections: [
+      {
+        id: "what-are-nodes",
+        h: "What the lunar nodes are",
+        p: [
+          "The Moon's orbit is tilted about five degrees from the plane of the Sun's apparent path, which is called the ecliptic. The two places where those paths cross are the lunar nodes. The North Node is where the Moon crosses going northward, and the South Node is where it crosses going southward. They are always exactly opposite each other, 180 degrees apart.",
+          "The nodes are also where eclipses happen, because a New or Full Moon close to a node lines the Sun, Earth and Moon up. That is why astrologers have long linked the nodes with fate, turning points and the sense of events arriving from outside your plans.",
+          "Unlike the planets, the nodes do not orbit the Sun. They are calculated points, and they move backward through the zodiac, taking about 18.6 years to make a full circle and roughly 18 months to pass through each sign. Because of that, everyone born within about a year and a half shares the same North Node sign, which is why the house matters as much as the sign.",
+        ],
+      },
+      {
+        id: "how-to-find",
+        h: "How to find your North Node",
+        p: [
+          "You need your birth date, birth time and birth place to get the full picture. The sign alone can be found from the date, but the house requires the time and place, since houses depend on your Ascendant.",
+          "Most chart tools show two versions: the True Node and the Mean Node. The Mean Node moves smoothly, while the True Node wobbles slightly around it. The difference is usually less than two degrees, and it only changes the sign for people born near a sign boundary. Pick one and stay consistent. Many modern western astrologers favour the True Node, and many traditional ones use the Mean Node.",
+          "If you do not have a birth time, you can still read the sign and the aspects it makes to your planets. Treat house readings as unavailable rather than guessing.",
+        ],
+      },
+      {
+        id: "north-vs-south",
+        h: "North Node and South Node: the axis of growth",
+        p: [
+          "Think of the nodes as a single axis, like a seesaw. The South Node shows your inherited strengths, the habits and skills that feel natural and that you may have built up over years. They are comforting, and they can also become a rut. The North Node shows the opposite qualities, which feel unfamiliar, sometimes uncomfortable and often rewarding when you engage with them.",
+          "The point of the axis is balance, not abandonment. You do not throw away the South Node. You use it as a base and move toward the North Node. Someone with a South Node in Capricorn, for example, may be highly responsible and used to carrying everything alone. Their North Node in Cancer invites them to receive support, to nurture and to be vulnerable.",
+          "A common mistake is to treat the South Node as a past life or as something negative. Some astrologers use that language, but you can read the axis without it. It is simply a map of what comes easily and what stretches you.",
+        ],
+      },
+      {
+        id: "by-sign",
+        h: "North Node by sign",
+        p: [
+          "Each North Node sign comes with its own South Node opposite. Here is a plain-language summary of the twelve axes.",
+          "North Node in Aries, South Node in Libra: growth comes through acting on your own wants, taking initiative and tolerating conflict, rather than deferring to others to keep the peace.",
+          "North Node in Taurus, South Node in Scorpio: growth comes through stability, simplicity and your own values, rather than through intensity, crisis and merging with other people's resources.",
+          "North Node in Gemini, South Node in Sagittarius: growth comes through curiosity, listening and asking questions, rather than through certainty, preaching and big-picture beliefs.",
+          "North Node in Cancer, South Node in Capricorn: growth comes through emotional openness, home and nurture, rather than through achievement, control and self-reliance.",
+          "North Node in Leo, South Node in Aquarius: growth comes through personal expression, joy and being seen, rather than through hiding in the group or staying detached.",
+          "North Node in Virgo, South Node in Pisces: growth comes through practical skill, routine and discernment, rather than through escapism, vagueness and over-giving.",
+          "North Node in Libra, South Node in Aries: growth comes through collaboration, compromise and consideration, rather than through going solo and always leading.",
+          "North Node in Scorpio, South Node in Taurus: growth comes through emotional depth, trust and transformation, rather than through comfort, possessions and holding on.",
+          "North Node in Sagittarius, South Node in Gemini: growth comes through meaning, faith and the long view, rather than through gathering endless information and staying on the surface.",
+          "North Node in Capricorn, South Node in Cancer: growth comes through responsibility, structure and building something lasting, rather than through staying in emotional comfort zones.",
+          "North Node in Aquarius, South Node in Leo: growth comes through community, ideals and thinking beyond yourself, rather than through the need for personal applause. This is the axis of the current period.",
+          "North Node in Pisces, South Node in Virgo: growth comes through compassion, trust and imagination, rather than through over-analysis, perfectionism and control.",
+        ],
+      },
+      {
+        id: "current-nodes",
+        h: "Where the nodes are now",
+        p: [
+          "The North Node moved into Aquarius in mid-2026 and is expected to remain there until early 2028, with the South Node in Leo. After that it moves into Capricorn. Because the nodes move backward, they travel from Pisces to Aquarius to Capricorn, not the other way.",
+          "For the collective, the Aquarius and Leo axis highlights the balance between individual creativity and the wider community, between personal fame and shared progress, and between heart and ideals. For you personally, the effect depends on which houses of your chart contain Aquarius and Leo, since that is where the nodal energy is being activated. Eclipses during this period will fall on that axis, so those areas of your life often feel eventful.",
+        ],
+      },
+      {
+        id: "by-house",
+        h: "North Node by house: where your growth shows up",
+        p: [
+          "The house shows the area of life where the North Node's lessons unfold.",
+          "1st house: growth through self-definition. You learn to put yourself forward and decide who you are, rather than adapting to others.",
+          "2nd house: growth through building your own resources and values. Money, skills and self-worth become a main theme.",
+          "3rd house: growth through communication, learning and your local environment. You develop your voice and curiosity.",
+          "4th house: growth through home, family and emotional roots. Building a safe base is part of the path.",
+          "5th house: growth through creativity, play, romance and children. Allowing joy and self-expression matters.",
+          "6th house: growth through service, craft and daily routines. You learn through practical work and good habits.",
+          "7th house: growth through partnership. Relationships, cooperation and real intimacy are your teachers.",
+          "8th house: growth through depth, shared resources and transformation. You learn to trust, merge and let go.",
+          "9th house: growth through travel, study and belief. You are drawn to expand your worldview.",
+          "10th house: growth through career, responsibility and public contribution. You are asked to step into visible roles.",
+          "11th house: growth through friendship, groups and long-term goals. Community and shared vision stretch you.",
+          "12th house: growth through solitude, spirituality and surrender. Quiet, retreat and compassion become important.",
+        ],
+      },
+      {
+        id: "aspects",
+        h: "Planets that touch your nodes",
+        p: [
+          "Planets that conjoin or oppose your nodes, usually within about three degrees, add colour to the story. A planet on the North Node is a resource on the path. It often shows a quality that gives you energy when you use it for growth. A planet on the South Node can show a talent that comes easily and that you may rely on to a fault.",
+          "The Sun on the North Node tends to give a strong sense of direction and the need to shine in the way the sign suggests. The Moon on the North Node can bring emotional growth and a deep link to family and public life. Venus can point to love and values as part of the path. Saturn can show a path that is slower but strongly structured. Pluto and Chiron on the nodal axis often indicate intense, transformative or healing themes.",
+          "Aspects in synastry between the nodes and another person's planets are widely read as signs of significant connections, a topic covered in our guide to exes and relationships. Treat these as meaningful but not decisive.",
+        ],
+      },
+      {
+        id: "nodal-return",
+        h: "The nodal return and the half return",
+        p: [
+          "Because the nodes take 18.6 years to complete a cycle, they return to their natal position at roughly ages 18 to 19, 37 and 56. These are called nodal returns. At the half return, around ages 9 to 10, 28 to 29 and 46 to 47, the nodes swap places, so the North Node sits where your South Node was.",
+          "Astrologers link nodal returns with major life transitions, such as leaving home, reassessing a career or a marriage, and reviewing what you stand for. The effect is less about a single event and more about a period of re-evaluation. The half return is often described as a time of reversal, when you feel pulled to work with the other side of your axis.",
+          "If you are near one of these ages, it is a useful moment to check your path. Ask which South Node habits you rely on and which North Node qualities you have been avoiding.",
+        ],
+      },
+      {
+        id: "using-it",
+        h: "How to work with your North Node",
+        p: [
+          "Reading about your node is only the first step. The value comes from small, repeated choices. A few approaches work with any placement.",
+          "Notice where you feel resistance. If an activity in your North Node's sign feels awkward but strangely appealing, it may be a good place to practise.",
+          "Use your South Node as a resource. Your natural skills can support new directions. Do not discard them.",
+          "Set modest experiments. If your North Node is in Libra, try collaborating on one project. If it is in Aries, make one decision without consulting anyone. The goal is to stretch, not to overhaul your life.",
+          "Review your progress every few months. Journaling about moments when you acted from the North Node and how it felt can reveal patterns that no chart can.",
+        ],
+      },
+      {
+        id: "limits",
+        h: "What the North Node cannot tell you",
+        p: [
+          "It cannot tell you a job title, a person to marry or a date when your purpose will be revealed. Life purpose is a complicated question that involves values, circumstances and choice, and a single point in a chart cannot answer it.",
+          "Be cautious about readers who present the North Node as a rigid mission, or who suggest your life is wasted if you are not following it. The axis is a tool for self-understanding, and many people find their direction through trial and error long before they read their chart.",
+          "If you are struggling with a sense of meaninglessness, please talk to someone you trust or a professional. In the US you can call or text 988, and in the UK you can reach Samaritans on 116 123.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What does the North Node mean in astrology?",
+        a: "The North Node is a calculated point where the Moon's orbit crosses the ecliptic going north. In western astrology it describes the direction of growth: qualities and experiences that feel unfamiliar but rewarding as you develop them.",
+      },
+      {
+        q: "Is the North Node my life purpose?",
+        a: "It is one of the main indicators astrologers use for life direction, but it is not a complete answer. Your purpose also involves your Sun, Midheaven, values and circumstances. Read the North Node as a theme for growth, not a job description.",
+      },
+      {
+        q: "What is the difference between the North Node and South Node?",
+        a: "They sit directly opposite each other. The South Node shows what is familiar, easy and over-relied upon. The North Node shows what is unfamiliar and offers growth. The aim is to use the South Node as a base while moving toward the North Node.",
+      },
+      {
+        q: "Where is the North Node now?",
+        a: "The North Node moved into Aquarius in mid-2026 and is expected to stay there until early 2028, then it moves into Capricorn. Check a current ephemeris for exact dates.",
+      },
+      {
+        q: "How long does the North Node stay in a sign?",
+        a: "About 18 months. The nodes move backward through the zodiac and take about 18.6 years to complete a full circle.",
+      },
+      {
+        q: "What is the nodal return?",
+        a: "The nodal return occurs when the nodes return to their natal position, around ages 18 to 19, 37 and 56. It is associated with major transitions and re-evaluation.",
+      },
+      {
+        q: "Do I need my birth time to find my North Node?",
+        a: "You can find the sign from your birth date alone. You need the birth time and place to find the house. Without a time, read the sign and aspects only.",
+      },
+      {
+        q: "True Node or Mean Node: which should I use?",
+        a: "Both are widely used, and they usually differ by less than two degrees. The difference matters only if your node is near a sign boundary. Pick one and stay consistent.",
+      },
+      {
+        q: "Is the South Node a past life?",
+        a: "Some astrologers describe it that way, but you do not have to believe in past lives to use it. It can be read simply as your natural strengths and comfort zone in this lifetime.",
+      },
+      {
+        q: "What if my North Node placement does not feel like me?",
+        a: "That is common, since the North Node describes what is unfamiliar. If it feels foreign, it may be showing the area you are growing into. If it still does not resonate, weigh it alongside your Sun, Moon, Ascendant and other chart features.",
+      },
+    ],
+    related: ["/astrology", "/life-report", "/guides/will-my-ex-come-back-astrology", "/guides/when-will-i-get-lucky-astrology"],
+    cta: ["pastlife", "soulmate"],
+    ctaTitle: "See your Nodes, Saturn and Chiron in one reading",
+    ctaSub: "The Past Life Report reads your nodal axis, Saturn and Chiron from your real chart.",
+  },
 ];
 
 export const bySlugGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);

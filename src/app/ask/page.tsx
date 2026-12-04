@@ -3,6 +3,7 @@
 import { addHistory } from "@/lib/history";
 import CityInput, { type Geo } from "@/components/CityInput";
 import { upsellFor } from "@/lib/upsell";
+import { recommendFor } from "@/lib/recommend";
 import { createTypewriter } from "@/lib/typewriter";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -201,6 +202,21 @@ export default function AskPage() {
                     <p className="mt-1 text-sm text-[var(--muted)]">{u.body}</p>
                   </div>
                   <Link href="/dream" className="btn btn-primary">{u.cta}</Link>
+                </motion.div>
+              );
+            })()}
+
+            {mode === "astro" && !out && !busy && thread.length > 0 && thread[thread.length - 1].role === "assistant" && thread[thread.length - 1].content && (() => {
+              const lastQ = [...thread].reverse().find((m) => m.role === "user")?.content || "";
+              const rec = recommendFor(lastQ);
+              if (!rec) return null;
+              return (
+                <motion.div key={rec.kind + thread.length} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[rgba(233,207,152,0.3)] bg-[rgba(233,207,152,0.06)] p-5">
+                  <div className="min-w-0 flex-1">
+                    <p className="font-display text-lg">{rec.name}</p>
+                    <p className="mt-1 text-sm text-[var(--muted)]">{rec.why}</p>
+                  </div>
+                  <Link href={rec.href} className="btn btn-primary">{rec.cta}</Link>
                 </motion.div>
               );
             })()}
