@@ -4,7 +4,7 @@ import { POSTS } from "@/lib/blog";
 import { ZODIAC } from "@/lib/zodiac";
 import { ANGEL_NUMBERS } from "@/lib/angel";
 import { KINDS } from "@/lib/reports";
-import { GUIDES } from "@/lib/guides";
+import { GUIDES, guidePath } from "@/lib/guides";
 
 // Built from the same data that generates the pages, so every new blog post, sign,
 // number or report appears here automatically on the next build.
@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/angel-numbers", 0.8, "weekly"),
     u("/blog", 0.8, "daily"),
     u("/guides", 0.9, "weekly"),
+    u("/dreams", 0.9, "weekly"),
     u("/ask", 0.6, "monthly"),
     u("/life-report", 0.6, "monthly"),
     u("/about", 0.4, "yearly"),
@@ -33,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...KINDS.map((k) => u(`/reports/${k}`, 0.9, "monthly")),
     ...ZODIAC.map((z) => u(`/astrology/${z.slug}`, 0.7, "monthly")),
     ...ANGEL_NUMBERS.map((a) => u(`/angel-numbers/${a.n}`, 0.7, "monthly")),
-    ...GUIDES.map((g) => u(`/guides/${g.slug}`, 0.9, "monthly", new Date(g.updated))),
+    ...GUIDES.map((g) => u(guidePath(g), 0.9, "monthly", new Date(g.updated))),
     ...POSTS.map((p) => u(`/blog/${p.slug}`, 0.8, "monthly", new Date(p.date))),
   ];
 }

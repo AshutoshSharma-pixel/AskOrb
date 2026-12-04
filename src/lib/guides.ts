@@ -3,6 +3,7 @@ import type { ReportKind } from "@/lib/reports";
 export type GuideSection = { id: string; h: string; p: string[] };
 export type Guide = {
   slug: string;
+  section?: "guides" | "dreams";
   title: string;
   description: string;
   keywords: string[];
@@ -700,8 +701,181 @@ export const GUIDES: Guide[] = [
     ctaTitle: "See where Saturn sits in your own chart",
     ctaSub: "The reports read your real Saturn, Nodes and 7th house from your birth details.",
   },
+  {
+    slug: "dream-about-your-ex",
+    section: "dreams",
+    title: "Dreaming About Your Ex: What It Really Means (and When It Isn't About Them)",
+    description:
+      "Why you keep dreaming about an ex, what the different kinds of ex dreams tend to mean, why they feel so real, and how to tell nostalgia from unfinished business, with questions to read your own dream.",
+    keywords: ["dream about ex", "dreaming about your ex", "why do i keep dreaming about my ex", "dream about ex boyfriend", "dream about ex girlfriend", "ex dream meaning", "dreaming of ex back together"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "15 min read",
+    tag: "Dream Meanings",
+    intro: [
+      "You wake up with your heart doing something strange. In the dream, your ex was there. Maybe you were back together, maybe you were arguing, maybe they were just standing in a room being ordinary. Now it is morning and the old feelings are sitting on your chest like they never left.",
+      "First, a reassurance: dreaming about an ex is extremely common, even years after a relationship ended and even if you are happy now. It rarely means what people fear it means. It does not reliably mean you still love them, that they are thinking about you, or that you should get back in touch.",
+      "This guide explains why ex dreams happen, what different versions of the dream tend to point to, why these dreams feel so vivid, and how to read yours. It draws on mainstream psychology and on symbolic traditions, and it is honest about the limits: nobody can tell you for certain what your own dream means. What a good reading can do is give you better questions, and the questions are usually where the answer is.",
+    ],
+    sections: [
+      {
+        id: "why-it-happens",
+        h: "Why you dream about an ex at all",
+        p: [
+          "Dreams draw on memory and emotion. Researchers who study sleep generally agree that dreaming, especially in REM sleep, is tied to how the brain processes emotional experience and files away memories. A long relationship is one of the largest emotional memory stores most people have, so it is a natural source of dream material.",
+          "One of the better-supported ideas in dream research is sometimes called the continuity hypothesis: what fills your dreams tends to reflect what occupies your waking mind, including concerns you are not consciously thinking about. An ex can show up not because of who they are today, but because a current feeling has the same flavour as the one you had with them. Loneliness, being criticised, feeling chosen, feeling rejected, wanting to feel desired: any of these can pull the old relationship up as a ready-made set.",
+          "There is also a simpler reason. The brain stores people as bundles of feelings. If you meet someone new who reminds you, however faintly, of how it felt to be with your ex, or if a song, a smell or a town triggers that feeling during the day, the dreaming mind may reach for the original.",
+          "Finally, stress and poor sleep tend to make dreams more vivid and more emotional, and more likely to be remembered. A restless week can produce an ex dream out of nowhere.",
+        ],
+      },
+      {
+        id: "does-it-mean-i-miss-them",
+        h: "Does it mean you still want them?",
+        p: [
+          "Sometimes, but less often than it feels. When you wake up from an ex dream, the emotion is real, so it is easy to read it as a verdict. But the emotion belongs to the dream, and dreams borrow feelings from memory without checking whether they still apply.",
+          "A more useful question than do I still love them is what was the dream giving me? Many people find the ex dream was about a specific quality: the ease of being known, the excitement of early attraction, the comfort of routine, or the sting of an unresolved ending. You may be missing that quality, not the person.",
+          "It also helps to notice how you felt after waking. Relief and warmth can point to nostalgia or a wish for connection. A knot of dread, anger or sadness can point to something unresolved. Feeling nothing much, a shrug, often means the dream was just old furniture being moved around.",
+          "None of this means you should ignore the dream. It means the dream is a prompt to look at what you need now, and not an instruction about the past.",
+        ],
+      },
+      {
+        id: "types-of-ex-dreams",
+        h: "The main types of ex dreams and what they tend to mean",
+        p: [
+          "Dreaming that you are back together. This is among the most common versions. It often reflects a wish for the feelings the relationship carried, such as security, passion or being chosen, more than a wish for the person. It can also appear when something in your current life feels unstable and your mind reaches for a time that felt secure. If the dream felt happy, ask what you are wanting more of today.",
+          "Dreaming that your ex is with someone else. This often touches on comparison and self-worth, or on fears of being replaced. It can show up when you feel insecure in a new relationship, or when you feel behind in some area of life. The dream is usually less about the ex and more about a sense that others are moving ahead.",
+          "Dreaming of an argument or a fight. These tend to carry unresolved feelings: things you wish you had said, resentments you swallowed, or a pattern from the relationship that you recognise in a current one. The question to ask is what you were trying to say in the dream, and who in your waking life needs to hear it.",
+          "Dreaming your ex apologises, or that you forgive each other. A dream of closure can be the mind completing something the relationship never finished. It can feel healing, and sometimes it marks a real shift in how you hold the past.",
+          "Dreaming of your ex in an ordinary setting, such as at a party, a shop or a kitchen. When nothing dramatic happens, the dream is often just a memory surfacing, or a sign that you are processing the relationship in the background. It may also reflect a part of you that the ex once represented, such as your sense of humour or your adventurous side, that you want to bring back.",
+          "Dreaming your ex has died, or that you are leaving them. Dreams of endings are usually about change, not literal events. They can mark the end of an attachment, a phase of grief, or a belief about who you were when you were together. They may also reflect relief.",
+          "Dreaming about your ex while in a new relationship. This is common and not a sign that something is wrong. It can mean old patterns are being sorted or that your current relationship has stirred a comparison. If the dream leaves you uneasy, ask what feeling, rather than which person, it was about.",
+          "Recurring ex dreams. A repeating dream usually means a theme is unresolved. The details may change, but the emotional core stays the same. Writing the dreams down and looking for the shared feeling is often more useful than trying to decode the ex.",
+        ],
+      },
+      {
+        id: "what-different-details-suggest",
+        h: "Reading the details: setting, mood and what the ex was doing",
+        p: [
+          "Details help, but they should be read against how the dream felt to you, not against a fixed dictionary. A few questions are useful.",
+          "Where were you? Familiar places from the relationship can point to the era of your life that the dream is revisiting. A neutral or strange setting can suggest the dream is blending the memory with something new.",
+          "What was the ex doing? Were they warm, distant, angry or absent? Their behaviour in the dream often mirrors a feeling you are having about yourself or a situation, such as feeling unseen, judged or wanted.",
+          "What did you do? Dreamers who feel powerless, who cannot speak or cannot move, are often showing stress or a sense of lacking control. Dreamers who act, walk away or speak up may be rehearsing a change.",
+          "What was the mood when you woke? Sadness, longing, anger, relief and indifference each point in a different direction. The mood on waking is usually the most reliable part of the dream.",
+          "Who else was there? Other people may represent current relationships that echo the old one. If a friend or colleague appears alongside the ex, ask what they have in common.",
+        ],
+      },
+      {
+        id: "psychology",
+        h: "How psychologists and dream traditions read it",
+        p: [
+          "Different traditions offer different lenses, and it can help to hold several at once.",
+          "The modern research view treats dreams as emotional processing. It does not usually assign fixed meanings to symbols. Instead it asks what emotions the dream stirred and what is active in your waking life. This is the most evidence-friendly approach and a good default.",
+          "The Freudian tradition, which is influential but not scientifically established, reads dreams as expressions of hidden wishes and unresolved conflict. An ex dream might be read as a wish or an unfinished emotional business. You can find insight in that view without treating it as proof.",
+          "The Jungian tradition reads figures in dreams as aspects of the dreamer. On this view an ex may stand for a part of yourself: the lover, the rebel, the caretaker, or the person you were when you were together. The dream may be asking you to reconnect with, or make peace with, that part.",
+          "Folk and spiritual traditions in many cultures often read ex dreams as a message that someone is thinking about you. There is no good evidence for that, and it is a belief rather than something the dream itself can show. It can be comforting or distressing, so it is worth being careful about how much weight to put on it.",
+          "Taken together, these views point in the same practical direction: treat the dream as information about you, and use it to ask what you feel and what you need.",
+        ],
+      },
+      {
+        id: "not-about-them",
+        h: "When the dream is not about your ex at all",
+        p: [
+          "Many ex dreams are really about the present. If you have been feeling criticised at work, an ex who criticised you may appear. If you are lonely, an ex who gave you attention may appear. If you are starting something new and feel anxious, an ex who once made you feel safe may appear.",
+          "A quick test is to ask what you were feeling in the dream, then ask where else in your waking life you feel that way. If the answer comes quickly and has nothing to do with your ex, the ex was probably a costume for the feeling.",
+          "Another test is timing. Did the dream come after a stressful week, a breakup anniversary, a new date or a fight with your current partner? Dreams are often triggered by something in the last day or two, even if you do not notice the link at first.",
+        ],
+      },
+      {
+        id: "why-so-real",
+        h: "Why ex dreams feel so vivid and linger all day",
+        p: [
+          "Emotional dreams are remembered better than plain ones, and relationship dreams are among the most emotional. During REM sleep the brain's emotional centres are highly active while the parts that handle logic and reality-checking are quieter. That is why a dream can feel completely convincing while it is happening, and why the feeling can carry into the morning.",
+          "Waking up from an emotional dream can also make the mood stick. Mornings are a vulnerable time, and if you wake mid-dream, the feelings may not have had a chance to fade. They usually soften over a few hours, especially if you get up, move, drink some water and do something ordinary.",
+          "If the dream leaves you off-balance all day, it is a good sign to be kind to yourself. You are not weak or stuck. You are having a normal human reaction to a vivid emotional memory.",
+        ],
+      },
+      {
+        id: "should-i-contact",
+        h: "Should you contact your ex because of a dream?",
+        p: [
+          "In most cases, no, not because of the dream alone. A dream is a thin basis for a real-world decision, and the feeling that seems like a signal may fade within a day. Reaching out in a rush of morning emotion can reopen something you worked hard to close.",
+          "A better approach is to wait a few days and see whether the feeling persists. Ask yourself what you actually want from contact: closure, apology, reconnection or just reassurance. Ask whether there is a real reason to talk that has nothing to do with the dream. If the relationship ended badly, or if contact tends to hurt, you can get what the dream was offering in other ways, such as writing an unsent letter, talking to a friend or working through it with a counsellor.",
+          "If the relationship involved abuse, control or fear, a dream does not change that. Your safety comes first, and you do not owe anyone contact. In the US you can call the National Domestic Violence Hotline on 1-800-799-7233, and in the UK the National Domestic Abuse Helpline on 0808 2000 247.",
+        ],
+      },
+      {
+        id: "what-to-do",
+        h: "What to do after an ex dream",
+        p: [
+          "Write it down while it is fresh. A few lines about what happened, how you felt and what stood out is enough. Over time, a dream journal makes patterns easier to see.",
+          "Name the feeling. Try finishing the sentence, the feeling in this dream was. Then try, where else do I feel this right now?",
+          "Look for the unmet need. Safety, attention, excitement, closure, being understood: the dream may be pointing at something you can give yourself or ask for from the people in your life now.",
+          "Do something grounding. Move your body, step outside, talk to someone. Emotional dream hangovers fade faster with ordinary routine.",
+          "Notice patterns. If you are dreaming about your ex repeatedly, it may be worth thinking about what has changed in your life around the time the dreams started.",
+          "Be gentle with the grief. If the relationship was important, some leftover feeling is normal, and it does not mean you made the wrong choice by ending it, or by letting it end.",
+        ],
+      },
+      {
+        id: "when-to-get-help",
+        h: "When ex dreams are a sign to talk to someone",
+        p: [
+          "Occasional ex dreams are normal. It is worth getting support if the dreams are frequent and distressing, if they follow an abusive or traumatic relationship, if you are having nightmares that disturb your sleep most nights, or if you feel stuck in grief or low mood.",
+          "A doctor, therapist or counsellor can help, and talking therapy is well suited to unresolved relationship feelings. In the US you can call or text 988 if you are in crisis, and in the UK you can call Samaritans on 116 123.",
+          "Dream interpretation, including the kind on this site, is for reflection and entertainment. It is not a diagnosis or a substitute for care.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Why do I keep dreaming about my ex?",
+        a: "Dreams draw on emotional memory, and a past relationship is a large store of it. Your ex may appear because a current feeling, such as loneliness, stress or a wish to feel wanted, resembles how you felt with them. Recurring ex dreams usually point to an unresolved feeling more than to the person.",
+      },
+      {
+        q: "Does dreaming about an ex mean they are thinking about me?",
+        a: "There is no reliable evidence that it does. Dreams reflect your own mind. Some traditions read them as messages from the other person, but that is a belief and not something the dream can confirm.",
+      },
+      {
+        q: "Does dreaming about my ex mean I still love them?",
+        a: "Not necessarily. The feeling in the dream is real, but it may come from nostalgia, a need you want met now, or an unresolved ending. Ask what the dream was giving you, and what you were feeling when you woke up.",
+      },
+      {
+        q: "Why do I dream about my ex when I'm happy in a new relationship?",
+        a: "It is very common. It can reflect old patterns being sorted, a comparison stirred by something recent, or simple memory surfacing. It is not a sign that your current relationship is wrong.",
+      },
+      {
+        q: "What does it mean to dream of getting back together with an ex?",
+        a: "Often it expresses a wish for the feelings of that relationship, such as security, passion or being chosen, and not necessarily for the person. It can also appear when your present life feels unstable.",
+      },
+      {
+        q: "What does it mean to dream about an ex with someone else?",
+        a: "It tends to relate to comparison, insecurity or a fear of being replaced. It may show up when you feel behind in some area of life or uncertain in a current relationship.",
+      },
+      {
+        q: "Should I text my ex after dreaming about them?",
+        a: "Usually not on the strength of the dream alone. Wait a few days, ask what you actually want from contact, and consider whether other routes, like journaling or talking to a friend, would give you what you need. If the relationship was unsafe, do not make contact.",
+      },
+      {
+        q: "Why do ex dreams feel so real?",
+        a: "In REM sleep the emotional parts of the brain are very active while logical checking is quieter, so emotional dreams feel convincing and can linger into the day. The feeling usually fades within hours.",
+      },
+      {
+        q: "How do I stop dreaming about my ex?",
+        a: "You cannot fully control dreams, but you can help. Keep a regular sleep schedule, reduce stress before bed, write your dreams down, and work through unresolved feelings in daytime, for example by journaling or talking to someone. Ex dreams usually become less frequent as the emotional charge fades.",
+      },
+      {
+        q: "When should I worry about dreams of an ex?",
+        a: "If they are frequent and distressing, linked to an abusive or traumatic relationship, or disrupting your sleep and mood for weeks, consider talking to a doctor or therapist. If you are in crisis, call or text 988 in the US or contact Samaritans on 116 123 in the UK.",
+      },
+    ],
+    related: ["/dream", "/guides/will-my-ex-come-back-astrology", "/tarot", "/dreams"],
+    cta: [],
+    ctaTitle: "Tell us your dream and get a personal reading",
+    ctaSub: "Describe what happened and how it felt. AskOrb reads your dream in context, and asks the questions that matter.",
+  },
 ];
 
-export const bySlugGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
+export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
+export const guidePath = (g: Guide) => `/${g.section || "guides"}/${g.slug}`;
+export const guidesIn = (section: "guides" | "dreams") => GUIDES.filter((g) => (g.section || "guides") === section);
 export const guideWords = (g: Guide) =>
   [...g.intro, ...g.sections.flatMap((s) => [s.h, ...s.p]), ...g.faq.flatMap((f) => [f.q, f.a])].join(" ").split(/\s+/).filter(Boolean).length;

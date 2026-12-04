@@ -20,6 +20,7 @@ export default function Footer() {
           <Link className="block text-[var(--muted)] hover:text-white" href="/journal">My journal</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/astrology">Western astrology</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/angel-numbers">Angel numbers</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/dreams">Dream meanings</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/guides">Guides</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/blog">Blog</Link>
         </div>
