@@ -3,6 +3,7 @@ import { bySign } from "./zodiac";
 import { buildNatal } from "./relationship";
 import { structuredChart } from "./chartFacts";
 import { relationshipWindows } from "./timing";
+import { isTimingQuestion } from "./timingQ";
 
 const ASPECTS = [
   { name: "conjunction", angle: 0, orb: 6 },
@@ -41,7 +42,7 @@ export function chartContext(utc: Date, lat: number, lon: number, hasTime: boole
   if (tr.length) { lines.push("", "ACTIVE TRANSITS TO THE NATAL CHART"); tr.forEach((a) => lines.push(a.text)); }
 
   // Timing questions about love, marriage or meeting someone: add calculated windows for the next years.
-  if (/\b(when|how soon|how long|which year|what year|what age|timing|will i)\b/i.test(question) && /(spouse|husband|wife|marry|marriage|partner|boyfriend|girlfriend|soulmate|relationship|love|meet|engag|wedding|settle)/i.test(question)) {
+  if (isTimingQuestion(question)) {
     try {
       const w = relationshipWindows(utc, lat, lon, hasTime);
       lines.push("", "RELATIONSHIP TIMING WINDOWS, next 7 years (calculated from real planetary positions: slow planets activating partnership points)");
