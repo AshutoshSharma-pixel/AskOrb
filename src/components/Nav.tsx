@@ -1,23 +1,31 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { usePathname } from "next/navigation";
 import AuthButton from "@/components/AuthButton";
 
 const links = [
   { href: "/dream", label: "Dreams" },
-  { href: "/dreams", label: "Dream meanings" },
   { href: "/ask", label: "Ask" },
   { href: "/tarot", label: "Tarot" },
   { href: "/oracle", label: "Oracle" },
   { href: "/astrology", label: "Astrology" },
   { href: "/reports", label: "Reports" },
-  { href: "/angel-numbers", label: "Numbers" },
-  { href: "/guides", label: "Guides" },
 ];
+
+const more = [
+  { href: "/dreams", label: "Dream meanings" },
+  { href: "/guides", label: "Guides" },
+  { href: "/angel-numbers", label: "Angel numbers" },
+];
+
+const isActive = (path: string | null, href: string) => !!path && (path === href || path.startsWith(href + "/"));
 
 export default function Nav() {
   const path = usePathname();
+  const [open, setOpen] = useState(false);
+  const moreActive = more.some((m) => isActive(path, m.href));
   return (
     <header className="fixed top-0 inset-x-0 z-40">
       <div className="mx-auto max-w-6xl px-6 py-5 flex items-center justify-between">
@@ -30,13 +38,45 @@ export default function Nav() {
             <Link
               key={l.href}
               href={l.href}
-              className={`px-4 py-1.5 rounded-full text-sm transition-colors ${
-                path?.startsWith(l.href) ? "bg-white/10 text-white" : "text-[var(--muted)] hover:text-white"
+              className={`px-3.5 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors ${
+                isActive(path, l.href) ? "bg-white/10 text-white" : "text-[var(--muted)] hover:text-white"
               }`}
             >
               {l.label}
             </Link>
           ))}
+          <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+            <button
+              type="button"
+              aria-haspopup="menu"
+              aria-expanded={open}
+              onClick={() => setOpen((v) => !v)}
+              className={`px-3.5 py-1.5 rounded-full text-sm whitespace-nowrap transition-colors ${
+                moreActive ? "bg-white/10 text-white" : "text-[var(--muted)] hover:text-white"
+              }`}
+            >
+              Explore <span aria-hidden className="text-[10px]">▾</span>
+            </button>
+            {open && (
+              <div role="menu" className="absolute right-0 top-full pt-2 z-50">
+                <div className="min-w-[11rem] rounded-2xl border border-[var(--line)] bg-[rgba(10,8,20,0.92)] backdrop-blur-xl p-1.5 shadow-xl">
+                  {more.map((m) => (
+                    <Link
+                      key={m.href}
+                      href={m.href}
+                      role="menuitem"
+                      onClick={() => setOpen(false)}
+                      className={`block px-3.5 py-2 rounded-xl text-sm whitespace-nowrap transition-colors ${
+                        isActive(path, m.href) ? "bg-white/10 text-white" : "text-[var(--muted)] hover:text-white hover:bg-white/5"
+                      }`}
+                    >
+                      {m.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
         </nav>
         <div className="flex items-center gap-3">
           <Link href="/ask" className="btn btn-ghost !py-2.5 !px-5 text-sm hidden sm:inline-flex">Ask the orb</Link>
