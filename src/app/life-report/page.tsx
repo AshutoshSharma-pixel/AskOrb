@@ -28,6 +28,7 @@ export default function LifeReportPage() {
   const [price, setPrice] = useState<{ display: string } | null>(null);
   const [report, setReport] = useState<Report | null>(null);
   const [writing, setWriting] = useState(false);
+  const [teaser, setTeaser] = useState<string | null>(null);
 
   useEffect(() => {
     setHistory(getHistory());
@@ -48,6 +49,9 @@ export default function LifeReportPage() {
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || "Something went wrong");
       setChart(j.chart); setBirth(j.birth);
+      setTeaser(null);
+      fetch("/api/life-report", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mode: "teaser", name: form.name, birth: j.birth, history }) })
+        .then((x) => x.json()).then((t) => setTeaser(t?.teaser || "")).catch(() => setTeaser(""));
       try { localStorage.setItem("orb_birth", JSON.stringify(j.birth)); localStorage.setItem("orb_profile", JSON.stringify(form)); } catch {}
       setTimeout(() => document.getElementById("preview")?.scrollIntoView({ behavior: "smooth" }), 100);
     } catch (e: any) { setErr(e.message); } finally { setBusy(false); }
@@ -135,7 +139,23 @@ export default function LifeReportPage() {
           </div>
           {!chart.hasTime && <p className="mt-3 text-xs text-[#6b6680]">No birth time given, so your rising sign is not shown.</p>}
 
-          <div className="glass relative mt-8 overflow-hidden p-8">
+          {teaser !== "" && (
+            <div className="relative mt-8 overflow-hidden rounded-2xl border border-[rgba(233,207,152,0.3)] bg-[rgba(233,207,152,0.05)] p-6">
+              <div className="eyebrow">A glimpse of your reading</div>
+              {teaser === null ? (
+                <div className="mt-4 space-y-2.5" aria-label="Reading your chart">
+                  {[100, 92, 64].map((w) => <div key={w} className="h-3 animate-pulse rounded-full bg-white/10" style={{ width: `${w}%` }} />)}
+                </div>
+              ) : (
+                <>
+                  <p className="font-display mt-3 text-[18px] leading-[1.75] text-[#ece6fb]">{teaser}</p>
+                  <p className="mt-3 select-none text-sm text-[var(--muted)]" style={{ filter: "blur(5px)" }}>The full report connects your chart to your questions, the sky right now and three practical next steps.</p>
+                </>
+              )}
+            </div>
+          )}
+
+          <div className="glass relative mt-4 overflow-hidden p-8">
             <div className="absolute inset-0 -z-10 bg-[radial-gradient(60%_80%_at_50%_0%,rgba(233,207,152,0.14),transparent)]" />
             <p className="font-display text-2xl">
               {themes.length ? `Your page, focused on ${themes[0]}.` : "Your page, written around your chart."}

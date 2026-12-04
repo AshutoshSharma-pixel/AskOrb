@@ -3,16 +3,46 @@ import { gate, consume } from "@/lib/entitlement";
 import { askJSON } from "@/lib/ai";
 import { chartContext } from "@/lib/transits";
 import { themesFor } from "@/lib/upsell";
+import { readUsed, cookieFor } from "@/lib/quota";
 
 type Report = { title: string; sections: { heading: string; body: string }[]; closing: string };
 
 const KIND: Record<string, string> = { dream: "Dream", tarot: "Tarot", chart: "Chart question", ask: "Question" };
 
 export async function POST(req: NextRequest) {
+  const body = await req.json().catch(() => null);
+
+  // Free AI glimpse shown under the chart preview. Cheap model, a few per person per day.
+  if (body?.mode === "teaser") {
+    const tb = body?.birth;
+    const tutc = new Date(tb?.utc);
+    if (!tb || isNaN(tutc.getTime()) || typeof tb.lat !== "number" || typeof tb.lon !== "number" || Math.abs(tb.lat) > 90 || Math.abs(tb.lon) > 180) return NextResponse.json({ teaser: "" });
+    const used = readUsed(req.headers.get("cookie"), "orb_k");
+    if (used >= 6) return NextResponse.json({ teaser: "" });
+    const tname = String(body.name || "").replace(/[^\p{L}\p{M} .'-]/gu, "").trim().slice(0, 40) || "friend";
+    const thist = (Array.isArray(body.history) ? body.history : []).filter((h: any) => h && typeof h.text === "string" && KIND[h.t]).slice(-6).map((h: any) => String(h.text).slice(0, 160));
+    const tctx = chartContext(tutc, tb.lat, tb.lon, !!tb.hasTime);
+    const tprompt = `You write a short, intriguing preview for a personal western astrology Life Report. Use ONLY the facts below, never invent placements.
+
+Write 2 to 3 sentences, 55 to 75 words, in a warm, perceptive voice addressed to ${tname} by name. Name one specific strength and one specific tension, citing the actual placement in plain words${thist.length ? ", and gently nod to what they have been exploring" : ""}. End on a line that opens a question the full report answers, without answering it. No predictions of illness, death, accidents or money. No dates. No em dashes, no emojis, no markdown, no greeting. If birth time is unknown, do not mention rising sign or houses.
+
+Return JSON: {"teaser": "..."}
+
+${thist.length ? "THEY HAVE BEEN EXPLORING:\n" + thist.map((t: string) => "- " + t).join("\n") + "\n\n" : ""}CHART AND SKY:
+${String(tctx).slice(0, 3500)}`;
+    let teaser = "";
+    try {
+      const out = await askJSON<{ teaser: string }>(tprompt, 400, "gemini");
+      teaser = typeof out?.teaser === "string" ? out.teaser.replace(/\u2014|\u2013/g, ",").slice(0, 600) : "";
+    } catch {}
+    const res = NextResponse.json({ teaser });
+    if (teaser) res.headers.append("Set-Cookie", cookieFor(used + 1, "orb_k"));
+    return res;
+  }
+
   const g = gate(req, "life");
   if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });
 
-  const body = await req.json().catch(() => null);
   const b = body?.birth;
   const utc = new Date(b?.utc);
   if (!b || isNaN(utc.getTime()) || typeof b.lat !== "number" || typeof b.lon !== "number" || Math.abs(b.lat) > 90 || Math.abs(b.lon) > 180) {
