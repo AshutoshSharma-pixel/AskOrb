@@ -2201,6 +2201,196 @@ export const GUIDES: Guide[] = [
     "ctaTitle": "Describe your dream and get a personal reading",
     "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
   },
+  {
+    "slug": "dream-about-your-crush",
+    "section": "dreams",
+    "title": "Dream About Your Crush: What It Really Means (Kissing, Ignoring, Rejecting and More)",
+    "description": "Why you dream about your crush, what kissing, rejection, being ignored or them dating someone else can mean, whether they dream about you too, and why trying to forget them can backfire.",
+    "keywords": [
+      "dream about your crush",
+      "I dreamt about my crush",
+      "dreaming about your crush meaning",
+      "dream about crush kissing me",
+      "dream about crush ignoring me",
+      "dream about crush rejecting me",
+      "dream about crush dating someone else",
+      "does my crush dream about me",
+      "why do I keep dreaming about my crush",
+      "dream about crush liking me back"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "16 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "You wake up smiling, or aching, or both. In the dream your crush was right there: laughing at something you said, walking beside you, leaning in to kiss you, or looking straight through you as if you were not in the room. The feeling follows you into the morning, and so does the question: what was that about, and does it mean anything?",
+      "Dreaming about a crush is one of the most common dream experiences of adolescence and adult life alike. It is also one of the most over-interpreted. Popular articles promise that it means your crush likes you back, that the two of you are meant to be, or that they are dreaming of you at the same time. None of those claims has evidence behind it.",
+      "This guide explains what the research and the experts actually support, what the most common crush dreams tend to mean, why trying to stop thinking about someone can make them appear in your dreams more, and what to do with the feeling when you wake up."
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "h": "The short answer: it is mostly about you",
+        "p": [
+          "Psychologists tend to agree on one basic point. If someone appears in your dream, they matter to you in some way, positive, negative or both, and your mind is holding them in mind even while you sleep. When the person is a crush, the simple explanation is that you have been thinking about them a lot.",
+          "Dreams draw heavily on whatever is emotionally charged in your waking life. This idea, sometimes called the continuity hypothesis, is one of the most consistent findings in dream research. A person you think about, worry about and hope about will show up in your sleep far more than someone you rarely think of.",
+          "So a crush dream usually tells you about your own desires, fears and hopes, and not about what the other person feels. As one clinical psychologist put it in an interview, your dreaming mind and your waking mind work very differently, so a feeling in a dream does not mean you must feel that way in real life."
+        ]
+      },
+      {
+        "id": "why",
+        "h": "Why do you dream about your crush?",
+        "p": [
+          "Attention. The more mental space someone takes up during the day, the more likely they are to appear at night. If you replay conversations, check their messages or imagine scenarios, you are feeding the dream material.",
+          "Emotion. Crushes are intense: excitement, nervousness, hope, longing, fear of rejection. Dreams like emotional material, and a crush supplies plenty.",
+          "Wish fulfilment. Some dreams simply play out what you hope for, such as them showing interest, an easy conversation or a first kiss. These are often pleasant and leave you feeling warm and a little sad when you wake.",
+          "Anxiety. Other dreams play out what you fear: being ignored, rejected, laughed at or replaced. These are just as common and often more vivid.",
+          "Triggers. A small cue during the day, such as seeing their name, a song, a mutual friend or a place, can place them at the front of your mind just before sleep."
+        ]
+      },
+      {
+        "id": "kiss",
+        "h": "Dream that your crush kisses you or is affectionate",
+        "p": [
+          "This is one of the most searched versions. It usually means you are attracted to them, or at least that the idea of closeness with them is on your mind. It can also reflect a wish for affection in general, even if the specific person is incidental.",
+          "It does not mean they feel the same, and it does not mean the two of you are destined to be together. Dreams are made by your own brain from your own wishes.",
+          "If the dream felt warm and happy, enjoy it for what it is: a rehearsal of something you hope for. If you woke up sad, that is the gap between the wish and reality, and it is a normal part of having a crush."
+        ]
+      },
+      {
+        "id": "likes-back",
+        "h": "Dream that your crush says they like you back",
+        "p": [
+          "A confession dream is classic wish fulfilment. It reflects how much you hope they feel something for you, and it can leave you walking around the next day oddly convinced.",
+          "The risk is reading it as information. It is not. Your brain wrote the script, and it wrote it with the ending you wanted. The most useful thing the dream tells you is how much you want clarity.",
+          "If you want to know how they feel, the only reliable source is them. Dreams cannot answer it."
+        ]
+      },
+      {
+        "id": "ignores",
+        "h": "Dream that your crush ignores or rejects you",
+        "p": [
+          "These dreams are common and often upsetting. They typically reflect your fear of rejection and the expectation that things will not work out. Some people notice that the dream mirrors something real, such as a slow reply or a cool moment, and magnifies it.",
+          "It is not a prediction. It is your worry given a plot. If you have these dreams often, ask whether you are expecting rejection in situations where nothing has actually happened.",
+          "A dream where your crush laughs at you or humiliates you usually points to a fear of being judged, a worry about your own worth, or a past experience of being embarrassed. It is more about your self-image than about them."
+        ]
+      },
+      {
+        "id": "other-person",
+        "h": "Dream that your crush is with someone else",
+        "p": [
+          "Seeing your crush with another person in a dream is a common version of jealousy or insecurity. It often appears when you feel you have competition, or when you suspect they are not available.",
+          "It can also appear without any real rival. Sometimes it is your mind running through the worst case so you are prepared for it.",
+          "Pay attention to how you felt. Jealousy suggests wanting something. Relief can suggest that part of you is ambivalent. Indifference may suggest the crush is fading."
+        ]
+      },
+      {
+        "id": "ordinary",
+        "h": "Ordinary dreams where your crush is just there",
+        "p": [
+          "Not every crush dream is dramatic. Sometimes they appear in a class, at a party or in a car, and nothing much happens. These dreams often show how much space they take up in your thoughts.",
+          "They can also show what the person represents. If your crush is confident, the dream may be about your wish to feel more confident. If they are kind, it may be about wanting kindness. Ask what quality you most admire in them, and whether you want more of it for yourself."
+        ]
+      },
+      {
+        "id": "suppress",
+        "h": "Why trying to stop thinking about them can backfire",
+        "p": [
+          "If you are trying hard to forget a crush, you may find them showing up in your dreams more than ever. This is not a coincidence. Psychologists studying thought suppression have found that people who deliberately push someone out of their mind, especially just before sleep, can end up dreaming about that person more. The effect is sometimes called dream rebound.",
+          "The practical lesson is that forcing a thought away tends to keep it alive. A gentler approach works better: acknowledge the feeling, let thoughts come and go without fighting them, and give your mind other things to attach to.",
+          "If the crush is unrequited and you want to move on, time, distance, new activities and talking to friends help more than willpower. Dreams about them tend to fade as the person loses emotional weight."
+        ]
+      },
+      {
+        "id": "they-dream",
+        "h": "Does your crush dream about you too?",
+        "p": [
+          "There is no evidence that dreaming of someone means they are dreaming of you, thinking of you or interested in you. Each dream is produced inside one brain.",
+          "The belief is popular because it feels good and because we remember the rare moments when it seems to match and forget the many times it does not.",
+          "If you want to know whether your crush is interested, look at what they do awake: how they treat you, whether they seek you out, how they respond to your messages."
+        ]
+      },
+      {
+        "id": "recurring",
+        "h": "If you keep dreaming about your crush",
+        "p": [
+          "Frequent crush dreams usually mean the person occupies a lot of your emotional bandwidth. Ask whether the crush is giving you something real, such as a connection that is developing, or whether you are building a story around someone you hardly know.",
+          "It can also be a sign of unmet needs. If you are lonely, bored or craving closeness, a crush can become a container for those feelings. The dream is pointing at the need.",
+          "If the dreams are making you sad, interfering with your sleep, or leaving you stuck in a one-sided situation, it helps to talk to a friend or a counsellor. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988 if you are struggling."
+        ]
+      },
+      {
+        "id": "what-to-do",
+        "h": "What to do after a crush dream",
+        "p": [
+          "Let the feeling pass. Do not make decisions in the first hour after a vivid dream, especially about sending a message or confessing.",
+          "Separate the dream from the facts. Write down what actually happened between you in real life this week. That is the information that counts.",
+          "Use the dream to learn what you want. If the dream was about being noticed, ask how you can feel noticed more. If it was about rejection, ask what you are afraid of.",
+          "If you want to act, act on the waking relationship: start a conversation, suggest a plan, or be honest about how you feel when the time is right. If the person is a colleague, a student, a teacher or someone with whom a relationship would be inappropriate, take the feeling seriously but keep appropriate boundaries."
+        ]
+      },
+      {
+        "id": "read-yours",
+        "h": "How to read your own crush dream",
+        "p": [
+          "Answer four questions. What was the strongest feeling in the dream? What did I want to happen, and what did I fear? What quality do I associate with this person? And what in my own life is this dream pointing to, such as loneliness, confidence, excitement or fear of rejection?",
+          "Put the answers together. Most people find the dream is saying one of three things: I want to be seen, I am afraid of being rejected, or I want more joy in my life.",
+          "If you want help, describe the dream to the free AskOrb dream interpreter. It asks about the details and feelings and gives you a reading based on your answers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about your crush?",
+        "a": "It usually means they take up a lot of space in your thoughts and feelings. The dream reflects your own hopes, fears and desires rather than theirs."
+      },
+      {
+        "q": "Does dreaming about your crush mean they like you?",
+        "a": "No. There is no evidence that a dream tells you how someone feels. It comes from your own brain."
+      },
+      {
+        "q": "Does my crush dream about me if I dream about them?",
+        "a": "There is no evidence for this. Each person's dreams are produced by their own mind."
+      },
+      {
+        "q": "What does it mean to dream your crush kisses you?",
+        "a": "It usually reflects attraction or a wish for closeness and affection. It does not predict what will happen."
+      },
+      {
+        "q": "Why do I dream my crush is ignoring me?",
+        "a": "It typically reflects fear of rejection or insecurity, sometimes magnifying a real small moment such as a slow reply."
+      },
+      {
+        "q": "Why do I keep dreaming about my crush?",
+        "a": "Frequent dreams usually mean the person occupies a lot of your emotional space, or that a need such as closeness or excitement is unmet. Trying hard to suppress thoughts of them can make it worse."
+      },
+      {
+        "q": "What does it mean if my crush is with someone else in my dream?",
+        "a": "It often reflects jealousy, insecurity or your mind rehearsing a feared outcome, whether or not there is real competition."
+      },
+      {
+        "q": "Is it normal to have romantic or sexual dreams about a crush?",
+        "a": "Yes. Romantic and sexual dreams about someone you are attracted to are very common and do not mean anything is wrong."
+      },
+      {
+        "q": "How do I stop dreaming about my crush?",
+        "a": "Avoid forcing the thoughts away, which can backfire. Let the feelings pass, spend time on other interests and people, and reduce the daily replaying of scenarios. They usually fade over time."
+      },
+      {
+        "q": "Should I tell my crush about my dream?",
+        "a": "You do not have to. If you want to share how you feel, do it honestly in real life, rather than using the dream as evidence."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-someone-you-havent-seen-in-years",
+      "/dreams/dream-about-cheating",
+      "/dreams/dream-about-your-ex"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
