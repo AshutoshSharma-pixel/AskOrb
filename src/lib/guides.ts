@@ -1219,6 +1219,216 @@ export const GUIDES: Guide[] = [
     ctaTitle: "Describe your dream and get a personal reading",
     ctaSub: "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter.",
   },
+  {
+    "slug": "dream-about-teeth-falling-out",
+    "section": "dreams",
+    "title": "Dream About Teeth Falling Out: What It Means (Crumbling, Loose, Rotting and More)",
+    "description": "Why you dream about teeth falling out, crumbling, going loose or rotting. The real psychology, the dental link, what each version can mean, and how to read your own dream.",
+    "keywords": [
+      "dream about teeth falling out",
+      "teeth falling out dream meaning",
+      "dream about teeth crumbling",
+      "dream about loose teeth",
+      "dream about rotting teeth",
+      "dream about losing a tooth",
+      "teeth falling out dream spiritual meaning",
+      "dream about teeth falling out and blood",
+      "recurring dream teeth falling out",
+      "why do I dream about my teeth falling out"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "16 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "You are talking to someone, or sitting at a desk, or just standing in a kitchen, and something feels wrong in your mouth. A tooth is loose. You touch it and it comes away. Then another. Sometimes they crumble like chalk, sometimes they pour into your hand, and sometimes you are simply spitting them out while a room full of people looks on. You wake up running your tongue over your teeth to check they are still there.",
+      "Teeth dreams are among the most common dreams people report anywhere in the world. Researchers who study typical dreams put them near the top of the list, alongside falling, being chased and turning up somewhere unprepared. In one survey by a sleep organisation, about one in five people said they had had this dream. Other sources quote higher figures, which depends heavily on how the question is asked.",
+      "This guide explains what the research actually says, what the most common readings are, what changes when your teeth crumble instead of fall, rot instead of loosen, or come out in public, and how to work out which reading fits your own life. It also covers the plain physical explanations, such as night-time teeth grinding, because sometimes the answer really is in your mouth and not in your psyche."
+    ],
+    "sections": [
+      {
+        "id": "how-common",
+        "h": "How common is this dream, and is it normal?",
+        "p": [
+          "Very common, and entirely normal. Dream researchers sort recurring dream themes into a short list of typical dreams, and losing teeth, or having them break or decay, is on it. A published empirical study of the theme describes it as one of the most widespread typical dream themes, and points out something odd about that: for most adults, losing teeth is not a common waking experience, so it is not obvious why the dream is so popular.",
+          "That oddity is why the dream has attracted so many theories. Nobody has proved one of them, and anyone who tells you there is a single certain meaning is selling something. What we have is a handful of reasonable explanations that overlap, and your own life usually decides which one applies.",
+          "If you have the dream once in a while, treat it as ordinary mental weather. If it keeps coming back, it is worth a closer look, and later in this guide we cover when a recurring teeth dream is worth mentioning to a professional."
+        ]
+      },
+      {
+        "id": "main-meanings",
+        "h": "The main meanings: what the dream most often points to",
+        "p": [
+          "Across the research and the popular interpretation traditions, a few readings come up again and again. They are worth knowing because most people recognise themselves in one of them quickly.",
+          "Stress and anxiety. This is the reading with the most support. The study mentioned above found that people who report teeth dreams tend to score higher on measures of psychological distress. That does not mean the dream is a symptom of something wrong. It means the dream is a common way for a stressed mind to express itself, much as many people grind their teeth when under pressure.",
+          "Loss of control. Teeth are small, hard, reliable parts of you that you do not normally think about. When they start to go and you cannot stop it, the feeling is helplessness. People often have this dream when something important in their life is moving and they cannot steer it: a job under threat, a relationship in flux, a deadline, a decision someone else will make.",
+          "Appearance, shame and how you come across. Teeth are central to your smile and your speech. Dreams where your teeth fall out in front of other people often track worries about being judged, about saying the wrong thing, or about being seen as less capable or attractive than you want to be.",
+          "Loss and transition. Some people have the dream around a bereavement, a break-up, a house move, a job ending or a change of life stage. Losing baby teeth is also our first experience of growing up, so the image can appear when you are moving from one chapter to another, even a welcome one.",
+          "Health worries. Occasionally the dream follows a real health fear, or simply a dental appointment you are dreading. The mind picks the most dramatic image available."
+        ]
+      },
+      {
+        "id": "physical",
+        "h": "The physical explanation: sometimes it really is your teeth",
+        "p": [
+          "Before looking for symbolism, check the boring explanation. Some researchers think teeth dreams can be partly driven by real sensations in the mouth during sleep. If you have a sore tooth, a loose filling, gum irritation, a cracked cusp or a dental infection starting, your sleeping brain may build a story around the sensation, and the story is teeth coming loose or crumbling.",
+          "Night-time teeth grinding and clenching, known as bruxism, is the best-known example. Grinders often wake with a tight jaw, a dull headache, sensitive teeth or worn edges. People with these signs report teeth dreams more often, and it makes sense: the jaw is working hard, the teeth feel strange, and the dream explains why.",
+          "Stress drives bruxism, which is why the physical and psychological explanations usually travel together. A stressful month can give you clenching, sore teeth and a teeth dream all at once. If that sounds like you, mention it at your next dental check-up. A dentist can look for wear and can suggest a night guard, which protects your teeth whatever the dream means.",
+          "Other things that can show up in sleep as teeth sensations include a blocked nose and mouth breathing, dry mouth, acid reflux, and some medications. None of this is dangerous in itself, but it is useful to know that a teeth dream is not always a message. Sometimes it is your body asking for a check-up."
+        ]
+      },
+      {
+        "id": "variants",
+        "h": "What the different versions of the dream tend to mean",
+        "p": [
+          "The details matter more than the headline. Here is how the most common versions are usually read. Treat these as starting points and not verdicts, because your own feelings in the dream carry more weight than any list.",
+          "Crumbling teeth. Teeth that turn to chalk or powder usually point to a slow loss of confidence or a sense that something solid in your life is wearing away. It often belongs to worry that builds rather than a sudden shock: money, a failing routine, a relationship that feels brittle.",
+          "Loose or wobbly teeth. A tooth that is loose but still in place is about a threat that has not happened yet. You are anxious about something that might go wrong, and you can feel it coming. This version often appears before a deadline, a conversation, a decision or a test.",
+          "One tooth falling out. A single tooth points to a single loss or worry. Ask which one thing in your life is in doubt. People often find the answer fast.",
+          "All your teeth falling out. This is the high-intensity version. It tends to follow overwhelm: a period when many things are changing, or when you feel you are losing your grip on several areas of life at once.",
+          "Spitting teeth into your hand. This is a very common image. It is usually read as something leaving you that you cannot take back, often words, a role, a habit or a sense of who you were. Some people feel relief in this version, and if you did, it may be about letting go.",
+          "Rotting or black teeth. Decay tends to be read as shame, guilt or a worry that something about you is going bad or has been neglected. It can also be about a relationship, project or habit that you feel is not healthy.",
+          "Baby teeth. Losing milk teeth, or dreaming that you are a child, usually concerns growing up, innocence, or returning to old patterns. It can show up during a major transition.",
+          "A dentist pulling your teeth. This adds the question of who is in control. If you trusted the dentist, the dream may be about necessary, even healthy, change. If you felt helpless, it may be about something being done to you.",
+          "Teeth falling out in public. This is the most embarrassing version, and it almost always links to social anxiety and fear of judgement. Notice who is watching and how they react."
+        ]
+      },
+      {
+        "id": "blood",
+        "h": "Teeth falling out with blood, pain or no pain",
+        "p": [
+          "Blood and pain change the tone. A dream with a lot of blood and pain usually reflects a loss that feels costly, something that hurts to give up. It may point to a break-up, a falling-out, or a decision that carries a real price.",
+          "A dream with no pain and no blood is often easier to interpret as change that you are more ready for than you think. Many people notice that their teeth simply drop out without any fuss, and that the main feeling on waking is puzzlement, not fear. That version is often about transition rather than crisis.",
+          "Bleeding can also be a sign that the dream is linked to a physical cue, such as sore gums. If you wake with a metallic taste or tender gums, it is worth brushing gently and checking your mouth in the mirror."
+        ]
+      },
+      {
+        "id": "emotions",
+        "h": "Start with the feeling, not the picture",
+        "p": [
+          "The most useful question about any dream is not what happened, it is how you felt. Two people can have the same dream and mean different things by it, because the emotion in the dream tells you what the image is attached to.",
+          "If you felt embarrassed, look at self-image and social situations. If you felt scared or helpless, look at control and things you cannot influence. If you felt sad, think about loss. If you felt strangely calm or relieved, think about change you are ready for. If you felt disgusted, look at what you feel has gone off, or what you feel guilty about.",
+          "Most people find that naming the feeling first leads them straight to the right part of their life. That is why the questions later in this guide start with feeling."
+        ]
+      },
+      {
+        "id": "spiritual",
+        "h": "Cultural and spiritual views of teeth dreams",
+        "p": [
+          "Teeth dreams appear in the dream traditions of many cultures, and the readings vary. They are worth knowing for interest, and some people find them meaningful, but they are traditions and not evidence.",
+          "In some Middle Eastern and Islamic dream-interpretation traditions, teeth are linked to family and relatives, and losing a tooth has been read as connected to family matters. These readings differ widely between scholars and regions, and many modern interpreters stress that dreams should not be taken as predictions.",
+          "In some Caribbean and African folk traditions, a tooth dream is said to mean a message from, or a change involving, an ancestor or a family member. In Buddhist-leaning readings, losing teeth can be a reminder of impermanence, that nothing in the body lasts. In modern spiritual writing, the dream is often framed as shedding an old identity or habit and growing into a new one.",
+          "In ancient dream manuals and in folk superstition, teeth dreams were often tied to the death of someone close. This is a frightening idea, and it is worth saying clearly that there is no evidence it is true. Dreams do not predict deaths. If this superstition is worrying you, the plain explanation is that teeth are a classic stress image and the folk belief grew from fear, not from fact."
+        ]
+      },
+      {
+        "id": "freud-jung",
+        "h": "What the old psychologists thought",
+        "p": [
+          "Sigmund Freud read teeth dreams through the lens of sexuality and, in some of his writing, anxiety about punishment. Most modern psychologists treat that reading as a product of its time, and it is not supported by research.",
+          "Carl Jung and later dream analysts looked more at personal symbolism and transformation: teeth as what you use to bite into life, to take things in and make decisions, so losing them is about losing your ability to take hold. That idea fits well with the control and confidence readings above.",
+          "Modern sleep scientists tend to be more cautious. Some think dreams are the brain processing emotion during sleep, others that they are partly the brain tidying memory, and the content is shaped by what is on your mind. The consistent finding is that worry and emotion colour the content, which is why stress shows up so often."
+        ]
+      },
+      {
+        "id": "how-to-read",
+        "h": "How to read your own teeth dream: six questions",
+        "p": [
+          "Here is a quick method that tends to work better than looking up the symbol. Answer these in a notes app before the dream fades.",
+          "First, what was the main feeling during the dream and on waking? Second, what was happening in your life in the last week or two, especially anything that felt out of your hands? Third, were other people present, and how did they react? Fourth, was it one tooth, several, or all, and did they fall, crumble, rot or get pulled? Fifth, was there pain or blood? Sixth, is there something you are afraid of losing right now, including your confidence, a person, a job, a role or your health?",
+          "Put the answers side by side. Usually a pattern emerges within a minute: a feeling, a situation, and a fear. That is your reading, and it is more reliable than any dictionary entry.",
+          "If you want help with this, you can describe your dream to the free AskOrb dream interpreter. It asks follow-up questions about the details and feelings, the same way a good dream group would, and gives you a reading tailored to what you tell it."
+        ]
+      },
+      {
+        "id": "recurring",
+        "h": "If the dream keeps coming back",
+        "p": [
+          "Recurring teeth dreams usually mean the underlying worry has not been dealt with. The dream returns because the situation is still alive. Try to identify what changes in your life line up with the nights you have the dream. Many people notice that it comes in clusters, for example around work deadlines, family visits or financial decisions.",
+          "Two things help. One is to act on the worry in the daytime, even in a small way: have the conversation, make the appointment, write the list. The other is to lower the baseline stress in your sleep: a regular bedtime, less alcohol and caffeine late in the day, and winding down without a screen.",
+          "There is also a technique used in nightmare therapy called imagery rehearsal. While awake, you rewrite the ending of the dream, for example your teeth feel firm and strong, and rehearse the new version for a few minutes a day. Studies on recurring nightmares suggest it can reduce them, and many therapists teach it."
+        ]
+      },
+      {
+        "id": "sleep-tips",
+        "h": "Practical things to try tonight",
+        "p": [
+          "Keep a dream journal by the bed and write the dream as soon as you wake, with the feeling first. Over a few weeks you will see what triggers it.",
+          "If you grind your teeth, ask a dentist about a night guard, and try relaxing the jaw before sleep: lips together, teeth apart, tongue resting lightly on the roof of the mouth.",
+          "Avoid heavy meals, alcohol and a lot of caffeine in the evening, which can fragment sleep and make dreams more vivid. Keep the bedroom cool and dark.",
+          "Do something calming for ten minutes before bed, such as a warm shower, reading or slow breathing. Give worries a time earlier in the evening so they do not follow you into bed."
+        ]
+      },
+      {
+        "id": "when-help",
+        "h": "When to see a dentist, doctor or therapist",
+        "p": [
+          "See a dentist if you wake with jaw pain, sore or sensitive teeth, headaches, worn or chipped teeth, or bleeding gums, or if you simply have not had a check-up in a while. Teeth dreams can be a nudge to do the thing you have been putting off.",
+          "Speak to your doctor if the dream comes with ongoing poor sleep, daytime exhaustion or loud snoring. Sleep problems are treatable, and they affect how vivid and distressing dreams are.",
+          "Consider talking to a therapist or your doctor if the dreams are frequent and frightening, if you dread going to sleep, or if they follow a trauma, bereavement or a long period of low mood or anxiety. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988 if you are in distress. If you are in immediate danger, call your local emergency number."
+        ]
+      },
+      {
+        "id": "meaning-vs-prediction",
+        "h": "What this dream does not mean",
+        "p": [
+          "It does not predict death, illness or disaster. It does not mean something is wrong with you. It does not mean you will lose your real teeth. It is a common image that the mind reaches for when something feels out of your hands, and in most cases it fades when the pressure does.",
+          "The most helpful way to treat it is as a question, not a forecast: what am I carrying right now that feels like it might slip away? Answer that honestly and you have probably taken the dream seriously enough."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about teeth falling out?",
+        "a": "Most often it reflects stress, anxiety or a sense of losing control. It can also relate to self-image, loss, transition or a real dental sensation such as teeth grinding. The details and your feelings in the dream decide which applies."
+      },
+      {
+        "q": "Is dreaming about teeth falling out a bad omen?",
+        "a": "No. There is no evidence that teeth dreams predict death or misfortune. That belief comes from old folklore. In practice the dream is a very common stress image."
+      },
+      {
+        "q": "Why do I keep dreaming my teeth are falling out?",
+        "a": "A recurring teeth dream usually means a worry or pressure in your waking life has not been resolved, or that you are grinding your teeth at night. Track what is going on when it appears and address the cause in the daytime."
+      },
+      {
+        "q": "What does it mean when teeth crumble in a dream?",
+        "a": "Crumbling teeth often point to a gradual loss of confidence or something solid in your life wearing away slowly, rather than a sudden loss."
+      },
+      {
+        "q": "What does a loose tooth in a dream mean?",
+        "a": "A loose tooth is usually about an anxiety over something that has not happened yet, a threat you can feel coming, such as a deadline, a hard conversation or a decision."
+      },
+      {
+        "q": "What does it mean to dream about rotting teeth?",
+        "a": "Rotting or black teeth are usually linked to shame, guilt or a feeling that something in your life has been neglected or has gone bad."
+      },
+      {
+        "q": "Can grinding my teeth cause teeth dreams?",
+        "a": "It can contribute. Bruxism and sore teeth create sensations during sleep that the dreaming brain may weave into a story about teeth. If you wake with a tight jaw or sensitive teeth, ask your dentist."
+      },
+      {
+        "q": "What does dreaming about teeth falling out mean spiritually?",
+        "a": "Spiritual readings vary. Common themes are transformation, shedding the old, impermanence and family or ancestral connections. These are traditions, not evidence, so use them only if they feel meaningful to you."
+      },
+      {
+        "q": "How do I stop dreaming about my teeth falling out?",
+        "a": "Reduce stress and improve sleep habits, address whatever is worrying you in the daytime, treat any teeth grinding, and try imagery rehearsal, where you rewrite the dream with a calmer ending while awake."
+      },
+      {
+        "q": "When should I get help for teeth dreams?",
+        "a": "See a dentist for jaw pain or sensitive teeth, and your doctor or a therapist if the dreams are frequent, frightening or follow a trauma or loss. In the UK you can call Samaritans on 116 123, and in the US call or text 988."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-your-ex",
+      "/dreams/dream-about-someone-who-died",
+      "/blog/how-to-remember-your-dreams"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);

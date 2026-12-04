@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   // Swiss Ephemeris is a native module; keep it out of the bundle and ship its data files with every API route.
   serverExternalPackages: ["sweph", "@google-cloud/firestore"],
   outputFileTracingIncludes: { "/api/**": ["./ephe/**"] },
+  async redirects() {
+    return [{ source: "/blog/teeth-falling-out-dream-meaning", destination: "/dreams/dream-about-teeth-falling-out", permanent: true }];
+  },
 };
 
 export default nextConfig;

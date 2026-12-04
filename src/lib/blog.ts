@@ -20,23 +20,6 @@ export const POSTS: Post[] = [
     ],
   },
   {
-    slug: "teeth-falling-out-dream-meaning",
-    title: "Dream about teeth falling out: what it can mean",
-    description: "One of the most common dreams. Here are the main interpretations, from anxiety and control to change, and how to find the one that fits you.",
-    date: "2026-12-04", read: "4 min read", tag: "Dreams",
-    body: [
-      "Dreaming that your teeth are crumbling or falling out is one of the most commonly reported dreams, and one of the most unsettling. The good news is that it is rarely about your teeth.",
-      "## Common interpretations",
-      "Many readings connect it to feelings of losing control. Teeth are tied to how we eat, speak and present ourselves, so a dream about losing them can reflect worry about how you are coming across, or a fear of saying the wrong thing.",
-      "Others link it to transition. Losing teeth is a natural part of childhood growth, so the dream can appear when you are moving through a change, such as a new job, a move or the end of a chapter.",
-      "A third reading is stress. Some people notice the dream arrives during busy or anxious periods. There is also a practical angle worth mentioning: if you grind your teeth at night, you may dream about your teeth simply because they are on your mind, and a dentist can help with that.",
-      "## How to find your meaning",
-      "Ask yourself: was the dream scary, embarrassing or oddly calm? Was anyone watching? What was happening in your life in the days before? Embarrassment points toward self-image, fear toward control, and calm toward change you are quietly ready for.",
-      "## Remember",
-      "This dream is not a prediction of loss or bad news. It is a common image the mind reaches for when something in your waking life feels out of your hands. Treat it as a prompt to ask what you are carrying right now.",
-    ],
-  },
-  {
     slug: "how-to-remember-your-dreams",
     title: "How to remember your dreams: a simple dream journal routine",
     description: "Practical steps to recall more dreams, from the first minute after waking to what to write down.",
