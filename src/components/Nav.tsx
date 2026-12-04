@@ -6,6 +6,7 @@ import AuthButton from "@/components/AuthButton";
 
 const links = [
   { href: "/dream", label: "Dreams" },
+  { href: "/dreams", label: "Dream meanings" },
   { href: "/ask", label: "Ask" },
   { href: "/tarot", label: "Tarot" },
   { href: "/oracle", label: "Oracle" },
