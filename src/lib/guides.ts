@@ -872,6 +872,177 @@ export const GUIDES: Guide[] = [
     ctaTitle: "Tell us your dream and get a personal reading",
     ctaSub: "Describe what happened and how it felt. AskOrb reads your dream in context, and asks the questions that matter.",
   },
+  {
+    slug: "dream-about-someone-who-died",
+    section: "dreams",
+    title: "Dreaming About Someone Who Died: What Grief Dreams Mean",
+    description:
+      "Why you dream about a loved one who has died, what comforting, distressing and recurring grief dreams tend to mean, what visitation dreams are, why they come around anniversaries, and when to reach for support.",
+    keywords: ["dreaming about someone who died", "dream about dead relative", "dream about dead grandmother", "dream about dead parent", "visitation dream meaning", "grief dreams", "why do i dream about my dead mom", "dream about deceased loved one"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "17 min read",
+    tag: "Dream Meanings",
+    intro: [
+      "You wake up and for a few seconds they are still alive. Your grandmother is in her kitchen, your father is laughing at something on television, your friend is just about to say the thing you have been waiting to hear. Then the morning arrives, and the loss arrives with it.",
+      "Dreams about someone who has died are among the most common and most emotionally powerful dreams people report. They can bring comfort, or tears, or fear, and many people are afraid to tell anyone about them in case they sound strange. They are not strange. They are one of the ways human beings keep processing a loss long after the funeral is over.",
+      "This guide explains why these dreams happen, what the main types tend to mean, how to understand visitation dreams, why the dreams often cluster around anniversaries, what to make of dreams that distress you, and when it is time to talk to someone. It draws on psychology and grief research, and it is honest about what nobody can know. Whether a dream is only your mind or something more is a question people answer according to their own beliefs, and this guide will not tell you which to hold. What it can do is help you understand what is happening in you.",
+    ],
+    sections: [
+      {
+        id: "why-it-happens",
+        h: "Why you dream about someone who has died",
+        p: [
+          "Grief does not end when the outside world moves on. The brain keeps working on the relationship: the memories, the unfinished conversations, the sense of a person who is simply not where they should be. Dreaming is one of the places where that work continues.",
+          "A well-supported idea in dream research, often called the continuity hypothesis, says that dreams tend to reflect what is emotionally active in your waking life. After a death, the loss is the most active thing in many people's emotional lives, so it is natural for it to appear in dreams, either openly or in disguise.",
+          "Sleep research also links REM sleep to the processing of emotional memory. A person you loved is one of the largest emotional memory stores you have. The dreaming mind draws on that store, rebuilds the person, and lets you be with them in a way waking life cannot.",
+          "Dreams also work on the part of grief that is hard to face awake, which is the gap between knowing someone has died and feeling it. In a dream, the mind can try out the reality, bargain with it, deny it or revisit the last day. All of these are part of how people adjust.",
+        ],
+      },
+      {
+        id: "types",
+        h: "The main types of dreams about the dead",
+        p: [
+          "Grief researchers and clinicians describe several recurring patterns. Your dream may fit one, or it may combine a few.",
+          "Comforting dreams. The person appears healthy, calm or happy, and the dreamer wakes with a sense of peace. They may say very little, or they may simply be present. Many people describe these as among the most valuable dreams of their lives. They tend to reflect a continuing bond with the person and a degree of acceptance.",
+          "Dreams where the person is alive again. In these dreams the death did not happen, or was a mistake, or they have come back. When you wake, the loss can hit twice. These dreams usually reflect the mind trying out the wish that it were not true. They are very common in the first year.",
+          "Dreams where the person is ill, in pain or needs help. These often carry guilt, worry or the last memories of an illness. They may also reflect a need to care for the person one last time, or a wish that you had done more. The feelings in them are usually about you, not about how the person is doing now.",
+          "Dreams of the death itself. Some dreamers replay the death, the hospital or the funeral. This is more common after sudden or traumatic losses. It is the mind's attempt to process something it has not yet been able to absorb, and it often eases with time and support.",
+          "Dreams of messages or advice. The person says something, gives you a task or tells you not to worry. Whatever your beliefs about where these come from, they often express things you already know or need to hear, in the voice of someone you trust.",
+          "Dreams of conflict. Arguments with the person who died, or anger from them, often relate to unresolved feelings, guilt or things left unsaid. They are a common part of grief, and they do not mean the person is angry with you.",
+          "Dreams where the person is distant or you cannot reach them. Searching for someone, missing a train, or seeing them across a room are common symbols of longing and of the distance that death creates.",
+          "Dreams that are not about the person at all. After a loss, some people dream of storms, searching, empty houses or things breaking. These can be grief in a different form, without the person appearing.",
+        ],
+      },
+      {
+        id: "visitation",
+        h: "What is a visitation dream?",
+        p: [
+          "Many people use the term visitation dream for a dream in which a person who has died seems to appear and communicate in a way that feels unusually real and different from ordinary dreams. Typical descriptions include vivid detail, a sense of presence, a clear message, and a feeling of peace on waking that stays for a long time.",
+          "From a psychological point of view, these dreams are understood as especially vivid examples of the grief processing described above. They often arise when the dreamer is deeply connected to the person, and they tend to be comforting. Their sense of reality is explained by the way REM sleep makes emotional dreams feel convincing.",
+          "From a spiritual or religious point of view, many traditions understand them as a real contact or a sign that the person is at peace. Many cultures have long held that the dead can visit in dreams.",
+          "Science cannot confirm or rule out the spiritual view, and it is not necessary to choose in order to benefit from the dream. Whichever way you read it, a visitation dream is real as an experience, and the comfort it gives is real. If it helps you to treat it as a gift, you can do that without needing to prove anything.",
+          "If a dream like this leaves you frightened, or convinced you are being told to do something harmful, that is different, and a reason to talk to someone you trust or a professional.",
+        ],
+      },
+      {
+        id: "why-now",
+        h: "Why the dreams come when they do: anniversaries and triggers",
+        p: [
+          "Many people notice that dreams of the dead cluster around meaningful dates, such as a birthday, the anniversary of the death, Christmas or Thanksgiving, or a family gathering. Grief researchers who have kept long-term dream diaries have reported this pattern. It makes sense, because your mind is already full of the person on those days.",
+          "Other triggers are less obvious. A smell, a song, an object you have just found, a story on the news, or a milestone the person would have been part of, such as a wedding or the birth of a child, can bring them into your dreams.",
+          "Stress and transitions also play a part. Starting a new job, moving house, ending a relationship or becoming a parent can stir older losses. Many people dream of a dead parent or grandparent when they are about to make a big decision, and the dream often seems to be asking for guidance or reassurance.",
+          "Sometimes the dream comes for no reason you can find. That is normal too.",
+        ],
+      },
+      {
+        id: "frequency",
+        h: "Why do I keep dreaming about them? And what if I do not?",
+        p: [
+          "If you dream about the person often, even every night, it usually means that the grief is still active, or that the relationship was central to your life. It does not mean there is something wrong with you. Many people dream of a parent or grandparent for years.",
+          "Frequent dreams can be comforting, or exhausting if they leave you with an ache each morning. It can help to notice the pattern. Are the dreams happier than they used to be? Are they changing? Slowly, many people find that the dreams soften as they come to terms with the loss.",
+          "The opposite worry is also common: you want to dream about the person and you do not. This is not a sign that they have forgotten you or that something is wrong between you. Everyone forgets most of their dreams, and some people remember very few. You are probably dreaming about them more often than you remember.",
+          "If you want to remember your dreams better, keep a notebook by the bed, write down anything you recall on waking, and keep your wake-up routine slow and quiet. It is a skill that improves with practice, and it cannot be forced.",
+        ],
+      },
+      {
+        id: "distressing",
+        h: "When the dreams are upsetting",
+        p: [
+          "Not every dream of a loved one who has died is comforting. Some are frightening, angry or sad, and some replay painful moments. These are also a common part of grief, and they do not mean anything bad about you or the person.",
+          "Dreams that mirror your daytime mood are especially likely after a loss. If you are carrying guilt, anger, or anxiety, those feelings often show up in the dreams, sometimes in the form of the person being cross, ill or leaving. The dream is not a judgement. It is your mind letting out what it has been holding.",
+          "If the dreams replay a traumatic death, such as an accident or a sudden illness, they may be a sign of traumatic stress. These dreams often ease with time, but if they persist or leave you afraid to sleep, a therapist who works with grief or trauma can help.",
+          "A few things can reduce the impact. Keep a steady sleep routine, avoid alcohol close to bedtime, and wind down with something calm. If you wake from a distressing dream, get up, drink some water, turn a light on and ground yourself with something ordinary before trying to go back to sleep. Writing the dream down and then writing a few lines about how you would like it to have gone can sometimes ease its hold.",
+        ],
+      },
+      {
+        id: "what-it-means",
+        h: "How to read your own dream",
+        p: [
+          "A dream about someone who has died does not have a single fixed meaning. A few questions help you find yours.",
+          "How did you feel in the dream, and how did you feel on waking? The feeling is usually the clearest clue. Peace, longing, guilt, fear and anger each point to something different.",
+          "What was the person doing or saying? Words, gestures and small details are often meaningful to you in particular. A phrase they always used, or a place you shared, may be the message.",
+          "What is happening in your life right now? Dreams are often prompted by something in the present, such as a decision, a milestone or a stress. The person may be appearing because they represent something you need, such as advice, safety or unconditional support.",
+          "What is unfinished? Many grief dreams touch on things left unsaid. If you find an apology or a thank you in the dream, you may want to say it in another way, such as in a letter you do not send.",
+          "What would you like to ask them? Some people find it helpful to imagine the answer, or to write it down. This can be a gentle way to keep the relationship going in a healthy way.",
+        ],
+      },
+      {
+        id: "cultures",
+        h: "How different cultures and traditions see these dreams",
+        p: [
+          "Across history and the world, dreams of the dead have been taken seriously. Many cultures understand them as visits or messages. Some traditions mark days when the dead are remembered and welcomed, and dreams on those days are treated as meaningful. In others, dreams of the dead are treated as warnings or requests that call for a ritual, a prayer or an offering.",
+          "In modern psychology, the idea of continuing bonds describes how people often keep an inner relationship with someone who has died. Seen this way, dreaming of them is not a failure to let go. It is a normal and often healthy part of keeping the person in your life in a new form.",
+          "You do not have to pick one view. Some people hold a scientific and a spiritual understanding at the same time, and find that both help in different ways.",
+        ],
+      },
+      {
+        id: "dream-of-living",
+        h: "A related question: dreaming that someone alive has died",
+        p: [
+          "Many readers arrive here after dreaming that someone who is still alive has died. This is a different kind of dream and it is far more common than people think. It does not predict a death.",
+          "Dreams of death are usually dreams of endings and change. A dream that a parent, partner or friend has died can reflect fear of losing them, a change in the relationship, a part of yourself that is changing, or simply a worry you did not notice during the day.",
+          "If the dream frightened you, you can reassure yourself that dreams are not forecasts. It can help to reach out to the person in a normal way, or to spend time with them, which often settles the feeling.",
+        ],
+      },
+      {
+        id: "getting-support",
+        h: "When to get support",
+        p: [
+          "Grief dreams on their own are a normal part of loss. It is worth getting support if the dreams are leaving you unable to sleep, if you are afraid to go to bed, if you find yourself wishing you could join the person, or if grief is making it hard to get through daily life.",
+          "A doctor, a grief counsellor or a therapist can help, and many communities have bereavement groups. In the UK, Cruse Bereavement Support has a helpline on 0808 808 1677. In the US, you can call or text 988 if you are in crisis. In the UK, Samaritans are available any time on 116 123.",
+          "If you are having thoughts of ending your life, please contact one of these services now or tell someone you trust. You do not have to carry this alone.",
+          "Dream interpretation, including the kind on this site, is for reflection and comfort. It is not a diagnosis or a substitute for care.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What does it mean when you dream about someone who died?",
+        a: "Most often it means your mind is processing the loss and the relationship. Dreams draw on emotional memory, and a person you loved is one of its largest stores. The dream may express longing, unfinished feelings, comfort or a need that the person once met.",
+      },
+      {
+        q: "Is it normal to dream about a dead relative every night?",
+        a: "Yes, particularly in the first year or around anniversaries, though some people dream of a parent or grandparent for many years. Frequent dreams usually mean the grief is still active or the relationship was central. If they leave you exhausted or distressed, a grief counsellor can help.",
+      },
+      {
+        q: "What is a visitation dream?",
+        a: "It is a dream in which a person who has died seems to appear and communicate in a way that feels unusually vivid and real, often with a clear message and a lasting sense of peace. Psychology reads these as especially vivid grief processing. Many spiritual traditions read them as real contact. Science cannot settle it either way.",
+      },
+      {
+        q: "Does it mean something if the dead person says something in my dream?",
+        a: "It can feel significant, and whatever your beliefs, the words often reflect things you already know or need to hear, in the voice of someone you trust. Think about what the message means for your current life, and be wary of anything that tells you to do something harmful.",
+      },
+      {
+        q: "Why do I dream about my dead mum or dad when I'm stressed?",
+        a: "A parent often represents safety, guidance and unconditional support. In times of stress or big decisions, the mind may reach for that figure. The dream is usually about what you need now.",
+      },
+      {
+        q: "Why do I never dream about the person who died?",
+        a: "It is not a sign that something is wrong. Almost no one remembers all their dreams, and some people remember very few. You may well be dreaming about them without recalling it. Keeping a dream journal can help you remember more.",
+      },
+      {
+        q: "Why are my dreams about the person upsetting?",
+        a: "Upsetting dreams often reflect guilt, anger, unresolved feelings or the memory of a traumatic death. They usually ease with time and support. If they are frequent or leave you afraid to sleep, talk to a grief or trauma therapist.",
+      },
+      {
+        q: "Why do I dream about the person more around anniversaries?",
+        a: "Because your mind is already full of them on meaningful dates, such as birthdays, the anniversary of the death and holidays. Researchers who have followed grief dreams have noted this pattern.",
+      },
+      {
+        q: "Does dreaming that someone alive died mean they will die?",
+        a: "No. Dreams are not predictions. Death dreams usually reflect change, fear of loss, or a worry you did not notice during the day.",
+      },
+      {
+        q: "When should I seek help for grief dreams?",
+        a: "If they stop you sleeping, make you afraid to go to bed, replay a traumatic death repeatedly, or come with thoughts of ending your life or wanting to join the person. In the UK you can call Cruse on 0808 808 1677 or Samaritans on 116 123, and in the US you can call or text 988.",
+      },
+    ],
+    related: ["/dream", "/dreams/dream-about-your-ex", "/blog/how-to-remember-your-dreams", "/tarot"],
+    cta: [],
+    ctaTitle: "Share your dream and get a gentle, personal reading",
+    ctaSub: "Tell us what happened and how it felt. AskOrb reads your dream with care and asks the questions that help.",
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
