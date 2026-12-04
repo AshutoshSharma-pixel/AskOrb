@@ -46,7 +46,8 @@ export default async function SignPage({ params }: { params: Promise<{ sign: str
       <div className="glass mt-12 p-8 text-center">
         <p className="font-display text-2xl">Your Sun is only one part of the story.</p>
         <p className="mt-2 text-[var(--muted)]">Find your Moon, rising sign and planets with a free birth chart.</p>
-        <Link href="/astrology" className="btn btn-primary mt-6">Calculate my chart</Link>
+        <Link href="/birth-chart" className="btn btn-primary mt-6">Calculate my chart</Link>
+        <p className="mt-4 text-sm text-[var(--muted)]">Or find just one: <Link className="underline underline-offset-4" href="/big-3">Big 3</Link> · <Link className="underline underline-offset-4" href="/moon-sign">Moon sign</Link> · <Link className="underline underline-offset-4" href="/rising-sign">Rising sign</Link></p>
       </div>
     </div>
   );

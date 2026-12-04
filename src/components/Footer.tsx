@@ -19,6 +19,10 @@ export default function Footer() {
           <Link className="block text-[var(--muted)] hover:text-white" href="/oracle">Daily oracle</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/journal">My journal</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/astrology">Western astrology</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/birth-chart">Free birth chart</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/big-3">Big 3 calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/rising-sign">Rising sign calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/moon-sign">Moon sign calculator</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/angel-numbers">Angel numbers</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/dreams">Dream meanings</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/guides">Guides</Link>

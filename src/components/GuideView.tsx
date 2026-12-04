@@ -70,7 +70,12 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
       ))}
 
       {g.cta.length > 0 ? (
+        <>
+        {section !== "dreams" && (
+          <p className="no-print mt-10 text-sm text-[var(--muted)]">Free tools: <Link className="underline underline-offset-4" href="/birth-chart">birth chart calculator</Link> · <Link className="underline underline-offset-4" href="/big-3">Big 3</Link> · <Link className="underline underline-offset-4" href="/rising-sign">rising sign</Link> · <Link className="underline underline-offset-4" href="/moon-sign">Moon sign</Link></p>
+        )}
         <ReportCTA kinds={g.cta} title={g.ctaTitle} sub={g.ctaSub} />
+        </>
       ) : (
         <section className="glass mt-12 p-8 text-center">
           <div className="eyebrow">Free dream interpreter</div>

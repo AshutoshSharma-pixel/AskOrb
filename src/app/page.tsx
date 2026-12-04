@@ -28,7 +28,7 @@ const experiences = [
     cta: "Draw your cards",
   },
   {
-    href: "/astrology",
+    href: "/birth-chart",
     tag: "Free",
     title: "Birth chart",
     body: "Your Sun, Moon and rising sign, calculated from the real sky at the moment you were born.",

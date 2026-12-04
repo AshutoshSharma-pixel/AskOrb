@@ -25,7 +25,7 @@ function Fields({ title, f, setF, setGeo }: { title: string; f: Form; setF: (f: 
         <label className="grid gap-2 text-sm text-[var(--muted)]">Birth date
           <input className="field" type="date" required value={f.date} onChange={(e) => setF({ ...f, date: e.target.value })} />
         </label>
-        <label className="grid gap-2 text-sm text-[var(--muted)]">Birth time <span className="-mt-1 text-xs text-[#6b6680]">Optional. Needed for rising sign and houses</span>
+        <label className="grid gap-2 text-sm text-[var(--muted)]">Birth time <span className="-mt-1 text-xs text-[#6b6680]">Optional. Needed for rising sign and houses. <a href="/rising-sign" target="_blank" rel="noopener" className="underline">Not sure of your time?</a></span>
           <input className="field" type="time" value={f.time} onChange={(e) => setF({ ...f, time: e.target.value })} />
         </label>
         <label className="grid gap-2 text-sm text-[var(--muted)]">Birth city

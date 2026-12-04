@@ -9,12 +9,16 @@ const links = [
   { href: "/dream", label: "Dreams" },
   { href: "/ask", label: "Ask" },
   { href: "/tarot", label: "Tarot" },
-  { href: "/oracle", label: "Oracle" },
+  { href: "/birth-chart", label: "Birth chart" },
   { href: "/astrology", label: "Astrology" },
   { href: "/reports", label: "Reports" },
 ];
 
 const more = [
+  { href: "/oracle", label: "Daily oracle" },
+  { href: "/big-3", label: "Big 3 calculator" },
+  { href: "/rising-sign", label: "Rising sign calculator" },
+  { href: "/moon-sign", label: "Moon sign calculator" },
   { href: "/dreams", label: "Dream meanings" },
   { href: "/guides", label: "Guides" },
   { href: "/angel-numbers", label: "Angel numbers" },
