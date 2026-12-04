@@ -4,6 +4,7 @@ import { bySlugGuide, guideWords, guidePath, guidesIn } from "@/lib/guides";
 import JsonLd from "@/components/JsonLd";
 import ReportCTA from "@/components/ReportCTA";
 import { SITE } from "@/lib/site";
+import ReadMore from "@/components/ReadMore";
 import { linkify } from "@/lib/linkify";
 
 export default function GuideView({ slug, section }: { slug: string; section: "guides" | "dreams" }) {
@@ -13,6 +14,21 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   const hub = section === "dreams" ? { name: "Dream meanings", href: "/dreams" } : { name: "Guides", href: "/guides" };
   const self = guidePath(g);
   const used = new Set<string>();
+  const CROSS: Record<string, string[]> = {
+    "will-my-ex-come-back-astrology": ["dream-about-your-ex", "dream-about-cheating", "dream-about-your-crush"],
+    "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
+    "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
+    "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
+    "dream-about-your-ex": ["will-my-ex-come-back-astrology"],
+    "dream-about-cheating": ["will-my-ex-come-back-astrology"],
+    "dream-about-your-crush": ["when-will-i-get-lucky-astrology"],
+    "dream-about-someone-you-havent-seen-in-years": ["north-node-astrology-soul-purpose"],
+    "dream-about-someone-who-died": ["north-node-astrology-soul-purpose"],
+    "recurring-dreams-meaning": ["saturn-return-astrology"],
+    "dream-about-being-chased": ["saturn-return-astrology"],
+    "dream-about-teeth-falling-out": ["saturn-return-astrology"],
+    "dream-about-being-pregnant": ["when-will-i-get-lucky-astrology"],
+  };
   const more = guidesIn(section).filter((x) => x.slug !== g.slug);
 
   return (
@@ -100,6 +116,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
           <Link href={hub.href} className="mt-5 inline-block text-sm text-[var(--violet-soft)] hover:text-white">All {hub.name.toLowerCase()} →</Link>
         </section>
       )}
+      <div className="-mx-6"><ReadMore slugs={CROSS[g.slug] || []} title={section === "dreams" ? "Related astrology guides" : "Related dream meanings"} /></div>
     </article>
   );
 }

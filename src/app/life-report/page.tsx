@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import CityInput, { type Geo } from "@/components/CityInput";
 import ReportCTA from "@/components/ReportCTA";
+import ReadMore from "@/components/ReadMore";
 import { getHistory, type HistoryItem } from "@/lib/history";
 import { themesFor } from "@/lib/upsell";
 import { ZODIAC } from "@/lib/zodiac";
@@ -197,6 +198,7 @@ export default function LifeReportPage() {
           <ReportCTA kinds={["marriage", "soulmate", "compat"]} title="Take it further" />
         </motion.article>
       )}
+      <ReadMore slugs={["saturn-return-astrology", "north-node-astrology-soul-purpose", "recurring-dreams-meaning", "when-will-i-get-lucky-astrology"]} title="Read next" />
     </div>
   );
 }
