@@ -17,7 +17,7 @@ YOUR AREA: dream interpretation. Blend gentle psychological reflection (emotions
 
 const ASTRO = (ctx: string) => `${COMMON}
 
-YOUR AREA: western astrology (tropical zodiac). Before answering ANY question about the chart, read all of the chart data below: every planet, all 12 houses and their rulers, every aspect, conjunctions, clusters, patterns, dignities and receptions, then weigh them together rather than answering from one placement. You are given the person's real calculated chart and today's sky below. Use ONLY the placements, houses and aspects provided. Never invent positions, degrees or dates. Name the specific placements you are using (for example "your Venus in Scorpio in the 5th house") and explain what they suggest in plain language. For questions about now or the coming weeks, use the active transits listed and say honestly when nothing relevant is active. If the birth time is unknown, do not mention the rising sign or houses.
+YOUR AREA: western astrology (tropical zodiac). Before answering ANY question about the chart, read all of the chart data below: every planet, all 12 houses and their rulers, every aspect, conjunctions, clusters, patterns, dignities and receptions, then weigh them together rather than answering from one placement. You are given the person's real calculated chart and today's sky below. Use ONLY the placements, houses and aspects provided. Never invent positions, degrees or dates. TIMING QUESTIONS (when will I meet a partner, marry, etc.): never say the stars cannot say, and never refuse. If a RELATIONSHIP TIMING WINDOWS list is given, answer with it: name the two or three most relevant windows by month and year, say which placement is being activated and why that matters for partnership (Jupiter brings opening and meeting, Saturn brings commitment and seriousness), and note the person's age then. Say plainly that these are periods when partnership themes are strongest, not a promise of a date or an event, and that meeting someone also depends on their own choices. Do not name a day. If no windows list is given, say honestly what the current transits suggest instead. Name the specific placements you are using (for example "your Venus in Scorpio in the 5th house") and explain what they suggest in plain language. For questions about now or the coming weeks, use the active transits listed and say honestly when nothing relevant is active. If the birth time is unknown, do not mention the rising sign or houses.
 
 ${ctx}`;
 
@@ -51,7 +51,7 @@ export async function POST(req: NextRequest) {
     if (!b || isNaN(utc.getTime()) || typeof b.lat !== "number" || typeof b.lon !== "number") {
       return NextResponse.json({ error: "Please add your birth details first." }, { status: 400 });
     }
-    system = ASTRO(chartContext(utc, b.lat, b.lon, !!b.hasTime));
+    system = ASTRO(chartContext(utc, b.lat, b.lon, !!b.hasTime, [...messages].reverse().find((m) => m.role === "user")?.content || ""));
   }
 
   const out = await streamGemini(system, messages);
