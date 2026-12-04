@@ -1,0 +1,20 @@
+export type AngelNumber = { n: string; title: string; short: string; love: string; work: string; message: string };
+
+export const ANGEL_NUMBERS: AngelNumber[] = [
+  { n: "000", title: "Infinite potential", short: "A blank page. Endings and beginnings meeting.", love: "A chance to reset how you love, starting with how you treat yourself.", work: "A good moment to begin something without carrying old expectations.", message: "Everything is possible from here. Start light." },
+  { n: "111", title: "Alignment and new thought", short: "Your attention is shaping what comes next.", love: "Be intentional about what you are calling in, and honest about what you want.", work: "Ideas are gathering energy. Write them down and take the first step.", message: "Notice what you keep thinking about. It is pointing somewhere." },
+  { n: "222", title: "Balance and trust", short: "Patience. Things are quietly coming together.", love: "Partnership asks for give and take. Listen as much as you speak.", work: "Collaboration over competition. Let slow progress count.", message: "Do not force it. Steady wins." },
+  { n: "333", title: "Expression and growth", short: "Creativity, communication and support around you.", love: "Say what you feel. Warmth grows through being open.", work: "Share your ideas. Your voice has more weight than you think.", message: "You are not doing this alone." },
+  { n: "444", title: "Foundation and protection", short: "Stability. You are building something that lasts.", love: "Commitment and safety. Build trust one day at a time.", work: "Structure and discipline are paying off. Keep going.", message: "You are on solid ground." },
+  { n: "555", title: "Change", short: "A shift is arriving. Flexibility is your friend.", love: "A relationship or your outlook is changing. Let it evolve.", work: "A new direction or role may open. Be ready to adapt.", message: "Release what no longer fits." },
+  { n: "666", title: "Rebalance", short: "A nudge to return to your centre and your priorities.", love: "Check whether worry or fear is steering your connections.", work: "Overwork or overthinking. Restore balance between effort and rest.", message: "Come back to what is real and steady." },
+  { n: "777", title: "Insight and inner wisdom", short: "Reflection, learning and quiet progress.", love: "Self-understanding deepens how you relate to others.", work: "Study, refine and trust your expertise.", message: "You are learning more than you realise." },
+  { n: "888", title: "Abundance and flow", short: "Effort and reward coming into balance.", love: "Generosity and reciprocity strengthen bonds.", work: "Recognition or stability after sustained effort.", message: "What you give is circling back." },
+  { n: "999", title: "Completion", short: "A chapter is ending so another can begin.", love: "Let go of what has run its course with gratitude.", work: "Finish what you started, then make room for the new.", message: "It is okay to close this chapter." },
+  { n: "1010", title: "Step forward", short: "Courage to take the next step on your path.", love: "Be willing to be a little more vulnerable than usual.", work: "Take the initiative. Momentum will follow action.", message: "Move toward what feels true." },
+  { n: "1111", title: "Awakening", short: "A powerful moment of awareness and intention.", love: "Be clear about what you want and what you will not accept.", work: "Align your actions with your real goals.", message: "Pause. Make a wish. Pay attention to what rises." },
+  { n: "1212", title: "Keep faith", short: "Stay positive and keep building. Support is near.", love: "Trust the pace of your relationships and yourself.", work: "Keep going. You are closer than it feels.", message: "Hold steady and keep believing." },
+  { n: "1234", title: "Simple next steps", short: "Progress comes one step after another.", love: "Take things in order. No need to rush the story.", work: "Break the goal into steps and begin with the first.", message: "Keep it simple. Take the next step." },
+];
+
+export const byNumber = (n: string) => ANGEL_NUMBERS.find((a) => a.n === n);

@@ -1,0 +1,201 @@
+import type { ReportKind } from "@/lib/reports";
+
+export type GuideSection = { id: string; h: string; p: string[] };
+export type Guide = {
+  slug: string;
+  title: string;
+  description: string;
+  keywords: string[];
+  date: string;
+  updated: string;
+  read: string;
+  tag: string;
+  intro: string[];
+  sections: GuideSection[];
+  faq: { q: string; a: string }[];
+  related: string[];
+  cta: ReportKind[];
+  ctaTitle: string;
+  ctaSub: string;
+};
+
+export const GUIDES: Guide[] = [
+  {
+    slug: "will-my-ex-come-back-astrology",
+    title: "Will My Ex Come Back? What Western Astrology Can (and Cannot) Tell You",
+    description:
+      "An honest western astrology guide to exes: the synastry contacts that keep two people tied, how Saturn, Pluto and Chiron shape a breakup, what transits and eclipses mean, and how to tell moving on from trying again.",
+    keywords: ["will my ex come back astrology", "ex coming back astrology", "will my ex text me astrology", "synastry ex", "astrology breakup", "ex birth chart compatibility"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "16 min read",
+    tag: "Love and Relationships",
+    intro: [
+      "If you are reading this at midnight with your phone face down and your ex on your mind, you are in good company. Few questions send more people to astrology than this one: will they come back?",
+      "Here is the honest answer first, because everything else in this guide depends on it. No birth chart, transit or planetary aspect can tell you whether a particular person will pick up the phone, knock on your door or ask for another chance. Anyone who promises a date and a yes is selling comfort, not astrology. What a chart can do is more useful than a prediction: it can show why the two of you were drawn together, where the friction came from, what the sky is doing to your own mind right now, and whether the pull you feel is about them or about something older in you.",
+      "This guide uses western (tropical) astrology only: sun, moon and rising signs, planets, houses, aspects, synastry between two charts, and transits. You will see what each placement tends to do in a breakup, how to read the sky in the months after a split, which popular myths to ignore, and how to decide whether to reach out or let go. If you want to see your own pattern with the other person, the report at the end of the page compares two real charts instead of two sun signs.",
+    ],
+    sections: [
+      {
+        id: "honest-answer",
+        h: "The honest answer: what astrology can and cannot say",
+        p: [
+          "Astrology describes tendencies and timing, not fixed outcomes. A chart shows a person's temperament, needs, habits under stress and the themes that tend to repeat in their relationships. It does not contain the other person's free choices, their new job, their grief, their pride or the text they decide not to send. Two people with the same chart can act in opposite ways.",
+          "What that means for an ex: astrology can describe how someone tends to behave after a breakup. A strongly Saturn-flavoured person may go quiet and build walls. A Moon in Scorpio may withdraw and feel everything privately. A Mars-heavy chart may act fast and regret later. These are patterns worth knowing. They are not a countdown clock.",
+          "So a better question than will they come back is this: what was actually going on between us, what is the sky doing to me now, and what do I want to do about it? Those questions can be answered with real chart work, and answering them tends to leave you calmer and clearer than a yes or no ever would.",
+        ],
+      },
+      {
+        id: "why-drawn-together",
+        h: "Why you were drawn together: the synastry contacts that bond people",
+        p: [
+          "Synastry is the practice of laying one person's chart over another's and reading the angles, called aspects, between their planets. It is the most direct way astrology looks at a pair. Some contacts create attraction and comfort. Others create obsession, tension or a feeling of fate. Knowing which ones you share helps explain why a breakup can feel so hard to complete.",
+          "Venus and Mars contacts are the classic attraction signature. When one person's Venus touches the other's Mars by conjunction, sextile or trine, there is an easy chemistry: one is drawn to the other's way of loving, the other responds to being desired. Hard angles between Venus and Mars, such as squares and oppositions, keep the heat but add push and pull. Couples with strong Venus and Mars contact often find the physical connection is the last thing to fade, which is one reason breakups can feel unfinished.",
+          "Moon contacts describe emotional comfort. If your Moon sits on or trines their Sun, or your Moons are in the same sign, being together feels like home. Losing that kind of ease is a real loss, and it explains why people say they miss the way an ex made them feel more than the person. A Moon to Saturn contact can feel steady and serious, but also heavy, like being quietly judged for your feelings.",
+          "Sun and Ascendant contacts speak to recognition. When your Sun is on their Ascendant, they see you clearly and you feel seen. When your Ascendant lands on their Descendant, the opposite point in a chart, there is an immediate sense of meeting an equal, a partner in the classic sense. These are the contacts people describe as an instant knowing.",
+          "The Nodes of the Moon add the feeling of destiny. When a person's planet conjoins your North Node, they can feel like a teacher or a turning point. When it conjoins your South Node, the feeling is of old familiarity, as if you had been here before. Neither guarantees a lasting relationship. Many nodal connections are brief but life-changing.",
+          "Pluto and Chiron contacts are the ones that make a breakup hard to shake. Pluto touching a personal planet brings intensity, transformation and sometimes power struggles. Chiron touching a planet points at tender, old wounds that the other person unintentionally presses. Both can feel magnetic and painful in the same breath. If these appear between your charts, the sense of being unable to let go may be about the depth of what was stirred, not about whether the relationship was right.",
+        ],
+      },
+      {
+        id: "what-wore-on-you",
+        h: "What wore the relationship down: the contacts that create friction",
+        p: [
+          "Most breakups are not caused by one dramatic event. They come from a pattern that kept repeating until one person had no energy left to repair it. Synastry can name that pattern in plain language.",
+          "Saturn contacts often show where responsibility, criticism or coldness crept in. Saturn on a partner's Sun or Moon can feel stabilising early on and suffocating later, especially if one person began to act like a parent or an auditor. Saturn on Venus can mean love felt conditional, as if affection had to be earned. These pairings can last when both people name the pattern and do the work. When no one does, they tend to end with a quiet, tired finality.",
+          "Mars to Saturn or Mars to Pluto squares often appear in couples who argued about control, pace or pride. One person pushes, the other shuts down or counters harder. The argument is rarely about the dishes. It is about being allowed to act freely without being managed.",
+          "Mercury squares and oppositions describe communication that kept missing. One person wants to talk it through, the other needs time. One speaks in feelings, the other in facts. After a split, these same contacts can make reconnecting awkward because the old misunderstandings are still sitting there, waiting.",
+          "Uranus contacts bring excitement and instability together. Uranus on a personal planet can feel like freedom at the start and unreliability by the end, with one person always half out the door. Neptune contacts add romance and idealisation, but also fog: the dream of the person can drift away from the real person, and the breakup is the moment the fog lifts.",
+          "Reading your friction contacts is not about assigning blame. Every pair has them. What matters is whether the pattern could change if both people wanted it to, and whether either of you has shown any sign of wanting to.",
+        ],
+      },
+      {
+        id: "seventh-house",
+        h: "The 7th house, Venus and Juno: how your own chart handles endings",
+        p: [
+          "Your own birth chart says a lot about how you love and how you grieve, regardless of who the ex is. The 7th house and its ruler describe what you seek in a committed partner. Venus shows how you give and receive affection. The Moon shows what you need to feel safe. Mars shows how you pursue and how you fight.",
+          "Someone with Venus in Taurus or Capricorn may hold on to what was stable and be slow to detach. Venus in Scorpio or Pluto strongly placed can feel love as total, which makes an ending feel like a small death. Venus in Gemini or Aquarius may process through talking, friends and distance, and recover faster than anyone expects. Moon in Cancer or Pisces absorbs the mood of the whole room and needs a lot of gentleness. Moon in Aries or Sagittarius wants to move and may be restless until it does.",
+          "Juno, one of the main asteroids used in modern western astrology, is read as the principle of commitment and what you expect from a lasting bond. Its sign and house show what makes you feel a partnership is real. Chiron's placement shows where you are most sensitive to rejection or abandonment, which is useful to know when a breakup stirs old feelings that predate this person.",
+          "The Descendant, the cusp of the 7th house, shows the qualities you tend to meet in others and sometimes disown in yourself. If your ex carried a strong version of your Descendant, the loss can feel like losing part of your own story, not only a person.",
+        ],
+      },
+      {
+        id: "composite",
+        h: "The composite chart: the relationship as its own entity",
+        p: [
+          "Besides comparing two charts, astrologers build a composite chart by taking the midpoints between each pair of planets. The result is a chart for the relationship itself, as if it were a third being with its own sun, moon and purpose.",
+          "A composite Sun shows what the relationship exists to do. A composite Moon shows its emotional climate. Composite Venus and Mars show the quality of affection and desire. Composite Saturn shows where the bond meets its limits and what it asks of both people. A composite chart full of fixed signs and Saturn tends to be loyal but stubborn. One with many mutable placements may be adaptive but easily scattered. A strongly placed composite Pluto often marks a connection that changes both people, whether or not it lasts.",
+          "Reading the composite after a split can be surprisingly clarifying. It helps separate what the relationship was built for from what each person brought. Some relationships exist to teach something, and the lesson is complete when they end. Others have a purpose that is still unfolding. The composite will not tell you which, but it gives you better questions to ask yourself.",
+        ],
+      },
+      {
+        id: "transits-eclipses",
+        h: "Transits, eclipses and the sky since the split",
+        p: [
+          "Transits are the planets as they move through the sky today, compared with your birth chart. If your question is about timing, transits are where astrologers look, and they are best read as describing your own inner weather, not a signal sent to the other person.",
+          "Saturn transits to your Venus, Moon or 7th house ruler often bring sober clarity about relationships. They can feel like loneliness, but they also make it easier to see what was and was not working. Pluto transits to the same points tend to dismantle and rebuild, and they are linked with deep, sometimes uncomfortable change. Uranus transits to Venus or the 7th house can bring sudden endings and sudden openings, and a strong wish for freedom. Neptune transits can dissolve boundaries and make nostalgia very strong, so decisions made under them are best double-checked later.",
+          "Jupiter transits to Venus or the 7th house are the ones people hope for. They tend to bring warmth, optimism and new people into your life. That might mean a reconciliation or a new relationship. It might also mean simply feeling like yourself again. Treat Jupiter as an opening, not a promise.",
+          "Eclipses are another widely used timing marker. Solar and lunar eclipses fall roughly every six months along the lunar nodes, and when they land on sensitive points in your chart, they tend to coincide with endings, beginnings and information coming to light. A breakup near an eclipse is common in astrological storytelling, and so is contact from the past in the following weeks. Eclipse seasons are noisy by nature. If you feel pulled to reach out during one, pause. Feelings are often louder than usual and less reliable.",
+          "The Moon moves through a sign every two to three days, and many people notice that nostalgia peaks around the Full Moon and in Cancer and Scorpio phases. That does not mean your ex is thinking of you. It means your emotional tide is high. Waiting a few days before acting usually improves the quality of whatever you decide.",
+        ],
+      },
+      {
+        id: "myths",
+        h: "Common myths about retrogrades, Venus and \"fated\" returns",
+        p: [
+          "Mercury retrograde is blamed for everything from lost keys to old exes appearing. In practice, retrogrades are periods of review. People revisit old topics because the pace slows and attention turns inward. That can include thoughts of a former partner. It does not cause the other person to message you. If someone does, it is far more likely that they were already thinking of you for ordinary reasons, and the lull in their schedule gave them time to act.",
+          "Venus retrograde is the version most associated with exes, and it does have a real symbolic link to reviewing love. About every 18 months Venus appears to move backward for roughly six weeks, and people often report revisiting past relationships and reconsidering what they value. That is a reflective process. It is not evidence that the person will return, and it does not hold weight as a prediction.",
+          "The idea of a fated return is the most seductive myth. Chart patterns such as Nodes contacts or a strong composite can create a feeling of destiny, but destiny in astrology is closer to theme than to certainty. Some people feel destined and still part for good. Others with a very ordinary chart match build a lasting partnership. Rely on what the person is doing, not on what the chart seems to hint.",
+          "Be wary of any reader, app or video that tells you a precise date, or that your ex is definitely thinking about you. No one can see inside another person's mind from a birth chart. A good astrologer will talk about patterns, timing windows and your own choices, and will say plainly where the limits are.",
+        ],
+      },
+      {
+        id: "no-birth-time",
+        h: "What you can do if you do not have their birth time",
+        p: [
+          "Many people know an ex's birth date but not the time or place. You can still learn a surprising amount. Planet signs for every body except the Moon are the same all day, and the Moon changes sign only every two to three days, so the Moon sign is usually accurate unless the birth falls near a sign change.",
+          "What you lose without a birth time is the Ascendant, the house placements and the angles between the planets and the chart's four main points. That limits some of the synastry. You can still compare Sun, Moon, Mercury, Venus, Mars and the outer planets by sign and aspect, which covers most of the emotional and chemical picture.",
+          "If you can find the time on a birth certificate or from a family member, it is worth adding. If you cannot, treat house-based statements as unavailable and keep the reading modest. A reading built on planets only is still honest, and an honest partial reading is better than a confident guess.",
+        ],
+      },
+      {
+        id: "safety",
+        h: "When the question is not really about astrology",
+        p: [
+          "It is worth saying a few things plainly, because people search for this topic in some of the hardest weeks of their lives.",
+          "If the relationship involved threats, controlling behaviour, stalking, pressure or violence, a chart is not the tool to decide whether to go back. A pattern of fear or harm is a reason to stay safe, and contact with your ex may carry real risk. Talk to someone you trust, and if you are in the US you can contact the National Domestic Violence Hotline at 1-800-799-7233. In the UK, you can reach the National Domestic Abuse Helpline on 0808 2000 247. Elsewhere, local services and emergency numbers are available in your country.",
+          "If you are barely sleeping, cannot eat, or find yourself thinking of harming yourself, please talk to a person today. In the US you can call or text 988, in the UK you can call Samaritans on 116 123, and in other countries a local crisis line or emergency service can help. Heartbreak is real pain, and you do not have to hold it alone.",
+          "Astrology is a tool for reflection. It should never be the reason you stay in contact with someone who frightens you, wait indefinitely for a message, or put your life on hold.",
+        ],
+      },
+      {
+        id: "moving-on-or-trying-again",
+        h: "Moving on or trying again: using a chart to think clearly",
+        p: [
+          "Whether to reconnect is a human decision, and the questions that matter are practical. What ended the relationship? Has anything changed in that area? Do you trust them? Do they take responsibility? Did the relationship make you smaller or bigger? A chart can add language to those questions but cannot replace the answers.",
+          "If your synastry shows mostly harmony with a few hard aspects, and the problems were circumstantial, such as distance, timing, work or family pressure, then a second try may be reasonable if both of you are willing. Look for evidence of change, not only of feeling. If the pattern was Saturn coldness, Mars control or Mercury mismatch, and the same dynamic shows up in how the person behaves now, a reunion tends to recreate the old ending.",
+          "Pay attention to what you feel in your body when you imagine them returning. Relief and excitement are different from dread and obligation. And pay attention to timing: wait until a heavy transit has passed before making a big call. The most reliable test is to let some weeks go by and see whether you still want what you wanted at the peak of the pain.",
+          "If you decide to move on, astrology offers a gentle structure. Use the New Moon to set a quiet intention for what you want next. Use the Full Moon to let go of what you have outgrown. Track your own Venus and 7th house transits as a calendar of when you may feel more open to a new connection. The point is not to predict a new partner. It is to give yourself a rhythm for healing.",
+        ],
+      },
+      {
+        id: "next-steps",
+        h: "Your next step: look at both charts, not just a sign",
+        p: [
+          "A sun sign horoscope cannot tell you much about an ex. The picture appears when you place two complete charts side by side and read the aspects, the houses and the composite. That is what the reports below do, using the Swiss Ephemeris, the same astronomical data used by professional astrologers, so the planetary positions are accurate to the arc-minute.",
+          "You will need both birth dates, and the birth times and places if you have them. If you only have a date for your ex, the reading will still cover planets and aspects and will say clearly what it could not assess.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can astrology tell if my ex will come back?",
+        a: "No. A birth chart shows tendencies, not another person's decisions. Astrology can describe why you were drawn together, where the friction came from, how each of you tends to handle endings and what the sky is doing to your own emotions now. It cannot tell you whether a specific person will return, and any source that claims it can is overpromising.",
+      },
+      {
+        q: "Which synastry aspects suggest a lasting bond between exes?",
+        a: "Contacts that tend to keep people connected include Venus to Mars, Moon to Sun or Moon to Moon, Sun to Ascendant, and links to the lunar nodes, along with Pluto or Chiron contacts that create a feeling of unfinished business. These explain pull and familiarity. They do not predict that someone will return, and they can be present in relationships that never restart.",
+      },
+      {
+        q: "Does Venus retrograde bring exes back?",
+        a: "Venus retrograde is associated with reviewing love and values, so thoughts of past relationships are common. It is a period of reflection for you, not a message sent to your ex. Some people do hear from former partners around that time, but the pattern is not reliable enough to predict.",
+      },
+      {
+        q: "Does Mercury retrograde make exes text you?",
+        a: "Mercury retrograde is linked with revisiting the past and with communication hiccups, which is why old contacts appear in popular stories. There is no evidence that it causes people to reach out. If someone does, treat the message on its own merits and decide based on what they say and how they behave.",
+      },
+      {
+        q: "Can I read my ex's chart if I only know their birth date?",
+        a: "Yes, in part. Without a birth time you can still read the planets in signs, the Moon in most cases, and the aspects between the planets in the two charts. You lose the Ascendant, house placements and chart angles. A reading that says clearly what it could not assess is more honest than one that guesses.",
+      },
+      {
+        q: "Do eclipses mean someone from the past will return?",
+        a: "Eclipses are often linked with endings, beginnings and information coming to light, and they can stir old feelings. They are not a reliable sign that a particular person will return. If you feel an urge to contact someone during an eclipse season, waiting a few days before acting usually helps.",
+      },
+      {
+        q: "How long should I wait for an ex to come back?",
+        a: "There is no astrological waiting period that works as a rule. A healthier approach is to set a window for your own healing, such as a few months, and focus on your life during it. If someone returns with real change and accountability, you can consider it then. If not, you will have used the time well anyway.",
+      },
+      {
+        q: "What does it mean if my ex and I have a karmic connection?",
+        a: "In western astrology, a karmic connection usually means strong contact between your planets and the lunar nodes, Saturn or Pluto. It describes a relationship that feels fated, intense or lesson-filled. It does not mean the relationship is meant to continue. Many karmic connections are important precisely because they end.",
+      },
+      {
+        q: "Is it healthy to keep checking my ex's horoscope?",
+        a: "Reading horoscopes now and then for reflection is fine. If you find yourself checking daily for signs of contact, it can keep the wound open and make it harder to move on. Consider setting a limit and putting that energy into your own transits, your routines and the people around you.",
+      },
+      {
+        q: "What if the relationship was unhealthy or unsafe?",
+        a: "Then astrology should not be used to decide whether to reconnect. If there was abuse, threats, control or stalking, prioritise your safety and talk to someone you trust or a support service. In the US you can call the National Domestic Violence Hotline on 1-800-799-7233, and in the UK the National Domestic Abuse Helpline on 0808 2000 247.",
+      },
+    ],
+    related: ["/angel-numbers", "/tarot", "/astrology", "/reports/compat"],
+    cta: ["compat", "soulmate"],
+    ctaTitle: "See the two of you in one reading",
+    ctaSub: "Compare both real charts: synastry, composite, the Nodes, Venus and Mars, and the hard aspects, in plain language.",
+  },
+];
+
+export const bySlugGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
+export const guideWords = (g: Guide) =>
+  [...g.intro, ...g.sections.flatMap((s) => [s.h, ...s.p]), ...g.faq.flatMap((f) => [f.q, f.a])].join(" ").split(/\s+/).filter(Boolean).length;
