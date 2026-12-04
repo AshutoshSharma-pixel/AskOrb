@@ -26,6 +26,13 @@ The `NEXT_PUBLIC_FIREBASE_*` values are public and must exist at build time. Bui
 
 Start with `PAYPAL_MODE=sandbox` until a test payment works.
 
+
+## 3b. Payment webhooks (so a closed browser never loses a paid order)
+One endpoint serves both providers: `https://askorbs.com/api/pay/webhook`.
+- **Razorpay:** Dashboard, Settings, Webhooks, add a webhook with that URL and the events `payment.captured` and `order.paid`. Put its secret in `RAZORPAY_WEBHOOK_SECRET`. The same Razorpay account as Astroword is fine: AskOrb marks its own orders and ignores everything else.
+- **PayPal:** Developer Dashboard, your app, Webhooks, add that URL with the events `CHECKOUT.ORDER.APPROVED` and `PAYMENT.CAPTURE.COMPLETED`. Put the webhook ID PayPal shows in `PAYPAL_WEBHOOK_ID`. Each webhook URL has its own ID, so this will not be Astroword's.
+Add both as secrets next to the others and pass them with `--set-secrets`.
+
 ## 4. Cloudflare in front
 1. Add `askorbs.com` to Cloudflare and switch the registrar's nameservers to Cloudflare's.
 2. DNS: a proxied (orange cloud) CNAME for `@` and `www` pointing to the `*.run.app` host that Cloud Run printed.

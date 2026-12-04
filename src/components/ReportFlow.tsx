@@ -1,6 +1,6 @@
 "use client";
 
-import { payFetch } from "@/lib/checkout";
+import { payFetch, recoverPending } from "@/lib/checkout";
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -53,8 +53,10 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
   const [price, setPrice] = useState("");
   const previewRef = useRef<HTMLDivElement>(null);
   const reportRef = useRef<HTMLDivElement>(null);
+  const [notice, setNotice] = useState("");
 
   useEffect(() => {
+    recoverPending(kind).then((ok) => { if (ok) setNotice("We found your payment. Enter your birth details, press the report button and it will be written. You will not be charged again."); });
     fetch(`/api/pricing?product=${kind}`).then((r) => r.json()).then((j) => setPrice(j.display || "")).catch(() => {});
     try { const p = JSON.parse(localStorage.getItem("orb_profile") || "null"); if (p) setF1((f) => ({ ...f, ...p })); } catch {}
   }, [kind]);
@@ -131,6 +133,8 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
           <ReportArt kind={kind} className="floaty h-[300px] sm:h-[360px]" />
         </div>
       </div>
+
+      {notice && <p className="no-print mt-8 rounded-2xl border border-[var(--line)] bg-[rgba(233,207,152,0.08)] p-4 text-sm text-[#e9cf98]">{notice}</p>}
 
       {/* Form */}
       <form onSubmit={show} className="no-print glass mt-14 grid gap-8 p-7 sm:p-9">

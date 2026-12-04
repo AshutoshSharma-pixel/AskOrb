@@ -24,6 +24,19 @@ async function verify(product: string, body: Record<string, unknown>) {
   const r = await fetch("/api/pay/verify", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ product, ...body }) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error || "Payment could not be confirmed.");
+  try { localStorage.removeItem("orb_pending"); } catch {}
+}
+
+/** If the last checkout finished at the provider but this browser never got the confirmation, unlock it now. */
+export async function recoverPending(product: string): Promise<boolean> {
+  try {
+    const p = JSON.parse(localStorage.getItem("orb_pending") || "null");
+    if (!p || p.product !== product || Date.now() - p.t > 3 * 86400000) return false;
+    const r = await fetch("/api/pay/recover", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(p) });
+    if (r.ok) return true;
+    if (r.status !== 404 || Date.now() - p.t > 86400000) localStorage.removeItem("orb_pending");
+  } catch {}
+  return false;
 }
 
 function razorpay(product: string, o: Extract<Order, { provider: "razorpay" }>): Promise<void> {
@@ -67,6 +80,7 @@ export async function pay(product: string): Promise<void> {
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error || "Checkout is not available right now.");
   const o = j as Order;
+  try { localStorage.setItem("orb_pending", JSON.stringify({ product, provider: o.provider, orderId: o.orderId, t: Date.now() })); } catch {}
   return o.provider === "razorpay" ? razorpay(product, o) : paypal(product, o);
 }
 
