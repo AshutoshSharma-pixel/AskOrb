@@ -9,6 +9,7 @@ import { upsellFor, reportFor } from "@/lib/upsell";
 import { createTypewriter } from "@/lib/typewriter";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import DreamLinks from "@/components/DreamLinks";
 import { AnimatePresence, motion } from "framer-motion";
 
 type Interp = { title: string; reading: string; themes: string[]; questions: string[]; demo?: boolean };
@@ -356,6 +357,7 @@ export default function DreamPage() {
           </motion.div>
         )}
       </AnimatePresence>
+      <DreamLinks />
     </div>
   );
 }

@@ -4,13 +4,16 @@ import { bySlugGuide, guideWords, guidePath, guidesIn } from "@/lib/guides";
 import JsonLd from "@/components/JsonLd";
 import ReportCTA from "@/components/ReportCTA";
 import { SITE } from "@/lib/site";
+import { linkify } from "@/lib/linkify";
 
 export default function GuideView({ slug, section }: { slug: string; section: "guides" | "dreams" }) {
   const g = bySlugGuide(slug, section);
   if (!g) notFound();
   const url = `${SITE.url}${guidePath(g)}`;
   const hub = section === "dreams" ? { name: "Dream meanings", href: "/dreams" } : { name: "Guides", href: "/guides" };
-  const more = guidesIn(section).filter((x) => x.slug !== g.slug).slice(0, 2);
+  const self = guidePath(g);
+  const used = new Set<string>();
+  const more = guidesIn(section).filter((x) => x.slug !== g.slug);
 
   return (
     <article className="mx-auto max-w-2xl px-6 pt-36 pb-10">
@@ -25,7 +28,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
       <p className="mt-3 text-xs text-[var(--muted)]">Updated {g.updated}</p>
       <div className="mt-8 space-y-5">
         {g.intro.map((t, i) => (
-          <p key={i} className={i === 0 ? "text-lg leading-relaxed text-[var(--muted)]" : "text-[17px] leading-[1.9] text-[#d8d3e6]"}>{t}</p>
+          <p key={i} className={i === 0 ? "text-lg leading-relaxed text-[var(--muted)]" : "text-[17px] leading-[1.9] text-[#d8d3e6]"}>{linkify(t, self, used)}</p>
         ))}
       </div>
 
@@ -44,7 +47,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
           <h2 className="font-display text-2xl sm:text-3xl text-[var(--gold)]">{s.h}</h2>
           <div className="mt-5 space-y-5">
             {s.p.map((t, i) => (
-              <p key={i} className="text-[17px] leading-[1.9] text-[#d8d3e6]">{t}</p>
+              <p key={i} className="text-[17px] leading-[1.9] text-[#d8d3e6]">{linkify(t, self, used)}</p>
             ))}
           </div>
         </section>
@@ -84,14 +87,18 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
       </div>
 
       {more.length > 0 && (
-        <div className="mt-12 grid gap-4 sm:grid-cols-2">
-          {more.map((o) => (
-            <Link key={o.slug} href={guidePath(o)} className="glass p-6 transition-all hover:border-white/20">
-              <div className="eyebrow">{o.tag}</div>
-              <div className="font-display mt-3 text-lg leading-snug">{o.title}</div>
-            </Link>
-          ))}
-        </div>
+        <section className="mt-14">
+          <div className="eyebrow">{section === "dreams" ? "More dream meanings" : "More guides"}</div>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {more.map((o) => (
+              <Link key={o.slug} href={guidePath(o)} className="glass p-5 transition-all hover:border-white/20">
+                <div className="font-display text-base leading-snug">{o.title.split(":")[0]}</div>
+                <div className="mt-2 text-xs leading-relaxed text-[var(--muted)]">{o.description.length > 110 ? o.description.slice(0, 107).trimEnd() + "..." : o.description}</div>
+              </Link>
+            ))}
+          </div>
+          <Link href={hub.href} className="mt-5 inline-block text-sm text-[var(--violet-soft)] hover:text-white">All {hub.name.toLowerCase()} →</Link>
+        </section>
       )}
     </article>
   );

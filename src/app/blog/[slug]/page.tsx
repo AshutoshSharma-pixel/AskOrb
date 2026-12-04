@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { POSTS, bySlugPost } from "@/lib/blog";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
+import DreamLinks from "@/components/DreamLinks";
 
 export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
@@ -23,6 +24,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const others = POSTS.filter((x) => x.slug !== p.slug).slice(0, 2);
 
   return (
+    <>
     <article className="mx-auto max-w-2xl px-6 pt-36 pb-10">
       <JsonLd data={[
         { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date, mainEntityOfPage: `${SITE.url}/blog/${p.slug}`, author: { "@type": "Organization", name: "AskOrb" }, publisher: { "@type": "Organization", name: "AskOrb" } },
@@ -54,5 +56,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         ))}
       </div>
     </article>
+      {p.tag === "Dreams" && <DreamLinks />}
+    </>
   );
 }

@@ -1,3 +1,4 @@
+import DreamLinks from "@/components/DreamLinks";
 import Link from "next/link";
 import Orb from "@/components/Orb";
 import Reveal from "@/components/Reveal";
@@ -151,6 +152,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <div className="pb-10"><DreamLinks title="What your dreams mean" /></div>
 
       <section className="mx-auto max-w-4xl px-6 py-24 text-center">
         <Reveal>
