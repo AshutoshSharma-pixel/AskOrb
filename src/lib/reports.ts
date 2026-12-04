@@ -97,6 +97,7 @@ export type PersonView = {
   name: string; place: string; hasTime: boolean;
   big3: { sun: string; moon: string; rising?: string; moonApprox: boolean };
   rows: PlacementRow[];
+  wheel: { asc?: number; pts: { key: string; lon: number }[] };
 };
 export type AspectRow = { text: string; tone: "fusion" | "harmonious" | "tense"; exact: boolean; orb: number };
 export type ReportData = {
@@ -114,6 +115,7 @@ export type ReportData = {
     overlays: { text: string }[];
     markers: string[];
   };
+  timeline?: { months: number[]; score: number[]; windows: { start: number; end: number; score: number; drivers: string[] }[]; firdaria: string[]; profections: string[]; hasTime: boolean };
   notes: string[];
 };
 export type ReportText = { title: string; tagline: string; sections: { heading: string; body: string }[]; closing: string; demo?: boolean };

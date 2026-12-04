@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import ReportArt from "@/components/ReportArt";
+import { ReportWheel, TimingTimeline } from "@/components/ReportVisuals";
 import { KINDS, REPORTS, type ReportData, type ReportText, type AspectRow } from "@/lib/reports";
 import { ZODIAC } from "@/lib/zodiac";
 
@@ -110,6 +111,19 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
         </section>
       )}
 
+      {/* Chart wheel */}
+      <section className="glass rep-card p-7 sm:p-9">
+        <div className="eyebrow">Your birth chart</div>
+        <div className={`mt-5 grid gap-8 ${data.people.length > 1 ? "sm:grid-cols-2" : ""}`}>
+          {data.people.map((p) => (
+            <div key={p.name}>
+              <ReportWheel person={p} />
+              <p className="mt-2 text-center text-xs text-[var(--muted)]">{p.name}{p.hasTime ? ", rising sign at the left" : ", Aries at the left (birth time unknown)"}. Green lines are flowing aspects, pink lines are tense ones.</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Written report */}
       <section className="glass rep-card p-7 sm:p-10">
         <div className="space-y-9">
@@ -128,6 +142,8 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
         </div>
         {text.closing && <p className="font-display mt-10 text-xl italic text-[var(--violet-soft)]">{text.closing}</p>}
       </section>
+
+      {data.timeline && <TimingTimeline t={data.timeline} name={data.people[0].name} />}
 
       {/* Synastry */}
       {pair && (
@@ -202,9 +218,16 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
       <section className="no-print glass relative overflow-hidden p-7 sm:p-9">
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(60%_90%_at_50%_0%,rgba(233,207,152,0.14),transparent)]" />
         <div className="flex flex-wrap gap-3">
-          <button className="btn btn-primary" onClick={() => window.print()}>Save as PDF</button>
+          <button className="btn btn-primary" onClick={() => window.print()}>Download PDF</button>
           <Link href="/ask" className="btn btn-ghost">Ask the orb a question</Link>
         </div>
+        {!pair && data.kind !== "compat" && (
+          <div className="mt-8 rounded-2xl border border-[var(--line)] bg-[rgba(255,255,255,0.03)] p-5">
+            <div className="font-display text-xl">See how this chart fits with someone else</div>
+            <p className="mt-2 text-sm text-[var(--muted)]">Add a partner or someone you are curious about and get a full compatibility report: every aspect between your charts, a composite chart, house overlays and five transparent scores.</p>
+            <Link href="/reports/compat" className="btn btn-primary mt-4 inline-block">Check our compatibility</Link>
+          </div>
+        )}
         <div className="mt-8">
           <div className="eyebrow">Go deeper</div>
           <div className="mt-4 grid gap-4 sm:grid-cols-3">

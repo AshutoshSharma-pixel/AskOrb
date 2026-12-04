@@ -123,3 +123,12 @@ body {
   .report-sheet .report-art, .report-sheet .report-art * { color: initial !important; }
   .no-print { display: none !important; }
 }
+
+@page { size: A4; margin: 14mm; }
+@media print {
+  .report-sheet h3, .report-sheet h4 { break-after: avoid; }
+  .report-sheet svg { max-width: 100%; }
+  .report-sheet section { break-inside: auto; }
+  .report-sheet .rep-card:has(svg) { break-inside: avoid; }
+  .report-sheet { font-size: 11.5pt; }
+}

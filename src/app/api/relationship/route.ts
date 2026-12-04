@@ -60,7 +60,7 @@ ${String(built.factText).slice(0, 3500)}`;
   }
 
   // Free preview: all numbers, no AI call.
-  if (body.mode !== "report") return NextResponse.json({ data: built.data });
+  if (body.mode !== "report") return NextResponse.json({ data: { ...built.data, timeline: undefined } });
 
   const g = gate(req, kind);
   if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });
@@ -69,7 +69,7 @@ ${String(built.factText).slice(0, 3500)}`;
   const themes = themesFor(hist);
   const prompt = buildPrompt(kind, p1.name, p2?.name, built.factText, themes);
   try {
-    const text = await askJSON<ReportText>(prompt, 5200, "claude");
+    const text = await askJSON<ReportText>(prompt, 9000, "claude");
     if (text && Array.isArray(text.sections) && text.sections.length) return consume(NextResponse.json({ data: built.data, text }), g);
   } catch (e) {
     console.error("report writing failed", e);

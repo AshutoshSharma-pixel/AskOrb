@@ -44,10 +44,10 @@ const mk = (inr: number, t1: number, t2: number, t3: number): typeof DREAM_REPOR
 
 // Relationship and karmic reports (western astrology only).
 export const REPORT_PRICES = {
-  marriage: mk(39900, 799, 599, 399),
-  pastlife: mk(29900, 599, 449, 299),
-  soulmate: mk(34900, 699, 499, 349),
-  compat: mk(44900, 899, 649, 449),
+  marriage: mk(99900, 1499, 1099, 749),
+  pastlife: mk(69900, 999, 749, 499),
+  soulmate: mk(89900, 1299, 949, 599),
+  compat: mk(119900, 1799, 1299, 899),
 };
 export type ReportProduct = keyof typeof REPORT_PRICES;
 

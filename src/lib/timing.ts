@@ -9,7 +9,7 @@ const YEAR_MS = 365.2425 * 86400000;
 
 export type TimingEvent = { label: string; weight: number; months: number[] };
 export type TimingWindow = { start: number; end: number; score: number; drivers: string[] };
-export type Timing = { events: TimingEvent[]; windows: TimingWindow[]; firdaria: string[]; profections: string[] };
+export type Timing = { events: TimingEvent[]; windows: TimingWindow[]; firdaria: string[]; profections: string[]; months: number[]; score: number[] };
 
 // Firdaria: medieval planetary periods (75 years). Day births start with the Sun, night births with the Moon.
 const DAY: [string, number][] = [["Sun", 10], ["Venus", 8], ["Mercury", 13], ["Moon", 9], ["Saturn", 11], ["Jupiter", 12], ["Mars", 7], ["North Node", 3], ["South Node", 2]];
@@ -168,7 +168,7 @@ export function relationshipTiming(utc: Date, lat: number, lon: number, hasTime:
     } else i++;
   }
   windows.sort((a, b) => b.score - a.score);
-  return { events: [...ev.values()], windows: windows.slice(0, 3), firdaria, profections };
+  return { events: [...ev.values()], windows: windows.slice(0, 3), firdaria, profections, months, score };
 }
 
 /** Plain-text lines for the AI prompt. */

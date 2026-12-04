@@ -3,6 +3,8 @@ import {
   transitLines, bigThree, RULER, type Natal, type Person, type Asp, type Pt,
 } from "./relationship";
 import { structuredChart } from "./chartFacts";
+import { relationshipTiming, relationshipWindows } from "./timing";
+import { currentLayers } from "./layers";
 import type { ReportKind, ReportData, Highlight, AspectRow, PersonView } from "./reports";
 import type { SignName } from "./chart";
 
@@ -13,6 +15,10 @@ const row = (a: Asp, A?: string, B?: string): AspectRow => ({ text: aspText(a, A
 const view = (N: Natal): PersonView => ({
   name: N.name, place: N.place, hasTime: N.hasTime, big3: bigThree(N),
   rows: N.pts.filter((p) => p.key !== "South Node" || true).map((p) => ({ key: p.key, text: describePt(p).replace(`${p.key} `, ""), retro: p.retro })),
+  wheel: {
+    asc: N.hasTime ? N.pts.find((p) => p.key === "Ascendant")?.lon : undefined,
+    pts: N.pts.filter((p) => ["Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn","Uranus","Neptune","Pluto","North Node"].includes(p.key)).map((p) => ({ key: p.key, lon: p.lon })),
+  },
 });
 
 function highlightsFor(kind: ReportKind, N: Natal): Highlight[] {
@@ -115,5 +121,13 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
     else lines.push("", "SOUL-LEVEL MARKERS FOUND: none within the tight orbs. Say so honestly.");
   }
   lines.push("", `SKY TODAY relative to ${A.name}'s chart (themes only, no dates):`, ...transitLines(A, now));
+  // Timing layers for person 1: profection, firdaria, progressions, solar arc, slow transits, and ranked windows.
+  try {
+    const b = p1.birth, utc = new Date(b.utc);
+    lines.push("", `CURRENT TIMING LAYERS for ${A.name}:`, ...currentLayers(utc, b.lat, b.lon, b.hasTime));
+    lines.push("", `PARTNERSHIP AND LIFE-CHAPTER TIMING for ${A.name}, next 7 years (periods of emphasis, never promised events):`, ...relationshipWindows(utc, b.lat, b.lon, b.hasTime));
+    const T = relationshipTiming(utc, b.lat, b.lon, b.hasTime);
+    data.timeline = { months: T.months, score: T.score, windows: T.windows, firdaria: T.firdaria.slice(0, 6), profections: T.profections, hasTime: b.hasTime };
+  } catch (e) { console.error("timing for report failed", e); }
   return { data, A, B, factText: lines.join("\n"), asps };
 }
