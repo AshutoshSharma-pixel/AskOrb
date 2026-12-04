@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { POSTS, bySlugPost } from "@/lib/blog";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
+import ReportCTA from "@/components/ReportCTA";
+import type { ReportKind } from "@/lib/reports";
 import { linkify } from "@/lib/linkify";
 import DreamLinks from "@/components/DreamLinks";
 
@@ -17,6 +19,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return {};
   return { title: p.title, description: p.description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { type: "article", title: p.title, description: p.description, publishedTime: p.date } };
 }
+
+const POST_CTA: Record<string, { kinds: ReportKind[]; title: string; sub: string }> = {
+  Astrology: { kinds: ["soulmate", "marriage", "pastlife"], title: "Turn your Big 3 into a full reading", sub: "Your Sun, Moon and Rising are the start. A report reads your whole chart as one story." },
+  Dreams: { kinds: ["pastlife", "soulmate"], title: "Dreams often echo the deeper chart", sub: "See what your birth chart says about the themes that keep returning." },
+  Tarot: { kinds: ["soulmate", "marriage"], title: "Cards show the moment. Your chart shows the pattern.", sub: "Go from a single draw to a full reading of your love life." },
+  "Angel numbers": { kinds: ["soulmate", "pastlife"], title: "Repeating numbers, deeper meaning", sub: "Read what your chart says about the path these signs point to." },
+};
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -59,6 +68,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <p className="mt-4 text-sm text-[var(--muted)]">Or try your free <Link className="underline underline-offset-4" href="/birth-chart">birth chart</Link> or <Link className="underline underline-offset-4" href="/tarot">tarot reading</Link>.</p>
         </div>
       )}
+      {POST_CTA[p.tag] && <ReportCTA kinds={POST_CTA[p.tag].kinds} title={POST_CTA[p.tag].title} sub={POST_CTA[p.tag].sub} />}
       <div className="mt-14 grid gap-4 sm:grid-cols-2">
         {others.map((o) => (
           <Link key={o.slug} href={`/blog/${o.slug}`} className="glass p-6 transition-all hover:border-white/20">
