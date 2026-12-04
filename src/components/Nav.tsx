@@ -12,6 +12,7 @@ const links = [
   { href: "/astrology", label: "Astrology" },
   { href: "/reports", label: "Reports" },
   { href: "/angel-numbers", label: "Numbers" },
+  { href: "/guides", label: "Guides" },
 ];
 
 export default function Nav() {
