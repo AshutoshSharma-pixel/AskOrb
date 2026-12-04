@@ -147,7 +147,7 @@ export function relationshipTiming(utc: Date, lat: number, lon: number, hasTime:
     if (i >= 0) { score[i] += e.weight; drivers[i].set(e.label, e.weight); }
   }
   const max = Math.max(0, ...score);
-  const threshold = Math.max(3, max * 0.6);
+  const threshold = Math.max(hasTime ? 3 : 2, max * 0.6);
   const windows: TimingWindow[] = [];
   let i = 0;
   while (i < months.length) {
