@@ -1,3 +1,4 @@
+import { listIndex } from "./reportStore";
 import { randomUUID } from "crypto";
 import { dbGet, dbSet, dbDelete, hashKey } from "@/lib/db";
 
@@ -67,5 +68,7 @@ export async function deleteAllFor(sub: string) {
   await serial(sub, async () => {
     await dbDelete("journal", hashKey(sub));
     await dbDelete("users", hashKey(sub));
+    for (const it of await listIndex(sub)) await dbDelete("reports", it.id);
+    await dbDelete("report_index", hashKey("u:" + sub));
   });
 }

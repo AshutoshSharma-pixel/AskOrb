@@ -16,11 +16,13 @@ printf '%s' 'the-value' | gcloud secrets create ORB_SECRET --data-file=-
 
 ## 3. Deploy
 ```
-gcloud run deploy askorb --source . --region us-central1 --allow-unauthenticated \
+gcloud run deploy askorb --source . --region us-central1 --allow-unauthenticated --timeout=300 --no-cpu-throttling \
   --set-env-vars PAYPAL_MODE=live,GEMINI_MODEL=gemini-2.5-flash,NEXT_PUBLIC_SITE_URL=https://askorbs.com \
   --set-secrets RAZORPAY_KEY_ID=RAZORPAY_KEY_ID:latest,RAZORPAY_KEY_SECRET=RAZORPAY_KEY_SECRET:latest,PAYPAL_CLIENT_ID=PAYPAL_CLIENT_ID:latest,PAYPAL_CLIENT_SECRET=PAYPAL_CLIENT_SECRET:latest,GEMINI_API_KEY=GEMINI_API_KEY:latest,ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,ORB_SECRET=ORB_SECRET:latest
 ```
 The `NEXT_PUBLIC_FIREBASE_*` values are public and must exist at build time. Build with Cloud Build and pass them as build args, or keep them in a `cloudbuild.yaml`.
+
+`--no-cpu-throttling` matters: a report keeps writing and saves itself even if the buyer's connection drops, and Cloud Run would otherwise pause the work once the request ends. `--timeout=300` gives a report up to 5 minutes.
 
 Start with `PAYPAL_MODE=sandbox` until a test payment works.
 

@@ -86,11 +86,26 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
   async function unlock() {
     if (!people) return;
     setErr(""); setWriting(true);
+    const rid = (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^\w-]/g, "");
+    const init = { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ kind, ...people, mode: "report", history: getHistory(), rid }) };
+    const parse = async (r: Response) => { try { return JSON.parse((await r.text()).trim()); } catch { return null; } };
     try {
-      const r = await payFetch(kind, "/api/relationship", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ kind, ...people, mode: "report", history: getHistory() }) });
-      const j = await r.json();
-      if (r.status === 402) throw new Error("Payment is needed to unlock this report. Your details are saved on this page.");
-      if (!r.ok) throw new Error(j.error || "Something went wrong. Please try again.");
+      let j: any = null, status = 0;
+      try {
+        const r = await payFetch(kind, "/api/relationship", init);
+        status = r.status;
+        j = await parse(r);
+      } catch (x: any) {
+        if (/payment|cancel|charged|load/i.test(String(x?.message))) throw x; // checkout problems are shown as they are
+      }
+      if (status === 402) throw new Error("Payment is needed to unlock this report. Your details are saved on this page.");
+      // The connection dropped or the report is still being written: the server keeps it, so ask again until it is ready.
+      for (let n = 0; n < 60 && !(j && j.text) && !(j && j.error) ; n++) {
+        await new Promise((res) => setTimeout(res, 5000));
+        try { const r2 = await fetch("/api/relationship", init); status = r2.status; j = await parse(r2); } catch {}
+        if (status === 402) throw new Error("Payment is needed to unlock this report. Your details are saved on this page.");
+      }
+      if (!j || j.error || !j.text) throw new Error(j?.error || "The report is taking longer than usual. Your payment is safe: press the button again in a minute and it will pick up where it left off.");
       setResult(j);
       setTimeout(() => reportRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
     } catch (x: any) { setErr(x.message); } finally { setWriting(false); }
@@ -202,7 +217,7 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
             <button className="btn btn-primary mt-6" onClick={unlock} disabled={writing}>
               {writing ? "Writing your report..." : `${def.cta}${price ? ` · ${price}` : ""}`}
             </button>
-            {writing && <p className="mt-3 text-xs text-[#6b6680]">This takes about 20 seconds.</p>}
+            {writing && <p className="mt-3 text-xs text-[#6b6680]">A full report takes 1 to 2 minutes to write. You can keep this page open; if your connection drops, your report is saved and will be waiting here.</p>}
             {err && <p className="mt-3 text-sm text-[#ff9aa8]">{err}</p>}
           </div>
         </motion.div>

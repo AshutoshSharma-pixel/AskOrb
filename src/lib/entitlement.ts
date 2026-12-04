@@ -67,3 +67,6 @@ export function consume<T extends Response>(res: T, g: { done: () => string | nu
   if (c) res.headers.append("Set-Cookie", c);
   return res;
 }
+
+/** Order ids of every unexpired grant for a product, oldest first. */
+export const grantOrders = (cookieHeader: string | null, product: string): string[] => read(cookieHeader).filter((g) => g.p === product).map((g) => g.o);

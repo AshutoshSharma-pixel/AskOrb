@@ -40,7 +40,7 @@ export default function Page() {
         <p>We use a small number of essential cookies to keep you signed in and to count your daily free readings. We also keep a short list of what you explored in your browser, so we can suggest relevant reports. That list stays on your device unless you ask for a Life Report. We do not use advertising cookies.</p>
       </S>
       <S title="How long we keep it">
-        <p>Journal entries and your account record stay until you delete them. Readings you do not save are not stored in your journal. Payment records are kept as long as the law requires.</p>
+        <p>Journal entries, reports you buy while signed in, and your account record stay until you delete them. Readings you do not save are not stored in your journal. Payment records are kept as long as the law requires.</p>
       </S>
       <S title="Your choices and rights">
         <UL items={[
