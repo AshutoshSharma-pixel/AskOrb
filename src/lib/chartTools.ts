@@ -7,6 +7,7 @@ export type ToolPageDef = {
   sections: { h: string; p: string[] }[];
   faq: { q: string; a: string }[];
   related: string[];
+  riseTable?: boolean;
 };
 
 export const TOOL_PATHS = ["/birth-chart", "/big-3", "/rising-sign", "/moon-sign"] as const;
@@ -92,7 +93,7 @@ export const TOOLS: Record<string, ToolPageDef> = {
     related: ["/birth-chart", "/rising-sign", "/moon-sign"],
   },
   "/rising-sign": {
-    path: "/rising-sign", mode: "rising",
+    path: "/rising-sign", mode: "rising", riseTable: true,
     title: "Rising Sign Calculator: Find Your Ascendant (Free)",
     h1: "Rising sign calculator: find your Ascendant",
     eyebrow: "Ascendant",
@@ -153,4 +154,12 @@ export const TOOLS: Record<string, ToolPageDef> = {
     ],
     related: ["/birth-chart", "/big-3", "/rising-sign"],
   },
+};
+
+/** Average minutes each sign takes to rise (Aries to Pisces), computed with our own Ascendant engine near the March equinox. */
+export const RISE_MINUTES: Record<string, number[]> = {
+  "London": [52,69,106,151,170,170,170,170,151,106,69,52],
+  "New York": [71,86,114,143,152,152,151,153,142,114,86,72],
+  "Mumbai": [95,106,123,134,132,128,127,133,133,123,107,96],
+  "Sydney": [143,145,139,118,93,80,80,94,118,139,145,142],
 };

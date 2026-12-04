@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { POSTS, bySlugPost } from "@/lib/blog";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
+import { linkify } from "@/lib/linkify";
 import DreamLinks from "@/components/DreamLinks";
 
 export function generateStaticParams() {
@@ -23,6 +24,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   if (!p) notFound();
   const others = POSTS.filter((x) => x.slug !== p.slug).slice(0, 2);
 
+  const used = new Set<string>();
   return (
     <>
     <article className="mx-auto max-w-2xl px-6 pt-36 pb-10">
@@ -39,14 +41,24 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           b.startsWith("## ") ? (
             <h2 key={i} className="font-display pt-6 text-2xl text-[var(--gold)]">{b.slice(3)}</h2>
           ) : (
-            <p key={i} className="text-[17px] leading-[1.9] text-[#d8d3e6]">{b}</p>
+            <p key={i} className="text-[17px] leading-[1.9] text-[#d8d3e6]">{linkify(b, `/blog/${p.slug}`, used)}</p>
           )
         )}
       </div>
-      <div className="glass mt-14 p-8 text-center">
-        <p className="font-display text-2xl">Curious what your own dream means?</p>
-        <Link href="/dream" className="btn btn-primary mt-6">Interpret my dream</Link>
-      </div>
+      {p.tag === "Astrology" ? (
+        <div className="glass mt-14 p-8 text-center">
+          <p className="font-display text-2xl">See your own chart</p>
+          <p className="mt-2 text-sm text-[var(--muted)]">Free, no sign-up. Calculated with the Swiss Ephemeris.</p>
+          <Link href="/birth-chart" className="btn btn-primary mt-6">Calculate my birth chart</Link>
+          <p className="mt-4 text-sm text-[var(--muted)]"><Link className="underline underline-offset-4" href="/big-3">Big 3 calculator</Link> · <Link className="underline underline-offset-4" href="/rising-sign">Rising sign</Link> · <Link className="underline underline-offset-4" href="/moon-sign">Moon sign</Link> · <Link className="underline underline-offset-4" href="/astrology">All signs</Link></p>
+        </div>
+      ) : (
+        <div className="glass mt-14 p-8 text-center">
+          <p className="font-display text-2xl">Curious what your own dream means?</p>
+          <Link href="/dream" className="btn btn-primary mt-6">Interpret my dream</Link>
+          <p className="mt-4 text-sm text-[var(--muted)]">Or try your free <Link className="underline underline-offset-4" href="/birth-chart">birth chart</Link> or <Link className="underline underline-offset-4" href="/tarot">tarot reading</Link>.</p>
+        </div>
+      )}
       <div className="mt-14 grid gap-4 sm:grid-cols-2">
         {others.map((o) => (
           <Link key={o.slug} href={`/blog/${o.slug}`} className="glass p-6 transition-all hover:border-white/20">

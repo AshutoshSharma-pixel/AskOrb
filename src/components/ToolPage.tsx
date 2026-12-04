@@ -2,9 +2,10 @@ import Link from "next/link";
 import BirthChartTool from "@/components/BirthChartTool";
 import ReportCTA from "@/components/ReportCTA";
 import JsonLd from "@/components/JsonLd";
+import { SIGNS } from "@/lib/chart";
 import { ZODIAC } from "@/lib/zodiac";
 import { SITE } from "@/lib/site";
-import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE } from "@/lib/chartTools";
+import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE, RISE_MINUTES } from "@/lib/chartTools";
 
 export default function ToolPage({ path }: { path: string }) {
   const t = TOOLS[path];
@@ -40,6 +41,20 @@ export default function ToolPage({ path }: { path: string }) {
           {s.p.map((p, i) => <p key={i} className="mt-3 leading-[1.8] text-[#d8d3e6]">{p}</p>)}
         </section>
       ))}
+
+      {t.riseTable && (
+        <section className="mt-12" aria-label="How long each sign rises">
+          <h2 className="font-display text-2xl sm:text-3xl">How long does each rising sign last?</h2>
+          <p className="mt-3 leading-[1.8] text-[#d8d3e6]">Not equally. Signs near the equinox points rise quickly at high latitudes and slowly near the equator, and the pattern flips in the southern hemisphere. These average durations, in minutes, come from our own Ascendant calculation for four cities.</p>
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full min-w-[520px] text-sm">
+              <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Sign</th>{Object.keys(RISE_MINUTES).map((c) => <th key={c} className="pr-3 font-normal">{c}</th>)}</tr></thead>
+              <tbody>{SIGNS.map((sg, i) => <tr key={sg} className="border-t border-white/10"><td className="py-1.5 pr-3">{sg}</td>{Object.values(RISE_MINUTES).map((v, j) => <td key={j} className="pr-3">{Math.floor(v[i] / 60)} h {String(v[i] % 60).padStart(2, "0")} min</td>)}</tr>)}</tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs text-[var(--muted)]">In London, Aries and Pisces rise in under an hour, while Leo to Scorpio take about two hours and fifty minutes each. Because durations are this uneven, a few minutes of error in your birth time can change your Rising sign.</p>
+        </section>
+      )}
 
       <section className="mt-12" aria-label="Free versus paid">
         <h2 className="font-display text-2xl sm:text-3xl">Free chart or paid report?</h2>
