@@ -48,6 +48,7 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
   const [err, setErr] = useState("");
   const [people, setPeople] = useState<{ p1: any; p2?: any } | null>(null);
   const [preview, setPreview] = useState<ReportData | null>(null);
+  const [teaser, setTeaser] = useState<string | null>(null);
   const [result, setResult] = useState<{ data: ReportData; text: ReportText } | null>(null);
   const [price, setPrice] = useState("");
   const previewRef = useRef<HTMLDivElement>(null);
@@ -67,7 +68,7 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
 
   async function show(e: React.FormEvent) {
     e.preventDefault();
-    setErr(""); setBusy(true); setResult(null);
+    setErr(""); setBusy(true); setResult(null); setTeaser(null);
     try {
       const p1 = await resolve(f1, g1);
       const p2 = withPartner ? await resolve(f2, g2).catch((x) => { throw new Error(`Partner: ${x.message}`); }) : undefined;
@@ -76,6 +77,8 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || "Something went wrong");
       setPeople({ p1, p2 }); setPreview(j.data);
+      fetch("/api/relationship", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ kind, p1, p2, mode: "teaser" }) })
+        .then((x) => x.json()).then((t) => setTeaser(t?.teaser || "")).catch(() => setTeaser(""));
       setTimeout(() => previewRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
     } catch (x: any) { setErr(x.message); } finally { setBusy(false); }
   }
@@ -171,6 +174,22 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
                   </div>
                 ))}
               </dl>
+            </div>
+          )}
+
+          {teaser !== "" && (
+            <div className="relative mt-4 overflow-hidden rounded-2xl border border-[rgba(233,207,152,0.3)] bg-[rgba(233,207,152,0.05)] p-6">
+              <div className="eyebrow">A glimpse of your reading</div>
+              {teaser === null ? (
+                <div className="mt-4 space-y-2.5" aria-label="Reading your charts">
+                  {[100, 92, 64].map((w) => <div key={w} className="h-3 animate-pulse rounded-full bg-white/10" style={{ width: `${w}%` }} />)}
+                </div>
+              ) : (
+                <>
+                  <p className="font-display mt-3 text-[18px] leading-[1.75] text-[#ece6fb]">{teaser}</p>
+                  <p className="mt-3 select-none text-sm text-[var(--muted)]" style={{ filter: "blur(5px)" }}>The full report goes through every aspect, the composite chart and what to do with all of it.</p>
+                </>
+              )}
             </div>
           )}
 

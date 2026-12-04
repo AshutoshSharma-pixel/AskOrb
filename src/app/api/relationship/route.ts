@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { gate, consume } from "@/lib/entitlement";
+import { readUsed, cookieFor } from "@/lib/quota";
 import { askJSON } from "@/lib/ai";
 import { buildReport } from "@/lib/reportFacts";
 import { buildPrompt } from "@/lib/reportPrompt";
@@ -33,6 +34,29 @@ export async function POST(req: NextRequest) {
   } catch (e) {
     console.error("report facts failed", e);
     return NextResponse.json({ error: "We could not calculate these charts. Please check the details." }, { status: 500 });
+  }
+
+  // Short AI teaser shown under the free preview. Cheap model, a few per person per day.
+  if (body.mode === "teaser") {
+    const used = readUsed(req.headers.get("cookie"), "orb_k");
+    if (used >= 6) return NextResponse.json({ teaser: "" });
+    const who = p2 ? `${p1.name} and ${p2.name}` : p1.name;
+    const prompt = `You write a short, intriguing preview for a western astrology ${REPORTS[kind].name}. Facts calculated from real charts are below. Use ONLY these facts, never invent placements.
+
+Write 2 to 3 sentences, 55 to 75 words, in a warm, perceptive voice addressed to ${who} by name. Name one specific strength and one specific tension, citing the actual placement or aspect behind each in plain words. Then end on a line that opens a question the full report answers, without answering it. No predictions of breakups, death, illness or money. No em dashes, no emojis, no markdown, no greeting.
+
+Return JSON: {"teaser": "..."}
+
+FACTS:
+${String(built.factText).slice(0, 3500)}`;
+    let teaser = "";
+    try {
+      const out = await askJSON<{ teaser: string }>(prompt, 400, "gemini");
+      teaser = typeof out?.teaser === "string" ? out.teaser.replace(/\u2014|\u2013/g, ",").slice(0, 600) : "";
+    } catch {}
+    const res = NextResponse.json({ teaser });
+    if (teaser) res.headers.append("Set-Cookie", cookieFor(used + 1, "orb_k"));
+    return res;
   }
 
   // Free preview: all numbers, no AI call.
