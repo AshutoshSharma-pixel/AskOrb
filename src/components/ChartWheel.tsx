@@ -13,7 +13,8 @@ export default function ChartWheel({ chart }: { chart: Chart }) {
   const rot = chart.ascendant ? -chart.ascendant.lon : 0; // rising sign sits at the left (9 o clock) like a traditional wheel
   const pt = (lon: number, r: number) => {
     const a = ((lon + rot) * Math.PI) / 180;
-    return [cx - r * Math.cos(a), cy + r * Math.sin(a)] as const; // counter-clockwise from the left
+    const round = (n: number) => Math.round(n * 100) / 100;
+    return [round(cx - r * Math.cos(a)), round(cy + r * Math.sin(a))] as const; // counter-clockwise from the left
   };
 
   // Spread nearby planets a little so glyphs do not overlap.

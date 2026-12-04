@@ -78,7 +78,18 @@ export default function ReportArt({ kind, className = "" }: { kind: ReportKind; 
           <circle cx="200" cy="150" r="112" fill="none" stroke="#e9cf98" strokeOpacity="0.25" />
           {Array.from({ length: 12 }, (_, i) => {
             const a = (i * 30 * Math.PI) / 180;
-            return <line key={i} x1={200 + 104 * Math.cos(a)} y1={150 + 104 * Math.sin(a)} x2={200 + 118 * Math.cos(a)} y2={150 + 118 * Math.sin(a)} stroke="#e9cf98" strokeOpacity="0.5" />;
+            const round = (n: number) => Math.round(n * 100) / 100;
+            return (
+              <line
+                key={i}
+                x1={round(200 + 104 * Math.cos(a))}
+                y1={round(150 + 104 * Math.sin(a))}
+                x2={round(200 + 118 * Math.cos(a))}
+                y2={round(150 + 118 * Math.sin(a))}
+                stroke="#e9cf98"
+                strokeOpacity="0.5"
+              />
+            );
           })}
           <circle cx="170" cy="150" r="68" fill="#e9cf98" opacity="0.1" />
           <circle cx="230" cy="150" r="68" fill="#8b6cf6" opacity="0.16" />

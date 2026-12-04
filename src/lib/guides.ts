@@ -1043,6 +1043,182 @@ export const GUIDES: Guide[] = [
     ctaTitle: "Share your dream and get a gentle, personal reading",
     ctaSub: "Tell us what happened and how it felt. AskOrb reads your dream with care and asks the questions that help.",
   },
+  {
+    slug: "dream-about-being-pregnant",
+    section: "dreams",
+    title: "Dreaming About Being Pregnant or Having a Baby: What It Can Mean",
+    description:
+      "What pregnancy and baby dreams tend to mean when you are not pregnant, when you are, or when you are trying: giving birth, miscarriage, twins, a baby boy or girl, and why men dream of pregnancy too.",
+    keywords: ["dream about being pregnant", "dreaming about being pregnant meaning", "dream about having a baby", "dream about giving birth", "pregnancy dream not pregnant", "dream about miscarriage", "dream about twins", "does dreaming of pregnancy mean you are pregnant"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "17 min read",
+    tag: "Dream Meanings",
+    intro: [
+      "You wake up convinced you are pregnant, or that you have just had a baby, or that you have lost one. For a moment the dream is more real than the room. Then you start asking the question that brings most people to a page like this: does it mean something?",
+      "Pregnancy and baby dreams are some of the most vivid and emotionally loaded dreams there are. They appear to women who are not pregnant, to women who are, to men, to people who badly want a child and to people who badly do not. They can be joyful, frightening or confusing, and they are rarely about a literal baby.",
+      "This guide explains what these dreams tend to mean in each situation, what to make of the common versions such as giving birth, twins, miscarriage and a baby of a particular sex, why dreams change during real pregnancy, and how to read your own. It is honest about one point from the start: there is no good evidence that dreaming about pregnancy means you are pregnant, or will be. If you think you might be, a pregnancy test will answer that, and a dream will not.",
+    ],
+    sections: [
+      {
+        id: "does-it-mean-pregnant",
+        h: "Does dreaming about being pregnant mean you are pregnant?",
+        p: [
+          "In most cases, no. There is no scientific evidence that a pregnancy dream predicts or detects a real pregnancy. Plenty of people dream about pregnancy and are not pregnant, and plenty of pregnant people had no such dream in the early days.",
+          "There is one real link worth knowing about, though. Early pregnancy brings large hormonal changes, and many women report that their sleep and dreams change at that time, becoming more vivid, more emotional or easier to remember. So if you are late, or have other signs, and you have started having unusually vivid dreams, it is reasonable to take a test. But the test, not the dream, gives the answer.",
+          "If you are not pregnant and not trying, a pregnancy dream is almost always about something else. The rest of this guide is about what that something else might be.",
+        ],
+      },
+      {
+        id: "what-pregnancy-symbolises",
+        h: "What pregnancy and babies tend to symbolise",
+        p: [
+          "In the language of dreams, pregnancy usually stands for something that is growing and has not yet arrived. A baby usually stands for something new, tender and in need of care. Both can be literal, but they are more often symbolic.",
+          "Common things a pregnancy or baby dream points to include a new project, idea or business you are nurturing, a new stage of life, a creative effort, a relationship that is developing, a change of identity, or a part of yourself that is waiting to be born. People often dream of being pregnant when they are about to start a degree, a job, a book or a new way of living.",
+          "These dreams also carry feelings about responsibility. A baby is the most dependent thing there is, so a baby in a dream can reflect a sense of being needed, of being responsible for something fragile, or of being overwhelmed by what you are carrying.",
+          "And of course, they can reflect wanting. If you want a child, or feel pressure to have one, or are grieving not having one, pregnancy and baby dreams are one of the ways those feelings come up.",
+        ],
+      },
+      {
+        id: "when-not-pregnant",
+        h: "Dreaming of pregnancy when you are not pregnant",
+        p: [
+          "If you are not pregnant, the useful question is what in your life is growing, or what do you feel is expected of you? Ask yourself what you have started recently that needs time and care, what responsibility has been added to your life, and what you are afraid of or excited about.",
+          "How you felt in the dream matters most. Joy, pride and excitement tend to point to something you are eager to bring into being. Fear, dread or a sense of being trapped tend to point to pressure, anxiety about a commitment, or something you are being pushed toward. Panic that you had not realised you were pregnant is often about a feeling of events getting ahead of you.",
+          "People who do not want children can have these dreams as well, and they can be distressing. They are usually about feelings of obligation, expectation or loss of control, rather than any hidden wish.",
+          "People who badly want a baby can have them often. The dreams are understandable, and they can be painful. If they are weighing on you, talking about it with someone you trust or a counsellor can help.",
+        ],
+      },
+      {
+        id: "giving-birth",
+        h: "Dreaming about giving birth",
+        p: [
+          "Giving birth in a dream often marks the moment something comes into being: a project completed, a decision made, a new phase starting. The ease or difficulty of the birth in the dream is often a clue to how you feel about that change. An easy birth can reflect confidence, and a long or painful one can reflect effort, fear or a sense of struggle.",
+          "Giving birth to something unexpected, such as an animal or an object, is a common version. It usually points to a part of yourself or a project that is not what you or others expected. It is worth asking whether you are worried about what others will think of what you are making.",
+          "Giving birth in a strange place, or without help, tends to touch on feeling unsupported. Giving birth very quickly can reflect a sudden change.",
+          "If you are actually pregnant, a birth dream is extremely common in the final months and reflects normal anticipation and anxiety about labour.",
+        ],
+      },
+      {
+        id: "miscarriage",
+        h: "Dreaming about miscarriage or losing a baby",
+        p: [
+          "These are some of the hardest dreams to have, and they deserve gentleness. A dream of miscarriage or losing a baby does not predict a real loss. Dreams are not forecasts.",
+          "For people who are not pregnant, a dream of losing a baby usually reflects the loss of something you were nurturing: a plan, a project or a hope that did not work out. It can also express a fear of failing at something important, or a sense of letting someone down.",
+          "For people who are pregnant, these dreams are very common and are a normal expression of the fears that come with pregnancy. They do not mean that something is wrong. If they are distressing, tell your midwife or doctor, who will have heard this many times.",
+          "For people who have had a real miscarriage or loss, such dreams can be part of grief, and they can recur. This is not a sign you are doing grief wrongly. If you have had a loss, in the UK the Miscarriage Association has a helpline on 01924 200799, and in the US you can call or text 988 if you are in crisis.",
+        ],
+      },
+      {
+        id: "twins",
+        h: "Twins, a baby boy or girl, and other details",
+        p: [
+          "Twins. Dreaming of twins is often said to mean double the work, double the joy or two sides of a decision. Often it reflects two projects, two paths or two parts of yourself that are both growing. Pay attention to whether the twins were alike or very different.",
+          "A baby boy or a baby girl. There is no evidence that the sex of a baby in a dream predicts anything about real life or about a real baby. Some traditions assign meanings, such as a boy for ideas and action and a girl for feelings and creativity, but these are symbolic, and the feeling of the dream matters far more.",
+          "A baby that is sick, crying or neglected. These dreams often reflect worry that you are not able to care for something or someone properly. They can come at times of high responsibility or guilt.",
+          "A baby that speaks or walks very early. This is common and usually reflects a project or part of you that is developing faster than expected, or a sense of surprise at your own growth.",
+          "Forgetting that you have a baby. A frequent anxiety dream, often tied to fears of neglecting something important in your waking life, such as work, a relationship or your own needs.",
+          "Finding a baby. Finding a baby or being handed one often reflects sudden responsibility or a new opportunity that has appeared without warning.",
+          "A pregnant partner, friend or stranger. This often points to what is growing in that person's life, or in your relationship with them, or to the quality you associate with them.",
+        ],
+      },
+      {
+        id: "men",
+        h: "Men dreaming about pregnancy or a baby",
+        p: [
+          "Men dream about pregnancy and babies too, although they talk about it less. For men whose partner is pregnant, these dreams are very common and reflect anticipation, worry and the huge shift ahead. They can include dreams of the baby being born, losing the baby, or being left with the baby alone.",
+          "For men who are not expecting a child, the symbolism is similar to anyone else's: a project, an idea or a part of themselves that is gestating. A man dreaming that he himself is pregnant is also reported, and it often points to carrying a heavy new responsibility or to a creative or emotional side that is developing.",
+        ],
+      },
+      {
+        id: "during-pregnancy",
+        h: "Dreams during real pregnancy",
+        p: [
+          "If you are pregnant, you are likely to notice a change in your dreams. Many pregnant people report more vivid, more frequent and more emotional dreams, and also more nightmares. This is widely reported and often linked to hormonal changes, disturbed sleep and the mental work of preparing for a baby.",
+          "Common themes include labour and birth, losing or forgetting the baby, the baby being harmed, the baby being born as something else, and being unprepared. These all reflect the ordinary worries of pregnancy and do not predict outcomes.",
+          "Strange dreams can be unsettling, but they are not a sign that you will be a worse parent. Many parents say that these dreams eased after the birth.",
+          "If dreams are keeping you from sleeping, or you are very anxious about the pregnancy, speak to your midwife or doctor. Perinatal anxiety is common and treatable.",
+        ],
+      },
+      {
+        id: "trying-to-conceive",
+        h: "If you are trying for a baby",
+        p: [
+          "People who are trying to conceive often dream about pregnancy, tests, babies and loss. The dreams reflect hope, longing and the stress of waiting, and they do not predict success or failure.",
+          "A dream of a positive test can be exciting, and then deflating when you wake. It can help to remind yourself that your mind is rehearsing a wish. Being gentle with yourself is important, because trying for a baby can be hard on your emotions and your relationships.",
+          "If the process is taking a toll, support from a counsellor or a fertility support group can help, and many people find it useful to talk to others going through the same thing.",
+        ],
+      },
+      {
+        id: "how-to-read",
+        h: "How to read your own pregnancy or baby dream",
+        p: [
+          "A few questions help you find what your dream is about.",
+          "What did I feel? Joy, fear, pride, dread or numbness each point in a different direction, and the feeling on waking is often the clearest clue.",
+          "What was growing? Is there a project, a plan, a relationship or a change in your life that is still developing?",
+          "Who was caring for the baby, and who was missing? The people and the help in the dream often reflect how supported you feel.",
+          "What was I afraid of? If the dream was frightening, ask what you worry about being responsible for.",
+          "What am I ready for? Dreams of pregnancy often arrive when the dreamer is closer to a new beginning than they realise.",
+          "Writing the dream down and answering these questions can reveal more than a list of symbol meanings.",
+        ],
+      },
+      {
+        id: "when-to-get-help",
+        h: "When to talk to someone",
+        p: [
+          "Pregnancy and baby dreams are normal. It is worth getting support if the dreams are distressing and recurring, if they are tied to a loss, or if they come with persistent low mood, anxiety or thoughts of harming yourself.",
+          "Talk to your doctor, midwife or a therapist. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988. If you are pregnant and worried, your maternity team can help.",
+          "Dream interpretation, including the kind on this site, is for reflection and entertainment. It is not medical advice, and it cannot tell you whether you are pregnant.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What does it mean to dream about being pregnant?",
+        a: "Usually something is growing in your life. A pregnancy dream often stands for a new project, idea, relationship or stage of life that has not yet arrived, and it carries feelings about responsibility, readiness and change. It can also reflect a wish for, or pressure about, having a child.",
+      },
+      {
+        q: "Does dreaming about being pregnant mean you are pregnant?",
+        a: "No. There is no good evidence that a pregnancy dream predicts or detects pregnancy. Early pregnancy can change sleep and make dreams more vivid, so if you are late or have other signs, take a pregnancy test, since the dream cannot answer the question.",
+      },
+      {
+        q: "What does it mean to dream of giving birth?",
+        a: "It often marks something coming into being, such as a finished project, a decision or a new phase. How easy or hard the birth was can reflect how you feel about that change. If you are pregnant, birth dreams are very common in the last months.",
+      },
+      {
+        q: "What does it mean to dream about a miscarriage?",
+        a: "It does not predict a real loss. In a person who is not pregnant it often reflects the loss of something you were nurturing or a fear of failure. In pregnancy it is a common expression of normal fears. If you have had a real loss, such dreams can be part of grief.",
+      },
+      {
+        q: "Why do I dream about babies when I don't want children?",
+        a: "Usually because of obligation, expectation or a sense of lost control, or because something fragile in your life needs care. It rarely reveals a hidden wish.",
+      },
+      {
+        q: "Does the sex of the baby in my dream mean anything?",
+        a: "There is no evidence that it predicts anything real. Some traditions give symbolic meanings, but how the dream felt tells you much more than whether the baby was a boy or girl.",
+      },
+      {
+        q: "What does dreaming about twins mean?",
+        a: "Often double the work or double the joy, two projects or paths, or two sides of yourself that are both developing. Look at whether the twins were similar or very different.",
+      },
+      {
+        q: "Why do I have vivid dreams during pregnancy?",
+        a: "Hormonal changes, disturbed sleep and the mental work of preparing for a baby all play a part. Vivid dreams and nightmares are widely reported and are not a sign of anything wrong.",
+      },
+      {
+        q: "Can men dream about pregnancy?",
+        a: "Yes. It is common for men whose partner is expecting, and it can also reflect something gestating in their own lives, such as a project or a new responsibility.",
+      },
+      {
+        q: "When should I get help for pregnancy or baby dreams?",
+        a: "If they are distressing and recurring, tied to a loss, or come with persistent anxiety or low mood. Speak to your doctor, midwife or a therapist. In the UK you can call Samaritans on 116 123, and in the US you can call or text 988.",
+      },
+    ],
+    related: ["/dream", "/dreams/dream-about-your-ex", "/dreams/dream-about-someone-who-died", "/tarot"],
+    cta: [],
+    ctaTitle: "Describe your dream and get a personal reading",
+    ctaSub: "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter.",
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
