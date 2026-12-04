@@ -30,7 +30,7 @@ export const swissMode = (): "swiss" | "moshier" | null => (load() ? (filesFound
 
 const jdUT = (d: Date) => d.getTime() / 86400000 + 2440587.5;
 
-export type SwBody = "Sun" | "Moon" | "Mercury" | "Venus" | "Mars" | "Jupiter" | "Saturn" | "Uranus" | "Neptune" | "Pluto" | "TrueNode" | "MeanNode" | "Lilith" | "Chiron" | "Juno";
+export type SwBody = "Sun" | "Moon" | "Mercury" | "Venus" | "Mars" | "Jupiter" | "Saturn" | "Uranus" | "Neptune" | "Pluto" | "TrueNode" | "MeanNode" | "Lilith" | "Chiron" | "Juno" | "Ceres" | "Pallas" | "Vesta";
 
 export function swissCalc(body: SwBody, date: Date): { lon: number; speed: number } | null {
   const m = load();
@@ -39,7 +39,7 @@ export function swissCalc(body: SwBody, date: Date): { lon: number; speed: numbe
   const ids: Record<SwBody, number> = {
     Sun: c.SE_SUN, Moon: c.SE_MOON, Mercury: c.SE_MERCURY, Venus: c.SE_VENUS, Mars: c.SE_MARS, Jupiter: c.SE_JUPITER, Saturn: c.SE_SATURN,
     Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG,
-    Chiron: c.SE_CHIRON, Juno: c.SE_JUNO,
+    Chiron: c.SE_CHIRON, Juno: c.SE_JUNO, Ceres: c.SE_CERES, Pallas: c.SE_PALLAS, Vesta: c.SE_VESTA,
   };
   try {
     const r = m.calc_ut(jdUT(date), ids[body], c.SEFLG_SWIEPH | c.SEFLG_SPEED);
@@ -51,7 +51,7 @@ export function swissCalc(body: SwBody, date: Date): { lon: number; speed: numbe
 }
 
 /** Placidus ("P") or whole sign ("W") cusps. Placidus fails near the polar circles, then null. */
-export function swissHouses(date: Date, lat: number, lon: number, system: "P" | "W"): { cusps: number[]; asc: number; mc: number } | null {
+export function swissHouses(date: Date, lat: number, lon: number, system: "P" | "W"): { cusps: number[]; asc: number; mc: number; vertex?: number } | null {
   const m = load();
   if (!m) return null;
   try {
@@ -59,7 +59,7 @@ export function swissHouses(date: Date, lat: number, lon: number, system: "P" | 
     const h = r?.data?.houses, p = r?.data?.points;
     if (!h || !p || h.length < 12 || !Number.isFinite(h[0]) || !Number.isFinite(p[0])) return null;
     if (typeof r.error === "string" && r.error.length) return null; // e.g. Placidus undefined, Swiss silently used Porphyry
-    return { cusps: h.slice(0, 12).map((x: number) => ((x % 360) + 360) % 360), asc: p[0], mc: p[1] };
+    return { cusps: h.slice(0, 12).map((x: number) => ((x % 360) + 360) % 360), asc: p[0], mc: p[1], vertex: Number.isFinite(p[3]) ? ((p[3] % 360) + 360) % 360 : undefined };
   } catch {
     return null;
   }

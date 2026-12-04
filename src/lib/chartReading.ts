@@ -8,7 +8,7 @@ const FE0E = "︎"; // force text (not emoji) presentation
 export const GLYPH: Record<string, string> = {
   Sun: "☉" + FE0E, Moon: "☽" + FE0E, Mercury: "☿" + FE0E, Venus: "♀" + FE0E, Mars: "♂" + FE0E, Jupiter: "♃" + FE0E, Saturn: "♄" + FE0E,
   Uranus: "♅" + FE0E, Neptune: "♆" + FE0E, Pluto: "♇" + FE0E, "North Node": "☊" + FE0E, "South Node": "☋" + FE0E,
-  Chiron: "Ch", Lilith: "Li", "Part of Fortune": "⊗", Ascendant: "AC", Descendant: "DC", Midheaven: "MC",
+  Chiron: "Ch", Lilith: "Li", Vertex: "Vx", Ceres: "⚳" + FE0E, Pallas: "⚴" + FE0E, Juno: "⚵" + FE0E, Vesta: "⚶" + FE0E, "Part of Fortune": "⊗", Ascendant: "AC", Descendant: "DC", Midheaven: "MC",
 };
 export const nameOf = (key: string) => (key === "Lilith" ? "Black Moon Lilith" : key);
 export const ord = (n: number) => (n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
@@ -28,7 +28,7 @@ export const HOUSES: { theme: string; topics: string }[] = [
   { theme: "The unconscious and retreat", topics: "solitude, hidden patterns, endings and spirituality" },
 ];
 
-const PLANET: Record<string, { core: string; short: string }> = {
+export const PLANET: Record<string, { core: string; short: string }> = {
   Sun: { core: "identity, vitality and direction", short: "sense of self" },
   Moon: { core: "emotions, instincts and what makes you feel safe", short: "emotional needs" },
   Mercury: { core: "how you think, learn and communicate", short: "thinking and communication" },
@@ -43,6 +43,12 @@ const PLANET: Record<string, { core: string; short: string }> = {
   "South Node": { core: "familiar habits and strengths you already carry", short: "familiar habits" },
   Chiron: { core: "an old sensitivity that can become a source of insight and care for others", short: "sensitive spot" },
   Lilith: { core: "raw instinct, independence and the parts of you that resist being tamed", short: "raw instinct" },
+  Vertex: { core: "fated-feeling encounters and turning points, often through other people", short: "fated encounters" },
+  "Part of Fortune": { core: "where ease, luck and natural well-being tend to show up", short: "natural flow" },
+  Ceres: { core: "nurturing, care and how you give and need nourishment", short: "nurturing" },
+  Pallas: { core: "strategy, pattern recognition and creative intelligence", short: "strategy" },
+  Juno: { core: "commitment, partnership and what you need in a long-term bond", short: "commitment" },
+  Vesta: { core: "devotion, focus and what you dedicate yourself to", short: "devotion" },
   Ascendant: { core: "your outward manner and first impression", short: "outward manner" },
   Midheaven: { core: "your public direction and career", short: "public direction" },
   Descendant: { core: "what you seek in partners", short: "partnership style" },
@@ -69,7 +75,7 @@ export function placementReading(key: string, sign: SignName, house?: number): s
   return base;
 }
 
-const ASPECT_VERB: Record<string, string> = {
+export const ASPECT_VERB: Record<string, string> = {
   conjunction: "blend into one force and tend to act together",
   sextile: "cooperate easily when you choose to use the link",
   square: "pull against each other, which creates friction and drives growth",
@@ -125,4 +131,11 @@ export function moonPhase(sunLon: number, moonLon: number) {
   const name = PHASES[Math.floor(((a + 22.5) % 360) / 45)];
   const illumination = Math.round(((1 - Math.cos((a * Math.PI) / 180)) / 2) * 100);
   return { name, illumination, angle: Math.round(a) };
+}
+
+/** Reading for an aspect between two people's charts (a belongs to the first person, b to the second). */
+export function synastryReading(a: string, b: string, aspect: string, orb: number, who = ["Person 1", "Person 2"]): string {
+  const sa = PLANET[a]?.short ?? a.toLowerCase(), sb = PLANET[b]?.short ?? b.toLowerCase();
+  const tight = orb <= 1 ? "This is a very tight link, so it is felt strongly." : orb <= 3 ? "The orb is tight, so it is easy to notice." : "The orb is wider, so the effect is subtler.";
+  return `${who[0]}'s ${nameOf(a)} (${sa}) and ${who[1]}'s ${nameOf(b)} (${sb}) ${ASPECT_VERB[aspect]}. ${tight}`;
 }

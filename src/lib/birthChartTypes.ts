@@ -27,6 +27,8 @@ export type Uncertainty = {
   sun?: { signs: [SignName, SignName]; at: string };
   /** Only without a birth time: the Moon changed sign during the birth date. */
   moon?: { signs: [SignName, SignName]; at: string };
+  /** Only without a birth time: Mercury, Venus or Mars changed sign during the birth date. */
+  planets?: Record<string, { signs: [SignName, SignName]; at: string }>;
   /** Without a birth time: which sign was rising at each part of the day. */
   risingTable?: RisingRange[];
   /** With a birth time: how far the birth time can move before the Rising sign changes (minutes, capped). */
@@ -39,6 +41,8 @@ export type ChartResult = {
   lat: number; lon: number; utc: string; utcOffset: string; engine: string;
   placidusAvailable: boolean;
   points: PointOut[];
+  /** Extra points: Vertex (needs a birth time) and the asteroids Ceres, Pallas, Juno and Vesta. */
+  extras?: PointOut[];
   houses?: { placidus?: HouseOut[]; whole: HouseOut[] };
   cusps?: { placidus?: number[]; whole: number[] };
   aspects: AspectOut[];

@@ -1,7 +1,8 @@
 "use client";
 import { useMemo, useState } from "react";
 import { GLYPH, nameOf } from "@/lib/chartReading";
-import { SIGNS } from "@/lib/chart";
+// Local copy: importing lib/chart here would pull the server-only ephemeris (sweph) into the browser bundle.
+const SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"] as const;
 import type { AspectOut, ChartResult } from "@/lib/birthChartTypes";
 
 const SIGN_GLYPH = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"].map((g) => g + "︎");

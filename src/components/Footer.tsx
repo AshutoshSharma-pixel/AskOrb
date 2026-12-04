@@ -23,6 +23,15 @@ export default function Footer() {
           <Link className="block text-[var(--muted)] hover:text-white" href="/big-3">Big 3 calculator</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/rising-sign">Rising sign calculator</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/moon-sign">Moon sign calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/compatibility-calculator">Compatibility calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/mercury-retrograde">Mercury retrograde</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/todays-sky">Today&apos;s sky</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/transit-calculator">Transit calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/saturn-return-calculator">Saturn return calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/solar-return-calculator">Solar return calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/moon-phase-calendar">Moon phase calendar</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/sun-sign-calculator">Sun sign calculator</Link>
+          <Link className="block text-[var(--muted)] hover:text-white" href="/astrology">All astrology tools</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/angel-numbers">Angel numbers</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/dreams">Dream meanings</Link>
           <Link className="block text-[var(--muted)] hover:text-white" href="/guides">Guides</Link>

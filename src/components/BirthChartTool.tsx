@@ -8,13 +8,28 @@ import { GLYPH, HOUSES, ELEMENT_TEXT, MODALITY_TEXT, PHASE_TEXT, DIGNITY_NOTE, n
 import { bySign } from "@/lib/zodiac";
 import type { ChartResult, PointOut } from "@/lib/birthChartTypes";
 
-export type ToolMode = "chart" | "big3" | "rising" | "moon";
+export type ToolMode = "chart" | "big3" | "rising" | "moon" | "focus" | "ruler" | "elements" | "retro" | "draconic" | "decans";
+const NEED_TIME = new Set(["Midheaven", "Vertex", "Part of Fortune"]);
+const CHALDEAN = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"];
+const SIGN_ORDER = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"];
+const decanOf = (lon: number) => { const l = ((lon % 360) + 360) % 360, si = Math.floor(l / 30), d = Math.floor((l % 30) / 10); return { n: d + 1, ruler: CHALDEAN[(si * 3 + d + 2) % 7], sign: SIGN_ORDER[si] }; };
+const RETRO_TEXT: Record<string, string> = {
+  Mercury: "thinking and speaking in a reflective, review-first way; ideas often arrive late and improve with a second pass",
+  Venus: "a private, slow-burning approach to love and values; you tend to reassess what you want before committing",
+  Mars: "drive that turns inward first; action may be delayed or indirect, and anger is processed before it is shown",
+  Jupiter: "belief and growth that come from within rather than from outside approval",
+  Saturn: "an inner, self-made sense of discipline and authority that you build on your own terms",
+  Uranus: "change and originality expressed privately; the rebellion is personal before it is public",
+  Neptune: "a quiet inner life, imagination and intuition turned toward your own depths",
+  Pluto: "transformation worked out internally, often through long private processes",
+};
 const BIG6 = ["Sun", "Moon", "Ascendant", "Mercury", "Venus", "Mars"];
 const MAIN = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"];
 const fmt = (p: { deg: number; min: number; sign: string }) => `${p.deg}°${String(p.min).padStart(2, "0")}′ ${p.sign}`;
 const joinList = (a: string[]) => (a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
 
-export default function BirthChartTool({ mode }: { mode: ToolMode }) {
+export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?: string }) {
+  const needTime = (!!focus && NEED_TIME.has(focus)) || mode === "ruler";
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
   const [unknown, setUnknown] = useState(false);
@@ -73,7 +88,7 @@ export default function BirthChartTool({ mode }: { mode: ToolMode }) {
     try { await navigator.clipboard.writeText(text); setCopied(kind); setTimeout(() => setCopied(""), 2000); } catch {}
   }
 
-  const P = (k: string) => res?.points.find((p) => p.key === k);
+  const P = (k: string) => res?.points.find((p) => p.key === k) ?? res?.extras?.find((p) => p.key === k);
   const hOf = (p?: PointOut) => (p ? (system === "placidus" ? p.housePlacidus : p.houseWhole) : undefined);
   const u = res?.uncertainty;
   const big = ["Sun", "Moon", "Ascendant"];
@@ -85,15 +100,15 @@ export default function BirthChartTool({ mode }: { mode: ToolMode }) {
           <input required type="date" min="1900-01-01" max="2100-12-31" className="field mt-2" value={date} onChange={(e) => setDate(e.target.value)} /></label>
         <div className="block">
           <label htmlFor="bt-time" className="eyebrow">Birth time</label>
-          <input id="bt-time" type="time" className="field mt-2" value={time} disabled={unknown} onChange={(e) => setTime(e.target.value)} required={!unknown} />
-          <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm text-[var(--muted)]">
+          <input id="bt-time" type="time" className="field mt-2" value={time} disabled={unknown && !needTime} onChange={(e) => setTime(e.target.value)} required={!unknown || needTime} />
+          {!needTime && <label className="mt-2 flex cursor-pointer items-center gap-2 text-sm text-[var(--muted)]">
             <input type="checkbox" checked={unknown} onChange={(e) => setUnknown(e.target.checked)} /> I don&apos;t know my birth time
-          </label>
+          </label>}
         </div>
         <label className="block sm:col-span-2"><span className="eyebrow">Birth city</span>
           <div className="mt-2"><CityInput value={place} onChange={setPlace} onGeo={setGeo} placeholder="Start typing, then pick your city" /></div></label>
         <div className="sm:col-span-2 flex flex-wrap items-center gap-4">
-          <button className="btn btn-primary" disabled={loading}>{loading ? "Reading the sky..." : mode === "chart" ? "Calculate my birth chart" : mode === "big3" ? "Find my Big 3" : mode === "rising" ? "Find my rising sign" : "Find my Moon sign"}</button>
+          <button className="btn btn-primary" disabled={loading}>{loading ? "Reading the sky..." : mode === "chart" ? "Calculate my birth chart" : mode === "big3" ? "Find my Big 3" : mode === "rising" ? "Find my rising sign" : mode === "moon" ? "Find my Moon sign" : mode === "ruler" ? "Find my chart ruler" : mode === "elements" ? "Show my element balance" : mode === "retro" ? "Show my retrograde planets" : mode === "draconic" ? "Calculate my draconic chart" : mode === "decans" ? "Find my decans" : `Find my ${focus === "North Node" ? "North Node" : focus === "Lilith" ? "Black Moon Lilith" : focus}`}</button>
           <span className="text-xs text-[var(--muted)]">Free. No sign-up. Your details are used to calculate and are not saved to our database.</span>
         </div>
         {err && <p role="alert" className="sm:col-span-2 text-sm text-[#ff9aa8]">{err}</p>}
@@ -110,7 +125,120 @@ export default function BirthChartTool({ mode }: { mode: ToolMode }) {
               </p>
             </header>
 
-            <section aria-label="Big 3">
+            {mode === "ruler" && (() => {
+              const cr = res.insights.chartRuler, asc = P("Ascendant");
+              if (!cr || !asc) return <section className="glass p-6"><p className="text-sm">The chart ruler depends on your Rising sign, which needs an exact birth time and place. Add your birth time above and calculate again.</p></section>;
+              const rp = P(cr.planet);
+              const rows: [string, PointOut | undefined][] = [["Rising sign", asc], ["Sun sign", P("Sun")], ["Moon sign", P("Moon")]];
+              return (
+                <section className="space-y-4" aria-label="Chart ruler">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Your chart ruler</div>
+                    <div className="font-display mt-2 text-4xl"><span aria-hidden>{GLYPH[cr.planet]}</span> {cr.planet} in {cr.sign}{cr.house ? `, ${ord(cr.house)} house` : ""}</div>
+                    <p className="mt-3 text-sm leading-relaxed">Your Rising sign is {asc.sign}, ruled by {cr.planet}{cr.modern ? ` (modern: ${cr.modern})` : ""}. {rp ? placementReading(cr.planet, rp.sign, hOf(rp)) : ""} Where the ruler sits shows where your chart directs its energy, and its condition colours how easily your Rising sign style works for you.</p>
+                  </div>
+                  <div className="glass p-6">
+                    <h3 className="font-display text-xl">Rulers of your big three</h3>
+                    <ul className="mt-3 space-y-2 text-sm">{rows.map(([l, p]) => p && <li key={l}>{l} {p.sign}: ruled by {bySign(p.sign).ruler}{(() => { const rr = P(bySign(p.sign).ruler.split(" ")[0]); return rr ? `, which is in ${rr.sign}${hOf(rr) ? `, ${ord(hOf(rr)!)} house` : ""}` : ""; })()}.</li>)}</ul>
+                  </div>
+                </section>
+              );
+            })()}
+
+            {mode === "elements" && (() => {
+              const el = res.insights.elements, mo = res.insights.modalities;
+              const EL = ["Fire", "Earth", "Air", "Water"] as const, MD = ["Cardinal", "Fixed", "Mutable"] as const;
+              const topE = EL.reduce((a, b) => (el[b].length > el[a].length ? b : a)), topM = MD.reduce((a, b) => (mo[b].length > mo[a].length ? b : a));
+              const lack = EL.filter((e) => el[e].length === 0);
+              return (
+                <section className="space-y-4" aria-label="Element balance">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Dominant element</div>
+                    <div className="font-display mt-2 text-4xl">{topE}</div>
+                    <p className="mt-2 text-sm leading-relaxed">{ELEMENT_TEXT[topE]}.{lack.length ? ` Missing: ${joinList(lack)}. A missing element is not a flaw, but it is often where you look to others or work hardest to develop.` : ""}</p>
+                  </div>
+                  <div className="grid gap-3 sm:grid-cols-4">{EL.map((e) => <div key={e} className="glass p-4"><div className="eyebrow">{e}</div><div className="font-display mt-1 text-3xl">{el[e].length}</div><div className="mt-1 text-xs text-[var(--muted)]">{el[e].join(", ") || "none"}</div></div>)}</div>
+                  <div className="glass p-6">
+                    <div className="eyebrow">Dominant modality</div>
+                    <div className="font-display mt-2 text-3xl">{topM}</div>
+                    <p className="mt-2 text-sm leading-relaxed">{MODALITY_TEXT[topM]}.</p>
+                    <div className="mt-4 grid gap-3 sm:grid-cols-3">{MD.map((m) => <div key={m} className="rounded-xl border border-white/10 p-3"><div className="eyebrow">{m}</div><div className="font-display mt-1 text-2xl">{mo[m].length}</div><div className="mt-1 text-xs text-[var(--muted)]">{mo[m].join(", ") || "none"}</div></div>)}</div>
+                  </div>
+                  <p className="text-xs text-[var(--muted)]">Counted from the ten planets Sun to Pluto by sign. Angles and points are not counted.</p>
+                </section>
+              );
+            })()}
+
+            {mode === "retro" && (() => {
+              const retro = res.insights.retrogrades;
+              return (
+                <section className="space-y-4" aria-label="Retrograde planets">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Retrograde at birth</div>
+                    <div className="font-display mt-2 text-3xl">{retro.length ? `${retro.length} planet${retro.length > 1 ? "s" : ""}: ${joinList(retro)}` : "No retrograde planets"}</div>
+                    <p className="mt-2 text-sm leading-relaxed">{retro.length === 0 ? "All ten planets were moving forward (direct) at your birth. That is uncommon, since at any moment several planets are usually retrograde." : "A retrograde planet appears to move backward from Earth. Astrologers read these planets as working more inward, slowly or in their own way."}</p>
+                  </div>
+                  {retro.map((k) => { const p = P(k); return p && (
+                    <article key={k} className="glass p-5"><h4 className="font-display text-xl"><span className="mr-2 text-[var(--gold)]" aria-hidden>{GLYPH[k]}</span>{k} retrograde in {p.sign}{hOf(p) ? `, ${ord(hOf(p)!)} house` : ""}</h4>
+                      <p className="mt-2 text-sm leading-relaxed">{RETRO_TEXT[k] ? `${k} retrograde suggests ${RETRO_TEXT[k]}.` : ""} {placementReading(k, p.sign, hOf(p))}</p></article>); })}
+                  <div className="glass p-5"><h3 className="font-display text-lg">All planets</h3>
+                    <ul className="mt-3 grid gap-1.5 text-sm sm:grid-cols-2">{MAIN.filter((k) => k !== "Sun" && k !== "Moon").map((k) => { const p = P(k); return p && <li key={k}><span className="mr-1 text-[var(--gold)]" aria-hidden>{GLYPH[k]}</span>{k} in {p.sign}: <span className={p.retro ? "text-[#e6c77a]" : "text-[var(--muted)]"}>{p.retro ? "retrograde ℞" : "direct"}</span></li>; })}</ul>
+                    <p className="mt-3 text-xs text-[var(--muted)]">The Sun and Moon are never retrograde.</p></div>
+                </section>
+              );
+            })()}
+
+            {mode === "draconic" && (() => {
+              const nn = P("North Node");
+              if (!nn) return <section className="glass p-6"><p className="text-sm">The ephemeris could not provide the North Node for this date. Please try again.</p></section>;
+              const dr = (lon: number) => { const l = (((lon - nn.lon) % 360) + 360) % 360, si = Math.floor(l / 30), w = l - si * 30; return { sign: SIGN_ORDER[si], deg: Math.floor(w), min: Math.floor((w % 1) * 60) }; };
+              const keys = [...MAIN, "Chiron", "Ascendant", "Midheaven"].filter((k) => P(k));
+              return (
+                <section className="space-y-4" aria-label="Draconic chart">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Draconic chart</div>
+                    <p className="mt-2 text-sm leading-relaxed">A draconic chart moves your North Node to 0° Aries and shifts every planet by the same amount. Astrologers who use it read it as a chart of the soul or deeper purpose. Your North Node is at {fmt(nn)}, so every placement below is moved back by {nn.sign === "Aries" && nn.deg === 0 ? "0" : `${nn.lon.toFixed(1)}`}°.</p>
+                  </div>
+                  <div className="overflow-x-auto"><table className="w-full min-w-[460px] text-sm"><thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Body</th><th className="pr-3 font-normal">Draconic</th><th className="font-normal">Tropical (normal chart)</th></tr></thead>
+                    <tbody>{keys.map((k) => { const p = P(k)!, d = dr(p.lon); return <tr key={k} className="border-t border-white/10"><td className="py-2 pr-3"><span className="mr-1 text-[var(--gold)]" aria-hidden>{GLYPH[k]}</span>{nameOf(k)}</td><td className="pr-3">{d.deg}°{String(d.min).padStart(2, "0")}′ {d.sign}</td><td className="text-[var(--muted)]">{fmt(p)}</td></tr>; })}</tbody></table></div>
+                  <p className="text-xs text-[var(--muted)]">Uses the True North Node. The draconic zodiac is a niche, modern technique, so treat it as an extra lens rather than a replacement for your birth chart.{!res.hasTime ? " Ascendant and Midheaven need a birth time." : ""}</p>
+                </section>
+              );
+            })()}
+
+            {mode === "decans" && (() => {
+              const keys = [...MAIN, "North Node", "Chiron", "Ascendant", "Midheaven"].filter((k) => P(k));
+              const sun = P("Sun")!, sd = decanOf(sun.lon);
+              return (
+                <section className="space-y-4" aria-label="Decans">
+                  <div className="glass p-6">
+                    <div className="eyebrow">Your Sun decan</div>
+                    <div className="font-display mt-2 text-3xl">{sun.sign}, decan {sd.n}</div>
+                    <p className="mt-2 text-sm leading-relaxed">Your Sun is at {fmt(sun)}, in the {sd.n === 1 ? "first" : sd.n === 2 ? "second" : "third"} decan of {sun.sign} ({sd.n === 1 ? "0 to 9°" : sd.n === 2 ? "10 to 19°" : "20 to 29°"}). In the Chaldean system this ten-degree slice is ruled by {sd.ruler}, which adds a {sd.ruler} flavour to your {sun.sign}.</p>
+                  </div>
+                  <div className="overflow-x-auto"><table className="w-full min-w-[460px] text-sm"><thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Body</th><th className="pr-3 font-normal">Position</th><th className="pr-3 font-normal">Decan</th><th className="font-normal">Decan ruler</th></tr></thead>
+                    <tbody>{keys.map((k) => { const p = P(k)!, d = decanOf(p.lon); return <tr key={k} className="border-t border-white/10"><td className="py-2 pr-3"><span className="mr-1 text-[var(--gold)]" aria-hidden>{GLYPH[k]}</span>{nameOf(k)}</td><td className="pr-3">{fmt(p)}</td><td className="pr-3">{d.n}</td><td>{d.ruler}</td></tr>; })}</tbody></table></div>
+                  <p className="text-xs text-[var(--muted)]">Chaldean decans: each sign is split into three 10° parts, ruled in order by the seven traditional planets starting with Mars at 0° Aries. Without a birth time the Moon is shown at its noon position.</p>
+                </section>
+              );
+            })()}
+
+            {mode === "focus" && focus ? (() => {
+              const fp = P(focus);
+              if (!fp) return <section className="glass p-6"><p className="text-sm">The {focus} needs an exact birth time and place. Add your birth time above and calculate again.</p></section>;
+              const z = bySign(fp.sign), h = hOf(fp), change = u?.planets?.[focus];
+              return (
+                <section aria-label={`${focus} sign`} className="glass p-6">
+                  <div className="eyebrow">{nameOf(focus)} sign</div>
+                  <div className="font-display mt-2 text-4xl"><span aria-hidden>{z.glyph}</span> {fp.sign}</div>
+                  <div className="text-sm text-[var(--muted)]">{fmt(fp)}{fp.retro ? " · retrograde ℞" : ""}{h ? ` · ${ord(h)} house` : ""}</div>
+                  <p className="mt-4 leading-relaxed">{placementReading(focus, fp.sign, h)}</p>
+                  <Link href={`/astrology/${z.slug}`} className="mt-3 inline-block text-sm text-[var(--gold)] underline-offset-4 hover:underline">{fp.sign} in depth</Link>
+                  {change && <p className="mt-4 text-xs text-[#e6c77a]">{nameOf(focus)} changed sign on this date ({change.signs[0]} to {change.signs[1]} around {change.at} local time). Without a birth time we show the noon position, so confirm with an exact time.</p>}
+                  <div className="no-print mt-5 flex flex-wrap gap-3"><Link href={`/birth-chart?${shareUrl.split("?")[1]}`} className="btn btn-primary !py-2.5 text-sm">See my full birth chart</Link><Link href={`/big-3?${shareUrl.split("?")[1]}`} className="btn !py-2.5 text-sm">My Big 3</Link></div>
+                </section>
+              );
+            })() : (["ruler", "elements", "retro", "draconic", "decans"] as string[]).includes(mode) ? null : <section aria-label="Big 3">
               <div className="grid gap-4 sm:grid-cols-3">
                 {big.map((k) => {
                   const p = P(k);
@@ -155,7 +283,7 @@ export default function BirthChartTool({ mode }: { mode: ToolMode }) {
                   <Link href={`/birth-chart?${shareUrl.split("?")[1]}`} className="btn btn-primary mt-4 !py-2.5 text-sm">See my full birth chart with houses and aspects</Link>
                 </div>
               ) : null}
-            </section>
+            </section>}
 
             {mode === "chart" && (
               <>

@@ -3,6 +3,10 @@
 import { buildNatal, within, get, RULER, type Pt } from "./relationship";
 import { SIGNS, longitudeOf, ascendantLon, localToUTC, type SignName } from "./chart";
 import { dignityOf, moonPhase } from "./chartReading";
+import { pos } from "./astroTools";
+import { swissHouses } from "./swiss";
+import { houseIn } from "./relationship";
+import { signOf } from "./chart";
 import type { AspectOut, ChartResult, HouseOut, Insights, PointOut, RisingRange, Uncertainty } from "./birthChartTypes";
 
 export type BirthInput = { date: string; time?: string; hasTime: boolean; place: string; lat: number; lon: number; timezone: string };
@@ -136,6 +140,13 @@ export function computeBirthChart(inp: BirthInput): ChartResult {
       const a = f(t0), b = f(t1 - 60000);
       if (a !== b) uncertainty[key] = { signs: [SIGNS[a], SIGNS[b]], at: clock(firstChange(t0, t1, f), tz) };
     }
+    for (const body of ["Mercury", "Venus", "Mars", "North Node", "Chiron", "Lilith"] as const) {
+      try {
+        const f = (ms: number) => signIdx(pos(body, new Date(ms)).lon);
+        const a = f(t0), b = f(t1 - 60000);
+        if (a !== b) (uncertainty.planets ??= {})[body] = { signs: [SIGNS[a], SIGNS[b]], at: clock(firstChange(t0, t1, f), tz) };
+      } catch { /* ephemeris unavailable for this body */ }
+    }
     const step = 10 * 60000;
     const ranges: RisingRange[] = [];
     let start = t0, cur = ascAt(t0);
@@ -163,9 +174,34 @@ export function computeBirthChart(inp: BirthInput): ChartResult {
     uncertainty.moonNearEdge = mf(t - 3600000) !== mf(t + 3600000);
   }
 
+  // ---- extras: Vertex and the four main asteroids ----
+  const extras: PointOut[] = [];
+  const mkExtra = (key: string, lon: number, retro?: boolean): PointOut => {
+    const sg = signOf(lon);
+    const house = inp.hasTime ? houseIn(N, lon) : undefined;
+    return { key, lon, sign: sg.sign, deg: sg.deg, min: sg.min, housePlacidus: house, houseWhole: ascSign !== undefined ? ((Math.floor(lon / 30) - ascSign + 12) % 12) + 1 : undefined, retro };
+  };
+  if (inp.hasTime) {
+    const hs = swissHouses(utc, inp.lat, inp.lon, "P") ?? swissHouses(utc, inp.lat, inp.lon, "W");
+    if (hs?.vertex !== undefined) extras.push(mkExtra("Vertex", hs.vertex));
+  }
+  for (const body of ["Ceres", "Pallas", "Juno", "Vesta"] as const) {
+    try { const r = pos(body, utc); extras.push(mkExtra(body, r.lon, r.speed < 0)); } catch { /* asteroid ephemeris unavailable */ }
+  }
+  if (!inp.hasTime) {
+    const t0 = localToUTC(y, mo, d, 0, 0, tz).getTime(), t1 = localToUTC(y, mo, d + 1, 0, 0, tz).getTime();
+    for (const body of ["Ceres", "Pallas", "Juno", "Vesta"] as const) {
+      try {
+        const f = (ms: number) => signIdx(pos(body, new Date(ms)).lon);
+        const a = f(t0), b = f(t1 - 60000);
+        if (a !== b) (uncertainty.planets ??= {})[body] = { signs: [SIGNS[a], SIGNS[b]], at: clock(firstChange(t0, t1, f), tz) };
+      } catch { /* skip */ }
+    }
+  }
+
   return {
     place: inp.place, timezone: tz, date: inp.date, time: inp.hasTime ? inp.time : undefined, hasTime: inp.hasTime,
     lat: inp.lat, lon: inp.lon, utc: utc.toISOString(), utcOffset: offsetLabel(offsetMinutes(utc.getTime(), tz)), engine: N.engine ?? "astronomy-engine",
-    placidusAvailable: !!N.cusps, points, houses, cusps, aspects, insights, uncertainty,
+    placidusAvailable: !!N.cusps, points, extras, houses, cusps, aspects, insights, uncertainty,
   };
 }

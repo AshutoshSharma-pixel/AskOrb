@@ -5,6 +5,7 @@ import { ZODIAC } from "@/lib/zodiac";
 import { ANGEL_NUMBERS } from "@/lib/angel";
 import { KINDS } from "@/lib/reports";
 import { GUIDES, guidePath } from "@/lib/guides";
+import { TOOL_PATHS } from "@/lib/chartTools";
 
 // Built from the same data that generates the pages, so every new blog post, sign,
 // number or report appears here automatically on the next build.
@@ -19,10 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/tarot", 0.9, "weekly"),
     u("/oracle", 0.8, "daily"),
     u("/astrology", 0.9, "weekly"),
-    u("/birth-chart", 0.95, "monthly"),
-    u("/big-3", 0.95, "monthly"),
-    u("/rising-sign", 0.95, "monthly"),
-    u("/moon-sign", 0.95, "monthly"),
+    ...TOOL_PATHS.map((p) => u(p, 0.95, ["/todays-sky", "/mercury-retrograde", "/retrograde-calendar", "/moon-phase-calendar", "/void-of-course-moon", "/eclipse-calendar"].includes(p) ? "daily" : "monthly")),
     u("/reports", 0.9, "weekly"),
     u("/angel-numbers", 0.8, "weekly"),
     u("/blog", 0.8, "daily"),

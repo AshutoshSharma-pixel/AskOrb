@@ -1,5 +1,13 @@
 import Link from "next/link";
 import BirthChartTool from "@/components/BirthChartTool";
+import SynastryTool from "@/components/SynastryTool";
+import SaturnReturnTool from "@/components/SaturnReturnTool";
+import SolarReturnTool from "@/components/SolarReturnTool";
+import TransitsTool from "@/components/TransitsTool";
+import { MercuryRetroWidget, RetroCalendarWidget, SkyWidget, MoonPhasesWidget, VocWidget, EclipseWidget } from "@/components/SkyWidgets";
+import SunSignTool from "@/components/SunSignTool";
+import PlanetaryHoursTool from "@/components/PlanetaryHoursTool";
+import { linkify } from "@/lib/linkify";
 import ReportCTA from "@/components/ReportCTA";
 import JsonLd from "@/components/JsonLd";
 import { SIGNS } from "@/lib/chart";
@@ -10,6 +18,7 @@ import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE, RISE_MINUTES } from "@/lib/
 export default function ToolPage({ path }: { path: string }) {
   const t = TOOLS[path];
   const url = `${SITE.url}${path}`;
+  const used = new Set<string>();
   const ld = [
     { "@context": "https://schema.org", "@type": "WebApplication", name: t.h1, url, description: t.description, applicationCategory: "LifestyleApplication", operatingSystem: "Any", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, publisher: { "@type": "Organization", name: SITE.name, url: SITE.url } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [{ q: t.short.q, a: t.short.a }, ...t.faq.map((f) => ({ q: f.q, a: f.a }))].map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
@@ -28,7 +37,13 @@ export default function ToolPage({ path }: { path: string }) {
       <h1 className="font-display mt-3 text-4xl sm:text-5xl">{t.h1}</h1>
       <p className="mt-4 max-w-2xl leading-relaxed text-[var(--muted)]">{t.lead}</p>
 
-      <div className="mt-8"><BirthChartTool mode={t.mode} /></div>
+      <div className="mt-8">
+        {t.widget === "synastry" ? <SynastryTool /> : t.widget === "saturn" ? <SaturnReturnTool /> : t.widget === "solar" ? <SolarReturnTool /> : t.widget === "transits" ? <TransitsTool />
+          : t.widget === "sunsign" ? <SunSignTool /> : t.widget === "hours" ? <PlanetaryHoursTool /> : t.widget === "moonphases" ? <MoonPhasesWidget /> : t.widget === "voc" ? <VocWidget /> : t.widget === "eclipses" ? <EclipseWidget />
+          : t.widget === "return-jupiter" ? <SaturnReturnTool planet="Jupiter" /> : t.widget === "return-chiron" ? <SaturnReturnTool planet="Chiron" /> : t.widget === "return-node" ? <SaturnReturnTool planet="North Node" />
+          : t.widget === "retro-mercury" ? <MercuryRetroWidget /> : t.widget === "retro-all" ? <RetroCalendarWidget /> : t.widget === "sky" ? <SkyWidget />
+          : t.mode !== "none" ? <BirthChartTool mode={t.mode} focus={t.focus} /> : null}
+      </div>
 
       <section className="glass mt-14 p-6" aria-label="Short answer">
         <h2 className="font-display text-2xl">{t.short.q}</h2>
@@ -38,7 +53,7 @@ export default function ToolPage({ path }: { path: string }) {
       {t.sections.map((s) => (
         <section key={s.h} className="mt-12">
           <h2 className="font-display text-2xl sm:text-3xl">{s.h}</h2>
-          {s.p.map((p, i) => <p key={i} className="mt-3 leading-[1.8] text-[#d8d3e6]">{p}</p>)}
+          {s.p.map((p, i) => <p key={i} className="mt-3 leading-[1.8] text-[#d8d3e6]">{linkify(p, path, used)}</p>)}
         </section>
       ))}
 
