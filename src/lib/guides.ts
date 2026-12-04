@@ -2011,6 +2011,196 @@ export const GUIDES: Guide[] = [
     "ctaTitle": "Describe your dream and get a personal reading",
     "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
   },
+  {
+    "slug": "dream-about-someone-you-havent-seen-in-years",
+    "section": "dreams",
+    "title": "Dream About Someone You Haven't Seen in Years (or Your Crush): What It Means",
+    "description": "Why you dream about an old friend, a childhood classmate or a crush you have not seen for years. What it means, whether they are thinking of you, and whether you should get in touch.",
+    "keywords": [
+      "dream about someone you haven't seen in years",
+      "dreaming about someone from your past",
+      "dream about old friend",
+      "dream about childhood friend",
+      "dream about your crush",
+      "dream about an old crush",
+      "dreaming about someone you haven't talked to in years",
+      "does dreaming about someone mean they are thinking about you",
+      "dream about a high school friend",
+      "why do I dream about people from my past"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "16 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "You wake up thinking about someone you have not seen for ten years. A school friend, an old neighbour, a cousin, a former colleague, a crush from university. In the dream they were just there, as natural as if no time had passed, and now the feeling lingers. You find yourself wondering where they are, whether they are well, and why on earth your mind produced them last night.",
+      "Dreaming about someone from your past is one of the most common dream experiences, and it is also one of the most misunderstood. Popular articles often say it means the person is thinking about you, or that you are secretly in love with them, or that a reunion is coming. None of those claims has any scientific support.",
+      "This guide explains what these dreams usually mean, why the brain pulls old faces from memory, how the meaning changes when the person is a former friend, a childhood crush or a current crush, whether you should reach out, and when a dream like this points to something worth paying attention to."
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "h": "The short answer",
+        "p": [
+          "A dream about someone from your past is almost never about that person. It is about what they stand for, the feeling attached to them, or the stage of life they belong to.",
+          "Psychologists often put it simply: if someone shows up in your dream, they have some significance to you, positive, negative or mixed, and your mind is holding them in mind even when you are asleep. That significance may be old, and it may be a feeling more than a person.",
+          "It does not mean they are thinking of you, that you have unfinished romance with them, or that you should contact them. It may mean something is stirring in your own life that echoes how things felt then."
+        ]
+      },
+      {
+        "id": "why-them",
+        "h": "Why does your brain pick this person now?",
+        "p": [
+          "Dreams draw on memory, and the brain does not file memories by date. When something in your present life triggers a feeling, the brain searches for memories with the same emotional flavour, and an old face can come up because the feeling matches, not because the person matters today.",
+          "Common triggers include a similar situation (starting a job can bring back a school friend), a sensory cue (a smell, a song, a place), a life transition, nostalgia during a stressful period, and a recent small reminder you barely noticed, such as a name in a news story or a photo in the background of a video.",
+          "Dream researchers also point to the way the sleeping brain mixes recent and remote memories. You may have glimpsed something earlier that day that connected loosely to the person, and the dream took it from there."
+        ]
+      },
+      {
+        "id": "what-they-represent",
+        "h": "What the person may represent",
+        "p": [
+          "Ask yourself three questions: what was this person like, how did I feel around them, and what part of my life were they linked to?",
+          "A person who was fun, free and easy may stand for a wish for more lightness now. A person who was critical may stand for your own inner critic. A person who made you feel safe may stand for a need for support. A person you lost touch with may represent a stage of life you miss, or a version of you.",
+          "Often the dream is less about them and more about who you were with them. Dreaming about a school friend can be about the person you were at fifteen, and what that younger self wanted, feared or hoped for."
+        ]
+      },
+      {
+        "id": "friend",
+        "h": "An old friend or someone you lost touch with",
+        "p": [
+          "Dreams about a former close friend are common. They often reflect nostalgia, missing a time when life felt simpler, or sadness about a friendship that faded without a clear ending.",
+          "If the dream was warm, it may be a gentle reminder of connection, and a nudge to look after current friendships. If it was tense, it may be about an unresolved conflict or an unspoken hurt. If you simply spent time together doing nothing in particular, it may be your mind revisiting comfort.",
+          "Ask whether you miss the person, or the period of life they belonged to. Many people find it is the second."
+        ]
+      },
+      {
+        "id": "classmates",
+        "h": "School friends, classmates and childhood neighbours",
+        "p": [
+          "School figures often appear when you are being evaluated, learning something new, feeling out of your depth, or going through a transition. Classmates can bring back feelings of belonging, comparison or exclusion.",
+          "Childhood friends and neighbours often come with the setting of your early home. The dream may be about home, safety, family dynamics or a time of life before responsibility.",
+          "If a former bully or someone you disliked appears, the dream may be about a present situation where you feel diminished, or a feeling of unfinished business. It rarely means anything about the person now."
+        ]
+      },
+      {
+        "id": "old-crush",
+        "h": "A crush or romantic interest from the past",
+        "p": [
+          "Dreaming about an old crush is very common, and it leaves many people embarrassed or confused. It usually does not mean you still want them.",
+          "More often the crush stands for the feeling: the excitement, the longing, being seen, a sense of possibility. If your current life feels flat or routine, your mind may reach for the time when everything felt charged.",
+          "It can also stand for qualities you admired in them, such as confidence, humour or freedom, and which you might want more of. Jungian-minded readers describe this as integrating a quality you once projected onto someone else.",
+          "And sometimes it is nostalgia for a younger self who felt things intensely. The dream is a visit to that feeling and not a message about the person.",
+          "If the dream involves kissing or intimacy, remember that dream emotion is not a decision. It does not mean you should act on it, and it does not mean something is wrong with your current relationship. Our guide to dreaming about cheating covers this in detail."
+        ]
+      },
+      {
+        "id": "current-crush",
+        "h": "A current crush",
+        "p": [
+          "If you dream about someone you like now, it usually means what you would expect: they are on your mind a lot. Dreams absorb what you spend time thinking about, so frequent daydreaming about someone raises the odds of dreaming about them.",
+          "Pay attention to the content rather than the romance. A dream where you are nervous around them points to anxiety about being judged. A dream where they reject you often points to fear of rejection, not a prediction. A dream where things go beautifully may be wish fulfilment, which is perfectly normal and carries no information about what they feel.",
+          "Dreams cannot tell you whether the person likes you. Psychologists say plainly that the dreaming mind and the waking mind work differently, so feelings in a dream do not automatically carry over to real life."
+        ]
+      },
+      {
+        "id": "thinking-of-you",
+        "h": "Does dreaming about someone mean they are thinking about you?",
+        "p": [
+          "This is the most searched question on the topic, and the honest answer is no. There is no evidence that dreaming of a person means they are thinking of you, missing you, or dreaming of you. Your dream is produced entirely by your own brain.",
+          "The belief is popular because it is comforting and because we remember the occasions when a dream and a real contact happened to coincide and forget the thousands where they did not. Coincidence at that scale is expected.",
+          "The real meaning is closer to home: you are the one thinking about them, whether you noticed or not."
+        ]
+      },
+      {
+        "id": "reach-out",
+        "h": "Should you get in touch?",
+        "p": [
+          "Sometimes yes. If the dream stirred a warm feeling and the person was a good part of your life, a short, low-pressure message is a lovely thing to send. Something like: I was thinking about you recently and wondered how you are. No explanation of the dream is needed.",
+          "Think first about why you want to. Missing a friend is a good reason. Wanting to revisit a romance that ended badly, or to test whether they still care, is worth thinking through, especially if either of you is now in a relationship.",
+          "Do not message while the emotion from the dream is at its peak. Give it a day. If you still want to, it is probably real.",
+          "If the person hurt you, or the dream carried fear, it is fine not to get in touch. The dream does not create an obligation."
+        ]
+      },
+      {
+        "id": "if-they-died",
+        "h": "If the person has died or you do not know where they are",
+        "p": [
+          "If the person you dreamed about has died, dreams of this kind are common in grief, and they can be comforting or painful. Our guide to dreaming about someone who has died covers that in depth.",
+          "If you lost touch and are worried about them, it is reasonable to check in if you can do so safely. If you cannot find them, it may help to write them a letter you do not send."
+        ]
+      },
+      {
+        "id": "when-matters",
+        "h": "When the dream points to something worth acting on",
+        "p": [
+          "Pay attention if the same person keeps returning, if the dream comes with strong sadness or longing that lasts through the day, or if you feel a pull to resolve something with them.",
+          "Ask what you are missing now. Often it is connection, playfulness, validation or a sense of being known. You may not need that person to get it. A current friend, a new activity or a conversation with someone you trust may do more than any message to the past.",
+          "If dreams about the past are tied to regret, grief or rumination that is affecting your mood, it may help to talk to a therapist. In the UK, Samaritans are available on 116 123, and in the US you can call or text 988."
+        ]
+      },
+      {
+        "id": "read-yours",
+        "h": "How to read your own dream",
+        "p": [
+          "Ask yourself: who was it, and what were they like? How did I feel in the dream and on waking? What was happening in my life lately that is similar to how things felt then? What am I missing or wishing for right now?",
+          "Write the answers in a sentence, such as: I dreamed of my school friend because I am starting something new and I miss feeling part of a group. That is a good interpretation.",
+          "If you would like help, describe the dream to the free AskOrb dream interpreter. It asks about the person and the feelings and gives you a reading based on your answers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about someone you haven't seen in years?",
+        "a": "Usually the person stands for a feeling, a stage of life or a quality, not for who they are today. Something in your present life may echo how things felt then."
+      },
+      {
+        "q": "Does dreaming about someone mean they are thinking about you?",
+        "a": "No. There is no evidence for it. Your dream is produced by your own brain and reflects your thoughts and feelings."
+      },
+      {
+        "q": "Why do I dream about my childhood friend?",
+        "a": "Childhood friends often represent nostalgia, safety or an earlier version of you. The dream may be triggered by a transition or a similar feeling in your life now."
+      },
+      {
+        "q": "What does it mean to dream about an old crush?",
+        "a": "Often it stands for the feeling of longing or possibility, or for qualities you admired, rather than a wish to be with them. It can also be nostalgia for a younger self."
+      },
+      {
+        "q": "What does dreaming about your current crush mean?",
+        "a": "That they are on your mind a lot. The dream does not reveal how they feel about you."
+      },
+      {
+        "q": "Should I contact someone after dreaming about them?",
+        "a": "You can if you miss them and it feels right, with a low-pressure message and after the emotion has settled. A dream creates no obligation."
+      },
+      {
+        "q": "Why do I keep dreaming about the same old friend?",
+        "a": "Repeat appearances usually mean the person, or what they represent, still carries emotional weight. Ask what feeling they bring and what you are missing now."
+      },
+      {
+        "q": "Does kissing someone in a dream mean I like them?",
+        "a": "Not necessarily. Dream emotions are not decisions, and the kiss can stand for closeness, a wish for connection or nostalgia."
+      },
+      {
+        "q": "Is it normal to dream about people I disliked at school?",
+        "a": "Yes. They often represent a current situation where you feel judged or diminished, or unfinished emotional business."
+      },
+      {
+        "q": "When should I talk to someone about dreams like this?",
+        "a": "If they come with persistent sadness, regret or rumination. In the UK you can call Samaritans on 116 123, and in the US call or text 988."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-your-ex",
+      "/dreams/dream-about-cheating",
+      "/dreams/dream-about-someone-who-died"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
