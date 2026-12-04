@@ -530,6 +530,176 @@ export const GUIDES: Guide[] = [
     ctaTitle: "See your Nodes, Saturn and Chiron in one reading",
     ctaSub: "The Past Life Report reads your nodal axis, Saturn and Chiron from your real chart.",
   },
+  {
+    slug: "saturn-return-astrology",
+    title: "Saturn Return: What to Expect, When It Happens and How to Get Through It",
+    description:
+      "A plain-language western astrology guide to the Saturn return: ages and dates, how to find yours, what it feels like by house and sign, the second return, and practical ways to use it well.",
+    keywords: ["saturn return", "saturn return astrology", "when is my saturn return", "saturn return age 29", "saturn return meaning", "second saturn return", "saturn return by house"],
+    date: "2026-12-04",
+    updated: "2026-12-04",
+    read: "16 min read",
+    tag: "Timing and Growth",
+    intro: [
+      "Somewhere between your late twenties and thirty, many people find that life stops fitting. A job feels wrong, a relationship ends or deepens sharply, a city feels too small, or an old way of seeing yourself stops working. Astrologers have a name for this period: the Saturn return.",
+      "In western astrology, Saturn is the planet of structure, responsibility, time and consequence. It takes about 29.5 years to travel once around the zodiac. When it comes back to the exact place it occupied when you were born, a new chapter is said to begin, and it often starts with an honest audit of the life you have built so far.",
+      "This guide explains when your Saturn return happens, how to find it, what it tends to feel like by house and by sign, what the second return at around 58 to 60 is about, and what helps. It also covers the limits. A Saturn return is a period of pressure and clarity, not a punishment, and it is not the same for everyone.",
+    ],
+    sections: [
+      {
+        id: "what-it-is",
+        h: "What a Saturn return actually is",
+        p: [
+          "At the moment you were born, Saturn was at a particular degree of a particular sign. Because Saturn takes roughly 29.46 years to circle the Sun, it comes back to that same degree around the time you turn 29. That return is called your first Saturn return.",
+          "Saturn is one of the traditional planets, and for most of astrological history it stood for limits. It governs boundaries, discipline, commitment, reputation and the reality check that comes when plans meet the world. When it returns to its birth position, the theme is accountability: which parts of your life are built on solid ground and which are built on habit, expectation or fear.",
+          "Many astrologers describe it as a rite of passage into adulthood. That does not mean you were not an adult before. It means that the choices you make now tend to be more your own and less inherited from family, peers or old conditioning.",
+        ],
+      },
+      {
+        id: "when",
+        h: "When does your Saturn return happen?",
+        p: [
+          "For most people the first Saturn return is felt between ages 27 and 30, and the second between about 57 and 60. A third arrives in the late eighties for those who live that long.",
+          "The exact date depends on the sign and degree of your natal Saturn and on how fast Saturn is moving at the time. Saturn is retrograde for around four and a half months each year. Because of that, it often crosses your natal degree three times over a period of about a year, first going forward, then backward, then forward again. These are known as the three passes of the return. The first pass tends to bring the themes to the surface, the second asks you to review, and the third gives you a chance to apply what you have learned.",
+          "The effects are felt before and after the exact date. Many people say the pressure begins about a year before the first pass and settles a year or so after the last, so the whole experience can last two to three years.",
+          "Saturn is currently moving through Aries, where it is expected to stay until spring 2028. That means people born with Saturn in Aries, roughly those born in 1996 to 1998, are meeting their returns around now. People born with Saturn in the neighbouring signs are entering or leaving theirs around the edges. The best way to be sure is to check your chart for your natal Saturn.",
+        ],
+      },
+      {
+        id: "how-to-find",
+        h: "How to find your Saturn return",
+        p: [
+          "You need your birth date to find Saturn's sign and degree. A birth time and place help with the house, but Saturn's sign and degree are the same for everyone born on a given day, because Saturn moves slowly.",
+          "Look up your natal Saturn in a chart. Note the sign and the degree, such as Saturn at 12 degrees of Taurus. Then look at an ephemeris for the dates when transiting Saturn reaches that degree around your late twenties. A free chart with a transit calculator will also list them for you.",
+          "If you want the dates for a loved one or partner, you can do the same using their date of birth. Comparing two return periods can help explain why a relationship feels turbulent.",
+        ],
+      },
+      {
+        id: "what-it-feels-like",
+        h: "What a Saturn return tends to feel like",
+        p: [
+          "There is no universal script, but a few themes are common. You may find yourself asking whether your work is really yours. You may feel behind or ahead compared with peers, and you may feel a quiet pressure to commit to a path. Relationships often get tested: some end, others deepen, and many are redefined.",
+          "People often report a sense of reality arriving. The scaffolding of earlier years, such as student life, early career experiments, friend groups, or temporary arrangements, begins to give way, and something more permanent is asked of you. That can feel heavy, and it can also feel clarifying.",
+          "Practical changes are common: a move, a new job, a career shift, marriage or separation, becoming a parent, or a decision to take care of your health. These are not guaranteed. For some people, the return is subtle, an inner shift with few outer events.",
+          "It is also worth saying that not everything difficult during this period is caused by Saturn. Life events, finances and health all play a role. The astrological lens is a way of making sense of the experience, not an explanation for everything that happens.",
+        ],
+      },
+      {
+        id: "by-house",
+        h: "Saturn return by house: which area gets tested",
+        p: [
+          "Saturn returns to the house it occupies in your birth chart, and that house shows the area of life under review.",
+          "1st house: identity and self-image. You are asked to take responsibility for who you are and how you present yourself.",
+          "2nd house: money, work and self-worth. Earning, saving and valuing your skills come into focus.",
+          "3rd house: communication, learning and siblings. You may rethink your voice and your daily environment.",
+          "4th house: home, family and roots. Questions about where you belong and what you inherited from your family come up.",
+          "5th house: creativity, romance and joy. You are asked to take play and self-expression seriously.",
+          "6th house: work routines and health. Habits and daily structure are tested, and sustainable routines pay off.",
+          "7th house: partnership. Commitments are reviewed, and many people marry, separate or restructure a relationship around this time.",
+          "8th house: shared resources, trust and intimacy. Money, debt and emotional depth come to the surface.",
+          "9th house: belief, study and travel. You may question your worldview or commit to further education.",
+          "10th house: career and public role. This is a classic placement for a professional turning point and a rise in responsibility.",
+          "11th house: friendships and long-term goals. Social circles change, and you decide which communities deserve your time.",
+          "12th house: solitude, endings and inner life. The return can be quiet, introspective and focused on releasing old burdens.",
+        ],
+      },
+      {
+        id: "by-sign",
+        h: "Saturn return by sign: the style of the test",
+        p: [
+          "The sign of your natal Saturn describes how the lesson arrives. Fire signs, Aries, Leo and Sagittarius, often experience it as a test of confidence, courage and commitment to a path. Earth signs, Taurus, Virgo and Capricorn, tend to feel it through work, money, security and practical decisions. Air signs, Gemini, Libra and Aquarius, often meet it through relationships, ideas and the need to match words with actions. Water signs, Cancer, Scorpio and Pisces, experience it through emotions, family and the need for boundaries.",
+          "Saturn in Aries asks you to take initiative responsibly and to lead without being reckless. Saturn in Taurus asks you to build real security and to question what you hold on to. Saturn in Gemini asks for discipline in thinking and communication. Saturn in Cancer asks for emotional maturity and healthier family boundaries. Saturn in Leo asks you to step forward with confidence, and not hide behind approval. Saturn in Virgo asks you to master a craft and let go of perfectionism.",
+          "Saturn in Libra, where it is traditionally strong, asks for fair, committed partnerships. Saturn in Scorpio asks you to face fears and to learn to trust. Saturn in Sagittarius asks you to live by your beliefs and to be accountable for them. Saturn in Capricorn, its home sign, tends to bring serious, lasting ambition and the weight that comes with it. Saturn in Aquarius asks you to find your place in a community without losing your independence. Saturn in Pisces asks you to ground your compassion and imagination in practical structure.",
+        ],
+      },
+      {
+        id: "second-return",
+        h: "The second Saturn return (around 58 to 60)",
+        p: [
+          "The second return arrives when Saturn completes its second full circle, usually between ages 57 and 60. Where the first return often deals with building a life, the second tends to deal with what you have built and what you want to carry forward.",
+          "Typical themes include retirement or a change in working life, reassessing health, redefining your role in a family and thinking about legacy. Some people use it to begin something new, such as a creative project, a new business or a new relationship. Others use it to simplify.",
+          "The same houses and signs apply as for the first return, but the experience often feels different. The first return asks, who will I become? The second asks, what mattered, and what do I want to do with the time I have?",
+        ],
+      },
+      {
+        id: "other-saturn-cycles",
+        h: "Other Saturn milestones before and after the return",
+        p: [
+          "Saturn makes regular aspects to its natal position that mark smaller milestones. At around age 7, it squares its natal position, and around age 14 to 15 it opposes it. The opposition is often tied to adolescence and the first serious clash with authority. At around age 21 to 22, Saturn squares again, which many people link with early adult responsibilities. Around age 36, it opposes again, often a time of mid-career review. These are the steps leading to the returns.",
+          "Saturn also passes through each house in turn, spending about two and a half years in each sign. When it moves through the house containing your natal Venus or Moon, or over your Ascendant, you may experience a mini version of the return, a period of testing in that part of life.",
+          "Looking back at these milestones can be revealing. Many people see patterns: a similar kind of challenge at 14, 21 and 29, or a theme that reappears at each phase.",
+        ],
+      },
+      {
+        id: "how-to-get-through",
+        h: "How to get through it well",
+        p: [
+          "Saturn rewards honesty, effort and patience. A few approaches help during a return.",
+          "Take stock without panic. Make a simple list of what is working and what is not in each major area of life. Notice which items you have been avoiding.",
+          "Choose one or two commitments. Saturn does not ask you to fix everything, but it does ask you to be serious about something. Pick the area where a real investment will pay off.",
+          "Build structure. Habits, routines, savings and boundaries are practical tools Saturn favours. Small, consistent steps matter more than dramatic gestures.",
+          "Let go of what is finished. Saturn also governs endings. If a job, relationship or identity no longer fits, it may be time to release it with care.",
+          "Seek support. A Saturn return is easier with friends, mentors or a therapist. You do not need to carry it alone.",
+          "Be patient with the timeline. The return can last two to three years, and the benefits often appear later than the difficulty.",
+        ],
+      },
+      {
+        id: "limits",
+        h: "What a Saturn return is not",
+        p: [
+          "It is not a curse, and it is not a guarantee of crisis. Some people sail through with few outward events. Others experience big changes. Your circumstances, support and choices shape the outcome as much as the sky does.",
+          "It is also not a diagnosis. If you feel persistently low, anxious or hopeless, that deserves proper support, whatever the planets are doing. In the US you can call or text 988, and in the UK you can call Samaritans on 116 123. Talking to your doctor or a counsellor is a sensible step.",
+          "Use the Saturn return as a lens for reflection, and take the practical steps that make your life steadier. That is what Saturn rewards.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is a Saturn return?",
+        a: "A Saturn return happens when transiting Saturn comes back to the sign and degree it occupied at your birth. It takes about 29.5 years, so the first return occurs around ages 27 to 30. It is associated with maturity, responsibility and a review of your life structures.",
+      },
+      {
+        q: "At what age does the Saturn return happen?",
+        a: "The first return usually happens between ages 27 and 30, the second between 57 and 60, and the third in the late eighties. Because Saturn goes retrograde, it often crosses your natal degree three times over about a year.",
+      },
+      {
+        q: "How long does a Saturn return last?",
+        a: "The exact conjunction takes about a year because of the three passes, but many people feel the build-up and aftermath, so the whole period can last two to three years.",
+      },
+      {
+        q: "How do I know when my Saturn return is?",
+        a: "Find your natal Saturn sign and degree in your birth chart, then check an ephemeris or transit calculator for the dates Saturn returns to that point in your late twenties. The birth date alone is enough to find the sign and degree.",
+      },
+      {
+        q: "Is the Saturn return always difficult?",
+        a: "No. Many people find it challenging, but others describe it as clarifying or stabilising. The experience depends on your natal Saturn, your circumstances and what you do with the period. Hard Saturn periods often lead to lasting, solid results.",
+      },
+      {
+        q: "What happens during the second Saturn return?",
+        a: "Around ages 57 to 60, people often review their working life, health, legacy and relationships. It can bring retirement, a change of role or a new creative direction. The tone is usually less about proving yourself and more about what you want to keep.",
+      },
+      {
+        q: "Which signs are affected by the Saturn return right now?",
+        a: "The return affects people whose natal Saturn matches the position of transiting Saturn. Saturn is in Aries until spring 2028, so people born with Saturn in Aries, roughly 1996 to 1998, are meeting their returns now. Check your own chart to be sure.",
+      },
+      {
+        q: "Can I do anything to prepare for my Saturn return?",
+        a: "Yes. Review your work, finances, relationships and health, build sustainable routines and make one or two clear commitments. It also helps to build support, and to be prepared to let go of what no longer fits.",
+      },
+      {
+        q: "Does the Saturn return affect relationships?",
+        a: "Often. Many people marry, separate or redefine relationships around this time, especially if Saturn is in or near the 7th house. It tends to test commitments and reward honest ones.",
+      },
+      {
+        q: "What if I am not old enough or have already passed my return?",
+        a: "You can still use Saturn's transits at any age. The earlier squares and oppositions are also meaningful, and the return itself leaves long effects. Reflecting on past milestones can help you see patterns.",
+      },
+    ],
+    related: ["/astrology", "/life-report", "/guides/north-node-astrology-soul-purpose", "/guides/when-will-i-get-lucky-astrology"],
+    cta: ["marriage", "pastlife"],
+    ctaTitle: "See where Saturn sits in your own chart",
+    ctaSub: "The reports read your real Saturn, Nodes and 7th house from your birth details.",
+  },
 ];
 
 export const bySlugGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
