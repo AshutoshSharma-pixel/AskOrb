@@ -1618,6 +1618,211 @@ export const GUIDES: Guide[] = [
     "ctaTitle": "Describe your dream and get a personal reading",
     "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
   },
+  {
+    "slug": "dream-about-cheating",
+    "section": "dreams",
+    "title": "Dream About Cheating: What It Means When You or Your Partner Cheat",
+    "description": "What dreams about cheating really mean: your partner cheating, you cheating, cheating with an ex or a friend. Why they feel so real, whether to tell your partner, and when it points to a real problem.",
+    "keywords": [
+      "dream about cheating",
+      "dream about partner cheating",
+      "dream about boyfriend cheating on me",
+      "dream about husband cheating",
+      "dream about cheating on your partner",
+      "dreamed I cheated on my boyfriend",
+      "cheating dream meaning",
+      "dream about girlfriend cheating",
+      "should I tell my partner about my cheating dream",
+      "dream about being cheated on"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "read": "17 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "You wake up with your stomach in a knot. In the dream your partner was with someone else, or you were, and it felt completely real: the betrayal, the guilt, the humiliation, the cold certainty that everything was ruined. For a few minutes you lie there checking the facts of the real world against the dream, and even when you know it was not real, the feeling does not leave.",
+      "Cheating dreams are some of the most disturbing dreams people have, partly because they leave you with real emotions toward a real person about something that never happened. They are also very common, including in happy, faithful, secure relationships.",
+      "This guide explains what cheating dreams usually mean, how the meaning changes depending on who cheats and with whom, why the emotion lingers, whether you should tell your partner, and how to tell an ordinary stress dream from one that is pointing at something real. It does not claim that dreams predict infidelity, because they do not."
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "h": "The short answer: it is rarely about actual cheating",
+        "p": [
+          "In most cases a cheating dream is not a prediction, a confession or a sign of an affair. There is no scientific evidence that dreams reveal real infidelity, and treating them as evidence is a common cause of needless arguments.",
+          "What the dream usually reflects is a feeling: insecurity, fear of losing someone, a sense of being neglected, guilt about something unrelated, a longing for more attention or excitement, or stress that has nothing to do with your partner at all. The mind picks cheating because it is the most vivid image of betrayal and rejection that we have.",
+          "That said, a dream can be a useful nudge. If it keeps returning, it is worth asking what feeling it is carrying and whether that feeling points to something in the relationship that needs attention."
+        ]
+      },
+      {
+        "id": "why-real",
+        "h": "Why cheating dreams feel so real and leave you angry",
+        "p": [
+          "Dreams generate genuine emotion. The parts of the brain involved in feeling are active during dreaming, so you can wake with real anger, grief or suspicion even though the events never happened. That is why people often feel cold toward a partner for hours after a dream in which the partner did nothing.",
+          "Some therapists call this a dream hangover. You are reacting to a feeling your own brain made up. Naming it can take away much of its power: that was a dream, and the feeling is left over from it.",
+          "It helps to give it time. The emotional charge usually fades within a few hours, especially if you get up, move around, and do something ordinary. Avoid making decisions or having big conversations in the first hour after a distressing dream."
+        ]
+      },
+      {
+        "id": "partner-cheats",
+        "h": "When your partner cheats in the dream",
+        "p": [
+          "This is the most common version, and the usual readings are about you, not them.",
+          "Insecurity and fear of loss. Dreaming of being cheated on often reflects a worry that you are not enough, that someone better could take your place, or that you could lose the relationship. This can come from past hurt, from anxious attachment, or from a stressful period where you feel less secure about everything.",
+          "Feeling neglected. If your partner has been busy, distracted or distant, the dream may express the sense of being replaced by work, a phone or a life that does not include you. The cheating is a symbol for being left out.",
+          "Past experience. People who have been cheated on before, or who grew up around betrayal, have these dreams more often, because the mind keeps rehearsing a threat it learned to expect.",
+          "Your own guilt or projection. Sometimes dreaming that your partner cheats is a way of dealing with a feeling you have about yourself, such as an attraction you have noticed, a secret you are keeping, or a wish for more freedom. The dream puts the behaviour on them so you do not have to look at it.",
+          "Something real that you have noticed. Occasionally the dream gathers up small signals you have noticed during the day, such as changes in routine or mood, and puts them into a story. That does not make the story true. If you do have real concerns, deal with them through real conversation and not through the dream."
+        ]
+      },
+      {
+        "id": "you-cheat",
+        "h": "When you cheat in the dream",
+        "p": [
+          "Dreaming that you cheated is often more upsetting than dreaming your partner did, because you wake feeling guilty. It is also very common in people who are completely loyal.",
+          "It does not mean you want to cheat. More often it points to a wish for something the cheating stands for: excitement, novelty, to be desired, more freedom, less routine, or a feeling you used to have early in the relationship.",
+          "It can also express guilt about something else entirely, for example a lie at work, a promise you broke, or a decision you made that you feel ashamed of. The mind uses cheating as a symbol of betraying a commitment.",
+          "And it can be about your own boundaries. If you are saying yes to too many things, the dream may be showing you a place where you feel you are being pulled in too many directions.",
+          "Ask yourself how you felt in the dream. Guilt suggests something to resolve. Excitement suggests a wish for more energy. Indifference suggests a general feeling of being tired of routine. Fear suggests a worry about being found out or about losing what you have."
+        ]
+      },
+      {
+        "id": "who-with",
+        "h": "Who the other person is in the dream",
+        "p": [
+          "The other person is a clue to what the dream is about.",
+          "An ex. Cheating with an ex, or your partner cheating with yours, often concerns unfinished business, comparison, or a worry that old patterns might come back. It does not mean you want that person back. Our guide to dreaming about your ex goes into this.",
+          "A friend or coworker. This often reflects something about that relationship: a feeling of rivalry, envy, mixed loyalties, or a worry about how close two people in your life have become.",
+          "A stranger or someone with no face. This usually means the dream is about a feeling, not a person. Think of the faceless figure as the idea of being replaced.",
+          "A celebrity. This is typically about wanting more excitement or admiration, or an idealised image of what a relationship should be.",
+          "Someone you dislike. This can reflect a fear of humiliation, or a sense that your partner is being drawn toward something you do not respect.",
+          "A family member of yours or your partner's. These dreams are often about boundaries, family tension, and feeling that a line has been crossed."
+        ]
+      },
+      {
+        "id": "emotional",
+        "h": "Emotional cheating and other forms of betrayal in dreams",
+        "p": [
+          "Not every cheating dream is physical. Some people dream that a partner is secretly texting someone, spending time with another person, or sharing intimacy that excludes them. This often reflects emotional distance rather than a physical worry.",
+          "Ask what is missing between you and your partner right now. Time, attention, honesty, affection, or a feeling of being a priority are common answers.",
+          "Dreams of betrayal can also be about work or friendship: a boss giving credit to someone else, a friend choosing someone else. The relationship image may be standing in for those."
+        ]
+      },
+      {
+        "id": "tell-partner",
+        "h": "Should you tell your partner about the dream?",
+        "p": [
+          "There is no single right answer, but a few principles help.",
+          "Do not treat the dream as evidence and do not accuse. A dream is not information about what your partner did. Starting a conversation with an accusation usually causes a fight about something that did not happen.",
+          "If the dream is about your own feelings, you can share those. For example: I had a horrible dream and woke up feeling insecure. I think I have been missing time with you lately. That turns the dream into an honest conversation about connection.",
+          "If the dream is one you would rather not share, for example you cheated in it, you do not have to. Dreams are private mental events and you are not obliged to report them. If you do share it, do so with context: it was a strange dream and it made me think about how I want us to feel closer.",
+          "Think about how your partner is likely to react. Some people find dreams like this funny, others find them hurtful. You know them best."
+        ]
+      },
+      {
+        "id": "real-problem",
+        "h": "When a cheating dream points to a real issue",
+        "p": [
+          "Most of the time it does not. But there are patterns worth taking seriously.",
+          "The dreams are frequent and the feeling does not go away during the day. That suggests an anxiety that deserves attention, whether it is about the relationship or about your own self-esteem.",
+          "You have real, specific reasons for doubt, such as concealment, changes in behaviour, or things that do not add up. The answer is not to interpret dreams but to talk to your partner honestly, or to a counsellor.",
+          "The dream is part of a wider pattern of feeling disconnected, unseen or unhappy. If you are daydreaming about leaving, or feel numb around your partner, that is the real information.",
+          "Past betrayal is shaping the way you see the present. In that case, therapy can help you separate old wounds from current reality.",
+          "If your relationship is going through a hard patch, a couples counsellor can help. In the UK, Relate offers counselling and advice. In the US, a licensed couples therapist or your doctor can refer you."
+        ]
+      },
+      {
+        "id": "attachment",
+        "h": "Attachment, anxiety and why some people have these dreams more",
+        "p": [
+          "People with a more anxious attachment style, meaning they tend to worry about being left, often have more dreams about abandonment and infidelity. This is not a flaw, it is a pattern, and it can improve with awareness and secure relationships.",
+          "Stress is another trigger. When life feels unstable, relationships are where our insecurity often goes. Many people notice cheating dreams during job changes, moves, illness, money worries or after an argument.",
+          "Hormones, life stage and sleep matter too. Pregnancy, the postpartum period, perimenopause and poor sleep can all make dreams more vivid and more emotional.",
+          "If you recognise yourself here, working on reassurance in daily life, such as small check-ins, shared plans and honest conversation, can reduce the dream's hold."
+        ]
+      },
+      {
+        "id": "single",
+        "h": "Cheating dreams when you are single or after a breakup",
+        "p": [
+          "You can dream about being cheated on even if you are not in a relationship. In that case the dream usually points to a past relationship, a fear of future betrayal, or a more general feeling of not being able to trust.",
+          "After a breakup, these dreams are a common part of processing. Your mind replays the hurt as it works through it. They tend to fade as the loss does.",
+          "If you are dating, the dream may show your nervousness about trusting someone new. Pay attention to the feeling and let your real experience of the person, not the dream, guide you."
+        ]
+      },
+      {
+        "id": "how-to-read",
+        "h": "How to read your own cheating dream",
+        "p": [
+          "Ask yourself these questions as soon as you wake. What was the strongest feeling? Who was involved and what do they represent to me? What has been going on between us in the past week? Where am I feeling insecure, neglected or restless? Is there anything in my own life that I feel guilty about?",
+          "Write the answers down. Most people find they land on one of three themes: I feel insecure, I feel neglected, or I want more from life. Each of those is something you can act on in daytime.",
+          "If you would like help, describe the dream to the free AskOrb dream interpreter. It asks about the people and feelings and gives you a reading based on your answers."
+        ]
+      },
+      {
+        "id": "calm",
+        "h": "What to do right after the dream",
+        "p": [
+          "Remind yourself in plain words that it was a dream. Get out of bed, drink water and move for a few minutes.",
+          "Do not check your partner's phone or confront them while the feeling is hot. Wait until you have had breakfast and the emotion has settled.",
+          "Write the dream down with the feeling first. This gets it out of your head and turns it into information.",
+          "If the feeling is still strong later in the day, talk to a friend or your partner about the feeling, not the dream's plot.",
+          "If cheating dreams are disrupting your sleep or relationship, speak to your doctor or a therapist. In the UK, Samaritans are on 116 123 if you are struggling, and in the US you can call or text 988."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream your partner is cheating?",
+        "a": "Usually it reflects insecurity, fear of loss or a feeling of being neglected, not actual infidelity. It is more about your emotions than your partner's behaviour."
+      },
+      {
+        "q": "Does dreaming about cheating mean it will happen?",
+        "a": "No. There is no evidence that dreams predict infidelity. Treat the dream as information about your feelings, not about events."
+      },
+      {
+        "q": "Why do I dream about cheating on my partner when I would never do it?",
+        "a": "It often stands for a wish for excitement, attention or freedom, or guilt about something else. It does not mean you want to cheat."
+      },
+      {
+        "q": "Should I tell my partner about my cheating dream?",
+        "a": "You do not have to. If you share it, focus on the feeling it left you with and not the plot, and never treat it as evidence."
+      },
+      {
+        "q": "Why do I feel angry at my partner after a dream about cheating?",
+        "a": "Dreams create real emotion that can linger after waking. Remind yourself it was a dream and wait for the feeling to settle before talking."
+      },
+      {
+        "q": "What does it mean to dream about your ex cheating or cheating with an ex?",
+        "a": "It often relates to unfinished business, comparison or fear that old patterns might return, rather than a wish to be back together."
+      },
+      {
+        "q": "Can cheating dreams be a sign of a real problem in the relationship?",
+        "a": "Sometimes. If they are frequent, come with real doubts or a wider feeling of distance, it is worth an honest conversation or counselling."
+      },
+      {
+        "q": "Why do I have cheating dreams when I am single?",
+        "a": "They usually reflect past hurt, fear of future betrayal or difficulty trusting, and often fade as you process the experience."
+      },
+      {
+        "q": "Do anxious people have more cheating dreams?",
+        "a": "People with anxious attachment or high stress often report more dreams about betrayal and abandonment. They tend to ease with reassurance and lower stress."
+      },
+      {
+        "q": "When should I get help for cheating dreams?",
+        "a": "If they are frequent, distressing or affecting your relationship, speak to a therapist or couples counsellor. In the UK, Relate offers counselling, and Samaritans are on 116 123. In the US, call or text 988 if you are in distress."
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-your-ex",
+      "/dreams/dream-about-being-chased",
+      "/tarot"
+    ],
+    "cta": [],
+    "ctaTitle": "Describe your dream and get a personal reading",
+    "ctaSub": "Tell us what happened and how it felt. AskOrb reads your dream in context and asks the questions that matter."
+  },
 ];
 
 export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides") => GUIDES.find((g) => g.slug === slug && (g.section || "guides") === section);
