@@ -1,6 +1,5 @@
 import { createHmac, timingSafeEqual } from "crypto";
-import { mkdir, writeFile } from "fs/promises";
-import path from "path";
+import { dbCreate } from "@/lib/db";
 import { priceFor, formatPrice } from "@/lib/pricing";
 import { paypalId } from "@/lib/entitlement";
 
@@ -109,13 +108,5 @@ export async function verifyOrder(product: Product, provider: string, orderId: s
 
 /** Records the order once. Returns false if it was already redeemed, so one payment can never unlock twice. */
 export async function claimOrder(provider: string, orderId: string, product: Product, who: string): Promise<boolean> {
-  const dir = path.join(process.env.DATA_DIR || path.join(process.cwd(), "data"), "orders");
-  await mkdir(dir, { recursive: true });
-  try {
-    await writeFile(path.join(dir, `${provider}_${orderId.replace(/[^\w-]/g, "")}.json`), JSON.stringify({ provider, orderId, product, who, at: new Date().toISOString() }), { flag: "wx" });
-    return true;
-  } catch (e: any) {
-    if (e?.code === "EEXIST") return false;
-    throw e;
-  }
+  return dbCreate("orders", `${provider}_${orderId.replace(/[^\w-]/g, "")}`, { provider, orderId, product, who, at: new Date().toISOString() });
 }
