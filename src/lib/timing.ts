@@ -15,6 +15,13 @@ export type Timing = { events: TimingEvent[]; windows: TimingWindow[]; firdaria:
 const DAY: [string, number][] = [["Sun", 10], ["Venus", 8], ["Mercury", 13], ["Moon", 9], ["Saturn", 11], ["Jupiter", 12], ["Mars", 7], ["North Node", 3], ["South Node", 2]];
 const NIGHT: [string, number][] = [["Moon", 9], ["Saturn", 11], ["Jupiter", 12], ["Mars", 7], ["Sun", 10], ["Venus", 8], ["Mercury", 13], ["North Node", 3], ["South Node", 2]];
 
+export function firdariaNow(birthMs: number, sunHouse: number | undefined, at = Date.now()): string | null {
+  const seq = (sunHouse ?? 1) >= 7 ? DAY : NIGHT;
+  const f = firdariaAt((at - birthMs) / YEAR_MS, seq);
+  if (!f) return null;
+  return `${f.major} major period${f.sub ? `, ${f.sub} sub-period` : ""}, running ${fmt(birthMs + f.subStart * YEAR_MS)} to ${fmt(birthMs + f.subEnd * YEAR_MS)}`;
+}
+
 function firdariaAt(ageYears: number, seq: [string, number][]) {
   let a = ageYears % 75, acc = 0;
   for (let i = 0; i < seq.length; i++) {

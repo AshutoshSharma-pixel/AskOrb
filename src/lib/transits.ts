@@ -4,6 +4,7 @@ import { buildNatal } from "./relationship";
 import { structuredChart } from "./chartFacts";
 import { relationshipWindows } from "./timing";
 import { isTimingQuestion } from "./timingQ";
+import { currentLayers } from "./layers";
 
 const ASPECTS = [
   { name: "conjunction", angle: 0, orb: 6 },
@@ -40,6 +41,8 @@ export function chartContext(utc: Date, lat: number, lon: number, hasTime: boole
   for (const p of now.placements) lines.push(`${p.body} ${p.deg}°${String(p.min).padStart(2, "0")}' ${p.sign}`);
   const tr = aspects(now.placements, natal.placements, "transiting", "natal", false).slice(0, 10);
   if (tr.length) { lines.push("", "ACTIVE TRANSITS TO THE NATAL CHART"); tr.forEach((a) => lines.push(a.text)); }
+
+  try { lines.push(...currentLayers(utc, lat, lon, hasTime)); } catch {}
 
   // Timing questions about love, marriage or meeting someone: add calculated windows for the next years.
   if (isTimingQuestion(question)) {
