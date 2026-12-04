@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { gate, consume } from "@/lib/entitlement";
 import { askJSON } from "@/lib/ai";
 
 type Report = {
@@ -6,12 +7,6 @@ type Report = {
   sections: { heading: string; body: string }[];
   closing: string;
 };
-
-// TODO(payments): replace with real verification of a Razorpay / PayPal payment id.
-// Until then the full report is only available in development.
-function isPaid(_req: NextRequest) {
-  return process.env.NODE_ENV !== "production" || process.env.UNLOCK_REPORTS === "true";
-}
 
 const FALLBACK: Report = {
   title: "Your dream report",
@@ -25,7 +20,8 @@ const FALLBACK: Report = {
 };
 
 export async function POST(req: NextRequest) {
-  if (!isPaid(req)) {
+  const g = gate(req, "dream");
+  if (!g.ok) {
     return NextResponse.json({ error: "Payment required" }, { status: 402 });
   }
   const { dream, questions, answers } = await req.json().catch(() => ({}));
@@ -58,7 +54,7 @@ Return JSON with this exact shape:
 
   try {
     const out = await askJSON<Report>(prompt, 3200, "claude");
-    if (out && Array.isArray(out.sections) && out.sections.length) return NextResponse.json(out);
+    if (out && Array.isArray(out.sections) && out.sections.length) return consume(NextResponse.json(out), g);
   } catch (e) {
     console.error("report failed", e);
   }

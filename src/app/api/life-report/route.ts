@@ -1,20 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
+import { gate, consume } from "@/lib/entitlement";
 import { askJSON } from "@/lib/ai";
 import { chartContext } from "@/lib/transits";
 import { themesFor } from "@/lib/upsell";
 
 type Report = { title: string; sections: { heading: string; body: string }[]; closing: string };
 
-// TODO(payments): verify a Razorpay / PayPal payment id here. Until then the
-// Life Report is available only in development.
-function isPaid(_req: NextRequest) {
-  return process.env.NODE_ENV !== "production" || process.env.UNLOCK_REPORTS === "true";
-}
-
 const KIND: Record<string, string> = { dream: "Dream", tarot: "Tarot", chart: "Chart question", ask: "Question" };
 
 export async function POST(req: NextRequest) {
-  if (!isPaid(req)) return NextResponse.json({ error: "Payment required" }, { status: 402 });
+  const g = gate(req, "life");
+  if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });
 
   const body = await req.json().catch(() => null);
   const b = body?.birth;
@@ -64,7 +60,7 @@ Return JSON with this exact shape:
 
   try {
     const out = await askJSON<Report>(prompt, 3200, "claude");
-    if (out && Array.isArray(out.sections) && out.sections.length) return NextResponse.json({ ...out, themes });
+    if (out && Array.isArray(out.sections) && out.sections.length) return consume(NextResponse.json({ ...out, themes }), g);
   } catch (e) {
     console.error("life report failed", e);
   }

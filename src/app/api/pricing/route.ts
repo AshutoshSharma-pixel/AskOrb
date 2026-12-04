@@ -5,7 +5,7 @@ export async function GET(req: NextRequest) {
   const country =
     req.headers.get("x-vercel-ip-country") ||
     req.headers.get("cf-ipcountry") ||
-    req.nextUrl.searchParams.get("country") ||
+    (process.env.NODE_ENV !== "production" ? req.nextUrl.searchParams.get("country") : null) ||
     "US";
   const q = req.nextUrl.searchParams.get("product");
   const product = q === "tarot" || q === "life" || q === "marriage" || q === "pastlife" || q === "soulmate" || q === "compat" ? q : "dream";

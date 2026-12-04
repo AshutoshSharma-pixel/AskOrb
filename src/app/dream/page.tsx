@@ -1,5 +1,7 @@
 "use client";
 
+import { payFetch } from "@/lib/checkout";
+
 import TypedText from "@/components/TypedText";
 import SaveToJournal from "@/components/SaveToJournal";
 import { addHistory } from "@/lib/history";
@@ -110,13 +112,13 @@ export default function DreamPage() {
     setErr("");
     setLoading(true);
     try {
-      const r = await fetch("/api/dream/report", {
+      const r = await payFetch("dream", "/api/dream/report", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ dream, questions: interp.questions, answers }),
       });
       const j = await r.json();
-      if (r.status === 402) throw new Error("Checkout is opening soon. Your answers are saved on this page.");
+      if (r.status === 402) throw new Error("Payment is needed to unlock this report. Your answers are saved on this page.");
       if (!r.ok) throw new Error(j.error || "Something went wrong");
       setReport(j);
       setStep("report");

@@ -1,5 +1,7 @@
 "use client";
 
+import { payFetch } from "@/lib/checkout";
+
 import ReportCTA from "@/components/ReportCTA";
 import SaveToJournal from "@/components/SaveToJournal";
 import { useEffect, useRef, useState } from "react";
@@ -174,13 +176,13 @@ export default function TarotPage() {
   async function unlockFull() {
     setFullBusy(true); setFullErr("");
     try {
-      const r = await fetch("/api/tarot/full", {
+      const r = await payFetch("tarot", "/api/tarot/full", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic, question, cards: picks.map((i) => ({ name: deck[i].card.name, reversed: deck[i].reversed })) }),
       });
       const j = await r.json();
-      if (r.status === 402) throw new Error("Checkout is opening soon. Your cards are saved on this page.");
+      if (r.status === 402) throw new Error("Payment is needed to unlock this reading. Your cards are saved on this page.");
       if (!r.ok) throw new Error(j.error || "Something went wrong. Please try again.");
       setFull(j);
     } catch (e: any) { setFullErr(e.message); } finally { setFullBusy(false); }

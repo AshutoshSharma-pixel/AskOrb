@@ -1,5 +1,7 @@
 "use client";
 
+import { payFetch } from "@/lib/checkout";
+
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
@@ -82,9 +84,9 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
     if (!people) return;
     setErr(""); setWriting(true);
     try {
-      const r = await fetch("/api/relationship", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ kind, ...people, mode: "report", history: getHistory() }) });
+      const r = await payFetch(kind, "/api/relationship", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ kind, ...people, mode: "report", history: getHistory() }) });
       const j = await r.json();
-      if (r.status === 402) throw new Error("Checkout is opening soon. Your details are saved on this page.");
+      if (r.status === 402) throw new Error("Payment is needed to unlock this report. Your details are saved on this page.");
       if (!r.ok) throw new Error(j.error || "Something went wrong. Please try again.");
       setResult(j);
       setTimeout(() => reportRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);

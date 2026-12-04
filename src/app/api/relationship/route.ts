@@ -1,16 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
+import { gate, consume } from "@/lib/entitlement";
 import { askJSON } from "@/lib/ai";
 import { buildReport } from "@/lib/reportFacts";
 import { buildPrompt } from "@/lib/reportPrompt";
 import { KINDS, REPORTS, type ReportKind, type ReportText } from "@/lib/reports";
 import { themesFor } from "@/lib/upsell";
 import type { Person } from "@/lib/relationship";
-
-// TODO(payments): verify a Razorpay / PayPal payment id before writing the report.
-// Until then the written report is available only in development.
-function isPaid() {
-  return process.env.NODE_ENV !== "production" || process.env.UNLOCK_REPORTS === "true";
-}
 
 function person(raw: any): Person | null {
   const b = raw?.birth;
@@ -43,14 +38,15 @@ export async function POST(req: NextRequest) {
   // Free preview: all numbers, no AI call.
   if (body.mode !== "report") return NextResponse.json({ data: built.data });
 
-  if (!isPaid()) return NextResponse.json({ error: "Payment required" }, { status: 402 });
+  const g = gate(req, kind);
+  if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });
 
   const hist = (Array.isArray(body.history) ? body.history : []).slice(-8).map((h: any) => String(h?.text || "").slice(0, 200)).join(" ");
   const themes = themesFor(hist);
   const prompt = buildPrompt(kind, p1.name, p2?.name, built.factText, themes);
   try {
     const text = await askJSON<ReportText>(prompt, 5200, "claude");
-    if (text && Array.isArray(text.sections) && text.sections.length) return NextResponse.json({ data: built.data, text });
+    if (text && Array.isArray(text.sections) && text.sections.length) return consume(NextResponse.json({ data: built.data, text }), g);
   } catch (e) {
     console.error("report writing failed", e);
   }

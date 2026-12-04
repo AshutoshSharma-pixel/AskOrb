@@ -1,19 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
+import { gate, consume } from "@/lib/entitlement";
 import { askJSON } from "@/lib/ai";
 import { DECK, CELTIC_POSITIONS } from "@/lib/deck";
 
 type Report = { title: string; sections: { heading: string; body: string }[]; closing: string };
 
-// TODO(payments): verify a Razorpay / PayPal payment id here. Until then the
-// full Celtic Cross reading is available only in development.
-function isPaid(_req: NextRequest) {
-  return process.env.NODE_ENV !== "production" || process.env.UNLOCK_REPORTS === "true";
-}
-
 const TOPICS = ["general", "love", "career", "money", "self"];
 
 export async function POST(req: NextRequest) {
-  if (!isPaid(req)) return NextResponse.json({ error: "Payment required" }, { status: 402 });
+  const g = gate(req, "tarot");
+  if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });
 
   const body = await req.json().catch(() => null);
   const raw = Array.isArray(body?.cards) ? body.cards : [];
@@ -66,7 +62,7 @@ Return JSON with this exact shape:
 
   try {
     const out = await askJSON<Report>(prompt, 3600, "claude");
-    if (out && Array.isArray(out.sections) && out.sections.length) return NextResponse.json(out);
+    if (out && Array.isArray(out.sections) && out.sections.length) return consume(NextResponse.json(out), g);
   } catch (e) {
     console.error("celtic report failed", e);
   }

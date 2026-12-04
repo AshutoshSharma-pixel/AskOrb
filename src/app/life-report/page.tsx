@@ -1,5 +1,7 @@
 "use client";
 
+import { payFetch } from "@/lib/checkout";
+
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
@@ -55,9 +57,9 @@ export default function LifeReportPage() {
     if (!birth) return;
     setErr(""); setWriting(true);
     try {
-      const r = await fetch("/api/life-report", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: form.name, birth, history }) });
+      const r = await payFetch("life", "/api/life-report", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: form.name, birth, history }) });
       const j = await r.json();
-      if (r.status === 402) throw new Error("Checkout is opening soon. Your details are saved on this page.");
+      if (r.status === 402) throw new Error("Payment is needed to unlock this report. Your details are saved on this page.");
       if (!r.ok) throw new Error(j.error || "Something went wrong. Please try again.");
       setReport(j);
       setTimeout(() => document.getElementById("report")?.scrollIntoView({ behavior: "smooth" }), 100);
