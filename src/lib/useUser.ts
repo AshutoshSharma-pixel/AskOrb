@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { getFirebaseApp } from "@/lib/firebase";
 
 export type AppUser = { sub: string; name: string; email: string; picture?: string };
 type State = { user: AppUser | null; ready: boolean; googleReady: boolean; dev: boolean; modal: boolean; pending: string | null; error: string };
@@ -40,15 +41,7 @@ export const setUser = (user: AppUser | null) => set({ user, modal: false, pendi
 
 // ---- Firebase Authentication ----
 async function firebase() {
-  const [{ initializeApp, getApps, getApp }, auth] = await Promise.all([import("firebase/app"), import("firebase/auth")]);
-  const app = getApps().length
-    ? getApp()
-    : initializeApp({
-        apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
-        authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
-        projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
-        appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID,
-      });
+  const [app, auth] = await Promise.all([getFirebaseApp(), import("firebase/auth")]);
   return { ...auth, auth: auth.getAuth(app) };
 }
 

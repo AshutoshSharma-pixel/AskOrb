@@ -3,6 +3,7 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
+import FirebaseAnalytics from "@/components/FirebaseAnalytics";
 import JsonLd from "@/components/JsonLd";
 import { SITE } from "@/lib/site";
 
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(60%_50%_at_50%_-10%,rgba(109,77,240,0.22),transparent),radial-gradient(40%_40%_at_90%_60%,rgba(233,207,152,0.06),transparent)]" />
         <JsonLd data={[{ "@context": "https://schema.org", "@type": "Organization", name: "AskOrb", url: SITE.url, logo: `${SITE.url}/reports/soulmate.jpg`, email: SITE.email }, { "@context": "https://schema.org", "@type": "WebSite", name: "AskOrb", url: SITE.url }]} />
         <SmoothScroll />
+        <FirebaseAnalytics />
         <Nav />
         <main>{children}</main>
         <Footer />
