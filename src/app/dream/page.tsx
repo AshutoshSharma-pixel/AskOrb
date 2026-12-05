@@ -134,15 +134,15 @@ export default function DreamPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-6 pt-36 pb-10 min-h-[80vh]">
-      <div className="flex items-center gap-3 mb-10">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-3 mb-10">
         {["Describe", "Reflect", "Report"].map((l, i) => {
           const active = (step === "write" && i === 0) || (step === "reading" && i === 1) || (step === "report" && i === 2);
           const done = (step === "reading" && i === 0) || (step === "report" && i < 2);
           return (
-            <div key={l} className="flex items-center gap-3">
+            <div key={l} className="flex items-center gap-2 sm:gap-3">
               <div className={`h-1.5 w-1.5 rounded-full ${active ? "bg-[var(--gold)] shadow-[0_0_12px_var(--gold)]" : done ? "bg-[var(--violet-soft)]" : "bg-white/15"}`} />
-              <span className={`text-xs tracking-[0.2em] uppercase ${active ? "text-white" : "text-[var(--muted)]"}`}>{l}</span>
-              {i < 2 && <div className="h-px w-8 bg-white/10" />}
+              <span className={`text-[11px] sm:text-xs tracking-[0.12em] sm:tracking-[0.2em] uppercase ${active ? "text-white" : "text-[var(--muted)]"}`}>{l}</span>
+              {i < 2 && <div className="h-px w-4 sm:w-8 bg-white/10" />}
             </div>
           );
         })}

@@ -13,7 +13,7 @@ const OrbScene = dynamic(() => import("./OrbScene"), {
 
 export default function Orb({ className = "" }: { className?: string }) {
   return (
-    <div className={`relative ${className}`} aria-hidden>
+    <div className={`${/\b(absolute|fixed)\b/.test(className) ? "" : "relative"} ${className}`} aria-hidden>
       <OrbScene />
     </div>
   );

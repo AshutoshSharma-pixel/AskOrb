@@ -138,7 +138,7 @@ export default function Nav() {
           </div>
         </nav>
         <div className="flex items-center gap-3">
-          <Link href="/ask" className="btn btn-ghost !py-2.5 !px-5 text-sm hidden sm:inline-flex">Ask the orb</Link>
+          <Link href="/ask" className="btn btn-ghost !py-2.5 !px-5 text-sm max-sm:!hidden">Ask the orb</Link>
           <button type="button" aria-expanded={menu} aria-controls="mobile-menu" onClick={() => setMenu((v) => !v)} className="sm:hidden rounded-full border border-[var(--line)] bg-[rgba(10,8,20,0.55)] px-4 py-2 text-sm">{menu ? "Close" : "Menu"}</button>
           <AuthButton />
         </div>
