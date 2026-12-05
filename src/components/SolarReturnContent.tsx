@@ -28,20 +28,38 @@ const SUN_HOUSE: [string, string][] = [
   ["12th", "Rest, solitude and the unseen. A quieter year of closing a chapter and recovering."],
 ];
 
+const ASC_SIGN: [string, string][] = [
+  ["Aries", "A direct, restless year. You act first and explain later, and starting things comes easily."],
+  ["Taurus", "A steady year about security, comfort and money. Progress is slow but lasting."],
+  ["Gemini", "A talkative, curious year with many short trips, messages and new contacts."],
+  ["Cancer", "A year centred on home, family and feelings. You are more protective and more sensitive."],
+  ["Leo", "A visible year. You want to create, lead and be noticed, and confidence runs high."],
+  ["Virgo", "A practical year of fixing, organising and improving routines and health."],
+  ["Libra", "A year of relationships and balance. Partners, deals and fairness take centre stage."],
+  ["Scorpio", "An intense year of depth, privacy and change. Hidden matters come to the surface."],
+  ["Sagittarius", "An expansive year of travel, study and big ideas. You aim for the horizon."],
+  ["Capricorn", "A serious, goal-driven year. Work, status and long-term structure come first."],
+  ["Aquarius", "An independent year of friends, causes and new ways of doing things."],
+  ["Pisces", "A dreamy, intuitive year. Rest, imagination and compassion matter more than pace."],
+];
+
 export default function SolarReturnContent() {
   const d = SR.date;
   return (
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
         {[
-          ["quick-answer", "Quick answer"],
+          ["quick-answer", "What it is"],
+          ["key-facts", "Key facts"],
           ["timing", "When it happens"],
           ["location", "Which location"],
-          ["ascendant", "Ascendant"],
+          ["ascendant", "Ascendant meaning"],
           ["sun-house", "Sun in the houses"],
           ["moon", "Moon and planets"],
           ["read", "How to read it"],
           ["relocation", "Relocation"],
+          ["example", "Worked example"],
+          ["birthday", "Birthday plan"],
           ["thirty-three", "The 33-year echo"],
           ["vs-transit", "vs birthday transit"],
           ["birth-time", "Birth time"],
@@ -52,7 +70,7 @@ export default function SolarReturnContent() {
       </nav>
 
       <section id="quick-answer">
-        <h2 className={H2}>What a Western solar return calculator does</h2>
+        <h2 className={H2}>What is a solar return in astrology, and what this calculator does</h2>
         <p className={P}>
           A solar return is a chart cast for the exact moment each year when the Sun comes back to the degree, minute and second it held at your birth. It is read as a map of the year from one birthday to the next. This calculator finds that moment from your birth data and draws the chart for the place you choose, with the Ascendant, the Sun house and the Moon.
         </p>
@@ -62,6 +80,21 @@ export default function SolarReturnContent() {
         <p className={P}>
           Most pages explain the idea and stop. To show what actually happens, we calculated {N} real births with the Swiss Ephemeris and found their solar returns for every age from 1 to {SR.ages}. The tables below come from that run. They answer questions that are usually left to opinion: how often the return lands on your birthday, how far you must travel to change the chart, and why the Ascendant echoes your natal one around age 33. Read it together with your <Link href="/birth-chart" className={A}>birth chart</Link> and your <Link href="/rising-sign" className={A}>rising sign</Link>.
         </p>
+      </section>
+
+
+      <section id="key-facts">
+        <h2 className={H2}>Solar return key facts</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]">
+          <li>A solar return happens once a year, when the Sun returns to its exact natal degree, minute and second.</li>
+          <li>The return falls on the birthday in {pct(d.same)} of cases, the day before in {pct(d.before)} and the day after in {pct(d.after)}.</li>
+          <li>The return moment arrives about 5 hours 49 minutes later each year, and the leap day pulls it back every fourth year.</li>
+          <li>The Sun sign never changes in a return chart. The Ascendant, Midheaven and houses depend on the place you choose.</li>
+          <li>The Sun lands in a different house from your natal Sun in about {pct(100 - SR.sameHousePl)} of returns.</li>
+          <li>Moving 15 degrees of longitude, about one hour of clock time, changes the Sun house in roughly half of cases.</li>
+          <li>Around age 33 the return Ascendant comes back within 10 degrees of the natal one in {pct(SR.asc[2][2])} of charts.</li>
+          <li>The return is read for the year from one birthday to the next. A lunar return covers about a month.</li>
+        </ul>
       </section>
 
       <section id="timing">
@@ -95,17 +128,31 @@ export default function SolarReturnContent() {
       </section>
 
       <section id="ascendant">
-        <h2 className={H2}>The solar return Ascendant</h2>
+        <h2 className={H2}>Solar return Ascendant meaning</h2>
         <p className={P}>
           The Ascendant is the sign rising at the return moment, and most astrologers treat it as the tone of the year: how you come across, what you reach for first and what the world seems to ask of you. Look at the ruler of that sign too. Its sign, house and aspects show where the year&apos;s main energy goes. If you want the ruler of your natal Ascendant, use the <Link href="/chart-ruler-calculator" className={A}>chart ruler calculator</Link>.
         </p>
         <p className={P}>
           Because the return moves later in the day each year, the Ascendant advances too. It sweeps through the zodiac in a steady pattern, which leads to a curious echo with your natal chart that we measured in the section on the 33-year cycle below.
         </p>
+
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[480px] text-left text-sm">
+            <thead><tr className="border-b border-white/10 text-[#9c93bb]"><th className={TH}>Rising sign in the return</th><th className={TH}>Tone of the year</th></tr></thead>
+            <tbody>
+              {ASC_SIGN.map(([sg, t]) => (
+                <tr key={sg} className="border-b border-white/5 align-top"><td className="py-2 pr-3">{sg}</td><td className="py-2 pr-3 text-[#cfc6ea]">{t}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={P}>
+          These are broad themes, so treat them as a starting point and not a verdict. The same sign rising in two different years will feel different because the planets in the return chart, and the houses they fall in, change.
+        </p>
       </section>
 
       <section id="sun-house">
-        <h2 className={H2}>The Sun in the houses of your solar return</h2>
+        <h2 className={H2}>Solar return Sun in the houses</h2>
         <p className={P}>
           The Sun in a solar return is in the same sign and degree as your natal Sun, so the sign never changes. What changes is the house, and that is the single most quoted placement in a return chart. It shows where the year&apos;s attention and energy collect.
         </p>
@@ -139,7 +186,7 @@ export default function SolarReturnContent() {
       </section>
 
       <section id="read">
-        <h2 className={H2}>How to read a solar return chart</h2>
+        <h2 className={H2}>How to read a solar return chart, step by step</h2>
         <p className={P}>
           A simple order works well. First, read the return chart on its own: the Ascendant sign, the ruler of the Ascendant and its house, then the Sun house, the Moon and any planet near an angle. Second, look for repeating themes, because an idea that shows up in three places counts for more than a single placement. Third, overlay the return on your natal chart. Note which natal houses the return planets fall in, and where the return angles fall in the natal chart, since a return planet on a natal angle or planet tends to stand out.
         </p>
@@ -149,7 +196,7 @@ export default function SolarReturnContent() {
       </section>
 
       <section id="relocation">
-        <h2 className={H2}>How far do you have to travel to change the chart</h2>
+        <h2 className={H2}>Solar return relocation: how far do you have to travel to change the chart</h2>
         <p className={P}>
           Relocation is the idea of being somewhere else on your birthday to move the angles and houses. Planet signs and aspects never change. The question is how far you need to go to move a planet into a different house, so we measured it. For every return in our sample we moved the location east or west and checked whether the Sun landed in a different house.
         </p>
@@ -188,6 +235,27 @@ export default function SolarReturnContent() {
         </div>
         <p className={P}>
           Age 33 stands out: {pct(SR.asc[2][2])} of charts have the return Ascendant within 10 degrees of the natal one. Ages outside this list show no such pattern. This is a calculation of geometry at the birthplace, and astrologers read such years as a time when your natal themes return. The numbers use the birthplace. If you are somewhere else on your birthday, the echo shifts with the longitude.
+        </p>
+      </section>
+
+
+      <section id="example">
+        <h2 className={H2}>A worked example of reading a solar return</h2>
+        <p className={P}>
+          Suppose a return chart has Libra rising, the Sun in the 10th house and the Moon in the 4th. Libra rising sets a tone of partnership and balance. The ruler, Venus, then shows where that theme plays out. The Sun in the 10th puts career and public life in the spotlight, and the Moon in the 4th pulls feeling toward home and family. The tension between the 10th and the 4th, work against home, is the central question of that year.
+        </p>
+        <p className={P}>
+          Then check the overlay. If the return Sun falls in your natal 6th house, the career focus runs through daily work and routine. If a return planet sits on a natal angle, give it extra weight. The point is to look for the theme that repeats, and not to read each placement alone. Open your <Link href="/birth-chart" className={A}>birth chart</Link> next to the return and compare the houses.
+        </p>
+      </section>
+
+      <section id="birthday">
+        <h2 className={H2}>Planning your birthday around your solar return</h2>
+        <p className={P}>
+          Some people travel on their birthday to move the return angles, and others stay home and use the return as a planning prompt. If you want to try relocation, work out your return moment first, check the time zone of your destination, and compare the charts for a few cities. The relocation table above shows how far you need to go: a short trip within the same time zone seldom moves the Sun house, and a long trip across several does.
+        </p>
+        <p className={P}>
+          A simple routine is to read the chart a week before your birthday, write down the three themes that repeat, and revisit them each season. Pair this with your yearly <Link href="/transit-calculator" className={A}>transits</Link> for dates, and check slower cycles such as the <Link href="/secondary-progressions-calculator" className={A}>secondary progressions</Link> and the <Link href="/astrocartography-calculator" className={A}>astrocartography map</Link> if you are choosing a place.
         </p>
       </section>
 

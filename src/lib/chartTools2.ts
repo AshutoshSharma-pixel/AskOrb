@@ -222,8 +222,8 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
   },
   "/solar-return-calculator": {
     path: "/solar-return-calculator", mode: "none", widget: "solar",
-    title: "Western Solar Return Calculator: Birthday Chart, Ascendant and Sun House", h1: "Western solar return calculator: your birthday chart, Ascendant and Sun house", eyebrow: "Solar return",
-    description: "Free tropical solar return calculator. Find the exact moment the Sun returns to its birth degree, then see the Ascendant, Sun house and Moon, with stats from 2,500 real charts.",
+    title: "Western Solar Return Calculator: Free Birthday Chart", h1: "Western solar return calculator: your birthday chart, Ascendant and Sun house", eyebrow: "Solar return",
+    description: "Free solar return chart calculator. Find your exact return moment, solar return Ascendant, Sun house and Moon for any city, with stats from 2,500 real charts.",
     lead: "A solar return chart is cast for the exact moment the Sun returns to its natal degree each year. Enter your birth details to see the return moment, Ascendant, Sun house and Moon.",
     short: { q: "What is a solar return chart?", a: "A solar return chart is cast for the moment the Sun returns to the exact degree, minute and second it had at your birth. It lands on your birthday or a day either side, and astrologers read it as a map of the year until the next birthday." },
     sections: [],
