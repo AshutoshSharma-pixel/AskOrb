@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SignInCard } from "@/components/AuthButton";
 import { useUser, signOut } from "@/lib/useUser";
+import ConfirmDialog from "@/components/ConfirmDialog";
 
 type Entry = { id: string; type: string; title: string; text: string; at: string };
 const LABEL: Record<string, string> = { dream: "Dream", tarot: "Tarot", oracle: "Oracle", chart: "Chart", note: "Note" };
@@ -17,6 +18,9 @@ export default function JournalClient() {
   const [title, setTitle] = useState("");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
+  const [wipeOpen, setWipeOpen] = useState(false);
+  const [wiping, setWiping] = useState(false);
+  const [wipeErr, setWipeErr] = useState("");
 
   useEffect(() => {
     if (!user) { setEntries(null); return; }
@@ -39,9 +43,18 @@ export default function JournalClient() {
   }
 
   async function wipe() {
-    if (!confirm("Delete your whole journal and account record? This cannot be undone.")) return;
-    await fetch("/api/account", { method: "DELETE" }).catch(() => {});
-    await signOut();
+    setWiping(true);
+    setWipeErr("");
+    try {
+      const r = await fetch("/api/account", { method: "DELETE" });
+      if (!r.ok) throw new Error("failed");
+      await signOut();
+      setWipeOpen(false);
+    } catch {
+      setWipeErr("Something went wrong. Please try again.");
+    } finally {
+      setWiping(false);
+    }
   }
 
   const shown = (entries || []).filter((e) => filter === "all" || e.type === filter);
@@ -92,11 +105,22 @@ export default function JournalClient() {
           </div>
 
           <div className="mt-16 border-t border-[var(--line)] pt-6 text-sm text-[var(--muted)]">
-            <button onClick={wipe} className="text-[#ff9aa8] hover:underline">Delete my account data</button>
+            <button onClick={() => { setWipeErr(""); setWipeOpen(true); }} className="text-[#ff9aa8] hover:underline">Delete my account data</button>
             <span className="ml-3">Removes your journal and account record for good.</span>
           </div>
         </>
       )}
+      <ConfirmDialog
+        open={wipeOpen}
+        title="Delete your account data?"
+        body="This permanently erases your whole journal and your account record. It cannot be undone."
+        confirmLabel="Delete everything"
+        confirmWord="DELETE"
+        busy={wiping}
+        error={wipeErr}
+        onConfirm={wipe}
+        onCancel={() => setWipeOpen(false)}
+      />
     </div>
   );
 }
