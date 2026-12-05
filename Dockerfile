@@ -23,7 +23,8 @@ ARG NEXT_PUBLIC_GOOGLE_CLIENT_ID
 ARG NEXT_PUBLIC_SITE_URL=https://askorbs.com
 ARG NEXT_PUBLIC_SUPPORT_EMAIL=support@askorbs.com
 ENV NEXT_TELEMETRY_DISABLED=1
-RUN npm run build
+# build.public.env holds only public Firebase web config (safe to commit)
+RUN set -a && . ./build.public.env && set +a && npm run build
 
 FROM node:22-bookworm-slim AS run
 WORKDIR /app
