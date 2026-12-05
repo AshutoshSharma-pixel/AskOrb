@@ -8,9 +8,9 @@ const FE0E = "︎"; // force text (not emoji) presentation
 export const GLYPH: Record<string, string> = {
   Sun: "☉" + FE0E, Moon: "☽" + FE0E, Mercury: "☿" + FE0E, Venus: "♀" + FE0E, Mars: "♂" + FE0E, Jupiter: "♃" + FE0E, Saturn: "♄" + FE0E,
   Uranus: "♅" + FE0E, Neptune: "♆" + FE0E, Pluto: "♇" + FE0E, "North Node": "☊" + FE0E, "South Node": "☋" + FE0E,
-  Chiron: "Ch", Lilith: "Li", Vertex: "Vx", Ceres: "⚳" + FE0E, Pallas: "⚴" + FE0E, Juno: "⚵" + FE0E, Vesta: "⚶" + FE0E, "Part of Fortune": "⊗", Ascendant: "AC", Descendant: "DC", Midheaven: "MC",
+  Chiron: "Ch", Lilith: "Li", "True Lilith": "Li", "Mean North Node": "NN", Vertex: "Vx", Ceres: "⚳" + FE0E, Pallas: "⚴" + FE0E, Juno: "⚵" + FE0E, Vesta: "⚶" + FE0E, "Part of Fortune": "⊗", Ascendant: "AC", Descendant: "DC", Midheaven: "MC",
 };
-export const nameOf = (key: string) => (key === "Lilith" ? "Black Moon Lilith" : key);
+export const nameOf = (key: string) => (key === "Lilith" ? "Black Moon Lilith" : key === "True Lilith" ? "True Black Moon Lilith" : key === "Mean North Node" ? "Mean North Node" : key);
 export const ord = (n: number) => (n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
 
 export const HOUSES: { theme: string; topics: string }[] = [

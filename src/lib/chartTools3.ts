@@ -3,7 +3,7 @@ import type { ToolPageDef } from "./chartTools";
 
 const std = (extra: { q: string; a: string }[]) => [
   ...extra,
-  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. The sidereal zodiac used in Vedic astrology is about 24 degrees behind, so many placements fall in a different sign." },
+  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. Sidereal zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
   { q: "Is this calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
 ];
 const OK = "Astrology is offered for entertainment and self-reflection and is not scientifically validated.";
@@ -133,12 +133,12 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     sections: [
       { h: "Why the dates change slightly", p: ["The Sun enters each sign at a precise moment that falls on a slightly different day and hour each year, because the calendar year is not exactly the length of the Earth's orbit. Leap years shift the dates back again.", "If you were born within a day of a sign boundary, the date alone may not decide your sun sign. The calculator above flags this and shows the exact moment of the change in UTC."] },
       { h: "Sun sign, Moon sign and Rising sign", p: ["Your sun sign describes your core identity and is the sign most people mean when they ask what their zodiac sign is. It is one of the Big 3: the Moon sign describes your emotional nature and the Rising sign your outward manner.", "To find all three you need your birth time and place. The Big 3 calculator does that, and the full birth chart calculator adds every planet."] },
-      { h: "Tropical zodiac note", p: ["This calculator uses the tropical zodiac, which is the Western standard and is tied to the seasons. The sidereal zodiac used in Vedic astrology gives a different sign for most people, because it is about 24 degrees behind."] },
+      { h: "Tropical zodiac note", p: ["This calculator uses the tropical zodiac, which is the Western standard and is tied to the seasons. Sidereal zodiacs, which some traditions use, are about 24 degrees behind and give a different sign for most people."] },
     ],
     faq: [
       { q: "What if I was born on the cusp?", a: "Check the exact moment the Sun changed sign, shown by the calculator. If you were born before it, you are the earlier sign, and if after, the later one. Convert your birth time to UTC to compare." },
       { q: "Do I need my birth time?", a: "Not for the sun sign, except on a cusp day. The Moon and Rising signs do need a time." },
-      { q: "Why is my sign different from what I was told?", a: "Many horoscope sources use rounded dates, and the true date of a sign change shifts by a day from year to year. Sidereal astrology also uses different signs." },
+      { q: "Why is my sign different from what I was told?", a: "Many horoscope sources use rounded dates, and the true date of a sign change shifts by a day from year to year. Some traditions also use a different zodiac, which gives different signs." },
       { q: "Is there a 13th sign?", a: "No. Ophiuchus is a constellation the Sun passes through, but Western astrology uses twelve signs defined by the seasons rather than constellations." },
       { q: "Does my sun sign tell me everything?", a: "No. It is one placement out of many, so a full birth chart gives a fuller picture." },
     ],
@@ -176,7 +176,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
       { q: "What if I have no planets in an element?", a: "It is common. Astrologers read it as a quality you may find less natural or may seek in other people." },
       { q: "Does the count include the Rising sign?", a: "No. This tool counts the ten planets from the Sun to Pluto, so no birth time is needed." },
       { q: "Is the dominant element the same as my Sun element?", a: "Not always. Your Sun sign is one placement, while the dominant element comes from all ten." },
-      { q: "Are the elements the same in Vedic astrology?", a: "The element groups are the same, but the sidereal zodiac places many planets in different signs." },
+      { q: "What do the four elements mean in western astrology?", a: "Fire signs (Aries, Leo, Sagittarius) are energetic and expressive, earth signs (Taurus, Virgo, Capricorn) practical and steady, air signs (Gemini, Libra, Aquarius) social and mental, and water signs (Cancer, Scorpio, Pisces) emotional and intuitive. The balance in your chart shows which style you lean on." },
     ],
     related: ["/birth-chart", "/big-3", "/natal-retrograde-calculator"],
   },
@@ -302,7 +302,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
       { q: "What is the decan of 15 degrees Aries?", a: "The second decan, which is ruled by the Sun in the Chaldean system." },
       { q: "Do I need my birth time?", a: "No for planets other than the Moon, which can change decan within a day. A time adds the Ascendant and Midheaven." },
       { q: "What is the difference between Chaldean and triplicity decans?", a: "The Chaldean decans follow the order of the seven planets. The triplicity decans use the signs of the same element." },
-      { q: "Are decans used in Vedic astrology?", a: "Vedic astrology uses a related division called drekkana, which is calculated differently." },
+      { q: "How are decans used in western astrology?", a: "A decan is a ten-degree slice of a sign, so each sign has three. Each decan carries a sub-ruling planet, which adds a second flavour to the sign and helps tell apart people who share a Sun sign." },
     ],
     related: ["/sun-sign-calculator", "/big-3", "/birth-chart"],
   },

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import BirthChartTool from "@/components/BirthChartTool";
 import SynastryTool from "@/components/SynastryTool";
 import SaturnReturnTool from "@/components/SaturnReturnTool";
@@ -12,11 +13,26 @@ import ProgressionsTool from "@/components/ProgressionsTool";
 import AstroMapTool from "@/components/AstroMapTool";
 import { linkify } from "@/lib/linkify";
 import ReportCTA from "@/components/ReportCTA";
+import SaturnReturnContent from "@/components/SaturnReturnContent";
+import ChironContent from "@/components/ChironContent";
+import LilithContent from "@/components/LilithContent";
+import RisingSignContent from "@/components/RisingSignContent";
+import MoonSignContent from "@/components/MoonSignContent";
+import BigThreeContent from "@/components/BigThreeContent";
+import NorthNodeContent from "@/components/NorthNodeContent";
 import JsonLd from "@/components/JsonLd";
 import { SIGNS } from "@/lib/chart";
 import { ZODIAC } from "@/lib/zodiac";
 import { SITE } from "@/lib/site";
 import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE, RISE_MINUTES } from "@/lib/chartTools";
+
+const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": () => <SaturnReturnContent />,
+  "/chiron-calculator": () => <ChironContent />,
+  "/lilith-calculator": () => <LilithContent />,
+  "/north-node-calculator": () => <NorthNodeContent />,
+  "/rising-sign": () => <RisingSignContent />,
+  "/moon-sign": () => <MoonSignContent />,
+  "/big-3": () => <BigThreeContent /> };
 
 export default function ToolPage({ path }: { path: string }) {
   const t = TOOLS[path];
@@ -60,6 +76,8 @@ export default function ToolPage({ path }: { path: string }) {
           {s.p.map((p, i) => <p key={i} className="mt-3 leading-[1.8] text-[#d8d3e6]">{linkify(p, path, used)}</p>)}
         </section>
       ))}
+
+      {EXTRA[path]?.()}
 
       {t.riseTable && (
         <section className="mt-12" aria-label="How long each sign rises">

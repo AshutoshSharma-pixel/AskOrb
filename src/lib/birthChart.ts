@@ -4,7 +4,7 @@ import { buildNatal, within, get, RULER, type Pt } from "./relationship";
 import { SIGNS, longitudeOf, ascendantLon, localToUTC, type SignName } from "./chart";
 import { dignityOf, moonPhase } from "./chartReading";
 import { pos } from "./astroTools";
-import { swissHouses } from "./swiss";
+import { swissHouses, swissCalc } from "./swiss";
 import { houseIn } from "./relationship";
 import { signOf } from "./chart";
 import type { AspectOut, ChartResult, HouseOut, Insights, PointOut, RisingRange, Uncertainty } from "./birthChartTypes";
@@ -185,6 +185,8 @@ export function computeBirthChart(inp: BirthInput): ChartResult {
     const hs = swissHouses(utc, inp.lat, inp.lon, "P") ?? swissHouses(utc, inp.lat, inp.lon, "W");
     if (hs?.vertex !== undefined) extras.push(mkExtra("Vertex", hs.vertex));
   }
+  { const mn = swissCalc("MeanNode", utc); if (mn) extras.push(mkExtra("Mean North Node", mn.lon)); }
+  { const tl = swissCalc("TrueLilith", utc); if (tl) extras.push(mkExtra("True Lilith", tl.lon)); }
   for (const body of ["Ceres", "Pallas", "Juno", "Vesta"] as const) {
     try { const r = pos(body, utc); extras.push(mkExtra(body, r.lon, r.speed < 0)); } catch { /* asteroid ephemeris unavailable */ }
   }

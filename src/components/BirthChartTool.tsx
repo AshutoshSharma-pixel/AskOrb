@@ -39,6 +39,8 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState("");
   const [res, setRes] = useState<ChartResult | null>(null);
+  const [nodeMean, setNodeMean] = useState(false);
+  const [lilithType, setLilithType] = useState<"mean" | "true">("mean");
   const [system, setSystem] = useState<"placidus" | "whole">("placidus");
   const [copied, setCopied] = useState("");
   const out = useRef<HTMLDivElement>(null);
@@ -307,17 +309,22 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
             })()}
 
             {mode === "focus" && focus ? (() => {
-              const fp = P(focus);
+              const lk = focus === "Lilith" && lilithType === "true" ? "True Lilith" : focus === "North Node" && nodeMean ? "Mean North Node" : focus;
+              const fp = P(lk);
               if (!fp) return <section className="glass p-6"><p className="text-sm">The {focus} needs an exact birth time and place. Add your birth time above and calculate again.</p></section>;
               const z = bySign(fp.sign), h = hOf(fp), change = u?.planets?.[focus];
               return (
                 <section aria-label={`${focus} sign`} className="glass p-6">
-                  <div className="eyebrow">{nameOf(focus)} sign</div>
+                  {focus === "Lilith" && <div className="no-print mb-3 inline-flex overflow-hidden rounded-full border border-[var(--line)] text-sm" role="group" aria-label="Lilith type"><button type="button" aria-pressed={lilithType === "mean"} onClick={() => setLilithType("mean")} className={`px-4 py-1.5 ${lilithType === "mean" ? "bg-white/15" : ""}`}>Mean Lilith</button><button type="button" aria-pressed={lilithType === "true"} onClick={() => setLilithType("true")} className={`px-4 py-1.5 ${lilithType === "true" ? "bg-white/15" : ""}`}>True Lilith</button></div>}
+                  {focus === "North Node" && <div className="no-print mb-3 inline-flex overflow-hidden rounded-full border border-[var(--line)] text-sm" role="group" aria-label="Node type"><button type="button" aria-pressed={!nodeMean} onClick={() => setNodeMean(false)} className={`px-4 py-1.5 ${!nodeMean ? "bg-white/15" : ""}`}>True Node</button><button type="button" aria-pressed={nodeMean} onClick={() => setNodeMean(true)} className={`px-4 py-1.5 ${nodeMean ? "bg-white/15" : ""}`}>Mean Node</button></div>}
+                  <div className="eyebrow">{nameOf(lk)} sign</div>
                   <div className="font-display mt-2 text-4xl"><span aria-hidden>{z.glyph}</span> {fp.sign}</div>
                   <div className="text-sm text-[var(--muted)]">{fmt(fp)}{fp.retro ? " · retrograde ℞" : ""}{h ? ` · ${ord(h)} house` : ""}</div>
                   <p className="mt-4 leading-relaxed">{placementReading(focus, fp.sign, h)}</p>
                   <Link href={`/astrology/${z.slug}`} className="mt-3 inline-block text-sm text-[var(--gold)] underline-offset-4 hover:underline">{fp.sign} in depth</Link>
-                  {change && <p className="mt-4 text-xs text-[#e6c77a]">{nameOf(focus)} changed sign on this date ({change.signs[0]} to {change.signs[1]} around {change.at} local time). Without a birth time we show the noon position, so confirm with an exact time.</p>}
+                  {lk === "Mean North Node" && <p className="mt-3 text-xs text-[var(--muted)]">Mean Node is the smoothed average position. It differs from the True Node by about one degree on average and sits in a different sign for roughly 3 births in 100.</p>}
+                  {lk === "True Lilith" && <p className="mt-3 text-xs text-[var(--muted)]">True Lilith is the osculating lunar apogee. It swings around the mean position and can differ from it by up to about 30 degrees, so it needs your exact birth time to be reliable.</p>}
+                  {change && lk === focus && <p className="mt-4 text-xs text-[#e6c77a]">{nameOf(focus)} changed sign on this date ({change.signs[0]} to {change.signs[1]} around {change.at} local time). Without a birth time we show the noon position, so confirm with an exact time.</p>}
                   <div className="no-print mt-5 flex flex-wrap gap-3"><Link href={`/birth-chart?${shareUrl.split("?")[1]}`} className="btn btn-primary !py-2.5 text-sm">See my full birth chart</Link><Link href={`/big-3?${shareUrl.split("?")[1]}`} className="btn !py-2.5 text-sm">My Big 3</Link></div>
                 </section>
               );

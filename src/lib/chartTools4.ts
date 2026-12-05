@@ -4,7 +4,7 @@ import type { ToolPageDef } from "./chartTools";
 const OK = "Astrology is offered for entertainment and self-reflection and is not scientifically validated.";
 const std = (extra: { q: string; a: string }[]) => [
   ...extra,
-  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. The sidereal zodiac used in Vedic astrology is about 24 degrees behind, so many placements fall in a different sign." },
+  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. Sidereal zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
   { q: "Is this calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
 ];
 

@@ -30,7 +30,7 @@ export const swissMode = (): "swiss" | "moshier" | null => (load() ? (filesFound
 
 const jdUT = (d: Date) => d.getTime() / 86400000 + 2440587.5;
 
-export type SwBody = "Sun" | "Moon" | "Mercury" | "Venus" | "Mars" | "Jupiter" | "Saturn" | "Uranus" | "Neptune" | "Pluto" | "TrueNode" | "MeanNode" | "Lilith" | "Chiron" | "Juno" | "Ceres" | "Pallas" | "Vesta";
+export type SwBody = "Sun" | "Moon" | "Mercury" | "Venus" | "Mars" | "Jupiter" | "Saturn" | "Uranus" | "Neptune" | "Pluto" | "TrueNode" | "MeanNode" | "Lilith" | "TrueLilith" | "Chiron" | "Juno" | "Ceres" | "Pallas" | "Vesta";
 
 export function swissCalc(body: SwBody, date: Date): { lon: number; speed: number } | null {
   const m = load();
@@ -38,7 +38,7 @@ export function swissCalc(body: SwBody, date: Date): { lon: number; speed: numbe
   const c = m.constants;
   const ids: Record<SwBody, number> = {
     Sun: c.SE_SUN, Moon: c.SE_MOON, Mercury: c.SE_MERCURY, Venus: c.SE_VENUS, Mars: c.SE_MARS, Jupiter: c.SE_JUPITER, Saturn: c.SE_SATURN,
-    Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG,
+    Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG, TrueLilith: c.SE_OSCU_APOG,
     Chiron: c.SE_CHIRON, Juno: c.SE_JUNO, Ceres: c.SE_CERES, Pallas: c.SE_PALLAS, Vesta: c.SE_VESTA,
   };
   try {
@@ -72,7 +72,7 @@ export function swissEquatorial(body: SwBody, date: Date): { ra: number; dec: nu
   const c = m.constants;
   const ids: Record<SwBody, number> = {
     Sun: c.SE_SUN, Moon: c.SE_MOON, Mercury: c.SE_MERCURY, Venus: c.SE_VENUS, Mars: c.SE_MARS, Jupiter: c.SE_JUPITER, Saturn: c.SE_SATURN,
-    Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG,
+    Uranus: c.SE_URANUS, Neptune: c.SE_NEPTUNE, Pluto: c.SE_PLUTO, TrueNode: c.SE_TRUE_NODE, MeanNode: c.SE_MEAN_NODE, Lilith: c.SE_MEAN_APOG, TrueLilith: c.SE_OSCU_APOG,
     Chiron: c.SE_CHIRON, Juno: c.SE_JUNO, Ceres: c.SE_CERES, Pallas: c.SE_PALLAS, Vesta: c.SE_VESTA,
   };
   try {
