@@ -7,23 +7,37 @@ const FROM = { name: "AskOrb", email: process.env.EMAIL_FROM || "hello@askorbs.c
 const ENT: Record<string, string> = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ENT[c]);
 
-// Dark and gold, matching the site. Inline styles only, because email clients ignore most CSS.
-function layout(title: string, bodyHtml: string, cta?: { label: string; href: string }) {
+// Dark, violet and gold, matching the site. Inline styles and tables only, because email clients ignore most CSS.
+const SERIF = "'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif";
+const SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
+
+function layout(title: string, bodyHtml: string, opts: { cta?: { label: string; href: string }; hero?: boolean; preheader?: string } = {}) {
+  const { cta, hero, preheader } = opts;
   const button = cta
-    ? `<p style="margin:28px 0 0"><a href="${esc(cta.href)}" style="display:inline-block;background:#e9cf98;color:#14102a;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px">${esc(cta.label)}</a></p>`
+    ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:30px 0 4px"><tr><td bgcolor="#e9cf98" style="border-radius:999px"><a href="${esc(cta.href)}" style="display:inline-block;padding:14px 30px;font-family:${SANS};font-size:15px;font-weight:600;color:#14102a;text-decoration:none;border-radius:999px">${esc(cta.label)}</a></td></tr></table>`
     : "";
-  return `<!doctype html><html><body style="margin:0;background:#07060d;font-family:Georgia,'Times New Roman',serif">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#07060d"><tr><td align="center" style="padding:32px 16px">
-<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;width:100%;background:#100d20;border:1px solid #2a2450;border-radius:20px">
-<tr><td style="padding:36px 32px">
-<p style="margin:0 0 6px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#e9cf98">AskOrb</p>
-<h1 style="margin:0 0 18px;font-size:26px;line-height:1.25;color:#f4efe6;font-weight:normal">${esc(title)}</h1>
-<div style="font-size:16px;line-height:1.65;color:#cfc8e6">${bodyHtml}${button}</div>
+  const heroRow = hero
+    ? `<tr><td style="padding:0;line-height:0"><img src="${SITE.url}/email/orb.png" width="560" alt="" style="display:block;width:100%;max-width:560px;height:auto;border:0;border-radius:20px 20px 0 0"></td></tr>`
+    : "";
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark"><title>${esc(title)}</title></head>
+<body style="margin:0;padding:0;background:#07060d">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#07060d">${esc(preheader || title)}&#8199;&#847;&#8199;&#847;&#8199;&#847;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#07060d" style="background:#07060d"><tr><td align="center" style="padding:28px 14px">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" bgcolor="#0d0b18" style="max-width:560px;width:100%;background:#0d0b18;border:1px solid #241f45;border-radius:20px">
+<tr><td align="center" style="padding:26px 32px 22px;font-family:${SANS};font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#e9cf98">&#9790;&nbsp; AskOrb &nbsp;&#9788;</td></tr>
+${heroRow}
+<tr><td style="padding:34px 36px 8px;font-family:${SERIF}">
+<h1 style="margin:0 0 18px;font-size:30px;line-height:1.2;font-weight:normal;color:#f4efe6;letter-spacing:-.01em">${esc(title)}</h1>
+<div style="font-size:17px;line-height:1.7;color:#cbc4e3">${bodyHtml}</div>
+${button}
 </td></tr>
-<tr><td style="padding:0 32px 28px;font-size:12px;line-height:1.6;color:#8b84a8;font-family:Arial,sans-serif">
+<tr><td style="padding:26px 36px 0"><div style="height:1px;background:#241f45;line-height:1px;font-size:1px">&nbsp;</div></td></tr>
+<tr><td style="padding:20px 36px 30px;font-family:${SANS};font-size:12px;line-height:1.7;color:#8f8aa3">
 AskOrb readings are for reflection and entertainment and are not scientifically validated.<br>
-Questions? Reply to this email or write to ${esc(SITE.email)}.
-</td></tr></table></td></tr></table></body></html>`;
+Questions? Just reply to this email or write to <a href="mailto:${esc(SITE.email)}" style="color:#b9a6ff;text-decoration:none">${esc(SITE.email)}</a>.<br>
+<a href="${SITE.url}" style="color:#b9a6ff;text-decoration:none">askorbs.com</a>
+</td></tr></table>
+</td></tr></table></body></html>`;
 }
 
 export async function sendEmail(to: string, subject: string, html: string): Promise<boolean> {
@@ -44,16 +58,26 @@ export async function sendEmail(to: string, subject: string, html: string): Prom
   }
 }
 
+function featureRow(label: string, text: string, href: string) {
+  return `<tr><td style="padding:0 0 12px"><a href="${esc(href)}" style="display:block;text-decoration:none;background:#14112a;border:1px solid #2a2450;border-radius:14px;padding:16px 18px"><span style="display:block;font-family:${SANS};font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#e9cf98;margin-bottom:6px">${esc(label)}</span><span style="display:block;font-family:${SERIF};font-size:15px;line-height:1.55;color:#cbc4e3">${esc(text)}</span></a></td></tr>`;
+}
+
 export function sendWelcome(to: string, name: string) {
   const first = esc((name || "").split(" ")[0] || "there");
-  const body = `<p style="margin:0 0 14px">Hi ${first}, welcome. Your account is ready.</p>
-<p style="margin:0 0 14px">Here is where to begin: describe a dream, draw a tarot card, or ask the orb about your birth chart. Anything you save lands in your private journal.</p>
-<p style="margin:0">Take what resonates and leave the rest.</p>`;
-  return sendEmail(to, "Welcome to AskOrb", layout("Welcome to AskOrb", body, { label: "Open AskOrb", href: SITE.url }));
+  const body = `<p style="margin:0 0 16px">Hi ${first}, welcome to the orb.</p>
+<p style="margin:0 0 22px">This is a quiet corner of the internet for looking inward. Bring a dream, a question or your birth details, and we will read them as a mirror for reflection, never as fate. Three places to begin:</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+${featureRow("Dreams", "Describe last night and get a reading that ties the symbols to how it felt.", `${SITE.url}/dream`)}
+${featureRow("Tarot", "Draw one card or three, and read them as a story about right now.", `${SITE.url}/tarot`)}
+${featureRow("Your birth chart", "Calculated with Swiss Ephemeris, the same engine professional astrologers use.", `${SITE.url}/birth-chart`)}
+</table>
+<p style="margin:10px 0 0;font-size:15px;color:#a39dbd">Everything you save is kept in your private journal. Take what resonates and leave the rest.</p>`;
+  return sendEmail(to, "Welcome to AskOrb", layout("Welcome to the orb", body, { hero: true, cta: { label: "Ask the orb", href: `${SITE.url}/ask` }, preheader: "Dreams, tarot and your birth chart, read as a mirror for reflection." }));
 }
 
 export function sendReportReady(to: string, title: string) {
-  const body = `<p style="margin:0 0 14px">Your report is written and saved: <strong style="color:#f4efe6">${esc(title)}</strong>.</p>
-<p style="margin:0">You can read it again any time from My reports while you are signed in.</p>`;
-  return sendEmail(to, "Your AskOrb report is ready", layout("Your report is ready", body, { label: "Open my reports", href: `${SITE.url}/my-reports` }));
+  const body = `<p style="margin:0 0 16px">Your report has been written and saved:</p>
+<p style="margin:0 0 18px;padding:16px 18px;background:#14112a;border:1px solid #2a2450;border-radius:14px;color:#f4efe6;font-size:19px;line-height:1.4">${esc(title)}</p>
+<p style="margin:0;font-size:15px;color:#a39dbd">You can read it again any time from My reports while you are signed in.</p>`;
+  return sendEmail(to, "Your AskOrb report is ready", layout("Your report is ready", body, { hero: true, cta: { label: "Open my reports", href: `${SITE.url}/my-reports` }, preheader: "Your report is written and saved to your account." }));
 }
