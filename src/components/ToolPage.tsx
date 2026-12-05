@@ -19,6 +19,7 @@ import LilithContent from "@/components/LilithContent";
 import RisingSignContent from "@/components/RisingSignContent";
 import MoonSignContent from "@/components/MoonSignContent";
 import SunSignContent from "@/components/SunSignContent";
+import ChartRulerContent from "@/components/ChartRulerContent";
 import BigThreeContent from "@/components/BigThreeContent";
 import NorthNodeContent from "@/components/NorthNodeContent";
 import JsonLd from "@/components/JsonLd";
@@ -34,6 +35,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/rising-sign": () => <RisingSignContent />,
   "/moon-sign": () => <MoonSignContent />,
   "/sun-sign-calculator": () => <SunSignContent />,
+  "/chart-ruler-calculator": () => <ChartRulerContent />,
   "/big-3": () => <BigThreeContent /> };
 
 export default function ToolPage({ path }: { path: string }) {
