@@ -3,6 +3,7 @@ import { createRemoteJWKSet, jwtVerify } from "jose";
 import { sessionCookie } from "@/lib/session";
 import { getTerms, setTerms } from "@/lib/store";
 import { SITE } from "@/lib/site";
+import { sendWelcome } from "@/lib/email";
 
 // Google's public keys for Firebase ID tokens. No service account needed to verify them.
 const JWKS = createRemoteJWKSet(new URL("https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com"));
@@ -28,6 +29,8 @@ export async function POST(req: NextRequest) {
   if (!accepted || accepted.version !== SITE.termsVersion) {
     if (body?.acceptedTerms !== true) return NextResponse.json({ needsTerms: true }, { status: 428 });
     await setTerms(sub, SITE.termsVersion);
+    // First time here (not a Terms re-acceptance): send the welcome email.
+    if (!accepted && typeof p.email === "string" && p.email) await sendWelcome(p.email, String(p.name || ""));
   }
 
   const user = {

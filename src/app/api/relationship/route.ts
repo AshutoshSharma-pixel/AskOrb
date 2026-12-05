@@ -3,6 +3,7 @@ import { gate, freePass, grantOrders } from "@/lib/entitlement";
 import { randomUUID } from "crypto";
 import { hashKey } from "@/lib/db";
 import { readSession } from "@/lib/session";
+import { sendReportReady } from "@/lib/email";
 import { getReport, putReport, addToIndex, reportDocId, WRITING_STALE_MS } from "@/lib/reportStore";
 import { readUsed, cookieFor } from "@/lib/quota";
 import { askJSON } from "@/lib/ai";
@@ -114,6 +115,8 @@ ${String(built.factText).slice(0, 3500)}`;
         if (text && Array.isArray(text.sections) && text.sections.length) {
           await putReport({ id: docId, kind, status: "done", inputHash, owner, created: existing?.created ?? now, updated: Date.now(), data: built.data, text });
           if (owner) await addToIndex(owner, { id: docId, kind, title: String(text.title || REPORTS[kind].name).slice(0, 120), created: now }).catch(() => {});
+          const buyer = readSession(cookie)?.email;
+          if (buyer) await sendReportReady(buyer, String(text.title || REPORTS[kind].name).slice(0, 120));
           out = { id: docId, data: built.data, text };
         }
       } catch (e) {
