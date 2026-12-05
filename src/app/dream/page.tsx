@@ -136,7 +136,7 @@ export default function DreamPage() {
 
   return (
     <div className="mx-auto max-w-3xl px-6 pt-36 pb-10 min-h-[80vh]">
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-3 mb-10">
+      <div className={`flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-3 mb-10 ${step === "write" ? "hidden" : ""}`}>
         {["Describe", "Reflect", "Report"].map((l, i) => {
           const active = (step === "write" && i === 0) || (step === "reading" && i === 1) || (step === "report" && i === 2);
           const done = (step === "reading" && i === 0) || (step === "report" && i < 2);
@@ -153,27 +153,49 @@ export default function DreamPage() {
       <AnimatePresence mode="wait">
         {step === "write" && (
           <motion.div key="write" {...fade}>
-            <h1 className="font-display text-4xl sm:text-6xl leading-tight">
-              What did you <span className="text-gradient">dream?</span>
+            <div className="eyebrow">Free dream interpreter</div>
+            <h1 className="font-display mt-3 text-4xl sm:text-6xl leading-tight">
+              Type your dream. <span className="text-gradient">Get its meaning.</span>
             </h1>
             <p className="mt-5 text-[var(--muted)] max-w-xl leading-relaxed">
-              Describe it the way you remember it, including how it felt. Fragments are fine.
+              Write what you remember in a few sentences. No sign-up. Your free reading takes about 20 seconds.
             </p>
+            <ol className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#d8d3e6]">
+              <li><span className="text-[var(--gold)]">1.</span> Describe your dream</li>
+              <li><span className="text-[var(--gold)]">2.</span> Tap the button</li>
+              <li><span className="text-[var(--gold)]">3.</span> Read your meaning</li>
+            </ol>
             <textarea data-lenis-prevent
-              className="field mt-10 min-h-[220px] leading-relaxed"
-              placeholder="I was in my childhood home, but the rooms kept changing. Someone I used to know was waiting at the door..."
+              aria-label="Describe your dream"
+              className="field mt-8 min-h-[200px] leading-relaxed"
+              placeholder="Example: I was falling from a tall building but woke up before I hit the ground..."
               value={dream}
               maxLength={2000}
               onChange={(e) => setDream(e.target.value)}
             />
+            {dream.length === 0 && (
+              <div className="mt-3 flex flex-wrap items-center gap-2">
+                <span className="text-xs text-[var(--muted)]">No dream handy? Try one:</span>
+                {[
+                  ["Falling", "I was falling from a tall building and woke up just before I hit the ground."],
+                  ["Teeth", "My teeth were crumbling and falling out of my mouth and I could not stop it."],
+                  ["Being chased", "Someone was chasing me through a dark street and my legs felt too heavy to run."],
+                ].map(([l, t]) => (
+                  <button key={l} type="button" onClick={() => setDream(t)} className="rounded-full border border-[var(--line)] bg-white/[0.03] px-3.5 py-1.5 text-xs text-[#d8d3e6] transition-colors hover:border-white/25 hover:bg-white/[0.07]">{l}</button>
+                ))}
+              </div>
+            )}
             <div className="mt-3 flex items-center justify-between text-xs text-[#5f5a73]">
               <span>{dream.length}/2000</span>
-              <span>Private. Your dream is only used to create your reading.</span>
+              <span>Private. Used only to write your reading.</span>
             </div>
             {err && <p className="mt-4 text-sm text-[#ff9aa8]">{err}</p>}
-            <button className="btn btn-primary mt-8" disabled={dream.trim().length < 15 || loading} onClick={interpret}>
-              {loading ? "Listening..." : "Reveal my reading"}
+            <button className="btn btn-primary mt-6 w-full sm:w-auto" disabled={dream.trim().length < 15 || loading} onClick={interpret}>
+              {loading ? "Reading your dream..." : "Interpret my dream - free"}
             </button>
+            {dream.trim().length > 0 && dream.trim().length < 15 && (
+              <p className="mt-3 text-xs text-[var(--muted)]">Add a little more detail to continue.</p>
+            )}
           </motion.div>
         )}
 
