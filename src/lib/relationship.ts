@@ -119,7 +119,7 @@ function aspectOf(x: Pt, y: Pt, sameChart = false): Asp | null {
       const approx = !!(x.approx || y.approx); // Moon calculated for noon: up to about 6.5 degrees off
       let applying: boolean | undefined;
       if (sameChart && x.speed !== undefined && y.speed !== undefined) {
-        applying = Math.abs(sepOf(x.lon + x.speed, y.lon + y.speed) - asp.angle) < orb;
+        applying = Math.abs(sepOf(x.lon + x.speed * 0.01, y.lon + y.speed * 0.01) - asp.angle) < orb; // tiny time step: a full day overshoots for the Moon (13 degrees per day)
       }
       return {
         applying, a: x.key, b: y.key, aspect: asp.name, cls: asp.cls, orb, limit, strength: 1 - orb / limit, exact: orb <= 1 && !approx, approx,

@@ -19,6 +19,7 @@ import LilithContent from "@/components/LilithContent";
 import RisingSignContent from "@/components/RisingSignContent";
 import MoonSignContent from "@/components/MoonSignContent";
 import SunSignContent from "@/components/SunSignContent";
+import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
 import BigThreeContent from "@/components/BigThreeContent";
@@ -38,6 +39,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/sun-sign-calculator": () => <SunSignContent />,
   "/chart-ruler-calculator": () => <ChartRulerContent />,
   "/house-calculator": () => <HouseCalcContent />,
+  "/aspect-calculator": () => <AspectCalcContent />,
   "/big-3": () => <BigThreeContent /> };
 
 export default function ToolPage({ path }: { path: string }) {
