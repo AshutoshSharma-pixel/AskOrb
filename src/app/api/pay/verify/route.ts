@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { claimOrder, isProduct, verifyOrder } from "@/lib/pay";
-import { grantCookie } from "@/lib/entitlement";
+import { grantCookie, grantMany } from "@/lib/entitlement";
+import { BUNDLE_PRODUCTS } from "@/lib/pricing";
 import { readSession } from "@/lib/session";
 
 export async function POST(req: NextRequest) {
@@ -15,7 +16,11 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "This payment has already been used. If you did not receive your report, contact support." }, { status: 409 });
     }
     const res = NextResponse.json({ ok: true });
-    res.headers.append("Set-Cookie", grantCookie(req.headers.get("cookie"), b.product, b.orderId));
+    const cookie = req.headers.get("cookie");
+    // The bundle unlocks one of every report. Each unlock gets its own id so the reports never collide.
+    res.headers.append("Set-Cookie", b.product === "bundle"
+      ? grantMany(cookie, BUNDLE_PRODUCTS.map((p) => ({ product: p, orderId: `${b.orderId}-${p}` })))
+      : grantCookie(cookie, b.product, b.orderId));
     return res;
   } catch (e: any) {
     return NextResponse.json({ error: e.message || "Payment could not be confirmed." }, { status: 402 });

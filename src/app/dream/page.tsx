@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch } from "@/lib/checkout";
+import BundleOffer from "@/components/BundleOffer";
 
 import TypedText from "@/components/TypedText";
 import SaveToJournal from "@/components/SaveToJournal";
@@ -318,6 +319,7 @@ export default function DreamPage() {
                 </div>
                 {err && <p className="mt-4 text-sm text-[#ff9aa8]">{err}</p>}
               </div>
+              <BundleOffer className="mt-6" lead="Buying one report? Get all 7 for less." />
               <button className="mt-6 text-sm text-[var(--muted)] hover:text-white" onClick={() => { setStep("write"); setErr(""); }}>
                 ← Edit my dream
               </button>

@@ -3,13 +3,13 @@ import { dbCreate, dbGet } from "@/lib/db";
 import { priceFor, formatPrice } from "@/lib/pricing";
 import { paypalId } from "@/lib/entitlement";
 
-export const PRODUCTS = ["dream", "tarot", "life", "marriage", "pastlife", "soulmate", "compat"] as const;
+export const PRODUCTS = ["dream", "tarot", "life", "marriage", "pastlife", "soulmate", "compat", "bundle"] as const;
 export type Product = (typeof PRODUCTS)[number];
 export const isProduct = (x: unknown): x is Product => typeof x === "string" && (PRODUCTS as readonly string[]).includes(x);
 
 const NAMES: Record<Product, string> = {
   dream: "Dream Report", tarot: "Full Tarot Reading", life: "Life Report", marriage: "Marriage Report",
-  pastlife: "Past Life Report", soulmate: "Soulmate Report", compat: "Compatibility Report",
+  pastlife: "Past Life Report", soulmate: "Soulmate Report", compat: "Compatibility Report", bundle: "All Reports Bundle",
 };
 
 // ---------- Razorpay (India, INR) ----------

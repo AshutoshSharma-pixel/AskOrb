@@ -75,9 +75,23 @@ ${featureRow("Your birth chart", "Calculated with Swiss Ephemeris, the same engi
   return sendEmail(to, "Welcome to AskOrb", layout("Welcome to the orb", body, { hero: true, cta: { label: "Ask the orb", href: `${SITE.url}/ask` }, preheader: "Dreams, tarot and your birth chart, read as a mirror for reflection." }));
 }
 
-export function sendReportReady(to: string, title: string) {
+export type BundleInfo = { display: string; fullDisplay: string; savePct: number; count: number };
+
+// A crossed-out total next to the bundle price, shown under the report email.
+function bundleBlock(b: BundleInfo) {
+  return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:26px 0 0"><tr><td bgcolor="#14112a" style="background:#14112a;border:1px solid #4a3f12;border-radius:16px;padding:22px 22px 20px">
+<span style="display:block;font-family:${SANS};font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#e9cf98;margin-bottom:8px">Best value &middot; Save ${b.savePct}%</span>
+<span style="display:block;font-family:${SERIF};font-size:20px;line-height:1.35;color:#f4efe6;margin-bottom:8px">Get all ${b.count} reports together.</span>
+<span style="display:block;font-family:${SERIF};font-size:15px;line-height:1.6;color:#cbc4e3;margin-bottom:14px">Dreams, tarot, your life chart, marriage, past lives, soulmate and compatibility, one payment, no subscription.</span>
+<span style="font-family:${SANS};font-size:15px;color:#6b6680;text-decoration:line-through">${esc(b.fullDisplay)}</span>
+<span style="font-family:${SERIF};font-size:28px;color:#e9cf98;padding-left:10px">${esc(b.display)}</span>
+<span style="display:block;margin-top:16px"><a href="${SITE.url}/reports" style="display:inline-block;padding:11px 22px;font-family:${SANS};font-size:14px;font-weight:600;color:#e9cf98;text-decoration:none;border:1px solid #e9cf98;border-radius:999px">See the bundle</a></span>
+</td></tr></table>`;
+}
+
+export function sendReportReady(to: string, title: string, bundle?: BundleInfo) {
   const body = `<p style="margin:0 0 16px">Your report has been written and saved:</p>
 <p style="margin:0 0 18px;padding:16px 18px;background:#14112a;border:1px solid #2a2450;border-radius:14px;color:#f4efe6;font-size:19px;line-height:1.4">${esc(title)}</p>
-<p style="margin:0;font-size:15px;color:#a39dbd">You can read it again any time from My reports while you are signed in.</p>`;
+<p style="margin:0;font-size:15px;color:#a39dbd">You can read it again any time from My reports while you are signed in.</p>${bundle ? bundleBlock(bundle) : ""}`;
   return sendEmail(to, "Your AskOrb report is ready", layout("Your report is ready", body, { hero: true, cta: { label: "Open my reports", href: `${SITE.url}/my-reports` }, preheader: "Your report is written and saved to your account." }));
 }

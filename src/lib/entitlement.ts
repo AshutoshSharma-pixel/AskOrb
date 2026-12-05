@@ -21,7 +21,7 @@ function read(cookieHeader: string | null): Grant[] {
     if (sig.length !== expected.length || !timingSafeEqual(Buffer.from(sig), Buffer.from(expected))) return [];
     const list = JSON.parse(Buffer.from(body, "base64url").toString("utf8"));
     const now = Date.now() / 1000;
-    return Array.isArray(list) ? list.filter((g) => g && typeof g.p === "string" && typeof g.o === "string" && g.e > now).slice(0, 12) : [];
+    return Array.isArray(list) ? list.filter((g) => g && typeof g.p === "string" && typeof g.o === "string" && g.e > now).slice(0, 24) : [];
   } catch {
     return [];
   }
@@ -30,7 +30,15 @@ function read(cookieHeader: string | null): Grant[] {
 function write(list: Grant[]): string {
   if (!list.length) return `${PAID_COOKIE}=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax${secure}`;
   const body = Buffer.from(JSON.stringify(list)).toString("base64url");
-  return `${PAID_COOKIE}=${body}.${mac(body)}; Path=/; Max-Age=${TTL}; HttpOnly; SameSite=Lax${secure}`;
+  const life = Math.max(60, Math.max(...list.map((g) => g.e)) - Math.floor(Date.now() / 1000));
+  return `${PAID_COOKIE}=${body}.${mac(body)}; Path=/; Max-Age=${life}; HttpOnly; SameSite=Lax${secure}`;
+}
+
+// The bundle gives one unlock per report, with longer to use them than a single purchase has.
+export const BUNDLE_TTL = 60 * 60 * 24 * 60;
+export function grantMany(cookieHeader: string | null, items: { product: string; orderId: string }[], ttl: number = BUNDLE_TTL): string {
+  const e = Math.floor(Date.now() / 1000) + ttl;
+  return write([...read(cookieHeader), ...items.map((i) => ({ p: i.product, o: i.orderId, e }))]);
 }
 
 export const grantCookie = (cookieHeader: string | null, product: string, orderId: string) =>

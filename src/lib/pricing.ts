@@ -51,10 +51,15 @@ export const REPORT_PRICES = {
 };
 export type ReportProduct = keyof typeof REPORT_PRICES;
 
-export function priceFor(country?: string | null, product: "dream" | "tarot" | "life" | ReportProduct = "dream") {
+// One purchase that unlocks one of every report. Priced well under the sum of the seven.
+export const BUNDLE_PRODUCTS = ["dream", "tarot", "life", "marriage", "pastlife", "soulmate", "compat"] as const;
+export const BUNDLE_PRICE = mk(199900, 2999, 2199, 1499);
+
+export function priceFor(country?: string | null, product: "dream" | "tarot" | "life" | "bundle" | ReportProduct = "dream") {
   const tier = tierFor(country);
   const table =
-    product in REPORT_PRICES ? REPORT_PRICES[product as ReportProduct]
+    product === "bundle" ? BUNDLE_PRICE
+    : product in REPORT_PRICES ? REPORT_PRICES[product as ReportProduct]
     : product === "tarot" ? TAROT_FULL_PRICE : product === "life" ? LIFE_REPORT_PRICE : DREAM_REPORT_PRICE;
   return { tier, ...table[tier] };
 }
@@ -62,4 +67,15 @@ export function priceFor(country?: string | null, product: "dream" | "tarot" | "
 export function formatPrice(currency: "INR" | "USD", amount: number) {
   const v = amount / 100;
   return currency === "INR" ? `₹${v.toFixed(0)}` : `$${v.toFixed(2)}`;
+}
+
+/** The bundle next to the sum of buying every report one by one, for the strikethrough price. */
+export function bundleOffer(country?: string | null) {
+  const b = priceFor(country, "bundle");
+  const full = BUNDLE_PRODUCTS.reduce((sum, p) => sum + priceFor(country, p).amount, 0);
+  return {
+    tier: b.tier, currency: b.currency, amount: b.amount, fullAmount: full,
+    display: formatPrice(b.currency, b.amount), fullDisplay: formatPrice(b.currency, full),
+    savePct: Math.max(0, Math.round((1 - b.amount / full) * 100)), count: BUNDLE_PRODUCTS.length,
+  };
 }

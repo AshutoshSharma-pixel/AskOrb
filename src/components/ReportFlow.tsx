@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch, recoverPending } from "@/lib/checkout";
+import BundleOffer from "@/components/BundleOffer";
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -224,6 +225,7 @@ export default function ReportFlow({ kind }: { kind: ReportKind }) {
             {writing && <p className="mt-3 text-xs text-[#6b6680]">A full report takes 1 to 2 minutes to write. You can keep this page open; if your connection drops, your report is saved and will be waiting here.</p>}
             {err && <p className="mt-3 text-sm text-[#ff9aa8]">{err}</p>}
           </div>
+          <BundleOffer className="mt-4" lead="Buying one report? Get all 7 for less." />
         </motion.div>
       )}
 

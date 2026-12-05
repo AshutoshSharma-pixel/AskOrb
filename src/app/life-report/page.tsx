@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch } from "@/lib/checkout";
+import BundleOffer from "@/components/BundleOffer";
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
@@ -169,6 +170,7 @@ export default function LifeReportPage() {
             </button>
             {err && <p className="mt-3 text-sm text-[#ff9aa8]">{err}</p>}
           </div>
+          <BundleOffer className="mt-4" lead="Buying one report? Get all 7 for less." />
         </motion.div>
       )}
 

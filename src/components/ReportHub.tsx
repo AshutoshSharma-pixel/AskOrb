@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import ReportArt from "@/components/ReportArt";
 import Reveal from "@/components/Reveal";
+import BundleOffer from "@/components/BundleOffer";
 import { KINDS, REPORTS } from "@/lib/reports";
 
 export default function ReportHub() {
@@ -19,6 +20,7 @@ export default function ReportHub() {
       <p className="mt-5 max-w-xl leading-relaxed text-[var(--muted)]">
         Four reports built on western tropical astrology: synastry, composite charts, the lunar nodes and the 7th house. Every degree is calculated for your birth moment, and every aspect is shown with its orb.
       </p>
+      <BundleOffer className="mt-10" lead="Get every report for one price." />
       <div className="mt-14 grid gap-6 md:grid-cols-2">
         {KINDS.map((k, i) => {
           const d = REPORTS[k];

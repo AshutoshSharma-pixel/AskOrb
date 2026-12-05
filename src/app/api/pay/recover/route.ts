@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getPaid, isProduct } from "@/lib/pay";
-import { grantCookie, grantOrders } from "@/lib/entitlement";
+import { grantCookie, grantMany, grantOrders } from "@/lib/entitlement";
+import { BUNDLE_PRODUCTS } from "@/lib/pricing";
 import { dbGet } from "@/lib/db";
 import { getReport, reportDocId } from "@/lib/reportStore";
 
@@ -17,6 +18,15 @@ export async function POST(req: NextRequest) {
   if (!paid || paid.product !== b.product) return NextResponse.json({ error: "No completed payment found yet." }, { status: 404 });
 
   const cookie = req.headers.get("cookie");
+  if (b.product === "bundle") {
+    if (grantOrders(cookie, "dream").includes(`${b.orderId}-dream`)) return NextResponse.json({ ok: true, already: true });
+    if (await dbGet("orders", `${b.provider}_${b.orderId.replace(/[^\w-]/g, "")}`)) {
+      return NextResponse.json({ error: "This payment has already been used. Contact support if you did not receive your purchase." }, { status: 409 });
+    }
+    const out = NextResponse.json({ ok: true });
+    out.headers.append("Set-Cookie", grantMany(cookie, BUNDLE_PRODUCTS.map((p) => ({ product: p, orderId: `${b.orderId}-${p}` }))));
+    return out;
+  }
   if (grantOrders(cookie, b.product).includes(b.orderId)) return NextResponse.json({ ok: true, already: true });
 
   if (REPORTS.includes(b.product)) {
