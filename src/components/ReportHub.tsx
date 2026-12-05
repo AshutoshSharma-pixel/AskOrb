@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import ReportArt from "@/components/ReportArt";
 import Reveal from "@/components/Reveal";
+import PriceOffer from "@/components/PriceOffer";
 import BundleOffer from "@/components/BundleOffer";
 import { KINDS, REPORTS } from "@/lib/reports";
 
@@ -40,7 +41,7 @@ export default function ReportHub() {
                   </ul>
                   <div className="mt-6 flex items-center justify-between">
                     <span className="btn btn-primary !py-3">{d.cta}</span>
-                    <span className="font-display text-lg text-[var(--gold)]">{prices[k] ? `from ${prices[k]}` : ""}</span>
+                    <PriceOffer product={k} compact />
                   </div>
                 </div>
               </Link>

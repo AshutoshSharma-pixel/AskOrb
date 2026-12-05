@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch } from "@/lib/checkout";
+import PriceOffer from "@/components/PriceOffer";
 import BundleOffer from "@/components/BundleOffer";
 
 import ReportCTA from "@/components/ReportCTA";
@@ -387,6 +388,7 @@ export default function TarotPage() {
                     <button className="btn btn-primary mt-6" onClick={unlockFull} disabled={fullBusy}>
                       {fullBusy ? "Writing your reading..." : `Unlock my full reading${price ? ` · ${price.display}` : ""}`}
                     </button>
+                    <div className="mt-3"><PriceOffer product="tarot" /></div>
                     {fullErr && <p className="mt-3 text-sm text-[#ff9aa8]">{fullErr}</p>}
                     <BundleOffer className="mt-8" lead="Buying one report? Get all 7 for less." />
                   </>

@@ -29,7 +29,7 @@ export const TAROT_FULL_PRICE: typeof DREAM_REPORT_PRICE = {
 };
 
 export const LIFE_REPORT_PRICE: typeof DREAM_REPORT_PRICE = {
-  IN: { currency: "INR", amount: 29900, provider: "razorpay" },
+  IN: { currency: "INR", amount: 19900, provider: "razorpay" },
   tier1: { currency: "USD", amount: 699, provider: "paypal" },
   tier2: { currency: "USD", amount: 499, provider: "paypal" },
   tier3: { currency: "USD", amount: 349, provider: "paypal" },
@@ -44,16 +44,16 @@ const mk = (inr: number, t1: number, t2: number, t3: number): typeof DREAM_REPOR
 
 // Relationship and karmic reports (western astrology only).
 export const REPORT_PRICES = {
-  marriage: mk(99900, 1499, 1099, 749),
-  pastlife: mk(69900, 999, 749, 499),
-  soulmate: mk(89900, 1299, 949, 599),
-  compat: mk(119900, 1799, 1299, 899),
+  marriage: mk(29900, 1499, 1099, 749),
+  pastlife: mk(19900, 999, 749, 499),
+  soulmate: mk(29900, 1299, 949, 599),
+  compat: mk(39900, 1799, 1299, 899),
 };
 export type ReportProduct = keyof typeof REPORT_PRICES;
 
 // One purchase that unlocks one of every report. Priced well under the sum of the seven.
 export const BUNDLE_PRODUCTS = ["dream", "tarot", "life", "marriage", "pastlife", "soulmate", "compat"] as const;
-export const BUNDLE_PRICE = mk(199900, 2999, 2199, 1499);
+export const BUNDLE_PRICE = mk(59900, 2999, 2199, 1499);
 
 export function priceFor(country?: string | null, product: "dream" | "tarot" | "life" | "bundle" | ReportProduct = "dream") {
   const tier = tierFor(country);
@@ -78,4 +78,16 @@ export function bundleOffer(country?: string | null) {
     display: formatPrice(b.currency, b.amount), fullDisplay: formatPrice(b.currency, full),
     savePct: Math.max(0, Math.round((1 - b.amount / full) * 100)), count: BUNDLE_PRODUCTS.length,
   };
+}
+
+/** The crossed-out launch price shown next to the real price. Display only: checkout always charges priceFor(). */
+export function listAmount(currency: "INR" | "USD", amount: number) {
+  if (currency === "INR") return (Math.ceil((amount / 100) * 2 / 100) * 100 - 1) * 100; // about double, ending in 99
+  return Math.round((Math.ceil((amount / 100) * 1.6) - 0.01) * 100);                    // about 1.6x, ending in .99
+}
+
+export function priceOffer(country?: string | null, product: "dream" | "tarot" | "life" | ReportProduct = "dream") {
+  const p = priceFor(country, product);
+  const list = listAmount(p.currency, p.amount);
+  return { ...p, display: formatPrice(p.currency, p.amount), listAmount: list, listDisplay: formatPrice(p.currency, list), offPct: Math.round((1 - p.amount / list) * 100) };
 }

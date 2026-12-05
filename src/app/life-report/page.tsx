@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch } from "@/lib/checkout";
+import PriceOffer from "@/components/PriceOffer";
 import BundleOffer from "@/components/BundleOffer";
 
 import { useEffect, useState } from "react";
@@ -168,6 +169,7 @@ export default function LifeReportPage() {
             <button className="btn btn-primary mt-6" onClick={unlock} disabled={writing}>
               {writing ? "Writing your report..." : `Write my Life Report${price ? ` · ${price.display}` : ""}`}
             </button>
+            <div className="mt-3"><PriceOffer product="life" /></div>
             {err && <p className="mt-3 text-sm text-[#ff9aa8]">{err}</p>}
           </div>
           <BundleOffer className="mt-4" lead="Buying one report? Get all 7 for less." />

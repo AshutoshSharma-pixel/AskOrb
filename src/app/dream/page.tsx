@@ -1,6 +1,7 @@
 "use client";
 
 import { payFetch } from "@/lib/checkout";
+import PriceOffer from "@/components/PriceOffer";
 import BundleOffer from "@/components/BundleOffer";
 
 import TypedText from "@/components/TypedText";
@@ -313,6 +314,7 @@ export default function DreamPage() {
                   <button className="btn btn-primary" disabled={answered < 2 || loading} onClick={unlock}>
                     {loading ? "Writing your report..." : `Unlock my report${price ? ` · ${price.display}` : ""}`}
                   </button>
+                  <PriceOffer product="dream" />
                   <span className="text-xs text-[#6b6680]">
                     {answered < 2 ? "Answer at least two questions to continue." : "One-time purchase. Delivered instantly."}
                   </span>
