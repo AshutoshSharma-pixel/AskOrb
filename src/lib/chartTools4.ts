@@ -11,23 +11,24 @@ const std = (extra: { q: string; a: string }[]) => [
 export const WAVE4_DEFS: Record<string, ToolPageDef> = {
   "/lunar-return-calculator": {
     path: "/lunar-return-calculator", mode: "none", widget: "lunar",
-    title: "Lunar Return Calculator: Your Monthly Moon Return Chart (Free)", h1: "Lunar return calculator", eyebrow: "Monthly forecast",
-    description: "Free lunar return calculator. Enter your birth details to get the exact date and time of your next lunar return, with the chart, Rising sign and Moon house for the month.",
-    lead: "Your lunar return happens about every 27 days, when the Moon comes back to the exact degree it held at your birth. Enter your birth details to get the exact moment and the chart for that month.",
-    short: { q: "What is a lunar return?", a: "A lunar return is the moment the transiting Moon returns to the exact zodiac degree it occupied when you were born. It happens about every 27.3 days. Astrologers cast a chart for that moment and read its Rising sign, Moon house and aspects as the emotional theme of the month ahead." },
-    sections: [
-      { h: "What a lunar return is", p: ["The Moon travels around the whole zodiac in about 27.3 days. Each time it reaches the position it held at your birth, it is back at your natal Moon, and astrologers call that your lunar return. It comes a little more than twelve times a year, which is why this calculator shows your next 13.", `The chart for that moment is read the way a solar return is, but on a one-month scale. The Moon rules mood, habits and needs, so a lunar return chart is mostly used to look at how you are likely to feel and what will occupy your attention until the next one. ${OK}`] },
-      { h: "How to read your lunar return chart", p: ["Start with the Rising sign of the chart. It sets the tone of the month, in the same way your natal Rising sign shapes how you meet life. Next look at the house the Moon falls in, because that house is where your feelings and attention tend to gather. A Moon in the 6th house points to routines, work and health. A Moon in the 7th points to partners, and so on. The tool lists the theme of each house.", "Then look at the other planets by house and at their aspects to the Moon. Planets on the angles (the Ascendant, Midheaven, Descendant and IC) are the loudest. You can compare the lunar return chart with your natal chart in the birth chart calculator to see which natal placements the month activates."] },
-      { h: "Why the place matters", p: ["The Moon's position at the return moment is the same everywhere, but the houses and the Rising sign depend on where you are standing. Most astrologers cast a lunar return for the place you are in at that time, so this calculator lets you enter a different city. Choose where you will be, not where you were born, if you are travelling.", "The exact moment also depends on your birth time. The Moon moves about half a degree an hour, so an error of an hour in your birth time moves the return by about an hour and can change the Rising sign. That is why this tool asks for an exact birth time."] },
-      { h: "Lunar return, solar return and the monthly New Moon", p: ["A solar return is the yearly chart for the day the Sun returns to its natal degree, and it sets a theme for the year. A lunar return is the monthly chart, and it is more personal and more changeable. The New Moon in the sky each month is a different event: it is the same for everyone, while your lunar return is calculated for your own natal Moon. Use the solar return calculator and the moon phase calendar together with this tool."] },
-    ],
+    title: "Western Lunar Return Calculator: Monthly Moon Return Chart and Dates", h1: "Western lunar return calculator: your monthly Moon return chart", eyebrow: "Monthly forecast",
+    description: "Free tropical lunar return calculator. Get the exact date and time of your next 13 lunar returns, with the chart, rising sign and Moon house, plus data from 81,000 real returns.",
+    lead: "Your lunar return happens about every 27.3 days, when the Moon comes back to the exact degree it held at your birth. Enter your birth details to get the exact moments and the chart for each month.",
+    short: { q: "What is a lunar return?", a: "A lunar return is the moment the transiting Moon returns to the exact zodiac degree it occupied when you were born, about every 27.3 days. Astrologers cast a chart for that moment and read its rising sign, Moon house and aspects as the emotional theme of the month ahead." },
+    sections: [],
     faq: std([
-      { q: "How often is a lunar return?", a: "About every 27.3 days, so a little more than once a month and a little over 13 times a year." },
-      { q: "Do I need my exact birth time?", a: "Yes. The Moon moves about half a degree an hour, so the return moment and the Rising sign both depend on your birth time." },
+      { q: "How often is a lunar return?", a: "On average every 27 days 7 hours 43 minutes. In our sample the gap ranged from about 27 days 5 hours to 27 days 12 hours, because the Moon speeds up and slows down." },
+      { q: "How many lunar returns are there in a year?", a: "13 or 14. In our data a calendar year held 14 returns 36.9% of the time." },
+      { q: "What is the most important part of a lunar return chart?", a: "The house the Moon falls in, because the Moon is always in your natal Moon sign. Then the rising sign, the tightest aspects to the Moon and any planet on an angle." },
+      { q: "What does the lunar return Ascendant mean?", a: "It sets the tone of the month: how you approach things and what mood you meet them with. Check where its ruling planet sits in the return chart too." },
+      { q: "Why is my lunar return Moon in a different house every month?", a: "The Earth turns about 27.4 times between returns, so the sky has rotated about 143 degrees further. The Moon usually lands 4 or 5 houses earlier than the month before." },
+      { q: "Do I need my exact birth time?", a: "Yes. The Moon moves about half a degree an hour, so the return moment and the rising sign both depend on your birth time." },
       { q: "Which city should I use for the chart?", a: "The city you will be in when the lunar return happens. Tick the box above to enter it. If you are at home, leave it unticked and your birth city is used." },
-      { q: "Is the lunar return the same as a New Moon?", a: "No. A New Moon is the same for everyone. Your lunar return is when the Moon reaches your own natal Moon degree, and it can fall in any phase." },
+      { q: "Is the lunar return the same as a New Moon?", a: "No. A New Moon is the same for everyone. Your lunar return is when the Moon reaches your own natal Moon degree, and it can fall in any phase. A New Moon lunar return happens about once a year." },
+      { q: "What is the difference between a lunar return and a solar return?", a: "A solar return is the yearly chart for the Sun's return to its birth degree and sets the theme of the year. A lunar return is the monthly chapter inside it, focused on mood, needs and habits." },
+      { q: "Can a lunar return predict events?", a: `No. ${OK} Astrologers use it to reflect on the themes of the month, not to predict specific events.` },
     ]),
-    related: ["/solar-return-calculator", "/moon-phase-calendar", "/transit-calculator"],
+    related: ["/solar-return-calculator", "/transit-calculator", "/moon-sign", "/birth-chart", "/moon-phase-calendar", "/secondary-progressions-calculator", "/rising-sign", "/aspect-calculator"],
   },
 
   "/secondary-progressions-calculator": {
