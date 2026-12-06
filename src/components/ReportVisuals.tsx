@@ -34,7 +34,7 @@ export function ReportWheel({ person }: { person: PersonView }) {
   }
 
   return (
-    <svg viewBox="0 0 500 500" className="mx-auto w-full max-w-[520px] text-[#ece8f5]" role="img" aria-label={`${person.name}'s birth chart wheel`}>
+    <svg viewBox="-24 0 524 500" className="mx-auto w-full max-w-[520px] text-[#ece8f5]" role="img" aria-label={`${person.name}'s birth chart wheel`}>
       <circle cx={cx} cy={cy} r={228} fill="none" stroke="currentColor" strokeOpacity="0.3" />
       <circle cx={cx} cy={cy} r={182} fill="none" stroke="currentColor" strokeOpacity="0.2" />
       <circle cx={cx} cy={cy} r={120} fill="none" stroke="currentColor" strokeOpacity="0.12" />
