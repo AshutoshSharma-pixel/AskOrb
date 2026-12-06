@@ -27,7 +27,7 @@ export const REPORTS: Record<ReportKind, ReportDef> = {
       "Your 7th house and Descendant, the partner your chart describes",
       "Venus, Mars and Moon: how you love and what you need",
       "Saturn and Jupiter: your commitment style, your strengths in partnership",
-      "The sky around commitment right now, as themes, never dates",
+      "Your strongest partnership windows over the next seven years, by month and year",
       "Optional: marriage compatibility with your partner, aspect by aspect",
     ],
     accent: ["#e9cf98", "#f08fb0"],

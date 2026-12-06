@@ -51,12 +51,13 @@ export function currentLayers(utc: Date, lat: number, lon: number, hasTime: bool
   const pLines = Object.entries(pl).map(([b, l]) => `${b} ${pos(l)}${hasTime ? `, house ${houseIn(N, l)}` : ""}`);
   out.push(`Secondary progressions (a day for a year): ${pLines.join("; ")}.`);
   const moonPhase = norm(pl.Moon - pl.Sun);
-  out.push(`Progressed lunar phase: ${["New", "Crescent", "First Quarter", "Gibbous", "Full", "Disseminating", "Last Quarter", "Balsamic"][Math.floor(((moonPhase + 22.5) % 360) / 45)]} (a long, roughly 3.5 year chapter).`);
+  out.push(`Progressed lunar phase: ${["New", "Crescent", "First Quarter", "Gibbous", "Full", "Disseminating", "Last Quarter", "Balsamic"][Math.floor(moonPhase / 45) % 8]} (a long, roughly 3.5 year chapter).`);
   const pAsp: string[] = [];
   for (const [b, l] of Object.entries(pl)) {
     for (const t of N.pts) {
       if (["South Node", "Lilith", "Chiron", "Juno", "Part of Fortune"].includes(t.key)) continue;
       if (b === t.key) continue;
+      if (!hasTime && (b === "Moon" || t.approx)) continue; // without a birth time the Moon can be 6 degrees off
       const a = aspectOf(l, t.lon, b === "Moon" ? 1.5 : 1);
       if (a) pAsp.push(`progressed ${b} ${a.name} natal ${t.key} (orb ${a.orb.toFixed(1)}°)`);
     }
@@ -71,6 +72,7 @@ export function currentLayers(utc: Date, lat: number, lon: number, hasTime: bool
     const l = norm(sp.lon + arc);
     for (const t of N.pts) {
       if (["South Node", "Lilith", "Chiron", "Juno", "Part of Fortune"].includes(t.key) || t.key === sp.key) continue;
+      if (sp.approx || t.approx) continue;
       const a = aspectOf(l, t.lon, 1);
       if (a && (a.name === "conjunction" || a.name === "opposition" || a.name === "square")) saLines.push(`solar arc ${sp.key} ${a.name} natal ${t.key} (orb ${a.orb.toFixed(1)}°)`);
     }
@@ -84,7 +86,7 @@ export function currentLayers(utc: Date, lat: number, lon: number, hasTime: bool
     const l = longitudeOf(b, now);
     const h = hasTime ? `, moving through your ${ord(houseIn(N, l) ?? 0)} house` : "";
     for (const t of N.pts) {
-      if (["South Node", "Lilith", "Chiron", "Juno", "Part of Fortune"].includes(t.key)) continue;
+      if (["South Node", "Lilith", "Chiron", "Juno", "Part of Fortune"].includes(t.key) || t.approx) continue;
       const a = aspectOf(l, t.lon, 3);
       if (a && a.name !== "sextile") tr.push(`${b} ${a.name} natal ${t.key} (orb ${a.orb.toFixed(1)}°)`);
     }
@@ -99,7 +101,7 @@ export function currentLayers(utc: Date, lat: number, lon: number, hasTime: bool
   for (const b of slow) {
     for (const k of keys) {
       const target = get(k);
-      if (!target) continue;
+      if (!target || target.approx) continue;
       for (const asp of [0, 90, 180]) {
         let prev = 99, prev2 = 99;
         for (let t = nowMs; t <= nowMs + 365 * 86400000; t += week) {

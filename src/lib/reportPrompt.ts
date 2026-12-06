@@ -34,7 +34,7 @@ const SECTIONS: Record<ReportKind, { solo: Sec[]; pair: Sec[]; tail: Sec; intro:
       ["Echoes in this life", "240 words on the Moon and Lilith: recurring themes from childhood and instinct"],
       ["Soul patterns in relationships", "260 words on Venus, the Descendant and the 7th house if known: the kind of bond you keep re-meeting"],
       NOW,
-      SEVEN("the nodal and karmic story, giving most weight to Saturn, Pluto, Chiron, Node and firdaria activations"),
+      SEVEN("the karmic story in relationships and life chapters. The listed windows are calculated from Venus, the Moon and the Descendant, so read them as relationship chapters; for Saturn, Pluto, Chiron and the Nodes use ONLY what the CURRENT TIMING LAYERS list, and never invent other dates"),
     ],
     pair: [
       ["Have you met before?", "320 words on the karmic markers between the two charts: nodal ties, Saturn and Pluto contacts, Sun and Moon links. If none were found, say honestly that the charts do not show strong karmic markers"],

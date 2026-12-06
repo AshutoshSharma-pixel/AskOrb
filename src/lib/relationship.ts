@@ -258,7 +258,7 @@ export const describePt = (p: Pt) =>
 
 export function natalLines(N: Natal): string[] {
   const l: string[] = [];
-  l.push(N.hasTime ? "Houses: whole sign, from the rising sign." : "Birth time unknown: rising sign, houses and angles are NOT available. Moon position is approximate (calculated for noon). Do not guess them.");
+  l.push(N.hasTime ? `Houses: ${N.houseSystem ?? "whole sign"}.` : "Birth time unknown: rising sign, houses and angles are NOT available. Moon position is approximate (calculated for noon). Do not guess them.");
   for (const k of ["Ascendant", "Descendant", "Midheaven"]) { const p = get(N, k); if (p) l.push(describePt(p)); }
   for (const p of N.pts) if (!ANGLES.has(p.key)) l.push(describePt(p));
   const a = within(N).slice(0, 14);

@@ -68,7 +68,8 @@ export function relationshipTiming(utc: Date, lat: number, lon: number, hasTime:
 
   const natalTargets: { name: string; lon: number }[] = [];
   if (desc) natalTargets.push({ name: "Descendant", lon: desc.lon });
-  natalTargets.push({ name: "Venus", lon: venus.lon }, { name: "Moon", lon: moon.lon });
+  natalTargets.push({ name: "Venus", lon: venus.lon });
+  if (hasTime) natalTargets.push({ name: "Moon", lon: moon.lon }); // without a birth time the natal Moon can be 6 degrees off
 
   for (const t of months) {
     const d = new Date(t);
@@ -85,7 +86,7 @@ export function relationshipTiming(utc: Date, lat: number, lon: number, hasTime:
     // Secondary progressions (a day for a year)
     const prog = new Date(birthMs + (t - birthMs) / 365.2422);
     const pSun = longitudeOf("Sun", prog), pMoon = longitudeOf("Moon", prog), pVenus = longitudeOf("Venus", prog);
-    const prs: [string, number, number][] = [["Moon", pMoon, 3], ["Sun", pSun, 1.5], ["Venus", pVenus, 1.5]];
+    const prs: [string, number, number][] = [...(hasTime ? [["Moon", pMoon, 3] as [string, number, number]] : []), ["Sun", pSun, 1.5], ["Venus", pVenus, 1.5]];
     for (const [body, l, orb] of prs) {
       for (const tg of natalTargets) {
         if (body === "Moon" && tg.name === "Moon") continue;
@@ -107,8 +108,7 @@ export function relationshipTiming(utc: Date, lat: number, lon: number, hasTime:
       sa("Descendant", desc.lon, venus.lon, "Venus", 3);
       sa("Descendant", desc.lon, jup.lon, "Jupiter", 2);
     }
-    sa("Moon", moon.lon, venus.lon, "Venus", 1);
-    sa("Venus", venus.lon, moon.lon, "Moon", 1);
+    if (hasTime) { sa("Moon", moon.lon, venus.lon, "Venus", 1); sa("Venus", venus.lon, moon.lon, "Moon", 1); }
   }
 
   // Firdaria (needs a birth time to know a day or night birth)

@@ -80,6 +80,12 @@ const elOf = (sign: string) => ZODIAC.find((z) => z.name === sign)?.element ?? "
 const MONS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const mfmt = (ms: number) => { const d = new Date(ms); return `${MONS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 
+/** Sign on a house cusp: Placidus when available, otherwise whole sign from the rising sign. */
+function cuspSign(N: Natal, h: number): SignName | undefined {
+  if (N.cusps) return SIGN_LIST[Math.floor((((N.cusps[h - 1] % 360) + 360) % 360) / 30)];
+  return N.ascSign !== undefined ? SIGN_LIST[(N.ascSign + h - 1) % 12] : undefined;
+}
+
 function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
   const desc = get(N, "Descendant");
   const ven = get(N, "Venus"), mar = get(N, "Mars"), moo = get(N, "Moon"), sat = get(N, "Saturn"), jup = get(N, "Jupiter");
@@ -120,8 +126,8 @@ function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
   const out: LoveViz = karma ? { kind, cards: kcards, planets, links, elements, flow: [] } : { kind, cards, planets, links, elements, seventh, flow };
   if (karma) {
     out.retro = N.pts.filter((p) => p.retro && !["North Node", "South Node"].includes(p.key)).map((p) => p.key);
-    if (N.cusps) {
-      const c12 = N.cusps[11], s12 = SIGN_LIST[Math.floor((((c12 % 360) + 360) % 360) / 30)], r12 = ruledBy(N, s12).trad;
+    if (cuspSign(N, 12)) {
+      const s12 = cuspSign(N, 12)!, r12 = ruledBy(N, s12).trad;
       out.twelfth = { sign: s12, ruler: r12.key, rulerAt: `${r12.sign}${r12.house ? `, ${ord(r12.house)} house` : ""}`, occupants: occupants(N, 12) };
     }
   }
@@ -131,8 +137,8 @@ function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
       .map((x) => `${x.p.key} on the ${x.dn < x.ds ? "North" : "South"} Node (${Math.min(x.dn, x.ds).toFixed(1)}°)`);
     out.nodes = { north: { sign: nn.sign, house: nn.house }, south: { sign: sn.sign, house: sn.house }, near };
   }
-  if (soul && N.cusps) {
-    const c5 = N.cusps[4], sign5 = SIGN_LIST[Math.floor((((c5 % 360) + 360) % 360) / 30)];
+  if (soul && cuspSign(N, 5)) {
+    const sign5 = cuspSign(N, 5)!;
     const r5 = ruledBy(N, sign5).trad;
     out.fifth = { sign: sign5, ruler: r5.key, rulerAt: `${r5.sign}${r5.house ? `, ${ord(r5.house)} house` : ""}`, occupants: occupants(N, 5), qualities: QUALITIES[sign5] ?? [] };
   }

@@ -178,7 +178,7 @@ export function computeBirthChart(inp: BirthInput): ChartResult {
   const extras: PointOut[] = [];
   const mkExtra = (key: string, lon: number, retro?: boolean): PointOut => {
     const sg = signOf(lon);
-    const house = inp.hasTime ? houseIn(N, lon) : undefined;
+    const house = inp.hasTime && N.cusps ? houseIn(N, lon) : undefined; // no Placidus cusps (polar latitude): leave Placidus empty, whole sign below
     return { key, lon, sign: sg.sign, deg: sg.deg, min: sg.min, housePlacidus: house, houseWhole: ascSign !== undefined ? ((Math.floor(lon / 30) - ascSign + 12) % 12) + 1 : undefined, retro };
   };
   if (inp.hasTime) {

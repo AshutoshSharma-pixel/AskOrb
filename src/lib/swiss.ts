@@ -59,6 +59,7 @@ export function swissHouses(date: Date, lat: number, lon: number, system: "P" | 
     const h = r?.data?.houses, p = r?.data?.points;
     if (!h || !p || h.length < 12 || !Number.isFinite(h[0]) || !Number.isFinite(p[0])) return null;
     if (typeof r.error === "string" && r.error.length) return null; // e.g. Placidus undefined, Swiss silently used Porphyry
+    if (typeof r.flag === "number" && r.flag < 0) return null; // polar latitudes: Placidus fails and Swiss substitutes Porphyry, flagged only by -1
     return { cusps: h.slice(0, 12).map((x: number) => ((x % 360) + 360) % 360), asc: p[0], mc: p[1], vertex: Number.isFinite(p[3]) ? ((p[3] % 360) + 360) % 360 : undefined };
   } catch {
     return null;

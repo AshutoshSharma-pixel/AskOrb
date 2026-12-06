@@ -18,19 +18,21 @@ const EXALT: Record<string, SignName> = { Sun: "Aries", Moon: "Taurus", Mercury:
 const opp = (s: SignName) => SIGNS[(SIGNS.indexOf(s) + 6) % 12];
 
 function dignity(key: string, sign: SignName): string {
-  if (DOMICILE[key]?.includes(sign)) return key === "Uranus" || key === "Neptune" || key === "Pluto" ? "domicile (modern rulership)" : "domicile (own sign)";
-  if (EXALT[key] === sign) return "exalted";
-  if (DOMICILE[key]?.some((d) => opp(d) === sign)) return "detriment";
-  if (EXALT[key] && opp(EXALT[key]) === sign) return "fall";
-  return "none";
+  const out: string[] = [];
+  if (DOMICILE[key]?.includes(sign)) out.push(key === "Uranus" || key === "Neptune" || key === "Pluto" ? "domicile (modern rulership)" : "domicile (own sign)");
+  if (EXALT[key] === sign) out.push("exalted");
+  if (DOMICILE[key]?.some((d) => opp(d) === sign)) out.push("detriment");
+  if (EXALT[key] && opp(EXALT[key]) === sign) out.push("fall");
+  return out.length ? out.join(" and ") : "none"; // e.g. Mercury in Virgo is domicile and exalted, Mercury in Pisces is detriment and fall
 }
 const decanOf = (p: Pt) => (p.deg < 10 ? 1 : p.deg < 20 ? 2 : 3);
 
 function moonPhase(N: Natal): string {
   const s = get(N, "Sun")!, m = get(N, "Moon")!;
   const a = (((m.lon - s.lon) % 360) + 360) % 360;
-  const names = ["New Moon", "Waxing Crescent", "First Quarter", "Waxing Gibbous", "Full Moon", "Disseminating", "Last Quarter", "Balsamic"];
-  return `${names[Math.floor(((a + 22.5) % 360) / 45)]} (Moon ${a.toFixed(0)}° ahead of the Sun)${m.approx ? ", approximate" : ""}`;
+  // Rudhyar's eight lunation phases, each starting at the aspect: New 0, Crescent 45, First Quarter 90 ... Balsamic 315.
+  const names = ["New", "Crescent", "First Quarter", "Gibbous", "Full", "Disseminating", "Last Quarter", "Balsamic"];
+  return `${names[Math.floor(a / 45) % 8]} phase (Moon ${a.toFixed(0)}° ahead of the Sun)${m.approx ? ", approximate" : ""}`;
 }
 
 export function structuredChart(N: Natal): string[] {
