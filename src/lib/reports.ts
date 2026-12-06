@@ -117,9 +117,16 @@ export type ReportData = {
   };
   timeline?: { months: number[]; score: number[]; windows: { start: number; end: number; score: number; drivers: string[] }[]; firdaria: string[]; profections: string[]; hasTime: boolean };
   love?: LoveViz;
+  duo?: {
+    people: { name: string; rows: { key: string; sign: string; element: string }[]; elements: { name: string; count: number }[] }[];
+    links: { a: string; b: string; aspect: string; tone: "fusion" | "harmonious" | "tense"; orb: number }[];
+  };
   notes: string[];
 };
 export type LoveViz = {
+  kind?: ReportKind;
+  twelfth?: { sign: string; ruler: string; rulerAt: string; occupants: string[] };
+  retro?: string[];
   cards: { label: string; value: string; sub: string; tone: "gold" | "rose" | "violet" | "green" | "blue" }[];
   planets: { key: string; sign: string; deg: string; house?: number; element: string; lon: number }[];
   links: { a: string; b: string; aspect: string; tone: "fusion" | "harmonious" | "tense"; orb: number }[];

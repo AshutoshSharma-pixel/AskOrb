@@ -15,7 +15,7 @@
   /* report visual palette (screen); print overrides below */
   --rv-gold: #e9cf98; --rv-rose: #f08fb0; --rv-violet: #b9a6ff; --rv-green: #8fd6b0; --rv-blue: #8ab4f8;
   --rv-fire: #f4a261; --rv-earth: #8fd6b0; --rv-air: #8ab4f8; --rv-water: #b9a6ff;
-  --rv-node: #0d0b18; --rv-dim: #9a95b5; --rv-track: rgba(255, 255, 255, 0.1);
+  --rv-node: #0d0b18; --rv-dim: #9a95b5; --rv-track: rgba(255, 255, 255, 0.1); --rv-ink: #ece8f5;
 }
 
 @theme inline {
@@ -141,11 +141,11 @@ body {
 @media print {
   html, body { width: auto !important; min-width: 0 !important; }
   main { max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
-  .report-sheet { width: 100% !important; max-width: 100% !important; overflow-wrap: anywhere; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .report-sheet { width: 100% !important; max-width: 100% !important; overflow-wrap: break-word; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .report-sheet {
     --rv-gold: #b08422; --rv-rose: #d6487e; --rv-violet: #6d4df0; --rv-green: #1f8f63; --rv-blue: #2f6fd0;
     --rv-fire: #e0761c; --rv-earth: #1f8f63; --rv-air: #2f6fd0; --rv-water: #7a55e6;
-    --rv-node: #ffffff; --rv-dim: #6b6680; --rv-track: #ece8f6;
+    --rv-node: #ffffff; --rv-dim: #6b6680; --rv-track: #ece8f6; --rv-ink: #1b1830;
     --line: #e4def3; --muted: #5f5a75;
   }
   .report-sheet .glass, .report-sheet .rep-card { background: #fdfcff !important; border: 1px solid #e4def3 !important; border-radius: 18px !important; padding: 22px 24px !important; }
@@ -167,3 +167,5 @@ body {
   .report-sheet .rep-text .shimmer-line + div > p:first-child { break-before: avoid; page-break-before: avoid; }
   .report-sheet .rep-text > div > div { break-inside: auto; padding-top: 4px; }
 }
+
+@media print { .report-sheet .ring-arc { stroke-dashoffset: var(--off) !important; } }

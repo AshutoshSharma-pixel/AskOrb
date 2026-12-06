@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import ReportArt from "@/components/ReportArt";
-import { ReportWheel, TimingTimeline, LoveSnapshot, LoveWeb, LoveBalance, SoulCompass } from "@/components/ReportVisuals";
+import { ReportWheel, TimingTimeline, LoveSnapshot, LoveWeb, LoveBalance, SoulCompass, DuoView } from "@/components/ReportVisuals";
 import { KINDS, REPORTS, type ReportData, type ReportText, type AspectRow } from "@/lib/reports";
 import { ZODIAC } from "@/lib/zodiac";
 
@@ -19,15 +19,15 @@ export function Ring({ value, label, size = 96, accent = "#e9cf98", muted = fals
   return (
     <div className="flex flex-col items-center text-center">
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} role="img" aria-label={`${label} ${value} out of 100`}>
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="5" />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" strokeWidth="5" style={{ stroke: "var(--rv-track)" }} />
         <motion.circle
           cx={size / 2} cy={size / 2} r={r} fill="none" stroke={accent} strokeWidth="5" strokeLinecap="round"
-          transform={`rotate(-90 ${size / 2} ${size / 2})`} strokeDasharray={c}
+          transform={`rotate(-90 ${size / 2} ${size / 2})`} strokeDasharray={c} className="ring-arc" style={{ ["--off" as string]: `${c * (1 - value / 100)}` }}
           initial={{ strokeDashoffset: c }} animate={{ strokeDashoffset: c * (1 - value / 100) }} transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
         />
-        <text x="50%" y="52%" textAnchor="middle" dominantBaseline="central" fill="#ece8f5" fontSize={size * 0.28} fontFamily="Georgia, serif" style={muted ? { filter: "blur(5px)" } : undefined}>{value}</text>
+        <text x="50%" y="52%" textAnchor="middle" dominantBaseline="central" fontSize={size * 0.28} fontFamily="Georgia, serif" className="rv-c" style={muted ? { filter: "blur(5px)", fill: "var(--rv-ink)" } : { fill: "var(--rv-ink)" }}>{value}</text>
       </svg>
-      <div className="mt-2 text-xs tracking-wide text-[var(--muted)]">{label}</div>
+      <div className="mt-2 whitespace-nowrap text-xs tracking-wide text-[var(--muted)]">{label}</div>
     </div>
   );
 }
@@ -127,8 +127,9 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
       </section>
 
       {data.love && <LoveWeb love={data.love} />}
-      {data.love && <LoveBalance love={data.love} />}
-      {data.love && data.kind === "soulmate" && <SoulCompass love={data.love} />}
+      {data.love && data.love.seventh && data.kind !== "pastlife" && <LoveBalance love={data.love} />}
+      {data.love && (data.kind === "soulmate" || data.kind === "pastlife") && <SoulCompass love={data.love} />}
+      {data.duo && <DuoView duo={data.duo} />}
 
       {/* Written report */}
       <section className="glass rep-card rep-text p-7 sm:p-10">
@@ -212,7 +213,7 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
             <div key={p.name}>
               <h4 className="font-display text-lg">{p.name}</h4>
               <ul className="mt-2 text-sm">
-                {p.rows.map((r) => <li key={r.key} className="flex justify-between gap-3 border-b border-[var(--line)] py-1.5"><span className="text-[var(--muted)]">{r.key}</span><span>{r.text}</span></li>)}
+                {p.rows.map((r) => <li key={r.key} className="flex justify-between gap-3 border-b border-[var(--line)] py-1.5"><span className="whitespace-nowrap text-[var(--muted)]">{r.key}</span><span className="text-right">{r.text}</span></li>)}
               </ul>
             </div>
           ))}

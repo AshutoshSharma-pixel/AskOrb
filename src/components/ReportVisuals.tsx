@@ -2,7 +2,7 @@ import type { LoveViz, PersonView, ReportData } from "@/lib/reports";
 import { ZODIAC } from "@/lib/zodiac";
 
 const GLYPH: Record<string, string> = {
-  Sun: "☉", Moon: "☽", Mercury: "☿", Venus: "♀", Mars: "♂", Jupiter: "♃", Saturn: "♄", Uranus: "♅", Neptune: "♆", Pluto: "♇", "North Node": "☊",
+  Sun: "☉", Moon: "☽", Mercury: "☿", Venus: "♀", Mars: "♂", Jupiter: "♃", Saturn: "♄", Uranus: "♅", Neptune: "♆", Pluto: "♇", "North Node": "☊", "South Node": "☋", Chiron: "⚷", Lilith: "⚸", Juno: "⚵",
 };
 const ASPECTS: { name: string; angle: number; orb: number; dash?: string; cls: string }[] = [
   { name: "trine", angle: 120, orb: 6, cls: "var(--rv-green)" },
@@ -138,7 +138,7 @@ export function LoveSnapshot({ love }: { love: LoveViz }) {
   const cards = [...love.cards, ...(love.keyWindow ? [{ label: "Strongest window", value: love.keyWindow, sub: "partnership emphasis", tone: "gold" as const }] : [])];
   return (
     <section className="glass rep-card p-7 sm:p-9">
-      <div className="eyebrow">Your love snapshot</div>
+      <div className="eyebrow">{love.kind === "pastlife" ? "Your karmic snapshot" : "Your love snapshot"}</div>
       <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
         {cards.map((c) => (
           <div key={c.label} className="rounded-2xl p-4" style={{ background: `color-mix(in srgb, ${TONES[c.tone]} 12%, transparent)`, border: `1px solid color-mix(in srgb, ${TONES[c.tone]} 45%, transparent)` }}>
@@ -161,7 +161,7 @@ export function LoveWeb({ love }: { love: LoveViz }) {
   const idx = (k: string) => love.planets.findIndex((p) => p.key === k);
   return (
     <section className="glass rep-card p-7 sm:p-9">
-      <div className="eyebrow">How your love planets talk to each other</div>
+      <div className="eyebrow">{love.kind === "pastlife" ? "How your karmic planets talk to each other" : "How your love planets talk to each other"}</div>
       <div className="mt-5 grid items-center gap-8 sm:grid-cols-[320px_1fr]">
         <svg viewBox="0 0 320 320" className="mx-auto w-full max-w-[320px]" role="img" aria-label="Aspects between your love planets">
           <circle cx={cx} cy={cy} r={R} fill="none" strokeOpacity="0.4" strokeDasharray="2 5" style={{ stroke: "var(--rv-dim)" }} />
@@ -256,11 +256,12 @@ export function LoveBalance({ love }: { love: LoveViz }) {
 
 /** Soulmate: the nodal axis (where the soul comes from and is heading) and the 5th house beside the 7th. */
 export function SoulCompass({ love }: { love: LoveViz }) {
-  if (!love.nodes && !love.fifth) return null;
+  if (!love.nodes && !love.fifth && !love.twelfth) return null;
+  const karma = love.kind === "pastlife";
   const n = love.nodes;
   return (
     <section className="glass rep-card p-7 sm:p-9">
-      <div className="eyebrow">Your soul compass</div>
+      <div className="eyebrow">{love.kind === "pastlife" ? "Your soul journey" : "Your soul compass"}</div>
       {n && (
         <div className="mt-5">
           <svg viewBox="0 0 640 120" className="w-full" role="img" aria-label="Your lunar nodes axis">
@@ -277,12 +278,12 @@ export function SoulCompass({ love }: { love: LoveViz }) {
             <div className="rounded-2xl p-4" style={{ background: "color-mix(in srgb, var(--rv-violet) 10%, transparent)", border: "1px solid color-mix(in srgb, var(--rv-violet) 40%, transparent)" }}>
               <div className="rv-c text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: "var(--rv-violet)" }}>South Node</div>
               <div className="font-display mt-1 text-xl">{SIGN_GLYPH(n.south.sign)} {n.south.sign}{n.south.house ? `, ${ordn(n.south.house)} house` : ""}</div>
-              <p className="mt-1 text-xs text-[var(--muted)]">The familiar pattern you fall back on, in love as everywhere.</p>
+              <p className="mt-1 text-xs text-[var(--muted)]">{karma ? "Your soul\u2019s starting point: gifts you carry and habits you repeat." : "The familiar pattern you fall back on, in love as everywhere."}</p>
             </div>
             <div className="rounded-2xl p-4" style={{ background: "color-mix(in srgb, var(--rv-green) 10%, transparent)", border: "1px solid color-mix(in srgb, var(--rv-green) 40%, transparent)" }}>
               <div className="rv-c text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: "var(--rv-green)" }}>North Node</div>
               <div className="font-display mt-1 text-xl">{SIGN_GLYPH(n.north.sign)} {n.north.sign}{n.north.house ? `, ${ordn(n.north.house)} house` : ""}</div>
-              <p className="mt-1 text-xs text-[var(--muted)]">The direction of growth. A bond that pulls you here tends to feel meaningful.</p>
+              <p className="mt-1 text-xs text-[var(--muted)]">{karma ? "What you came to learn in this life. Growth feels unfamiliar at first." : "The direction of growth. A bond that pulls you here tends to feel meaningful."}</p>
             </div>
           </div>
           <p className="mt-3 text-sm text-[#d8d3e6]">{n.near.length ? `Planets on your nodes: ${n.near.join(", ")}.` : "No planets sit within 8 degrees of your nodes, so the axis works through its signs and houses."}</p>
@@ -303,7 +304,80 @@ export function SoulCompass({ love }: { love: LoveViz }) {
           })}
         </div>
       )}
-      <p className="mt-4 text-xs text-[#6b6680]">The 5th house describes flirting, romance and falling for someone. The 7th describes the partner you choose to build a life with. Themes, not a description of one person.</p>
+      {karma && (
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          {love.twelfth && (
+            <div className="rounded-2xl border border-[var(--line)] p-4">
+              <div className="eyebrow !text-[10px]">12th house: what is hidden</div>
+              <div className="font-display mt-1 text-xl">{SIGN_GLYPH(love.twelfth.sign)} {love.twelfth.sign}</div>
+              <p className="mt-1 text-sm text-[var(--muted)]">Ruled by {love.twelfth.ruler} in {love.twelfth.rulerAt}. {love.twelfth.occupants.length ? `Planets here: ${love.twelfth.occupants.join(", ")}.` : "No planets here."}</p>
+            </div>
+          )}
+          <div className="rounded-2xl border border-[var(--line)] p-4">
+            <div className="eyebrow !text-[10px]">Retrograde planets: unfinished business</div>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {(love.retro ?? []).length ? love.retro!.map((r) => <span key={r} className="rounded-full border border-[var(--line)] px-3 py-1 text-sm text-[#d8d3e6]"><span className="rv-c" style={{ color: "var(--rv-violet)" }}>{GLYPH[r] ?? ""}</span> {r} ℞</span>) : <span className="text-sm text-[var(--muted)]">None at birth, so old themes tend to resolve directly.</span>}
+            </div>
+            <p className="mt-2 text-xs text-[var(--muted)]">Astrologers read retrograde planets as themes revisited inwardly before they work outwardly.</p>
+          </div>
+        </div>
+      )}
+      {!karma && <p className="mt-4 text-xs text-[#6b6680]">The 5th house describes flirting, romance and falling for someone. The 7th describes the partner you choose to build a life with. Themes, not a description of one person.</p>}
+      {karma && <p className="mt-4 text-xs text-[#6b6680]">Past lives are a symbolic lens on patterns in this life, not a proven fact.</p>}
+    </section>
+  );
+}
+
+/** Two charts side by side: key placements, element balance and the lines between them. */
+export function DuoView({ duo }: { duo: NonNullable<ReportData["duo"]> }) {
+  const [A, B] = duo.people;
+  if (!A || !B) return null;
+  const ORDER = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn"];
+  const yOf = (k: string) => 40 + ORDER.indexOf(k) * 44;
+  const H = 40 + ORDER.length * 44;
+  return (
+    <section className="glass rep-card p-7 sm:p-9">
+      <div className="eyebrow">How your two charts meet</div>
+      <svg viewBox={`-50 0 620 ${H}`} className="mx-auto mt-5 w-full max-w-[620px]" role="img" aria-label="Aspects between the two charts">
+        <text x="110" y="16" textAnchor="middle" fontSize="13" className="rv-c" style={{ fill: "var(--rv-gold)" }}>{A.name}</text>
+        <text x="450" y="16" textAnchor="middle" fontSize="13" className="rv-c" style={{ fill: "var(--rv-gold)" }}>{B.name}</text>
+        {duo.links.map((l, i) => (
+          <line key={i} x1="134" y1={yOf(l.a)} x2="426" y2={yOf(l.b)} strokeWidth={l.orb < 2 ? 2.6 : 1.5} strokeOpacity="0.85" style={{ stroke: TONE_LINE[l.tone] }} />
+        ))}
+        {ORDER.map((k) => {
+          const ra = A.rows.find((r) => r.key === k), rb = B.rows.find((r) => r.key === k);
+          return (
+            <g key={k}>
+              <circle cx="110" cy={yOf(k)} r="18" strokeWidth="2" style={{ fill: "var(--rv-node)", stroke: EL_COL[ra?.element ?? ""] ?? "var(--rv-dim)" }} />
+              <text x="110" y={yOf(k) + 1} textAnchor="middle" dominantBaseline="central" fontSize="16" className="rv-c" style={{ fill: EL_COL[ra?.element ?? ""] ?? "var(--rv-dim)" }}>{GLYPH[k]}</text>
+              <text x="80" y={yOf(k) + 1} textAnchor="end" dominantBaseline="central" fontSize="11" className="rv-c" style={{ fill: "var(--rv-dim)" }}>{k} in {ra?.sign}</text>
+              <circle cx="450" cy={yOf(k)} r="18" strokeWidth="2" style={{ fill: "var(--rv-node)", stroke: EL_COL[rb?.element ?? ""] ?? "var(--rv-dim)" }} />
+              <text x="450" y={yOf(k) + 1} textAnchor="middle" dominantBaseline="central" fontSize="16" className="rv-c" style={{ fill: EL_COL[rb?.element ?? ""] ?? "var(--rv-dim)" }}>{GLYPH[k]}</text>
+              <text x="480" y={yOf(k) + 1} dominantBaseline="central" fontSize="11" className="rv-c" style={{ fill: "var(--rv-dim)" }}>{rb?.sign}</text>
+            </g>
+          );
+        })}
+      </svg>
+      <p className="mt-2 text-center text-xs text-[#6b6680]">Each line is an aspect between your charts. Gold fusion, green flowing, pink tense; thicker lines are within 2 degrees.</p>
+      <div className="mt-6 grid gap-6 sm:grid-cols-2">
+        {[A, B].map((p) => {
+          const max = Math.max(1, ...p.elements.map((e) => e.count));
+          return (
+            <div key={p.name}>
+              <h4 className="font-display text-lg">{p.name}&apos;s elements</h4>
+              <div className="mt-3 space-y-2.5">
+                {p.elements.map((e) => (
+                  <div key={e.name} className="flex items-center gap-3 text-sm">
+                    <span className="w-12 text-[var(--muted)]">{e.name}</span>
+                    <div className="h-3 flex-1 overflow-hidden rounded-full" style={{ background: "var(--rv-track)" }}><div className="h-full rounded-full" style={{ width: `${(e.count / max) * 100}%`, background: EL_COL[e.name] }} /></div>
+                    <span className="w-4 text-right">{e.count}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </section>
   );
 }

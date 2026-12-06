@@ -86,8 +86,9 @@ function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
   const ruler = desc ? ruledBy(N, desc.sign).trad : undefined;
   const mk = (p?: Pt) => (p ? { key: p.key, sign: p.sign, deg: `${p.deg}°${String(p.min).padStart(2, "0")}'`, house: p.house, element: elOf(p.sign), lon: p.lon } : undefined);
   const sun = get(N, "Sun"), nn = get(N, "North Node"), sn = get(N, "South Node");
-  const soul = kind === "soulmate";
-  const nodes = (soul ? [mk(sun), mk(moo), mk(ven), mk(mar), mk(nn), mk(ruler)] : [mk(ven), mk(mar), mk(moo), mk(sat), mk(jup), mk(ruler)]).filter((x): x is NonNullable<typeof x> => !!x);
+  const soul = kind === "soulmate", karma = kind === "pastlife";
+  const plu = get(N, "Pluto"), nep = get(N, "Neptune"), chi = get(N, "Chiron");
+  const nodes = (karma ? [mk(moo), mk(sat), mk(plu), mk(nep), mk(chi), mk(nn)] : soul ? [mk(sun), mk(moo), mk(ven), mk(mar), mk(nn), mk(ruler)] : [mk(ven), mk(mar), mk(moo), mk(sat), mk(jup), mk(ruler)]).filter((x): x is NonNullable<typeof x> => !!x);
   const planets = nodes.filter((n, i) => nodes.findIndex((m) => m.key === n.key) === i);
   const keys = new Set(planets.map((p) => p.key));
   const links = within(N).filter((a) => keys.has(a.a) && keys.has(a.b)).slice(0, 9).map((a) => ({ a: a.a, b: a.b, aspect: a.aspect, tone: a.tone, orb: Math.round(a.orb * 10) / 10 }));
@@ -108,8 +109,23 @@ function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
       ? (nn ? { label: "North Node", value: nn.sign, sub: nn.house ? `${ord(nn.house)} house, soul direction` : "soul direction", tone: "green" } : null)
       : (sat ? { label: "Saturn", value: sat.sign, sub: sat.house ? `${ord(sat.house)} house, commitment` : "commitment", tone: "green" } : null),
   ].filter((c): c is LoveViz["cards"][number] => !!c);
-  const out: LoveViz = { cards, planets, links, elements, seventh, flow };
-  if (soul && nn && sn) {
+  type Card = LoveViz["cards"][number];
+  const kcards = ([
+    sn ? { label: "South Node", value: sn.sign, sub: sn.house ? `${ord(sn.house)} house, where you come from` : "where you come from", tone: "violet" } : null,
+    nn ? { label: "North Node", value: nn.sign, sub: nn.house ? `${ord(nn.house)} house, what you came to learn` : "what you came to learn", tone: "green" } : null,
+    sat ? { label: "Saturn", value: sat.sign, sub: sat.house ? `${ord(sat.house)} house, old lessons` : "old lessons", tone: "gold" } : null,
+    plu ? { label: "Pluto", value: plu.sign, sub: plu.house ? `${ord(plu.house)} house, deep change` : "deep change", tone: "rose" } : null,
+    chi ? { label: "Chiron", value: chi.sign, sub: chi.house ? `${ord(chi.house)} house, wound to gift` : "wound to gift", tone: "blue" } : null,
+  ] as (Card | null)[]).filter((c): c is Card => !!c);
+  const out: LoveViz = karma ? { kind, cards: kcards, planets, links, elements, flow: [] } : { kind, cards, planets, links, elements, seventh, flow };
+  if (karma) {
+    out.retro = N.pts.filter((p) => p.retro && !["North Node", "South Node"].includes(p.key)).map((p) => p.key);
+    if (N.cusps) {
+      const c12 = N.cusps[11], s12 = SIGN_LIST[Math.floor((((c12 % 360) + 360) % 360) / 30)], r12 = ruledBy(N, s12).trad;
+      out.twelfth = { sign: s12, ruler: r12.key, rulerAt: `${r12.sign}${r12.house ? `, ${ord(r12.house)} house` : ""}`, occupants: occupants(N, 12) };
+    }
+  }
+  if ((soul || karma) && nn && sn) {
     const near = N.pts.filter((p) => !["North Node", "South Node", "Ascendant", "Descendant", "Midheaven", "Part of Fortune", "Lilith"].includes(p.key))
       .map((p) => ({ p, dn: sepOf(p.lon, nn.lon), ds: sepOf(p.lon, sn.lon) })).filter((x) => Math.min(x.dn, x.ds) <= 8)
       .map((x) => `${x.p.key} on the ${x.dn < x.ds ? "North" : "South"} Node (${Math.min(x.dn, x.ds).toFixed(1)}°)`);
@@ -149,7 +165,7 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
   const lines: string[] = [];
   lines.push(`PERSON 1: ${A.name}, born in ${A.place}`, ...structuredChart(A));
   const data: ReportData = { kind, people: [view(A)], highlights: highlightsFor(kind, A), notes };
-  if (kind === "marriage" || kind === "soulmate") data.love = loveViz(A, kind);
+  if (kind !== "compat") data.love = loveViz(A, kind);
   let asps: Asp[] | undefined;
 
   if (B) {
@@ -161,6 +177,13 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
     const compAsp = within(comp).slice(0, 10);
     const ov = [...overlays(A, B), ...overlays(B, A)].map((o) => ({ text: `${o.who}'s ${o.key} falls in ${o.inChartOf}'s ${ord(o.house)} house` }));
     const markers = soulMarkers(A, B, asps);
+    const DUO = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn"];
+    const duoPeople = [A, B].map((N) => {
+      const rows = [...DUO, ...(N.hasTime ? ["Ascendant"] : [])].map((k) => get(N, k)).filter((p): p is Pt => !!p).map((p) => ({ key: p.key, sign: p.sign, element: elOf(p.sign) }));
+      const core = rows.filter((r) => ["Sun", "Moon", "Venus", "Mars", "Ascendant"].includes(r.key));
+      return { name: N.name, rows, elements: ["Fire", "Earth", "Air", "Water"].map((name) => ({ name, count: core.filter((r) => r.element === name).length })) };
+    });
+    data.duo = { people: duoPeople, links: asps.filter((a) => DUO.includes(a.a) && DUO.includes(a.b)).slice(0, 12).map((a) => ({ a: a.a, b: a.b, aspect: a.aspect, tone: a.tone, orb: Math.round(a.orb * 10) / 10 })) };
     data.pair = {
       overall: sc.overall, cats: sc.cats,
       aspects: asps.slice(0, 16).map((a) => row(a, A.name, B.name)),
