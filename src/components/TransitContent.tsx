@@ -25,6 +25,16 @@ const MEANING: [string, string, string][] = [
   ["North Node", "Direction and growth over roughly eighteen months per sign.", "Points to an area of life that asks for new effort."],
 ];
 
+const POINTS: [string, string][] = [
+  ["Sun", "Identity, vitality and direction. Transits here are felt as changes in how you see yourself and what you want to do with your life. A Saturn transit to the Sun often coincides with taking on more responsibility; a Jupiter transit with more confidence and visibility."],
+  ["Moon", "Feelings, home, family and the body. Transits to the Moon tend to show up in mood, living situation and close relationships. Neptune here can make emotions hazy; Uranus can bring sudden changes at home."],
+  ["Mercury", "Thinking, learning, writing and conversation. Transits here affect study, contracts, travel plans and how you communicate. Saturn on Mercury favours serious study; Uranus brings new ideas quickly."],
+  ["Venus", "Love, friendship, pleasure, taste and money. Transits to Venus are among the most quoted for relationships. Jupiter here is usually welcome; Saturn asks what a relationship or budget is really worth; Pluto deepens attachments."],
+  ["Mars", "Energy, drive, anger and courage. Transits to Mars raise or lower your energy and change how you deal with conflict. Uranus on Mars can feel restless or impulsive, so it helps to slow down around physical risk."],
+  ["Ascendant", "Your body, appearance and approach to life. A slow planet crossing the Ascendant often marks a fresh start or a change in how others see you. This needs an accurate birth time."],
+  ["Midheaven", "Career, reputation and public direction. Transits to the Midheaven tend to coincide with job changes, promotions or a new sense of vocation. This also needs an accurate birth time."],
+];
+
 export default function TransitContent() {
   const sat = EP.Saturn, jup = EP.Jupiter, ura = EP.Uranus, nep = EP.Neptune, plu = EP.Pluto;
   return (
@@ -33,7 +43,7 @@ export default function TransitContent() {
         {[
           ["quick-answer", "What it is"], ["key-facts", "Key facts"], ["read", "How to read transits"], ["matter", "Which matter most"],
           ["duration", "How long they last"], ["retrograde", "Three passes"], ["speed", "Planet speeds"], ["planets", "Planet meanings"],
-          ["life", "Big life transits"], ["houses", "Transits through houses"], ["vs", "Transits vs progressions"], ["orbs", "Orbs"], ["method", "Method"],
+          ["natal", "Transits to each point"], ["life", "Big life transits"], ["houses", "Transits through houses"], ["dates", "Past and future dates"], ["vs", "Transits vs progressions"], ["orbs", "Orbs"], ["method", "Method"],
         ].map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -152,6 +162,21 @@ export default function TransitContent() {
         </p>
       </section>
 
+      <section id="natal">
+        <h2 className={H2}>What a transit means for each natal point</h2>
+        <p className={P}>
+          The same transiting planet feels different depending on what it touches. Use the natal point to work out which part of your life a transit is about, then the planet and aspect to work out the tone.
+        </p>
+        <div className="mt-4 space-y-3">
+          {POINTS.map(([k, t]) => (
+            <div key={k} className="glass p-5"><h3 className="font-display text-lg">Transits to your {k}</h3><p className="mt-1 text-sm leading-relaxed text-[#d8d3e6]">{t}</p></div>
+          ))}
+        </div>
+        <p className={P}>
+          Transits to your own natal Jupiter, Saturn and the outer planets work a little differently. They are mostly the planet returning to, squaring or opposing its own birth position, which is why they arrive at similar ages for everyone, as the next table shows.
+        </p>
+      </section>
+
       <section id="life">
         <h2 className={H2}>The big life transits, by birth decade</h2>
         <p className={P}>
@@ -176,6 +201,19 @@ export default function TransitContent() {
         <h2 className={H2}>Transits through your houses</h2>
         <p className={P}>
           Apart from aspects, each slow planet is always moving through one of your twelve houses. That is the background theme: Saturn through your 10th house puts career under review, Jupiter through your 7th brings attention to partners, and Pluto through your 4th slowly reshapes home and family. Because Placidus houses vary in size, Saturn can spend anywhere from about a year to more than four years in one house. House transits need an exact birth time.
+        </p>
+      </section>
+
+      <section id="dates">
+        <h2 className={H2}>Looking back and looking ahead with the date picker</h2>
+        <p className={P}>
+          Transits are easier to understand when you test them against your own life. Pick the date of a past event you remember well, such as a move, a new job or the start of a relationship, and look at which slow planets were touching your chart. Many people find the same planets keep turning up around the same kind of event, which is a useful way to learn how transits work for you.
+        </p>
+        <p className={P}>
+          Looking ahead works the same way. Check a few dates across the coming year to see when a slow planet reaches the exact degree, and remember that with a retrograde planet the contact may come back two more times. Plan around the theme rather than a single day: a Saturn transit is a season for steady work and decisions that last, while a Jupiter transit is a good window to apply, travel, launch or ask for more.
+        </p>
+        <p className={P}>
+          If a period feels intense and the calculator shows nothing tight from the slow planets, check the fast ones. A Mars or Sun transit can set off a longer theme for a few days, and eclipses and retrograde stations near your natal points can add weight. The <Link href="/eclipse-calendar" className={A}>eclipse calendar</Link> lists upcoming eclipses by degree.
         </p>
       </section>
 
