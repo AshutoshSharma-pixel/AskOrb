@@ -131,4 +131,5 @@ body {
   .report-sheet section { break-inside: auto; }
   .report-sheet .rep-card:has(svg) { break-inside: avoid; }
   .report-sheet { font-size: 11.5pt; }
+  .report-sheet .rep-cover .-mt-14 { margin-top: 14px !important; }
 }
