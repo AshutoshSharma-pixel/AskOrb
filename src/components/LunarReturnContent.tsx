@@ -51,7 +51,7 @@ export default function LunarReturnContent() {
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
         {[["quick-answer", "What it is"], ["key-facts", "Key facts"], ["timing", "How often"], ["read", "How to read it"], ["moon-house", "Moon in the houses"], ["house-step", "How the house moves"],
-          ["planets", "Other planets"], ["overlay", "Natal overlay"], ["ascendant", "Ascendant"], ["phase", "Moon phase"], ["location", "Which city"], ["routine", "Monthly routine"], ["vs", "vs solar return"], ["birth-time", "Birth time"], ["method", "Method"]]
+          ["planets", "Other planets"], ["overlay", "Natal overlay"], ["ascendant", "Ascendant"], ["phase", "Moon phase"], ["oob", "Out of bounds and Supermoon"], ["location", "Which city"], ["routine", "Monthly routine"], ["vs", "vs solar return"], ["birth-time", "Birth time"], ["method", "Method"]]
           .map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -178,6 +178,25 @@ export default function LunarReturnContent() {
         <h2 className={H2}>New Moon and Full Moon lunar returns</h2>
         <p className={P}>
           Your lunar return can fall in any phase. Each of the eight phases turned up in about one return in eight in our data. A return within 15 degrees of a New Moon happened in {pct(LR.newMoonPct)} of returns, and within 15 degrees of a Full Moon in {pct(LR.fullMoonPct)}, so each happens about once a year. Many astrologers treat a New Moon lunar return as a fresh start and a Full Moon one as a month when things come to a head. The <Link href="/moon-phase-calendar" className={A}>moon phase calendar</Link> shows the phases for any month.
+        </p>
+      </section>
+
+      <section id="oob">
+        <h2 className={H2}>Out of bounds and Supermoon lunar returns</h2>
+        <p className={P}>
+          Two extra conditions change how a lunar return is read. A Moon is out of bounds when its declination goes beyond the Sun&apos;s furthest reach, about 23.44 degrees north or south. Astrologers read an out of bounds Moon as a month when feelings run outside the usual limits. A Supermoon return happens when the Moon is unusually close to Earth, and a Micromoon return when it is unusually far.
+        </p>
+        <p className={P}>
+          We checked {LR.oob.n.toLocaleString("en-US")} returns from 2021 to 2040. Overall {pct(LR.oob.pct)} were out of bounds, but it depends entirely on your natal Moon sign and the year.
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[420px] text-left text-sm">
+            <thead><tr className="border-b border-white/10 text-[#9c93bb]"><th className={TH}>Natal Moon sign</th><th className={TH}>Returns out of bounds, 2021 to 2040</th></tr></thead>
+            <tbody>{SIGNS.map((sg, i) => <tr key={sg} className="border-b border-white/5"><td className={TD}>{sg}</td><td className={TD}>{pct(LR.oob.bySign[i])}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>
+          Only Moons in Gemini, Cancer, Sagittarius and Capricorn get out of bounds returns often, at about four in ten over this period. Moons in Aries, Virgo, Libra and Pisces never do. Out of bounds months also come in waves that follow the Moon&apos;s 18.6 year nodal cycle: they were common from 2022 to 2027 ({pct(LR.oob.byYear["2024"])} of all returns in 2024) and disappear completely from 2031 to 2037. Supermoon returns, with the Moon closer than about 361,900 km, were {pct(LR.oob.super)} of returns, and Micromoon returns, further than about 403,500 km, were {pct(LR.oob.micro)}.
         </p>
       </section>
 
