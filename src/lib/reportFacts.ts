@@ -5,7 +5,8 @@ import {
 import { structuredChart } from "./chartFacts";
 import { relationshipTiming, relationshipWindows } from "./timing";
 import { currentLayers } from "./layers";
-import type { ReportKind, ReportData, Highlight, AspectRow, PersonView } from "./reports";
+import type { ReportKind, ReportData, Highlight, AspectRow, PersonView, LoveViz } from "./reports";
+import { ZODIAC } from "./zodiac";
 import type { SignName } from "./chart";
 
 const ord = (n: number) => (n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
@@ -64,6 +65,47 @@ function highlightsFor(kind: ReportKind, N: Natal): Highlight[] {
   return h;
 }
 
+const QUALITIES: Record<string, string[]> = {
+  Aries: ["direct", "energetic", "independent"], Taurus: ["steady", "sensual", "loyal"], Gemini: ["curious", "talkative", "quick-witted"],
+  Cancer: ["caring", "protective", "home-loving"], Leo: ["warm", "generous", "proud"], Virgo: ["thoughtful", "practical", "devoted"],
+  Libra: ["gracious", "fair-minded", "romantic"], Scorpio: ["intense", "private", "loyal"], Sagittarius: ["adventurous", "honest", "optimistic"],
+  Capricorn: ["responsible", "ambitious", "reserved"], Aquarius: ["independent", "original", "friendly"], Pisces: ["gentle", "intuitive", "dreamy"],
+};
+const EL_FLOW: Record<string, [string[], string[]]> = {
+  Fire: [["Fire", "Air"], ["Water", "Earth"]], Air: [["Air", "Fire"], ["Earth", "Water"]],
+  Earth: [["Earth", "Water"], ["Fire", "Air"]], Water: [["Water", "Earth"], ["Air", "Fire"]],
+};
+const elOf = (sign: string) => ZODIAC.find((z) => z.name === sign)?.element ?? "";
+const MONS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const mfmt = (ms: number) => { const d = new Date(ms); return `${MONS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+
+function loveViz(N: Natal): LoveViz {
+  const desc = get(N, "Descendant");
+  const ven = get(N, "Venus"), mar = get(N, "Mars"), moo = get(N, "Moon"), sat = get(N, "Saturn"), jup = get(N, "Jupiter");
+  const ruler = desc ? ruledBy(N, desc.sign).trad : undefined;
+  const mk = (p?: Pt) => (p ? { key: p.key, sign: p.sign, deg: `${p.deg}°${String(p.min).padStart(2, "0")}'`, house: p.house, element: elOf(p.sign), lon: p.lon } : undefined);
+  const nodes = [mk(ven), mk(mar), mk(moo), mk(sat), mk(jup), mk(ruler)].filter((x): x is NonNullable<typeof x> => !!x);
+  const planets = nodes.filter((n, i) => nodes.findIndex((m) => m.key === n.key) === i);
+  const keys = new Set(planets.map((p) => p.key));
+  const links = within(N).filter((a) => keys.has(a.a) && keys.has(a.b)).slice(0, 9).map((a) => ({ a: a.a, b: a.b, aspect: a.aspect, tone: a.tone, orb: Math.round(a.orb * 10) / 10 }));
+  const core = [get(N, "Sun"), moo, ven, mar, N.hasTime ? get(N, "Ascendant") : undefined].filter((p): p is Pt => !!p);
+  const elements = ["Fire", "Earth", "Air", "Water"].map((name) => ({ name, count: core.filter((p) => elOf(p.sign) === name).length }));
+  const seventh = desc && ruler ? {
+    sign: desc.sign, ruler: ruler.key, rulerAt: `${ruler.sign}${ruler.house ? `, ${ord(ruler.house)} house` : ""}`,
+    occupants: occupants(N, 7), qualities: QUALITIES[desc.sign] ?? [],
+  } : undefined;
+  const flow = [ven && { who: "Venus", p: ven }, moo && { who: "Moon", p: moo }].filter((x): x is { who: string; p: Pt } => !!x)
+    .map(({ who, p }) => { const e = elOf(p.sign); const f = EL_FLOW[e]; return { who, sign: p.sign, element: e, flows: f?.[0] ?? [], tests: f?.[1] ?? [] }; });
+  const cards: LoveViz["cards"] = [
+    desc ? { label: "7th house", value: desc.sign, sub: ruler ? `ruled by ${ruler.key} in ${ruler.sign}` : "", tone: "violet" } : { label: "7th house", value: "Needs birth time", sub: "Venus and Mars still read", tone: "violet" },
+    ven ? { label: "Venus", value: ven.sign, sub: ven.house ? `${ord(ven.house)} house` : "how you love", tone: "rose" } : null,
+    mar ? { label: "Mars", value: mar.sign, sub: mar.house ? `${ord(mar.house)} house` : "how you pursue", tone: "gold" } : null,
+    moo ? { label: "Moon", value: moo.sign, sub: moo.house ? `${ord(moo.house)} house` : "what you need", tone: "blue" } : null,
+    sat ? { label: "Saturn", value: sat.sign, sub: sat.house ? `${ord(sat.house)} house, commitment` : "commitment", tone: "green" } : null,
+  ].filter((c): c is LoveViz["cards"][number] => !!c);
+  return { cards, planets, links, elements, seventh, flow };
+}
+
 export type Built = {
   data: ReportData;
   A: Natal; B?: Natal;
@@ -90,6 +132,7 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
   const lines: string[] = [];
   lines.push(`PERSON 1: ${A.name}, born in ${A.place}`, ...structuredChart(A));
   const data: ReportData = { kind, people: [view(A)], highlights: highlightsFor(kind, A), notes };
+  if (kind === "marriage" || kind === "soulmate") data.love = loveViz(A);
   let asps: Asp[] | undefined;
 
   if (B) {
@@ -128,6 +171,10 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
     lines.push("", `PARTNERSHIP AND LIFE-CHAPTER TIMING for ${A.name}, next 7 years (periods of emphasis, never promised events):`, ...relationshipWindows(utc, b.lat, b.lon, b.hasTime));
     const T = relationshipTiming(utc, b.lat, b.lon, b.hasTime);
     data.timeline = { months: T.months, score: T.score, windows: T.windows, firdaria: T.firdaria.slice(0, 6), profections: T.profections, hasTime: b.hasTime };
+    if (data.love && T.windows.length) {
+      const top = [...T.windows].sort((x, y) => y.score - x.score)[0];
+      data.love.keyWindow = mfmt(top.start) === mfmt(top.end) ? mfmt(top.start) : `${mfmt(top.start)} to ${mfmt(top.end)}`;
+    }
   } catch (e) { console.error("timing for report failed", e); }
   return { data, A, B, factText: lines.join("\n"), asps };
 }

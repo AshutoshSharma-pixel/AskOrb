@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import ReportArt from "@/components/ReportArt";
-import { ReportWheel, TimingTimeline } from "@/components/ReportVisuals";
+import { ReportWheel, TimingTimeline, LoveSnapshot, LoveWeb, LoveBalance } from "@/components/ReportVisuals";
 import { KINDS, REPORTS, type ReportData, type ReportText, type AspectRow } from "@/lib/reports";
 import { ZODIAC } from "@/lib/zodiac";
 
@@ -78,6 +78,8 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
         </div>
       </div>
 
+      {data.love && <LoveSnapshot love={data.love} />}
+
       {/* Scores */}
       {pair && (
         <section className="glass rep-card p-7 sm:p-9">
@@ -123,6 +125,9 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
           ))}
         </div>
       </section>
+
+      {data.love && <LoveWeb love={data.love} />}
+      {data.love && <LoveBalance love={data.love} />}
 
       {/* Written report */}
       <section className="glass rep-card p-7 sm:p-10">

@@ -66,7 +66,7 @@ ${String(built.factText).slice(0, 3500)}`;
   }
 
   // Free preview: all numbers, no AI call.
-  if (body.mode !== "report") return NextResponse.json({ data: { ...built.data, timeline: undefined } });
+  if (body.mode !== "report") return NextResponse.json({ data: { ...built.data, timeline: undefined, love: built.data.love ? { ...built.data.love, keyWindow: undefined } : undefined } });
 
   const g = gate(req, kind);
   if (!g.ok) return NextResponse.json({ error: "Payment required" }, { status: 402 });

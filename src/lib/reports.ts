@@ -116,6 +116,16 @@ export type ReportData = {
     markers: string[];
   };
   timeline?: { months: number[]; score: number[]; windows: { start: number; end: number; score: number; drivers: string[] }[]; firdaria: string[]; profections: string[]; hasTime: boolean };
+  love?: LoveViz;
   notes: string[];
+};
+export type LoveViz = {
+  cards: { label: string; value: string; sub: string; tone: "gold" | "rose" | "violet" | "green" | "blue" }[];
+  planets: { key: string; sign: string; deg: string; house?: number; element: string; lon: number }[];
+  links: { a: string; b: string; aspect: string; tone: "fusion" | "harmonious" | "tense"; orb: number }[];
+  elements: { name: string; count: number }[];
+  seventh?: { sign: string; ruler: string; rulerAt: string; occupants: string[]; qualities: string[] };
+  flow: { who: string; sign: string; element: string; flows: string[]; tests: string[] }[];
+  keyWindow?: string;
 };
 export type ReportText = { title: string; tagline: string; sections: { heading: string; body: string }[]; closing: string; demo?: boolean };

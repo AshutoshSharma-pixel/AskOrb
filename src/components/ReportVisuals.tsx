@@ -1,4 +1,4 @@
-import type { PersonView, ReportData } from "@/lib/reports";
+import type { LoveViz, PersonView, ReportData } from "@/lib/reports";
 import { ZODIAC } from "@/lib/zodiac";
 
 const GLYPH: Record<string, string> = {
@@ -123,6 +123,133 @@ export function TimingTimeline({ t, name }: { t: NonNullable<ReportData["timelin
         </div>
       )}
       {!t.hasTime && <p className="mt-4 text-xs text-[#6b6680]">Birth time unknown, so house-based and firdaria timing is left out and the windows are less precise.</p>}
+    </section>
+  );
+}
+
+const TONES: Record<string, string> = { gold: "#e9cf98", rose: "#f08fb0", violet: "#b9a6ff", green: "#8fd6b0", blue: "#8ab4f8" };
+const EL_COL: Record<string, string> = { Fire: "#f4a261", Earth: "#8fd6b0", Air: "#8ab4f8", Water: "#b9a6ff" };
+const TONE_LINE: Record<string, string> = { fusion: "#e9cf98", harmonious: "#8fd6b0", tense: "#f08fb0" };
+const SIGN_GLYPH = (n: string) => ZODIAC.find((z) => z.name === n)?.glyph ?? "";
+const ordn = (n?: number) => (!n ? "" : n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
+
+/** Snapshot cards: the key facts of a love chart at a glance. */
+export function LoveSnapshot({ love }: { love: LoveViz }) {
+  const cards = [...love.cards, ...(love.keyWindow ? [{ label: "Strongest window", value: love.keyWindow, sub: "partnership emphasis", tone: "gold" as const }] : [])];
+  return (
+    <section className="glass rep-card p-7 sm:p-9">
+      <div className="eyebrow">Your love snapshot</div>
+      <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        {cards.map((c) => (
+          <div key={c.label} className="rounded-2xl p-4" style={{ background: `${TONES[c.tone]}1f`, border: `1px solid ${TONES[c.tone]}55` }}>
+            <div className="text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: TONES[c.tone] }}>{c.label}</div>
+            <div className="font-display mt-1.5 text-xl leading-tight">{SIGN_GLYPH(c.value)} {c.value}</div>
+            <div className="mt-1 text-xs text-[var(--muted)]">{c.sub}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/** The six love planets on a ring, joined by the aspects between them. */
+export function LoveWeb({ love }: { love: LoveViz }) {
+  const n = love.planets.length;
+  if (n < 3) return null;
+  const cx = 160, cy = 160, R = 108;
+  const pos = (i: number) => { const a = (-90 + (360 / n) * i) * (Math.PI / 180); return [cx + R * Math.cos(a), cy + R * Math.sin(a)] as const; };
+  const idx = (k: string) => love.planets.findIndex((p) => p.key === k);
+  return (
+    <section className="glass rep-card p-7 sm:p-9">
+      <div className="eyebrow">How your love planets talk to each other</div>
+      <div className="mt-5 grid items-center gap-8 sm:grid-cols-[320px_1fr]">
+        <svg viewBox="0 0 320 320" className="mx-auto w-full max-w-[320px]" role="img" aria-label="Aspects between your love planets">
+          <circle cx={cx} cy={cy} r={R} fill="none" stroke="#9a95b5" strokeOpacity="0.25" strokeDasharray="2 5" />
+          {love.links.map((l, i) => {
+            const a = idx(l.a), b = idx(l.b);
+            if (a < 0 || b < 0) return null;
+            const [x1, y1] = pos(a), [x2, y2] = pos(b);
+            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={TONE_LINE[l.tone]} strokeWidth={l.orb < 2 ? 2.6 : 1.6} strokeOpacity="0.85" />;
+          })}
+          {love.planets.map((p, i) => {
+            const [x, y] = pos(i);
+            return (
+              <g key={p.key}>
+                <circle cx={x} cy={y} r={26} fill="#0d0b18" stroke={EL_COL[p.element] ?? "#9a95b5"} strokeWidth="2" />
+                <text x={x} y={y + 1} textAnchor="middle" dominantBaseline="central" fontSize="22" fill={EL_COL[p.element] ?? "#9a95b5"}>{GLYPH[p.key] ?? "•"}</text>
+                <text x={x} y={y + 41} textAnchor="middle" fontSize="11" fill="#9a95b5">{p.sign}</text>
+              </g>
+            );
+          })}
+        </svg>
+        <div>
+          <ul className="space-y-2 text-sm">
+            {love.planets.map((p) => (
+              <li key={p.key} className="flex items-baseline justify-between gap-3 border-b border-[var(--line)] pb-2">
+                <span><i className="mr-2 inline-block h-2 w-2 rounded-full" style={{ background: EL_COL[p.element] }} />{p.key}{p.key === love.seventh?.ruler && love.seventh ? " (rules your 7th house)" : ""}</span>
+                <span className="text-[var(--muted)]">{p.sign} {p.deg}{p.house ? `, ${ordn(p.house)} house` : ""}</span>
+              </li>
+            ))}
+          </ul>
+          {love.links.length > 0 ? (
+            <ul className="mt-4 space-y-1.5 text-sm text-[#d8d3e6]">
+              {love.links.map((l, i) => (
+                <li key={i} className="flex items-center gap-2"><i className="h-0.5 w-5 flex-none" style={{ background: TONE_LINE[l.tone] }} />{l.a} {l.aspect} {l.b}, orb {l.orb}°</li>
+              ))}
+            </ul>
+          ) : <p className="mt-4 text-sm text-[var(--muted)]">No close aspects join these planets, so each one acts on its own.</p>}
+          <p className="mt-4 text-xs text-[#6b6680]">Ring colour shows the element: fire amber, earth green, air blue, water violet. Line colour: gold fusion, green flowing, pink tense. Thicker lines are within 2 degrees.</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Element balance of the core love chart, 7th house qualities and the elements that flow with Venus and Moon. */
+export function LoveBalance({ love }: { love: LoveViz }) {
+  const max = Math.max(1, ...love.elements.map((e) => e.count));
+  const total = love.elements.reduce((a, e) => a + e.count, 0);
+  return (
+    <section className="glass rep-card p-7 sm:p-9">
+      <div className="eyebrow">Your elements and the partner your chart describes</div>
+      <div className="mt-5 grid gap-10 sm:grid-cols-2">
+        <div>
+          <h4 className="font-display text-lg">Element balance</h4>
+          <p className="mt-1 text-xs text-[var(--muted)]">Sun, Moon, Venus, Mars{total > 4 ? " and rising sign" : ""}.</p>
+          <div className="mt-4 space-y-3">
+            {love.elements.map((e) => (
+              <div key={e.name} className="flex items-center gap-3 text-sm">
+                <span className="w-12 text-[var(--muted)]">{e.name}</span>
+                <div className="h-3 flex-1 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full" style={{ width: `${(e.count / max) * 100}%`, background: EL_COL[e.name] }} /></div>
+                <span className="w-4 text-right">{e.count}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h4 className="font-display text-lg">{love.seventh ? `7th house in ${love.seventh.sign}` : "Your 7th house"}</h4>
+          {love.seventh ? (
+            <>
+              <p className="mt-1 text-sm text-[var(--muted)]">Ruled by {love.seventh.ruler} in {love.seventh.rulerAt}. {love.seventh.occupants.length ? `Planets here: ${love.seventh.occupants.join(", ")}.` : "No planets here, so the sign and its ruler tell the story."}</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {love.seventh.qualities.map((q) => <span key={q} className="rounded-full border border-[var(--line)] px-3 py-1 text-xs text-[#d8d3e6]">{q}</span>)}
+              </div>
+              <p className="mt-2 text-xs text-[#6b6680]">Qualities this sign tends to bring to a partnership. Themes, not a description of one person.</p>
+            </>
+          ) : <p className="mt-1 text-sm text-[var(--muted)]">The 7th house needs your birth time. Venus and Mars still describe how you love.</p>}
+        </div>
+      </div>
+      {love.flow.length > 0 && (
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          {love.flow.map((f) => (
+            <div key={f.who} className="rounded-2xl border border-[var(--line)] p-4 text-sm">
+              <div className="font-display text-base">{f.who} in {f.sign} ({f.element})</div>
+              <div className="mt-2 text-[#d8d3e6]"><span style={{ color: "#8fd6b0" }}>Flows with:</span> {f.flows.join(" and ")} partners</div>
+              <div className="mt-1 text-[#d8d3e6]"><span style={{ color: "#f08fb0" }}>Asks for patience with:</span> {f.tests.join(" and ")} partners</div>
+            </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 }
