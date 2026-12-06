@@ -239,7 +239,7 @@ export default function AstroCartoContent() {
       <section id="method">
         <h2 className={H2}>Method and sample size</h2>
         <p className={P}>
-          We drew {AC.N.toLocaleString("en-US")} random birth moments between {AC.years} and computed right ascension and declination for twelve bodies with the Swiss Ephemeris, including the true North Node and Chiron, with Greenwich apparent sidereal time for the birth moment. Lines use the standard horizon formula without refraction. City distances are measured east to west along each city&apos;s parallel, as the calculator does. Globe coverage and line crossings use the first {AC.coverN} charts on a 2° grid from 60°S to 60°N, weighted by area. These figures describe the geometry of the method; they make no claim that astrocartography predicts outcomes.
+          We drew {AC.N.toLocaleString("en-US")} random birth moments between {AC.years} and computed right ascension and declination for twelve bodies with the Swiss Ephemeris, including the true North Node and Chiron, with the Earth&apos;s rotation angle at the birth moment. Lines use the standard horizon formula without refraction. City distances are measured east to west along each city&apos;s parallel, as the calculator does. Globe coverage and line crossings use the first {AC.coverN} charts on a 2° grid from 60°S to 60°N, weighted by area. These figures describe the geometry of the method; they make no claim that astrocartography predicts outcomes.
         </p>
       </section>
     </div>

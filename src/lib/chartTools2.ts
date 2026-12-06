@@ -323,3 +323,29 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
     related: ["/transit-calculator", "/mercury-retrograde", "/moon-sign"],
   },
 };
+
+// Full-length Midheaven page: the long content lives in components/MidheavenContent.tsx.
+FOCUS_DEFS["/midheaven-calculator"] = {
+  ...FOCUS_DEFS["/midheaven-calculator"],
+  title: "Western Midheaven Calculator: Your MC Sign, Degree, Ruler and IC (Free)",
+  h1: "Western Midheaven calculator: find your MC sign",
+  description: "Free tropical Midheaven calculator. Find your MC sign and degree, its ruler, house and IC, with data from 160,000 birth moments on MC vs 10th house and rising sign. No sign-up.",
+  lead: "Your Midheaven (MC) shows your public direction: career style, reputation and what you want to be known for. Enter your birth date, exact time and city to see your MC sign and degree, its ruler, its house and the IC opposite it.",
+  short: { q: "What is my Midheaven sign?", a: "Your Midheaven sign is the zodiac sign on the MC, the degree of the zodiac that was culminating above your birthplace when you were born. Astrologers read it as your career style and public image. The MC spends about 1 hour 51 minutes to 2 hours 8 minutes in each sign, so it needs your exact birth time and place." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Midheaven?", a: "Enter your birth date, exact birth time and birth city in the calculator above. It shows your MC sign and degree, the IC, the MC ruler, its house and any planet within 5 degrees." },
+    { q: "Do I need my birth time to find my Midheaven?", a: "Yes. The MC moves about one degree every four minutes and passes through all twelve signs each day. In our data a 15-minute error changed the MC sign 12.5% of the time." },
+    { q: "How long does the Midheaven stay in each sign?", a: "From about 1 hour 51 minutes for Aries, Virgo, Libra and Pisces to about 2 hours 8 minutes for Gemini, Cancer, Sagittarius and Capricorn. Unlike the rising sign, this is the same at every latitude." },
+    { q: "Is the Midheaven always the 10th house?", a: "In Placidus and other quadrant systems, yes, it is the 10th house cusp. In Whole Sign houses it can fall in the 9th, 11th or further away: in our London data it was in the Whole Sign 10th for only 38.9% of births." },
+    { q: "What is the most common Midheaven sign?", a: "Cancer and Capricorn, each about 9.1% of births, because signs near the solstices take longest to cross the meridian. Virgo and Aries are the rarest, at about 7.7% each." },
+    { q: "Can my rising sign tell me my Midheaven?", a: "Often it narrows it to one to three signs. Born in London with Aries or Taurus rising, your MC is always Capricorn; with Aquarius or Pisces rising, always Sagittarius. The table on this page gives the options for London, New York and Sydney." },
+    { q: "What is the difference between the Midheaven and the rising sign?", a: "The rising sign is the degree on the eastern horizon and describes first impressions and how you approach life. The MC is the degree culminating overhead and describes reputation, career direction and long-term aims." },
+    { q: "What is the IC in astrology?", a: "The Imum Coeli is the point exactly opposite the MC, the 4th house cusp in quadrant systems. It stands for roots, home and private life, the base the MC grows from." },
+    { q: "What is my Midheaven ruler?", a: "The planet that rules your MC sign, such as Venus for a Libra MC. Its sign and house show where your career energy comes from. Scorpio, Aquarius and Pisces have modern co-rulers in Pluto, Uranus and Neptune." },
+    { q: "What does a planet conjunct my Midheaven mean?", a: "A planet within about 5 degrees of the MC is read as a theme people see in your public life first. About one chart in four has one. The Sun on the MC means you were born near local noon." },
+    { q: "Which zodiac does this calculator use?", a: "The Western tropical zodiac, which starts at the March equinox, with positions from the Swiss Ephemeris." },
+    { q: "Is this Midheaven calculator free, and are my details saved?", a: "It is free with no sign-up. Your birth details are used to run the calculation and are not saved to our database." },
+  ],
+  related: ["/rising-sign", "/house-calculator", "/chart-ruler-calculator", "/birth-chart", "/big-3", "/aspect-calculator", "/transit-calculator", "/astrocartography-calculator"],
+};

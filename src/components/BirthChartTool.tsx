@@ -321,6 +321,22 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
                   <div className="font-display mt-2 text-4xl"><span aria-hidden>{z.glyph}</span> {fp.sign}</div>
                   <div className="text-sm text-[var(--muted)]">{fmt(fp)}{fp.retro ? " · retrograde ℞" : ""}{h ? ` · ${ord(h)} house` : ""}</div>
                   <p className="mt-4 leading-relaxed">{placementReading(focus, fp.sign, h)}</p>
+                  {focus === "Midheaven" && (() => {
+                    const si = SIGN_ORDER.indexOf(fp.sign), ic = SIGN_ORDER[(si + 6) % 12];
+                    const RUL: Record<string, string> = { Aries: "Mars", Taurus: "Venus", Gemini: "Mercury", Cancer: "Moon", Leo: "Sun", Virgo: "Mercury", Libra: "Venus", Scorpio: "Mars (modern: Pluto)", Sagittarius: "Jupiter", Capricorn: "Saturn", Aquarius: "Saturn (modern: Uranus)", Pisces: "Jupiter (modern: Neptune)" };
+                    const rk = RUL[fp.sign].split(" ")[0], rp = P(rk);
+                    const near = [...MAIN, "North Node", "Chiron"].map((k) => { const q = P(k); return q ? { k, d: Math.abs(((q.lon - fp.lon + 540) % 360) - 180) } : null; }).filter((x): x is { k: string; d: number } => !!x && x.d <= 5).sort((a, b) => a.d - b.d);
+                    const edge = Math.min(fp.lon % 30, 30 - (fp.lon % 30));
+                    return (
+                      <dl className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
+                        <div><dt className="text-[var(--muted)]">IC (opposite point)</dt><dd>{fp.deg}°{String(fp.min).padStart(2, "0")}′ {ic}</dd></div>
+                        <div><dt className="text-[var(--muted)]">MC ruler</dt><dd>{RUL[fp.sign]}{rp ? ` in ${rp.sign}${hOf(rp) ? `, ${ord(hOf(rp)!)} house` : ""}` : ""}</dd></div>
+                        <div><dt className="text-[var(--muted)]">Whole Sign house of the MC</dt><dd>{fp.houseWhole ? `${ord(fp.houseWhole)} house` : "Needs a birth time"}</dd></div>
+                        <div><dt className="text-[var(--muted)]">Planets within 5° of the MC</dt><dd>{near.length ? near.map((x) => `${nameOf(x.k)} (${x.d.toFixed(1)}°)`).join(", ") : "None"}</dd></div>
+                        {edge < 2 && <div className="sm:col-span-2 text-xs text-[#e6c77a]">Your MC is within 2° of a sign border. About 8 minutes of birth-time error could change its sign, so check your birth record.</div>}
+                      </dl>
+                    );
+                  })()}
                   <Link href={`/astrology/${z.slug}`} className="mt-3 inline-block text-sm text-[var(--gold)] underline-offset-4 hover:underline">{fp.sign} in depth</Link>
                   {lk === "Mean North Node" && <p className="mt-3 text-xs text-[var(--muted)]">Mean Node is the smoothed average position. It differs from the True Node by about one degree on average and sits in a different sign for roughly 3 births in 100.</p>}
                   {lk === "True Lilith" && <p className="mt-3 text-xs text-[var(--muted)]">True Lilith is the osculating lunar apogee. It swings around the mean position and can differ from it by up to about 30 degrees, so it needs your exact birth time to be reliable.</p>}

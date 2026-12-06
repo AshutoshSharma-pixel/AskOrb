@@ -24,6 +24,7 @@ import TransitContent from "@/components/TransitContent";
 import LunarReturnContent from "@/components/LunarReturnContent";
 import ProgressionsContent from "@/components/ProgressionsContent";
 import AstroCartoContent from "@/components/AstroCartoContent";
+import MidheavenContent from "@/components/MidheavenContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -50,6 +51,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/lunar-return-calculator": () => <LunarReturnContent />,
   "/secondary-progressions-calculator": () => <ProgressionsContent />,
   "/astrocartography-calculator": () => <AstroCartoContent />,
+  "/midheaven-calculator": () => <MidheavenContent />,
   "/big-3": () => <BigThreeContent /> };
 
 export default function ToolPage({ path }: { path: string }) {
