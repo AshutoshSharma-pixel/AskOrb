@@ -7,6 +7,7 @@ import { relationshipTiming, relationshipWindows } from "./timing";
 import { currentLayers } from "./layers";
 import type { ReportKind, ReportData, Highlight, AspectRow, PersonView, LoveViz } from "./reports";
 import { ZODIAC } from "./zodiac";
+import { SIGNS as SIGN_LIST } from "./chart";
 import type { SignName } from "./chart";
 
 const ord = (n: number) => (n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
@@ -79,12 +80,14 @@ const elOf = (sign: string) => ZODIAC.find((z) => z.name === sign)?.element ?? "
 const MONS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const mfmt = (ms: number) => { const d = new Date(ms); return `${MONS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 
-function loveViz(N: Natal): LoveViz {
+function loveViz(N: Natal, kind: ReportKind = "marriage"): LoveViz {
   const desc = get(N, "Descendant");
   const ven = get(N, "Venus"), mar = get(N, "Mars"), moo = get(N, "Moon"), sat = get(N, "Saturn"), jup = get(N, "Jupiter");
   const ruler = desc ? ruledBy(N, desc.sign).trad : undefined;
   const mk = (p?: Pt) => (p ? { key: p.key, sign: p.sign, deg: `${p.deg}°${String(p.min).padStart(2, "0")}'`, house: p.house, element: elOf(p.sign), lon: p.lon } : undefined);
-  const nodes = [mk(ven), mk(mar), mk(moo), mk(sat), mk(jup), mk(ruler)].filter((x): x is NonNullable<typeof x> => !!x);
+  const sun = get(N, "Sun"), nn = get(N, "North Node"), sn = get(N, "South Node");
+  const soul = kind === "soulmate";
+  const nodes = (soul ? [mk(sun), mk(moo), mk(ven), mk(mar), mk(nn), mk(ruler)] : [mk(ven), mk(mar), mk(moo), mk(sat), mk(jup), mk(ruler)]).filter((x): x is NonNullable<typeof x> => !!x);
   const planets = nodes.filter((n, i) => nodes.findIndex((m) => m.key === n.key) === i);
   const keys = new Set(planets.map((p) => p.key));
   const links = within(N).filter((a) => keys.has(a.a) && keys.has(a.b)).slice(0, 9).map((a) => ({ a: a.a, b: a.b, aspect: a.aspect, tone: a.tone, orb: Math.round(a.orb * 10) / 10 }));
@@ -101,9 +104,23 @@ function loveViz(N: Natal): LoveViz {
     ven ? { label: "Venus", value: ven.sign, sub: ven.house ? `${ord(ven.house)} house` : "how you love", tone: "rose" } : null,
     mar ? { label: "Mars", value: mar.sign, sub: mar.house ? `${ord(mar.house)} house` : "how you pursue", tone: "gold" } : null,
     moo ? { label: "Moon", value: moo.sign, sub: moo.house ? `${ord(moo.house)} house` : "what you need", tone: "blue" } : null,
-    sat ? { label: "Saturn", value: sat.sign, sub: sat.house ? `${ord(sat.house)} house, commitment` : "commitment", tone: "green" } : null,
+    soul
+      ? (nn ? { label: "North Node", value: nn.sign, sub: nn.house ? `${ord(nn.house)} house, soul direction` : "soul direction", tone: "green" } : null)
+      : (sat ? { label: "Saturn", value: sat.sign, sub: sat.house ? `${ord(sat.house)} house, commitment` : "commitment", tone: "green" } : null),
   ].filter((c): c is LoveViz["cards"][number] => !!c);
-  return { cards, planets, links, elements, seventh, flow };
+  const out: LoveViz = { cards, planets, links, elements, seventh, flow };
+  if (soul && nn && sn) {
+    const near = N.pts.filter((p) => !["North Node", "South Node", "Ascendant", "Descendant", "Midheaven", "Part of Fortune", "Lilith"].includes(p.key))
+      .map((p) => ({ p, dn: sepOf(p.lon, nn.lon), ds: sepOf(p.lon, sn.lon) })).filter((x) => Math.min(x.dn, x.ds) <= 8)
+      .map((x) => `${x.p.key} on the ${x.dn < x.ds ? "North" : "South"} Node (${Math.min(x.dn, x.ds).toFixed(1)}°)`);
+    out.nodes = { north: { sign: nn.sign, house: nn.house }, south: { sign: sn.sign, house: sn.house }, near };
+  }
+  if (soul && N.cusps) {
+    const c5 = N.cusps[4], sign5 = SIGN_LIST[Math.floor((((c5 % 360) + 360) % 360) / 30)];
+    const r5 = ruledBy(N, sign5).trad;
+    out.fifth = { sign: sign5, ruler: r5.key, rulerAt: `${r5.sign}${r5.house ? `, ${ord(r5.house)} house` : ""}`, occupants: occupants(N, 5), qualities: QUALITIES[sign5] ?? [] };
+  }
+  return out;
 }
 
 export type Built = {
@@ -132,7 +149,7 @@ export function buildReport(kind: ReportKind, p1: Person, p2: Person | undefined
   const lines: string[] = [];
   lines.push(`PERSON 1: ${A.name}, born in ${A.place}`, ...structuredChart(A));
   const data: ReportData = { kind, people: [view(A)], highlights: highlightsFor(kind, A), notes };
-  if (kind === "marriage" || kind === "soulmate") data.love = loveViz(A);
+  if (kind === "marriage" || kind === "soulmate") data.love = loveViz(A, kind);
   let asps: Asp[] | undefined;
 
   if (B) {

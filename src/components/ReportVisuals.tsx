@@ -253,3 +253,57 @@ export function LoveBalance({ love }: { love: LoveViz }) {
     </section>
   );
 }
+
+/** Soulmate: the nodal axis (where the soul comes from and is heading) and the 5th house beside the 7th. */
+export function SoulCompass({ love }: { love: LoveViz }) {
+  if (!love.nodes && !love.fifth) return null;
+  const n = love.nodes;
+  return (
+    <section className="glass rep-card p-7 sm:p-9">
+      <div className="eyebrow">Your soul compass</div>
+      {n && (
+        <div className="mt-5">
+          <svg viewBox="0 0 640 120" className="w-full" role="img" aria-label="Your lunar nodes axis">
+            <line x1="100" y1="60" x2="320" y2="60" strokeWidth="3" style={{ stroke: "var(--rv-violet)" }} />
+            <line x1="320" y1="60" x2="552" y2="60" strokeWidth="3" style={{ stroke: "var(--rv-green)" }} />
+            <polygon points="550,50 572,60 550,70" style={{ fill: "var(--rv-green)" }} />
+            <circle cx="70" cy="60" r="30" strokeWidth="2" style={{ fill: "var(--rv-node)", stroke: "var(--rv-violet)" }} />
+            <text x="70" y="61" textAnchor="middle" dominantBaseline="central" fontSize="24" className="rv-c" style={{ fill: "var(--rv-violet)" }}>☋</text>
+            <circle cx="600" cy="60" r="30" strokeWidth="2" style={{ fill: "var(--rv-node)", stroke: "var(--rv-green)" }} />
+            <text x="600" y="61" textAnchor="middle" dominantBaseline="central" fontSize="24" className="rv-c" style={{ fill: "var(--rv-green)" }}>☊</text>
+            <text x="320" y="44" textAnchor="middle" fontSize="13" className="rv-c" style={{ fill: "var(--rv-dim)" }}>what feels familiar  →  what helps you grow</text>
+          </svg>
+          <div className="mt-2 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-2xl p-4" style={{ background: "color-mix(in srgb, var(--rv-violet) 10%, transparent)", border: "1px solid color-mix(in srgb, var(--rv-violet) 40%, transparent)" }}>
+              <div className="rv-c text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: "var(--rv-violet)" }}>South Node</div>
+              <div className="font-display mt-1 text-xl">{SIGN_GLYPH(n.south.sign)} {n.south.sign}{n.south.house ? `, ${ordn(n.south.house)} house` : ""}</div>
+              <p className="mt-1 text-xs text-[var(--muted)]">The familiar pattern you fall back on, in love as everywhere.</p>
+            </div>
+            <div className="rounded-2xl p-4" style={{ background: "color-mix(in srgb, var(--rv-green) 10%, transparent)", border: "1px solid color-mix(in srgb, var(--rv-green) 40%, transparent)" }}>
+              <div className="rv-c text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: "var(--rv-green)" }}>North Node</div>
+              <div className="font-display mt-1 text-xl">{SIGN_GLYPH(n.north.sign)} {n.north.sign}{n.north.house ? `, ${ordn(n.north.house)} house` : ""}</div>
+              <p className="mt-1 text-xs text-[var(--muted)]">The direction of growth. A bond that pulls you here tends to feel meaningful.</p>
+            </div>
+          </div>
+          <p className="mt-3 text-sm text-[#d8d3e6]">{n.near.length ? `Planets on your nodes: ${n.near.join(", ")}.` : "No planets sit within 8 degrees of your nodes, so the axis works through its signs and houses."}</p>
+        </div>
+      )}
+      {love.fifth && (
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          {[{ t: "5th house: how love begins", h: love.fifth }, love.seventh ? { t: "7th house: how love commits", h: love.seventh } : null].filter(Boolean).map((x) => {
+            const { t, h } = x as { t: string; h: NonNullable<LoveViz["fifth"]> };
+            return (
+              <div key={t} className="rounded-2xl border border-[var(--line)] p-4">
+                <div className="eyebrow !text-[10px]">{t}</div>
+                <div className="font-display mt-1 text-xl">{SIGN_GLYPH(h.sign)} {h.sign}</div>
+                <p className="mt-1 text-sm text-[var(--muted)]">Ruled by {h.ruler} in {h.rulerAt}. {h.occupants.length ? `Planets here: ${h.occupants.join(", ")}.` : "No planets here."}</p>
+                <div className="mt-3 flex flex-wrap gap-2">{h.qualities.map((q) => <span key={q} className="rounded-full border border-[var(--line)] px-3 py-1 text-xs text-[#d8d3e6]">{q}</span>)}</div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      <p className="mt-4 text-xs text-[#6b6680]">The 5th house describes flirting, romance and falling for someone. The 7th describes the partner you choose to build a life with. Themes, not a description of one person.</p>
+    </section>
+  );
+}

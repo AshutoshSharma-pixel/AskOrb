@@ -127,5 +127,7 @@ export type LoveViz = {
   seventh?: { sign: string; ruler: string; rulerAt: string; occupants: string[]; qualities: string[] };
   flow: { who: string; sign: string; element: string; flows: string[]; tests: string[] }[];
   keyWindow?: string;
+  nodes?: { north: { sign: string; house?: number }; south: { sign: string; house?: number }; near: string[] };
+  fifth?: { sign: string; ruler: string; rulerAt: string; occupants: string[]; qualities: string[] };
 };
 export type ReportText = { title: string; tagline: string; sections: { heading: string; body: string }[]; closing: string; demo?: boolean };
