@@ -321,6 +321,30 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
                   <div className="font-display mt-2 text-4xl"><span aria-hidden>{z.glyph}</span> {fp.sign}</div>
                   <div className="text-sm text-[var(--muted)]">{fmt(fp)}{fp.retro ? " · retrograde ℞" : ""}{h ? ` · ${ord(h)} house` : ""}</div>
                   <p className="mt-4 leading-relaxed">{placementReading(focus, fp.sign, h)}</p>
+                  {focus === "Part of Fortune" && (() => {
+                    const as = P("Ascendant"), su = P("Sun"), mo = P("Moon");
+                    if (!as || !su || !mo) return null;
+                    const n = (x: number) => ((x % 360) + 360) % 360;
+                    const day = n(su.lon - as.lon) > 180;
+                    const spirit = n(day ? as.lon + su.lon - mo.lon : as.lon + mo.lon - su.lon);
+                    const ss = SIGN_ORDER[Math.floor(spirit / 30)], sd = Math.floor(spirit % 30), sm = Math.floor(((spirit % 30) - sd) * 60);
+                    const wsOf = (lon: number) => ((Math.floor(lon / 30) - Math.floor(as.lon / 30) + 12) % 12) + 1;
+                    const RUL: Record<string, string> = { Aries: "Mars", Taurus: "Venus", Gemini: "Mercury", Cancer: "Moon", Leo: "Sun", Virgo: "Mercury", Libra: "Venus", Scorpio: "Mars", Sagittarius: "Jupiter", Capricorn: "Saturn", Aquarius: "Saturn", Pisces: "Jupiter" };
+                    const rp = P(RUL[fp.sign]);
+                    const PH = ["New Moon", "Crescent", "First Quarter", "Gibbous", "Full Moon", "Disseminating", "Last Quarter", "Balsamic"];
+                    const ph = PH[Math.floor(n(mo.lon - su.lon + 22.5) / 45) % 8];
+                    const edge = Math.min(Math.abs(((su.lon - as.lon + 540) % 360) - 180), Math.abs(((su.lon - as.lon + 360) % 360) - 180));
+                    return (
+                      <dl className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
+                        <div><dt className="text-[var(--muted)]">Day or night chart</dt><dd>{day ? "Day chart (Sun above the horizon): Ascendant + Moon − Sun" : "Night chart (Sun below the horizon): Ascendant + Sun − Moon"}</dd></div>
+                        <div><dt className="text-[var(--muted)]">Whole Sign house</dt><dd>{ord(wsOf(fp.lon))} house</dd></div>
+                        <div><dt className="text-[var(--muted)]">Ruler (Lord of Fortune)</dt><dd>{RUL[fp.sign]}{rp ? ` in ${rp.sign}, ${ord(wsOf(rp.lon))} house (Whole Sign)` : ""}</dd></div>
+                        <div><dt className="text-[var(--muted)]">Lot of Spirit</dt><dd>{sd}°{String(sm).padStart(2, "0")}′ {ss}, {ord(wsOf(spirit))} house</dd></div>
+                        <div className="sm:col-span-2"><dt className="text-[var(--muted)]">Lunar phase at birth</dt><dd>{ph}. Fortune sits the same distance from your Ascendant as your Moon is from your Sun (counted forward by day, backward by night), so the phase sets its house.</dd></div>
+                        {edge < 1 && <div className="sm:col-span-2 text-xs text-[#e6c77a]">Your Sun was within 1° of the horizon, so a few minutes of birth-time error could flip the chart between day and night and move Fortune to a different sign. Check your birth record.</div>}
+                      </dl>
+                    );
+                  })()}
                   {focus === "Midheaven" && (() => {
                     const si = SIGN_ORDER.indexOf(fp.sign), ic = SIGN_ORDER[(si + 6) % 12];
                     const RUL: Record<string, string> = { Aries: "Mars", Taurus: "Venus", Gemini: "Mercury", Cancer: "Moon", Leo: "Sun", Virgo: "Mercury", Libra: "Venus", Scorpio: "Mars (modern: Pluto)", Sagittarius: "Jupiter", Capricorn: "Saturn", Aquarius: "Saturn (modern: Uranus)", Pisces: "Jupiter (modern: Neptune)" };

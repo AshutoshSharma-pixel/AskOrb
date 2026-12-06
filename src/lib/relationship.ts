@@ -74,7 +74,8 @@ export function buildNatal(p: Person): Natal {
   if (asc !== undefined && mc !== undefined) {
     pts.push(mk("Ascendant", asc, { house: 1 }), mk("Descendant", asc + 180, { house: 7 }), mk("Midheaven", mc, { house: 10 }));
     const sun = pts.find((q) => q.key === "Sun")!, moon = pts.find((q) => q.key === "Moon")!;
-    const day = (sun.house ?? 1) >= 7;
+    // Sect: the Sun is above the horizon when it lies on the ecliptic half running from the Descendant through the Midheaven to the Ascendant.
+    const day = (((sun.lon - asc) % 360) + 360) % 360 > 180;
     pts.push(mk("Part of Fortune", day ? asc + moon.lon - sun.lon : asc + sun.lon - moon.lon));
   }
   N.pts = pts;
