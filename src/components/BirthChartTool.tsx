@@ -321,6 +321,22 @@ export default function BirthChartTool({ mode, focus }: { mode: ToolMode; focus?
                   <div className="font-display mt-2 text-4xl"><span aria-hidden>{z.glyph}</span> {fp.sign}</div>
                   <div className="text-sm text-[var(--muted)]">{fmt(fp)}{fp.retro ? " · retrograde ℞" : ""}{h ? ` · ${ord(h)} house` : ""}</div>
                   <p className="mt-4 leading-relaxed">{placementReading(focus, fp.sign, h)}</p>
+                  {focus === "Vertex" && (() => {
+                    const as = P("Ascendant");
+                    const n = (x: number) => ((x % 360) + 360) % 360, d = (a: number, b: number) => Math.abs(((a - b + 540) % 360) - 180);
+                    const av = n(fp.lon + 180), avS = SIGN_ORDER[Math.floor(av / 30)];
+                    const near = [...MAIN, "North Node", "Chiron"].map((k) => { const q = P(k); return q ? { k, o: d(q.lon, fp.lon), opp: d(q.lon, av) } : null; })
+                      .filter((x): x is { k: string; o: number; opp: number } => !!x && (x.o <= 3 || x.opp <= 3));
+                    return (
+                      <dl className="mt-5 grid gap-3 text-sm sm:grid-cols-2">
+                        <div><dt className="text-[var(--muted)]">Anti-Vertex (opposite point)</dt><dd>{fp.deg}°{String(fp.min).padStart(2, "0")}′ {avS}</dd></div>
+                        {as && <div><dt className="text-[var(--muted)]">Distance from your Descendant</dt><dd>{d(fp.lon, as.lon + 180).toFixed(1)}°</dd></div>}
+                        <div><dt className="text-[var(--muted)]">Whole Sign house</dt><dd>{fp.houseWhole ? `${ord(fp.houseWhole)} house` : "Needs a birth time"}</dd></div>
+                        <div><dt className="text-[var(--muted)]">Planets within 3° of the Vertex axis</dt><dd>{near.length ? near.map((x) => `${nameOf(x.k)} ${x.o <= 3 ? `on the Vertex (${x.o.toFixed(1)}°)` : `on the Anti-Vertex (${x.opp.toFixed(1)}°)`}`).join(", ") : "None"}</dd></div>
+                        <div className="sm:col-span-2 text-xs text-[var(--muted)]">For synastry, note this degree and compare it with a partner&apos;s Sun, Moon, Venus, Mars and Ascendant. A contact within about 3° is the classic Vertex link.</div>
+                      </dl>
+                    );
+                  })()}
                   {focus === "Part of Fortune" && (() => {
                     const as = P("Ascendant"), su = P("Sun"), mo = P("Moon");
                     if (!as || !su || !mo) return null;
