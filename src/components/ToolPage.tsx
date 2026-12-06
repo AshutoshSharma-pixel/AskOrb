@@ -20,6 +20,7 @@ import RisingSignContent from "@/components/RisingSignContent";
 import MoonSignContent from "@/components/MoonSignContent";
 import SunSignContent from "@/components/SunSignContent";
 import SolarReturnContent from "@/components/SolarReturnContent";
+import TransitContent from "@/components/TransitContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -42,6 +43,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/house-calculator": () => <HouseCalcContent />,
   "/aspect-calculator": () => <AspectCalcContent />,
   "/solar-return-calculator": () => <SolarReturnContent />,
+  "/transit-calculator": () => <TransitContent />,
   "/big-3": () => <BigThreeContent /> };
 
 export default function ToolPage({ path }: { path: string }) {
