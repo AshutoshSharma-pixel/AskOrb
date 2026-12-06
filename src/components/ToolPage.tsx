@@ -75,6 +75,8 @@ export default function ToolPage({ path }: { path: string }) {
           : t.mode !== "none" ? <BirthChartTool mode={t.mode} focus={t.focus} /> : null}
       </div>
 
+      <ReportCTA kinds={["soulmate", "marriage", "pastlife"]} title="Turn your chart into a full reading" />
+
       <section className="glass mt-14 p-6" aria-label="Short answer">
         <h2 className="font-display text-2xl">{t.short.q}</h2>
         <p className="mt-2 leading-relaxed">{t.short.a}</p>
@@ -133,8 +135,6 @@ export default function ToolPage({ path }: { path: string }) {
         </ul>
         <p className="mt-4 text-sm"><Link className="underline underline-offset-4" href="/guides">Astrology guides</Link> · <Link className="underline underline-offset-4" href="/ask?mode=astro">Ask the orb</Link> · <Link className="underline underline-offset-4" href="/astrology">All astrology</Link></p>
       </section>
-
-      <ReportCTA kinds={["soulmate", "marriage", "pastlife"]} title="Turn your chart into a full reading" />
 
       <section className="mt-12 text-xs leading-relaxed text-[var(--muted)]" aria-label="How this is calculated">
         <h2 className="font-display text-lg text-[var(--text)]">How this is calculated</h2>
