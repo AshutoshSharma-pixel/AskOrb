@@ -122,6 +122,10 @@ export default function LunarReturnContent() {
           </table>
         </div>
         <p className={P}>Shares are for returns cast in London. New York gives the same result: every house gets about one return in twelve over time, so no house is rare.</p>
+        <h3 className="mt-6 font-display text-xl">When the return Moon is intercepted</h3>
+        <p className={P}>
+          With Placidus houses, a sign can sit wholly inside a house without touching any house cusp. Astrologers call that sign intercepted, and some read an intercepted return Moon as feelings that are harder to act on that month. Because your return Moon is always in your natal Moon sign, this depends on where you cast the chart. In our returns the Moon sign was intercepted {pct(LR.intercepted.London)} of the time in London, {pct(LR.intercepted.NewYork)} in New York and {pct(LR.intercepted.Sydney)} in Sydney, since interceptions grow more common further from the equator. The <Link href="/house-calculator" className={A}>house calculator</Link> explains interception in birth charts.
+        </p>
       </section>
 
       <section id="house-step">
@@ -237,7 +241,7 @@ export default function LunarReturnContent() {
       <section id="method">
         <h2 className={H2}>Method and sample size</h2>
         <p className={P}>
-          We drew {LR.births} random births between 1950 and 2005 and found every lunar return from 2021 to 2030 with the Swiss Ephemeris in the tropical zodiac, {LR.returns.toLocaleString("en-US")} returns in all. Houses are Placidus, cast for London and New York. Returns per calendar year count complete years, and returns between birthdays use each chart&apos;s 2025 solar return. These figures describe the sky and say nothing about whether a placement predicts events.
+          We drew {LR.births} random births between 1950 and 2005 and found every lunar return from 2021 to 2030 with the Swiss Ephemeris in the tropical zodiac, {LR.returns.toLocaleString("en-US")} returns in all. Houses are Placidus, cast for London and New York, with Sydney added for the interception check. Returns per calendar year count complete years, and returns between birthdays use each chart&apos;s 2025 solar return. These figures describe the sky and say nothing about whether a placement predicts events.
         </p>
       </section>
     </div>
