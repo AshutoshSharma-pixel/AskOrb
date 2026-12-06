@@ -130,7 +130,7 @@ export default function ReportView({ data, text, price }: { data: ReportData; te
       {data.love && <LoveBalance love={data.love} />}
 
       {/* Written report */}
-      <section className="glass rep-card p-7 sm:p-10">
+      <section className="glass rep-card rep-text p-7 sm:p-10">
         <div className="space-y-9">
           {text.sections.map((s, i) => (
             <div key={s.heading}>

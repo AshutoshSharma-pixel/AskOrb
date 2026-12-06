@@ -156,3 +156,14 @@ body {
   .report-sheet .eyebrow, .report-sheet .rep-gold { color: #8a6a2c !important; }
   .report-sheet .shimmer-line { background: linear-gradient(90deg, #c9a45c, transparent) !important; }
 }
+
+/* Long written section: no card box in print, so text flowing onto the next page starts at the page margin, not on a cut card edge. */
+@media print {
+  .report-sheet .rep-card { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .report-sheet .rep-text { background: none !important; border: none !important; border-radius: 0 !important; padding: 10px 6px 0 !important; }
+  .report-sheet .rep-text p { orphans: 3; widows: 3; line-height: 1.7 !important; }
+  html, body { background: #fff !important; color-scheme: light !important; }
+  .report-sheet .rep-text h3, .report-sheet .rep-text .flex, .report-sheet .rep-text .shimmer-line { break-after: avoid; page-break-after: avoid; }
+  .report-sheet .rep-text .shimmer-line + div > p:first-child { break-before: avoid; page-break-before: avoid; }
+  .report-sheet .rep-text > div > div { break-inside: auto; padding-top: 4px; }
+}
