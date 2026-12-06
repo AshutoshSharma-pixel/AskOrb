@@ -12,6 +12,10 @@
   --violet-soft: #b9a6ff;
   --gold: #e9cf98;
   --gold-deep: #c9a45c;
+  /* report visual palette (screen); print overrides below */
+  --rv-gold: #e9cf98; --rv-rose: #f08fb0; --rv-violet: #b9a6ff; --rv-green: #8fd6b0; --rv-blue: #8ab4f8;
+  --rv-fire: #f4a261; --rv-earth: #8fd6b0; --rv-air: #8ab4f8; --rv-water: #b9a6ff;
+  --rv-node: #0d0b18; --rv-dim: #9a95b5; --rv-track: rgba(255, 255, 255, 0.1);
 }
 
 @theme inline {
@@ -114,11 +118,10 @@ body {
 .shimmer-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(233,207,152,0.6), transparent); }
 
 @media print {
-  .report-sheet, .report-sheet * { color: #1b1830 !important; text-shadow: none !important; }
+  .report-sheet, .report-sheet *:not(.rv-c) { color: #1b1830 !important; text-shadow: none !important; }
   .report-sheet .glass, .report-sheet .rep-card { background: #fff !important; border: 1px solid #ddd8e8 !important; backdrop-filter: none !important; box-shadow: none !important; }
   .report-sheet .text-gradient { background: none !important; color: #1b1830 !important; -webkit-text-fill-color: #1b1830 !important; }
   .report-sheet .eyebrow, .report-sheet .rep-gold { color: #8a6a2c !important; }
-  .report-sheet .rep-cover { break-after: page; }
   .report-sheet section, .report-sheet .rep-card { break-inside: avoid; }
   .report-sheet .report-art, .report-sheet .report-art * { color: initial !important; }
   .no-print { display: none !important; }
@@ -132,4 +135,24 @@ body {
   .report-sheet .rep-card:has(svg) { break-inside: avoid; }
   .report-sheet { font-size: 11.5pt; }
   .report-sheet .rep-cover .-mt-14 { margin-top: 14px !important; }
+}
+
+/* Print theme for reports: one light palette for cards, text and diagrams, sized to the A4 page. */
+@media print {
+  html, body { width: auto !important; min-width: 0 !important; }
+  main { max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
+  .report-sheet { width: 100% !important; max-width: 100% !important; overflow-wrap: anywhere; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .report-sheet {
+    --rv-gold: #b08422; --rv-rose: #d6487e; --rv-violet: #6d4df0; --rv-green: #1f8f63; --rv-blue: #2f6fd0;
+    --rv-fire: #e0761c; --rv-earth: #1f8f63; --rv-air: #2f6fd0; --rv-water: #7a55e6;
+    --rv-node: #ffffff; --rv-dim: #6b6680; --rv-track: #ece8f6;
+    --line: #e4def3; --muted: #5f5a75;
+  }
+  .report-sheet .glass, .report-sheet .rep-card { background: #fdfcff !important; border: 1px solid #e4def3 !important; border-radius: 18px !important; padding: 22px 24px !important; }
+  .report-sheet .rep-cover { padding: 0 !important; }
+  .report-sheet .rep-card svg[aria-label$="birth chart wheel"] { max-width: 400px !important; }
+  .report-sheet > * + * { margin-top: 14px !important; }
+  .report-sheet h2, .report-sheet h3, .report-sheet h4 { color: #2a1f5c !important; }
+  .report-sheet .eyebrow, .report-sheet .rep-gold { color: #8a6a2c !important; }
+  .report-sheet .shimmer-line { background: linear-gradient(90deg, #c9a45c, transparent) !important; }
 }

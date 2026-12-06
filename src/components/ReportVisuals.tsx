@@ -5,10 +5,10 @@ const GLYPH: Record<string, string> = {
   Sun: "☉", Moon: "☽", Mercury: "☿", Venus: "♀", Mars: "♂", Jupiter: "♃", Saturn: "♄", Uranus: "♅", Neptune: "♆", Pluto: "♇", "North Node": "☊",
 };
 const ASPECTS: { name: string; angle: number; orb: number; dash?: string; cls: string }[] = [
-  { name: "trine", angle: 120, orb: 6, cls: "text-[#8fd6b0]" },
-  { name: "sextile", angle: 60, orb: 4, dash: "3 3", cls: "text-[#8fd6b0]" },
-  { name: "square", angle: 90, orb: 6, cls: "text-[#f08fb0]" },
-  { name: "opposition", angle: 180, orb: 7, cls: "text-[#f08fb0]" },
+  { name: "trine", angle: 120, orb: 6, cls: "var(--rv-green)" },
+  { name: "sextile", angle: 60, orb: 4, dash: "3 3", cls: "var(--rv-green)" },
+  { name: "square", angle: 90, orb: 6, cls: "var(--rv-rose)" },
+  { name: "opposition", angle: 180, orb: 7, cls: "var(--rv-rose)" },
 ];
 
 /** Static natal wheel for the report (also prints cleanly). Rising sign sits at 9 o'clock when the birth time is known. */
@@ -49,7 +49,7 @@ export function ReportWheel({ person }: { person: PersonView }) {
       })}
       {lines.map((l, i) => {
         const [x1, y1] = pt(l.a.lon, 118), [x2, y2] = pt(l.b.lon, 118);
-        return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeOpacity="0.55" strokeWidth="1" strokeDasharray={ASPECTS[l.k].dash} className={ASPECTS[l.k].cls} />;
+        return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} strokeOpacity="0.8" strokeWidth="1.2" strokeDasharray={ASPECTS[l.k].dash} style={{ stroke: ASPECTS[l.k].cls }} />;
       })}
       {person.wheel.asc !== undefined && (() => {
         const [ax, ay] = pt(person.wheel.asc!, 118), [bx, by] = pt(person.wheel.asc!, 236);
@@ -93,7 +93,7 @@ export function TimingTimeline({ t, name }: { t: NonNullable<ReportData["timelin
         {t.months.map((m, i) => {
           const h = t.score[i] > 0 ? Math.max(3, (t.score[i] / max) * (H - 6)) : 1.5;
           const win = inWin(m);
-          return <rect key={m} x={i * bw + 0.6} y={H - h} width={Math.max(1, bw - 1.2)} height={h} rx="1.5" fill="currentColor" fillOpacity={win ? 1 : 0.35} className={win ? "rep-gold text-[var(--gold)]" : "text-[var(--violet-soft)]"} />;
+          return <rect key={m} x={i * bw + 0.6} y={H - h} width={Math.max(1, bw - 1.2)} height={h} rx="1.5" fillOpacity={win ? 1 : 0.4} style={{ fill: win ? "var(--rv-gold)" : "var(--rv-violet)" }} />;
         })}
         <line x1="0" y1={H} x2={W} y2={H} stroke="currentColor" strokeOpacity="0.25" className="text-[#ece8f5]" />
         {t.months.map((m, i) => {
@@ -127,9 +127,9 @@ export function TimingTimeline({ t, name }: { t: NonNullable<ReportData["timelin
   );
 }
 
-const TONES: Record<string, string> = { gold: "#e9cf98", rose: "#f08fb0", violet: "#b9a6ff", green: "#8fd6b0", blue: "#8ab4f8" };
-const EL_COL: Record<string, string> = { Fire: "#f4a261", Earth: "#8fd6b0", Air: "#8ab4f8", Water: "#b9a6ff" };
-const TONE_LINE: Record<string, string> = { fusion: "#e9cf98", harmonious: "#8fd6b0", tense: "#f08fb0" };
+const TONES: Record<string, string> = { gold: "var(--rv-gold)", rose: "var(--rv-rose)", violet: "var(--rv-violet)", green: "var(--rv-green)", blue: "var(--rv-blue)" };
+const EL_COL: Record<string, string> = { Fire: "var(--rv-fire)", Earth: "var(--rv-earth)", Air: "var(--rv-air)", Water: "var(--rv-water)" };
+const TONE_LINE: Record<string, string> = { fusion: "var(--rv-gold)", harmonious: "var(--rv-green)", tense: "var(--rv-rose)" };
 const SIGN_GLYPH = (n: string) => ZODIAC.find((z) => z.name === n)?.glyph ?? "";
 const ordn = (n?: number) => (!n ? "" : n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : `${n}th`);
 
@@ -141,8 +141,8 @@ export function LoveSnapshot({ love }: { love: LoveViz }) {
       <div className="eyebrow">Your love snapshot</div>
       <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
         {cards.map((c) => (
-          <div key={c.label} className="rounded-2xl p-4" style={{ background: `${TONES[c.tone]}1f`, border: `1px solid ${TONES[c.tone]}55` }}>
-            <div className="text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: TONES[c.tone] }}>{c.label}</div>
+          <div key={c.label} className="rounded-2xl p-4" style={{ background: `color-mix(in srgb, ${TONES[c.tone]} 12%, transparent)`, border: `1px solid color-mix(in srgb, ${TONES[c.tone]} 45%, transparent)` }}>
+            <div className="rv-c text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: TONES[c.tone] }}>{c.label}</div>
             <div className="font-display mt-1.5 text-xl leading-tight">{SIGN_GLYPH(c.value)} {c.value}</div>
             <div className="mt-1 text-xs text-[var(--muted)]">{c.sub}</div>
           </div>
@@ -164,20 +164,20 @@ export function LoveWeb({ love }: { love: LoveViz }) {
       <div className="eyebrow">How your love planets talk to each other</div>
       <div className="mt-5 grid items-center gap-8 sm:grid-cols-[320px_1fr]">
         <svg viewBox="0 0 320 320" className="mx-auto w-full max-w-[320px]" role="img" aria-label="Aspects between your love planets">
-          <circle cx={cx} cy={cy} r={R} fill="none" stroke="#9a95b5" strokeOpacity="0.25" strokeDasharray="2 5" />
+          <circle cx={cx} cy={cy} r={R} fill="none" strokeOpacity="0.4" strokeDasharray="2 5" style={{ stroke: "var(--rv-dim)" }} />
           {love.links.map((l, i) => {
             const a = idx(l.a), b = idx(l.b);
             if (a < 0 || b < 0) return null;
             const [x1, y1] = pos(a), [x2, y2] = pos(b);
-            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={TONE_LINE[l.tone]} strokeWidth={l.orb < 2 ? 2.6 : 1.6} strokeOpacity="0.85" />;
+            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} strokeWidth={l.orb < 2 ? 2.8 : 1.8} strokeOpacity="0.9" style={{ stroke: TONE_LINE[l.tone] }} />;
           })}
           {love.planets.map((p, i) => {
             const [x, y] = pos(i);
             return (
               <g key={p.key}>
-                <circle cx={x} cy={y} r={26} fill="#0d0b18" stroke={EL_COL[p.element] ?? "#9a95b5"} strokeWidth="2" />
-                <text x={x} y={y + 1} textAnchor="middle" dominantBaseline="central" fontSize="22" fill={EL_COL[p.element] ?? "#9a95b5"}>{GLYPH[p.key] ?? "•"}</text>
-                <text x={x} y={y + 41} textAnchor="middle" fontSize="11" fill="#9a95b5">{p.sign}</text>
+                <circle cx={x} cy={y} r={26} strokeWidth="2" style={{ fill: "var(--rv-node)", stroke: EL_COL[p.element] ?? "var(--rv-dim)" }} />
+                <text x={x} y={y + 1} textAnchor="middle" dominantBaseline="central" fontSize="22" className="rv-c" style={{ fill: EL_COL[p.element] ?? "var(--rv-dim)" }}>{GLYPH[p.key] ?? "•"}</text>
+                <text x={x} y={y + 41} textAnchor="middle" fontSize="11" className="rv-c" style={{ fill: "var(--rv-dim)" }}>{p.sign}</text>
               </g>
             );
           })}
@@ -220,7 +220,7 @@ export function LoveBalance({ love }: { love: LoveViz }) {
             {love.elements.map((e) => (
               <div key={e.name} className="flex items-center gap-3 text-sm">
                 <span className="w-12 text-[var(--muted)]">{e.name}</span>
-                <div className="h-3 flex-1 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full" style={{ width: `${(e.count / max) * 100}%`, background: EL_COL[e.name] }} /></div>
+                <div className="h-3 flex-1 overflow-hidden rounded-full" style={{ background: "var(--rv-track)" }}><div className="h-full rounded-full" style={{ width: `${(e.count / max) * 100}%`, background: EL_COL[e.name] }} /></div>
                 <span className="w-4 text-right">{e.count}</span>
               </div>
             ))}
@@ -244,8 +244,8 @@ export function LoveBalance({ love }: { love: LoveViz }) {
           {love.flow.map((f) => (
             <div key={f.who} className="rounded-2xl border border-[var(--line)] p-4 text-sm">
               <div className="font-display text-base">{f.who} in {f.sign} ({f.element})</div>
-              <div className="mt-2 text-[#d8d3e6]"><span style={{ color: "#8fd6b0" }}>Flows with:</span> {f.flows.join(" and ")} partners</div>
-              <div className="mt-1 text-[#d8d3e6]"><span style={{ color: "#f08fb0" }}>Asks for patience with:</span> {f.tests.join(" and ")} partners</div>
+              <div className="mt-2 text-[#d8d3e6]"><span className="rv-c font-semibold" style={{ color: "var(--rv-green)" }}>Flows with:</span> {f.flows.join(" and ")} partners</div>
+              <div className="mt-1 text-[#d8d3e6]"><span className="rv-c font-semibold" style={{ color: "var(--rv-rose)" }}>Asks for patience with:</span> {f.tests.join(" and ")} partners</div>
             </div>
           ))}
         </div>
