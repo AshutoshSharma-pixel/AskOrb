@@ -15,6 +15,7 @@ import Angel555Content, { FAQ_555 } from "@/components/Angel555Content";
 import Angel666Content, { FAQ_666 } from "@/components/Angel666Content";
 import Angel777Content, { FAQ_777 } from "@/components/Angel777Content";
 import Angel888Content, { FAQ_888 } from "@/components/Angel888Content";
+import Angel999Content, { FAQ_999 } from "@/components/Angel999Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
@@ -65,6 +66,12 @@ const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: str
     title: "888 Angel Number Meaning: Money, Love, Twin Flame, Bible and Chinese Luck",
     description: "What does 888 mean? Money and karmic reward, love and twin flames, why Jesus adds up to 888 in Greek, why 888 is triple prosperity in Chinese, and why 888 never appears on a clock.",
     h1: "888 angel number meaning: money, love, Bible and Chinese luck",
+  },
+  "999": {
+    C: Angel999Content, faqs: FAQ_999,
+    title: "999 Angel Number Meaning: Endings, Love, Twin Flame, Bible and Is It Bad?",
+    description: "What does 999 mean? Completion and new chapters in love, twin flames and career, what the Bible says about 9, why 999 is not a death omen, the UK emergency number, 999 gold and why you see it on prices.",
+    h1: "999 angel number meaning: endings, love, Bible and is 999 bad?",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
