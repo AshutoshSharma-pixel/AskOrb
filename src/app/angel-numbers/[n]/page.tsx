@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
 import { ANGEL_NUMBERS, byNumber } from "@/lib/angel";
+import { ANGEL_EXTRA } from "@/lib/angelExtra";
+import { SITE } from "@/lib/site";
 
 export function generateStaticParams() {
   return ANGEL_NUMBERS.map((a) => ({ n: a.n }));
@@ -12,30 +15,116 @@ export async function generateMetadata({ params }: { params: Promise<{ n: string
   const a = byNumber(n);
   if (!a) return {};
   return {
-    title: `${a.n} angel number meaning - ${a.title} | AskOrb`,
-    description: `What does ${a.n} mean? ${a.short} Meaning in love, work and your daily life.`,
-    // Short pages: kept out of Google's index until they are expanded, so they don't weigh on the site's quality.
-    robots: { index: false, follow: true },
+    title: `${a.n} Angel Number Meaning: Love, Twin Flame, Career and Money | AskOrb`,
+    description: `What does ${a.n} mean? ${a.short} Its meaning in love, twin flames, career, money and numerology, plus how often it really appears on a clock.`,
+    alternates: { canonical: `/angel-numbers/${a.n}` },
   };
 }
+
+// Digit sum down to one digit (keeping 11, 22, 33), shown as the steps.
+function reduce(n: string): number[] {
+  let v = [...n].reduce((s, d) => s + Number(d), 0);
+  const steps = [v];
+  while (v > 9 && ![11, 22, 33].includes(v)) { v = [...String(v)].reduce((s, d) => s + Number(d), 0); steps.push(v); }
+  return steps;
+}
+// The 12-hour clock times that display this number, ignoring the colon.
+function clockTimes(n: string): string[] {
+  const out: string[] = [];
+  for (let h = 1; h <= 12; h++) for (let m = 0; m < 60; m++) { const mm = String(m).padStart(2, "0"); if (`${h}${mm}` === n) out.push(`${h}:${mm}`); }
+  return out;
+}
+const DIGIT: Record<number, string> = { 0: "potential", 1: "new beginnings", 2: "balance and partnership", 3: "expression and growth", 4: "stability", 5: "change", 6: "home and care", 7: "insight", 8: "abundance", 9: "completion", 11: "intuition", 22: "building big things", 33: "compassion" };
 
 export default async function AngelNumberPage({ params }: { params: Promise<{ n: string }> }) {
   const { n } = await params;
   const a = byNumber(n);
   if (!a) notFound();
+  const x = ANGEL_EXTRA[a.n];
+  const steps = reduce(a.n), root = steps[steps.length - 1];
+  const times = clockTimes(a.n);
+  const pDay = (1 - Math.pow(1 - (2 * times.length) / 1440, 30)) * 100;
+  const pMonth = (1 - Math.pow(1 - (2 * times.length) / 1440, 900)) * 100;
+  const others = ANGEL_NUMBERS.filter((o) => o.n !== a.n);
+  const faqs = [
+    { q: `What does ${a.n} mean?`, a: `${a.title}. ${a.short} ${a.message}` },
+    { q: `What does ${a.n} mean in love?`, a: a.love },
+    ...(x?.faqs ?? []),
+  ];
+  const ld = [
+    { "@context": "https://schema.org", "@type": "Article", headline: `${a.n} angel number meaning`, url: `${SITE.url}/angel-numbers/${a.n}`, author: { "@type": "Organization", name: SITE.name }, publisher: { "@type": "Organization", name: SITE.name } },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  ];
+  const P = "mt-3 leading-[1.8] text-[#d8d3e6]";
+  const H2 = "font-display text-2xl sm:text-3xl";
 
   return (
     <div className="mx-auto max-w-3xl px-6 pt-36 pb-10">
+      <JsonLd data={ld} />
       <Link href="/angel-numbers" className="text-sm text-[var(--muted)] hover:text-white">← All angel numbers</Link>
       <div className="mt-8 font-display text-8xl sm:text-9xl text-gradient">{a.n}</div>
-      <h1 className="font-display mt-4 text-3xl sm:text-5xl">{a.title}</h1>
+      <h1 className="font-display mt-4 text-3xl sm:text-5xl">{a.n} angel number meaning: {a.title.toLowerCase()}</h1>
       <p className="mt-5 text-lg text-[var(--muted)] leading-relaxed">{a.short}</p>
 
+      {x && <section className="mt-10">{x.meaning.map((t, i) => <p key={i} className={P}>{t}</p>)}</section>}
+
       <div className="mt-12 grid gap-5">
-        <section className="glass p-8"><div className="eyebrow">In love</div><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{a.love}</p></section>
-        <section className="glass p-8"><div className="eyebrow">In work and goals</div><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{a.work}</p></section>
-        <section className="glass p-8"><div className="eyebrow">The message</div><p className="mt-3 font-display text-2xl leading-snug">{a.message}</p></section>
+        <section className="glass p-8"><h2 className="eyebrow">In love</h2><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{a.love}</p>
+          {x && <><p className="mt-4 text-sm leading-[1.8] text-[#d8d3e6]"><strong>If you are single:</strong> {x.single}</p><p className="mt-2 text-sm leading-[1.8] text-[#d8d3e6]"><strong>If you are in a relationship:</strong> {x.together}</p></>}
+        </section>
+        {x && <section className="glass p-8"><h2 className="eyebrow">Twin flames</h2><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{x.twin}</p></section>}
+        <section className="glass p-8"><h2 className="eyebrow">Career and goals</h2><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{a.work}</p>{x && <p className="mt-3 leading-[1.8] text-[#d8d3e6]">{x.career}</p>}</section>
+        {x && <section className="glass p-8"><h2 className="eyebrow">Money</h2><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{x.money}</p></section>}
+        {x && <section className="glass p-8"><h2 className="eyebrow">Spiritual meaning</h2><p className="mt-3 leading-[1.8] text-[#d8d3e6]">{x.spiritual}</p></section>}
+        <section className="glass p-8"><h2 className="eyebrow">The message</h2><p className="mt-3 font-display text-2xl leading-snug">{a.message}</p></section>
       </div>
+
+      <section className="mt-12">
+        <h2 className={H2}>{a.n} in numerology</h2>
+        <p className={P}>
+          Add the digits of {a.n} and keep going until one digit is left (or a master number, 11, 22 or 33): {[...a.n].join(" + ")} = {steps.join(", then ")}.
+          {" "}So {a.n} reduces to {root}, the number of {DIGIT[root] ?? "new beginnings"}. Numerologists read the repeated digit as the main theme and the reduced number as where it is heading.
+        </p>
+      </section>
+
+      <section className="mt-12">
+        <h2 className={H2}>How often does {a.n} really show up?</h2>
+        {times.length ? (
+          <p className={P}>
+            On a 12-hour clock, {a.n} appears as {times.join(" and ")}, twice a day: one minute in the morning and one in the evening, or 2 of the day&apos;s 1,440 minutes.
+            {" "}If you glance at a clock at 30 random moments a day, the chance of catching it on a given day is about {pDay.toFixed(1)}%, and the chance of catching it at least once in a month is about {pMonth.toFixed(0)}%.
+            {" "}So seeing it now and then is expected. Once a number feels meaningful, you also start to notice it more, which is why it can seem to follow you.
+          </p>
+        ) : (
+          <p className={P}>
+            {a.n} never appears on a standard 12-hour clock{a.n === "000" ? " (a 24-hour clock shows 00:00 once a day, at midnight)" : ", because minutes only run to 59"}. People usually notice it on receipts, prices, order numbers, phone screens and number plates.
+            {" "}Repeating numbers stand out to the eye, and once one feels meaningful you start to notice it more, which is why it can seem to follow you.
+          </p>
+        )}
+        <p className={P}>Whether you read it as a sign or a coincidence, it can still be a useful prompt to pause and check in with yourself.</p>
+      </section>
+
+      {x && (
+        <section className="mt-12">
+          <h2 className={H2}>What to do when you see {a.n}</h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]">{x.actions.map((t) => <li key={t}>{t}</li>)}</ol>
+        </section>
+      )}
+
+      <section className="mt-12">
+        <h2 className={H2}>{a.n} angel number FAQ</h2>
+        <div className="mt-4 space-y-3">
+          {faqs.map((f) => <details key={f.q} className="glass p-5"><summary className="cursor-pointer font-display text-lg">{f.q}</summary><p className="mt-2 leading-[1.8] text-[#d8d3e6]">{f.a}</p></details>)}
+        </div>
+      </section>
+
+      <section className="mt-12">
+        <h2 className={H2}>Other angel numbers</h2>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {others.map((o) => <li key={o.n}><Link href={`/angel-numbers/${o.n}`} className="inline-block rounded-full border border-[var(--line)] bg-white/5 px-3.5 py-1 text-sm hover:border-white/30">{o.n} · {o.title}</Link></li>)}
+        </ul>
+      </section>
+
       <p className="mt-8 text-xs text-[#6b6680]">Angel number meanings are traditional interpretations offered for reflection and entertainment.</p>
 
       <div className="glass mt-12 p-8 text-center">
