@@ -7,9 +7,16 @@ import { ANGEL_NUMBERS, byNumber } from "@/lib/angel";
 import { ANGEL_EXTRA } from "@/lib/angelExtra";
 import { SITE } from "@/lib/site";
 import Angel1111Content, { FAQ_1111 } from "@/components/Angel1111Content";
+import Angel111Content, { FAQ_111 } from "@/components/Angel111Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
+  "111": {
+    C: Angel111Content, faqs: FAQ_111,
+    title: "111 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 1:11 | AskOrb",
+    description: "What does 111 mean? The 111 meaning in love, twin flames, manifestation, career and the Bible, how it differs from 1111, and how often 1:11 really shows up.",
+    h1: "111 angel number meaning: love, twin flames, manifestation and seeing 1:11",
+  },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
     title: "1111 Angel Number Meaning: Love, Twin Flame, 11:11 Wishes and Why You Keep Seeing It | AskOrb",
