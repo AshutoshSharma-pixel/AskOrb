@@ -16,6 +16,10 @@ import Angel666Content, { FAQ_666 } from "@/components/Angel666Content";
 import Angel777Content, { FAQ_777 } from "@/components/Angel777Content";
 import Angel888Content, { FAQ_888 } from "@/components/Angel888Content";
 import Angel999Content, { FAQ_999 } from "@/components/Angel999Content";
+import Angel000Content, { FAQ_000 } from "@/components/Angel000Content";
+import Angel1010Content, { FAQ_1010 } from "@/components/Angel1010Content";
+import Angel1212Content, { FAQ_1212 } from "@/components/Angel1212Content";
+import Angel1234Content, { FAQ_1234 } from "@/components/Angel1234Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
@@ -72,6 +76,30 @@ const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: str
     title: "999 Angel Number Meaning: Endings, Love, Twin Flame, Bible and Is It Bad?",
     description: "What does 999 mean? Completion and new chapters in love, twin flames and career, what the Bible says about 9, why 999 is not a death omen, the UK emergency number, 999 gold and why you see it on prices.",
     h1: "999 angel number meaning: endings, love, Bible and is 999 bad?",
+  },
+  "000": {
+    C: Angel000Content, faqs: FAQ_000,
+    title: "000 Angel Number Meaning: Fresh Start, Love, Twin Flame and Seeing 00:00",
+    description: "What does 000 mean? A blank slate in love, twin flames and money, the spiritual meaning, how zero reached the West, Australia's Triple Zero, and when 000 shows on a clock.",
+    h1: "000 angel number meaning: a fresh start, love and seeing 00:00",
+  },
+  "1010": {
+    C: Angel1010Content, faqs: FAQ_1010,
+    title: "1010 Angel Number Meaning: Love, Twin Flame and Seeing 10:10",
+    description: "What does 1010 mean? New beginnings in love, twin flames and career, the tetractys, 1010 in binary, and the real reason every watch advert shows 10:10.",
+    h1: "1010 angel number meaning: love, twin flame and seeing 10:10",
+  },
+  "1212": {
+    C: Angel1212Content, faqs: FAQ_1212,
+    title: "1212 Angel Number Meaning: Love, Twin Flame, Bible and Seeing 12:12",
+    description: "What does 1212 mean? Steady, supported progress in love, twin flames and career, Romans 12:12, why twelve rules the zodiac and birth chart, and when you see 12:12.",
+    h1: "1212 angel number meaning: love, twin flame, Bible and seeing 12:12",
+  },
+  "1234": {
+    C: Angel1234Content, faqs: FAQ_1234,
+    title: "1234 Angel Number Meaning: Love, Twin Flame and Seeing 12:34",
+    description: "What does 1234 mean? Step-by-step progress in love, twin flames and career, the Pythagorean tetractys, why 1234 is the world's most common PIN, and when you see 12:34.",
+    h1: "1234 angel number meaning: love, twin flame and seeing 12:34",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
