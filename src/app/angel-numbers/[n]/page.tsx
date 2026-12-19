@@ -12,6 +12,7 @@ import Angel222Content, { FAQ_222 } from "@/components/Angel222Content";
 import Angel333Content, { FAQ_333 } from "@/components/Angel333Content";
 import Angel444Content, { FAQ_444 } from "@/components/Angel444Content";
 import Angel555Content, { FAQ_555 } from "@/components/Angel555Content";
+import Angel666Content, { FAQ_666 } from "@/components/Angel666Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
@@ -44,6 +45,12 @@ const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: str
     title: "555 Angel Number Meaning: Love, Twin Flame, Change and Seeing 5:55",
     description: "What does 555 mean? The 555 meaning in love, twin flames, the 55x5 method, career and the Bible, why 555 means hahaha in Thai and shows up in fake phone numbers, and how rare 5:55 is.",
     h1: "555 angel number meaning: love, twin flames, change and seeing 5:55",
+  },
+  "666": {
+    C: Angel666Content, faqs: FAQ_666,
+    title: "666 Meaning: Angel Number, Bible (Revelation 13:18) and Is 666 Bad?",
+    description: "What does 666 mean? The angel number meaning in love, twin flames and money, what Revelation 13:18 says, the Nero and 616 theories, why 666 means awesome in Chinese, and why it is never on a clock.",
+    h1: "666 meaning: angel number, Bible and is 666 really bad?",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
