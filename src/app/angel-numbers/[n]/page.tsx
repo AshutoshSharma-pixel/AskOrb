@@ -1,3 +1,4 @@
+import type React from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -5,6 +6,17 @@ import JsonLd from "@/components/JsonLd";
 import { ANGEL_NUMBERS, byNumber } from "@/lib/angel";
 import { ANGEL_EXTRA } from "@/lib/angelExtra";
 import { SITE } from "@/lib/site";
+import Angel1111Content, { FAQ_1111 } from "@/components/Angel1111Content";
+
+// Numbers with a full long-form page of their own.
+const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
+  "1111": {
+    C: Angel1111Content, faqs: FAQ_1111,
+    title: "1111 Angel Number Meaning: Love, Twin Flame, 11:11 Wishes and Why You Keep Seeing It | AskOrb",
+    description: "What does 1111 mean? The 11:11 meaning in love, twin flames, career and numerology, where the wish tradition comes from, and the real odds of seeing it on a clock.",
+    h1: "1111 angel number meaning: 11:11 in love, twin flames and why you keep seeing it",
+  },
+};
 
 export function generateStaticParams() {
   return ANGEL_NUMBERS.map((a) => ({ n: a.n }));
@@ -14,6 +26,8 @@ export async function generateMetadata({ params }: { params: Promise<{ n: string
   const { n } = await params;
   const a = byNumber(n);
   if (!a) return {};
+  const L = LONG[a.n];
+  if (L) return { title: L.title, description: L.description, alternates: { canonical: `/angel-numbers/${a.n}` } };
   return {
     title: `${a.n} Angel Number Meaning: Love, Twin Flame, Career and Money | AskOrb`,
     description: `What does ${a.n} mean? ${a.short} Its meaning in love, twin flames, career, money and numerology, plus how often it really appears on a clock.`,
@@ -46,7 +60,8 @@ export default async function AngelNumberPage({ params }: { params: Promise<{ n:
   const pDay = (1 - Math.pow(1 - (2 * times.length) / 1440, 30)) * 100;
   const pMonth = (1 - Math.pow(1 - (2 * times.length) / 1440, 900)) * 100;
   const others = ANGEL_NUMBERS.filter((o) => o.n !== a.n);
-  const faqs = [
+  const L = LONG[a.n];
+  const faqs = L ? L.faqs : [
     { q: `What does ${a.n} mean?`, a: `${a.title}. ${a.short} ${a.message}` },
     { q: `What does ${a.n} mean in love?`, a: a.love },
     ...(x?.faqs ?? []),
@@ -63,8 +78,10 @@ export default async function AngelNumberPage({ params }: { params: Promise<{ n:
       <JsonLd data={ld} />
       <Link href="/angel-numbers" className="text-sm text-[var(--muted)] hover:text-white">← All angel numbers</Link>
       <div className="mt-8 font-display text-8xl sm:text-9xl text-gradient">{a.n}</div>
-      <h1 className="font-display mt-4 text-3xl sm:text-5xl">{a.n} angel number meaning: {a.title.toLowerCase()}</h1>
+      <h1 className="font-display mt-4 text-3xl sm:text-5xl">{L ? L.h1 : <>{a.n} angel number meaning: {a.title.toLowerCase()}</>}</h1>
       <p className="mt-5 text-lg text-[var(--muted)] leading-relaxed">{a.short}</p>
+
+      {L ? <L.C /> : <>
 
       {x && <section className="mt-10">{x.meaning.map((t, i) => <p key={i} className={P}>{t}</p>)}</section>}
 
@@ -117,6 +134,8 @@ export default async function AngelNumberPage({ params }: { params: Promise<{ n:
           {faqs.map((f) => <details key={f.q} className="glass p-5"><summary className="cursor-pointer font-display text-lg">{f.q}</summary><p className="mt-2 leading-[1.8] text-[#d8d3e6]">{f.a}</p></details>)}
         </div>
       </section>
+
+      </>}
 
       <section className="mt-12">
         <h2 className={H2}>Other angel numbers</h2>
