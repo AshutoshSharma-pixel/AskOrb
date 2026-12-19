@@ -8,6 +8,7 @@ import { ANGEL_EXTRA } from "@/lib/angelExtra";
 import { SITE } from "@/lib/site";
 import Angel1111Content, { FAQ_1111 } from "@/components/Angel1111Content";
 import Angel111Content, { FAQ_111 } from "@/components/Angel111Content";
+import Angel222Content, { FAQ_222 } from "@/components/Angel222Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
@@ -16,6 +17,12 @@ const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: str
     title: "111 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 1:11",
     description: "What does 111 mean? The 111 meaning in love, twin flames, manifestation, career and the Bible, how it differs from 1111, and how often 1:11 really shows up.",
     h1: "111 angel number meaning: love, twin flames, manifestation and seeing 1:11",
+  },
+  "222": {
+    C: Angel222Content, faqs: FAQ_222,
+    title: "222 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 2:22",
+    description: "What does 222 mean? The 222 meaning in love, twin flames, manifestation, career, pregnancy and the Bible, how it differs from 2222, and how often 2:22 really shows up.",
+    h1: "222 angel number meaning: love, twin flames, manifestation and seeing 2:22",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
