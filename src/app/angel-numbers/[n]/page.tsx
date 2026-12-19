@@ -74,7 +74,7 @@ export default async function AngelNumberPage({ params }: { params: Promise<{ n:
     ...(x?.faqs ?? []),
   ];
   const ld = [
-    { "@context": "https://schema.org", "@type": "Article", headline: `${a.n} angel number meaning`, url: `${SITE.url}/angel-numbers/${a.n}`, author: { "@type": "Organization", name: SITE.name }, publisher: { "@type": "Organization", name: SITE.name } },
+    { "@context": "https://schema.org", "@type": "Article", headline: L ? L.h1 : `${a.n} angel number meaning`, datePublished: "2026-12-04", dateModified: "2026-12-19", description: L ? L.description : a.short, url: `${SITE.url}/angel-numbers/${a.n}`, author: { "@type": "Organization", name: SITE.name }, publisher: { "@type": "Organization", name: SITE.name } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ];
   const P = "mt-3 leading-[1.8] text-[#d8d3e6]";
