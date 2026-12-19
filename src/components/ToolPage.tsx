@@ -36,7 +36,7 @@ import JsonLd from "@/components/JsonLd";
 import { SIGNS } from "@/lib/chart";
 import { ZODIAC } from "@/lib/zodiac";
 import { SITE } from "@/lib/site";
-import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE, RISE_MINUTES } from "@/lib/chartTools";
+import { TOOLS, TOOL_NAMES, TOOL_BLURB, METHOD_NOTE, RISE_MINUTES, TOOL_PATHS } from "@/lib/chartTools";
 
 const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": () => <SaturnReturnContent />,
   "/chiron-calculator": () => <ChironContent />,
@@ -57,6 +57,15 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/part-of-fortune-calculator": () => <FortuneContent />,
   "/vertex-calculator": () => <VertexContent />,
   "/big-3": () => <BigThreeContent /> };
+
+// Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.
+const GROUPS: [string, string[]][] = [
+  ["Birth chart and signs", ["/birth-chart", "/big-3", "/sun-sign-calculator", "/moon-sign", "/rising-sign", "/mercury-sign", "/venus-sign", "/mars-sign", "/decan-calculator", "/element-balance-calculator", "/natal-retrograde-calculator", "/aspect-calculator", "/house-calculator", "/chart-ruler-calculator"]],
+  ["Points and asteroids", ["/midheaven-calculator", "/north-node-calculator", "/lilith-calculator", "/chiron-calculator", "/vertex-calculator", "/part-of-fortune-calculator", "/ceres-sign", "/pallas-sign", "/juno-sign", "/vesta-sign", "/draconic-chart-calculator"]],
+  ["Timing and returns", ["/transit-calculator", "/secondary-progressions-calculator", "/solar-return-calculator", "/lunar-return-calculator", "/saturn-return-calculator", "/jupiter-return-calculator", "/chiron-return-calculator", "/north-node-return-calculator"]],
+  ["Sky calendars", ["/todays-sky", "/mercury-retrograde", "/retrograde-calendar", "/moon-phase-calendar", "/eclipse-calendar", "/void-of-course-moon", "/planetary-hours-calculator"]],
+  ["Relationships and places", ["/compatibility-calculator", "/composite-chart-calculator", "/astrocartography-calculator"]],
+];
 
 export default function ToolPage({ path }: { path: string }) {
   const t = TOOLS[path];
@@ -141,6 +150,17 @@ export default function ToolPage({ path }: { path: string }) {
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           {t.related.map((r) => (
             <Link key={r} href={r} className="glass block p-5 transition hover:border-white/25"><div className="font-display text-lg">{TOOL_NAMES[r]}</div><p className="mt-1 text-sm text-[var(--muted)]">{TOOL_BLURB[r]}</p></Link>
+          ))}
+        </div>
+        <h3 className="font-display mt-8 text-xl">All Western astrology calculators</h3>
+        <div className="mt-3 grid gap-5 text-sm sm:grid-cols-2">
+          {GROUPS.map(([g, paths]) => (
+            <div key={g}>
+              <div className="text-xs uppercase tracking-wider text-[var(--muted)]">{g}</div>
+              <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+                {paths.filter((q) => q !== path && TOOL_PATHS.includes(q)).map((q) => <li key={q}><Link href={q} className="underline-offset-4 hover:underline">{TOOL_NAMES[q]}</Link></li>)}
+              </ul>
+            </div>
           ))}
         </div>
         <h3 className="font-display mt-8 text-xl">Learn the twelve signs</h3>
