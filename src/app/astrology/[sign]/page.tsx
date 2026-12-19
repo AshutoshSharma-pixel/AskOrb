@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ sign: str
   const z = bySlug(sign);
   if (!z) return {};
   return {
-    title: `${z.name} Zodiac Sign (${z.dates}): Traits, Love, Career and Compatibility | AskOrb`,
+    title: `${z.name} Zodiac Sign (${z.dates}): Traits, Love, Career and Compatibility`,
     description: `${z.name} (${z.dates}): personality, love, career, compatibility and growth edges of the ${z.element.toLowerCase()} sign ruled by ${z.ruler}, plus exact cusp dates and how common ${z.name} is.`,
     alternates: { canonical: `/astrology/${z.slug}` },
   };

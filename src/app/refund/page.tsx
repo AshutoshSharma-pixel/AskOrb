@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Doc, S, UL, Mail } from "@/components/Legal";
 
-export const metadata: Metadata = { title: "Refund Policy | AskOrb", description: "When AskOrb refunds a paid report, and how to ask for one." };
+export const metadata: Metadata = { title: "Refund Policy", description: "When AskOrb refunds a paid report, and how to ask for one." };
 
 export default function Page() {
   return (

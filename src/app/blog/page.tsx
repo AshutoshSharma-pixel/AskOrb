@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { POSTS } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog - Dreams, tarot, angel numbers and astrology | AskOrb",
+  title: "Blog - Dreams, tarot, angel numbers and astrology",
   description: "Guides to dream meanings, tarot for beginners, angel numbers and your birth chart.",
 };
 

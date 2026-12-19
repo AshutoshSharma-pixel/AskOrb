@@ -13,13 +13,13 @@ import Angel111Content, { FAQ_111 } from "@/components/Angel111Content";
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
   "111": {
     C: Angel111Content, faqs: FAQ_111,
-    title: "111 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 1:11 | AskOrb",
+    title: "111 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 1:11",
     description: "What does 111 mean? The 111 meaning in love, twin flames, manifestation, career and the Bible, how it differs from 1111, and how often 1:11 really shows up.",
     h1: "111 angel number meaning: love, twin flames, manifestation and seeing 1:11",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
-    title: "1111 Angel Number Meaning: Love, Twin Flame, 11:11 Wishes and Why You Keep Seeing It | AskOrb",
+    title: "1111 Angel Number Meaning: Love, Twin Flame, 11:11 Wishes and Why You Keep Seeing It",
     description: "What does 1111 mean? The 11:11 meaning in love, twin flames, career and numerology, where the wish tradition comes from, and the real odds of seeing it on a clock.",
     h1: "1111 angel number meaning: 11:11 in love, twin flames and why you keep seeing it",
   },
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ n: string
   const L = LONG[a.n];
   if (L) return { title: L.title, description: L.description, alternates: { canonical: `/angel-numbers/${a.n}` } };
   return {
-    title: `${a.n} Angel Number Meaning: Love, Twin Flame, Career and Money | AskOrb`,
+    title: `${a.n} Angel Number Meaning: Love, Twin Flame, Career and Money`,
     description: `What does ${a.n} mean? ${a.short} Its meaning in love, twin flames, career, money and numerology, plus how often it really appears on a clock.`,
     alternates: { canonical: `/angel-numbers/${a.n}` },
   };

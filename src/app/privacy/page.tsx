@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Doc, S, UL, Mail } from "@/components/Legal";
 
-export const metadata: Metadata = { title: "Privacy Policy | AskOrb", description: "What AskOrb collects, why, who processes it, and how you can access or delete your data." };
+export const metadata: Metadata = { title: "Privacy Policy", description: "What AskOrb collects, why, who processes it, and how you can access or delete your data." };
 
 export default function Page() {
   return (

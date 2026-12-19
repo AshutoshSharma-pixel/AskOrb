@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Doc, S, UL, Mail } from "@/components/Legal";
 
-export const metadata: Metadata = { title: "Terms of Service | AskOrb", description: "The rules for using AskOrb, including eligibility, payments, acceptable use and our entertainment disclaimer." };
+export const metadata: Metadata = { title: "Terms of Service", description: "The rules for using AskOrb, including eligibility, payments, acceptable use and our entertainment disclaimer." };
 
 export default function Page() {
   return (
