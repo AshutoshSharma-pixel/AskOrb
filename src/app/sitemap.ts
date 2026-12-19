@@ -2,7 +2,6 @@ import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { POSTS } from "@/lib/blog";
 import { ZODIAC } from "@/lib/zodiac";
-import { ANGEL_NUMBERS } from "@/lib/angel";
 import { KINDS } from "@/lib/reports";
 import { GUIDES, guidePath } from "@/lib/guides";
 import { TOOL_PATHS } from "@/lib/chartTools";
@@ -39,7 +38,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     u("/refund", 0.3, "yearly"),
     ...KINDS.map((k) => u(`/reports/${k}`, 0.9, "monthly", d("2026-12-06"))),
     ...ZODIAC.map((z) => u(`/astrology/${z.slug}`, 0.7, "monthly")),
-    ...ANGEL_NUMBERS.map((a) => u(`/angel-numbers/${a.n}`, 0.7, "monthly")),
     ...GUIDES.map((g) => u(guidePath(g), 0.9, "monthly", new Date(g.updated))),
     ...POSTS.map((p) => u(`/blog/${p.slug}`, 0.8, "monthly", new Date(p.date))),
   ];

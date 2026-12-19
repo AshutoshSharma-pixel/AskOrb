@@ -14,6 +14,8 @@ export async function generateMetadata({ params }: { params: Promise<{ n: string
   return {
     title: `${a.n} angel number meaning - ${a.title} | AskOrb`,
     description: `What does ${a.n} mean? ${a.short} Meaning in love, work and your daily life.`,
+    // Short pages: kept out of Google's index until they are expanded, so they don't weigh on the site's quality.
+    robots: { index: false, follow: true },
   };
 }
 
