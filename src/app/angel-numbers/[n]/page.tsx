@@ -10,6 +10,7 @@ import Angel1111Content, { FAQ_1111 } from "@/components/Angel1111Content";
 import Angel111Content, { FAQ_111 } from "@/components/Angel111Content";
 import Angel222Content, { FAQ_222 } from "@/components/Angel222Content";
 import Angel333Content, { FAQ_333 } from "@/components/Angel333Content";
+import Angel444Content, { FAQ_444 } from "@/components/Angel444Content";
 
 // Numbers with a full long-form page of their own.
 const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: string }[]; title: string; description: string; h1: string }> = {
@@ -30,6 +31,12 @@ const LONG: Record<string, { C: () => React.ReactNode; faqs: { q: string; a: str
     title: "333 Angel Number Meaning: Love, Twin Flame, Manifestation and Seeing 3:33",
     description: "What does 333 mean? The 333 meaning in love, twin flames, the 33x3 manifestation method, career and the Bible, waking at 3:33 a.m., and how rare 3:33 really is.",
     h1: "333 angel number meaning: love, twin flames, manifestation and seeing 3:33",
+  },
+  "444": {
+    C: Angel444Content, faqs: FAQ_444,
+    title: "444 Angel Number Meaning: Love, Twin Flame, Protection and Seeing 4:44",
+    description: "What does 444 mean? The 444 meaning in love, twin flames, manifestation, career and the Bible, why 4 means death in East Asia, seeing 444 after a loss, and how rare 4:44 is.",
+    h1: "444 angel number meaning: love, twin flames, protection and seeing 4:44",
   },
   "1111": {
     C: Angel1111Content, faqs: FAQ_1111,
