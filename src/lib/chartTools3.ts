@@ -338,3 +338,28 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+WAVE3_DEFS["/jupiter-return-calculator"] = {
+  ...ret(RETURNS[0]),
+  title: "Western Jupiter Return Calculator: When Is My Jupiter Return? Exact Dates (Free)",
+  h1: "Western Jupiter return calculator: when is my Jupiter return?",
+  description: "Free Jupiter return calculator. Find the exact dates of every Jupiter return in your life, including retrograde passes, with real return ages and meanings by house.",
+  lead: "Enter your birth date to find every Jupiter return in your life: the exact days transiting Jupiter reaches your natal Jupiter degree, in the Western tropical zodiac, including the extra passes when it turns retrograde.",
+  short: { q: "When is my Jupiter return?", a: "Your Jupiter return is when Jupiter comes back to the exact degree it held at your birth. Jupiter's cycle is 11.86 years, so returns fall at about 11.7, 23.6, 35.6, 47.5, 59.3, 71.1 and 82.8 years old, a little earlier each time than the 12, 24, 36 usually quoted. About 3 returns in 10 have three exact dates because Jupiter turns retrograde on your degree." },
+  sections: [],
+  faq: [
+    { q: "At what age is the Jupiter return?", a: "At about 11.7, 23.6, 35.6, 47.5, 59.3, 71.1 and 82.8 years old. The round numbers 12, 24, 36 and so on are approximations; each return comes slightly earlier because Jupiter's cycle is 11.86 years." },
+    { q: "How often does a Jupiter return happen?", a: "About every 11 years and 10 months, so most people have six or seven in a lifetime." },
+    { q: "How long does a Jupiter return last?", a: "The exact hit is a single day, or three days spread over about 7.6 months if Jupiter turns retrograde on your degree. Most astrologers read the whole year around the exact dates as the return period." },
+    { q: "Why does my Jupiter return have three dates?", a: "Jupiter turns retrograde for about four months each year. If that happens at your natal degree, it crosses it forward, backward and forward again. In our sample about 3 returns in 10 had three passes." },
+    { q: "Is my Jupiter return when Jupiter enters my sign?", a: "Some astrologers count the whole time Jupiter is in your natal Jupiter sign. The exact return comes later: on average 109 days after Jupiter enters the sign, and up to 13 months after. Your Sun sign does not decide it, only your natal Jupiter does." },
+    { q: "Who has a Jupiter return in 2026 and 2027?", a: "People with natal Jupiter in Leo, since Jupiter is in Leo from 30 June 2026 to 26 July 2027. That includes many people born from mid-July 2014 to August 2015, August 2002 to August 2003 and August 1990 to September 1991." },
+    { q: "Who has a Jupiter return in 2027 and 2028?", a: "People with natal Jupiter in Virgo, since Jupiter is in Virgo from 26 July 2027 to 24 August 2028, including those born from mid-August 2015 to September 2016, late August 2003 to September 2004, September 1991 to October 1992 and September 1979 to October 1980." },
+    { q: "Is a Jupiter return lucky?", a: "It is read as a period of opportunity and growth, but not guaranteed luck. Jupiter enlarges things, including excess, so the return rewards clear aims and careful choices." },
+    { q: "What is the difference between a Jupiter return and a Saturn return?", a: "Jupiter returns every 11.86 years and is read as expansion and opportunity. Saturn returns every 29.5 years and is read as testing and maturity. Your second Jupiter return comes about 5.6 years before your first Saturn return." },
+    { q: "Do I need my birth time?", a: "No. Jupiter moves slowly, so the date alone gives the return dates to within about a day. A birth time adds your Jupiter house, which shows where the return focuses." },
+    { q: "Which house does my Jupiter return affect?", a: "The house your natal Jupiter occupies, plus the houses with Sagittarius and Pisces on the cusp. Jupiter in the 10th points to career, the 7th to partnerships, the 9th to travel and study, and so on." },
+    { q: "Are the dates in my time zone?", a: "The dates are calculated in UTC. Near midnight the local date can differ by one day." },
+  ],
+  related: ["/saturn-return-calculator", "/transit-calculator", "/birth-chart", "/house-calculator", "/chart-ruler-calculator", "/solar-return-calculator", "/chiron-return-calculator", "/secondary-progressions-calculator"],
+};
+
