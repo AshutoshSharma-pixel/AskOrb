@@ -4,7 +4,7 @@ import type { ToolPageDef } from "./chartTools";
 const OK = "Astrology is offered for entertainment and self-reflection and is not scientifically validated.";
 const std = (extra: { q: string; a: string }[]) => [
   ...extra,
-  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. Sidereal zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
+  { q: "Does this use the tropical zodiac?", a: "Tropical, the Western astrology standard. Other zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
   { q: "Is this calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
 ];
 
@@ -93,7 +93,7 @@ export const WAVE4_DEFS: Record<string, ToolPageDef> = {
       { q: "What does an empty house mean?", a: "Nothing is missing. Read the house through the sign on its cusp and the position of the planet that rules that sign." },
       { q: "Which house system is best at high latitudes?", a: "Whole Sign or Equal House, because their houses are defined everywhere. Placidus houses stretch from 15.7 to 60.6 degrees at London and become extreme near the Arctic Circle." },
       { q: "What are angular, succedent and cadent houses?", a: "Angular houses (1, 4, 7, 10) start at the four angles and are the most active. Succedent houses (2, 5, 8, 11) are about building and keeping. Cadent houses (3, 6, 9, 12) are about learning and adjusting." },
-      { q: "How do I find my houses by hand?", a: "In Whole Sign, write your rising sign as the 1st house and move through the zodiac in order, then place each planet by its sign. Placidus needs trigonometry and local sidereal time, so use the calculator." },
+      { q: "How do I find my houses by hand?", a: "In Whole Sign, write your rising sign as the 1st house and move through the zodiac in order, then place each planet by its sign. Placidus needs trigonometry and exact local star time, so use the calculator." },
       { q: "Does my birth time need to be exact?", a: "As close as you can get. Your Ascendant changes sign about every two hours and the Midheaven moves about 15 degrees per hour, so even an hour of error can move planets across house borders." },
     ]),
     related: ["/rising-sign", "/birth-chart", "/big-3", "/chart-ruler-calculator", "/natal-retrograde-calculator", "/sun-sign-calculator"],

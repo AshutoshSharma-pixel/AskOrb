@@ -82,7 +82,7 @@ export const TOOLS: Record<string, ToolPageDef> = {
       { q: "How accurate is the calculation?", a: "Planetary positions use the Swiss Ephemeris and are accurate to a fraction of an arcminute. The result is only as accurate as your birth data: exact time and the correct birth city matter most." },
       { q: "What if I don't know my birth time?", a: "Tick \"I don't know my birth time\". You get planets and aspects, a warning if your Moon or Sun changed sign on that day, and a table of possible Rising signs. Houses and the Rising sign need a time." },
       { q: "What is the difference between a birth chart and a natal chart?", a: "Nothing. They are two names for the same chart, calculated for the moment and place of your birth." },
-      { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, which is the Western astrology standard. Sidereal zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
+      { q: "Does this use the tropical zodiac?", a: "Tropical, which is the Western astrology standard. Other zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
       { q: "Are my birth details stored?", a: "The calculator does not save your birth details to our database. A share link contains your birth data in the web address, so only share it with people you trust." },
     ],
     related: ["/big-3", "/rising-sign", "/moon-sign"],

@@ -173,7 +173,7 @@ export default function ProgressionsContent() {
       <section id="angles">
         <h2 className={H2}>The progressed Ascendant and Midheaven</h2>
         <p className={P}>
-          The progressed angles depend on the method. This calculator moves the natal Midheaven forward by the progressed Sun&apos;s movement in right ascension, the most common approach, and derives the Ascendant from it for your birthplace. Other methods, such as the Naibod rate or progressing with the actual sidereal time of the progressed day, give slightly different results, which is one reason calculators disagree. The progressed Ascendant usually changes sign every few decades, but at high latitudes signs that rise quickly can pass in a few years. The angles need an accurate birth time.
+          The progressed angles depend on the method. This calculator moves the natal Midheaven forward by the progressed Sun&apos;s movement in right ascension, the most common approach, and derives the Ascendant from it for your birthplace. Other methods, such as the Naibod rate or progressing with the actual star time of the progressed day, give slightly different results, which is one reason calculators disagree. The progressed Ascendant usually changes sign every few decades, but at high latitudes signs that rise quickly can pass in a few years. The angles need an accurate birth time.
         </p>
       </section>
 

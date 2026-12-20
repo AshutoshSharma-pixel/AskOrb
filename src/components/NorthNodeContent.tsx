@@ -104,7 +104,7 @@ export default function NorthNodeContent() {
         <p className={P}>A different answer does not always mean one calculator is wrong. These are the usual reasons, from most to least common.</p>
         <ul className="mt-4 list-disc space-y-3 pl-6 leading-[1.7] text-[#d8d3e6]">
           <li><strong className="text-white">True vs Mean Node.</strong> The two methods agree on the sign on about 97 days in 100, and differ near a sign border. Check which one a site uses.</li>
-          <li><strong className="text-white">Tropical vs sidereal zodiac.</strong> This page uses the tropical zodiac, the western standard. A sidereal calculation sits about 24 degrees behind and can name a different sign.</li>
+          <li><strong className="text-white">Which zodiac.</strong> This page uses the tropical zodiac, the western standard. A calculation in a different zodiac sits about 24 degrees behind and can name a different sign.</li>
           <li><strong className="text-white">Birth data.</strong> A wrong date, time zone or daylight saving rule can move a chart. The node moves slowly, so a small time error usually changes the house before it changes the sign.</li>
           <li><strong className="text-white">House system.</strong> Placidus and whole-sign houses can put the same node in different houses. The sign never depends on the house system.</li>
           <li><strong className="text-white">Date tables.</strong> Printed year tables round to the nearest day or month, so they can be off near a border. Our year table is date-level.</li>
