@@ -3,7 +3,7 @@ import type { ToolPageDef } from "./chartTools";
 
 const std = (extra: { q: string; a: string }[]) => [
   ...extra,
-  { q: "Does this use the tropical or sidereal zodiac?", a: "Tropical, the Western astrology standard. Sidereal zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
+  { q: "Which zodiac does this use?", a: "The tropical zodiac, the Western astrology standard, which starts at the spring equinox. Other zodiacs used by some traditions sit about 24 degrees away, so many placements would fall in a different sign." },
   { q: "Is this calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
 ];
 const OK = "Astrology is offered for entertainment and self-reflection and is not scientifically validated.";
@@ -300,7 +300,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     faq: [
       { q: "Do I need my birth time?", a: "Not for the planets. The Ascendant and Midheaven in the draconic chart need your birth time." },
       { q: "Which North Node is used?", a: "The True North Node. The Mean Node differs from it by up to about 1.5 degrees." },
-      { q: "Is the draconic chart the same as the sidereal chart?", a: "No. The sidereal zodiac shifts everything by about 24 degrees, while the draconic shifts it by the position of your North Node." },
+      { q: "Is the draconic chart a different zodiac?", a: "It is a shifted version of your tropical chart: every planet is measured from your North Node instead of from 0 degrees Aries." },
       { q: "What does a draconic Sun mean?", a: "Followers of the technique read it as the soul's purpose or essential identity." },
     ],
     related: ["/north-node-calculator", "/birth-chart", "/north-node-return-calculator"],
@@ -321,7 +321,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
       { q: "What are the decan dates for each sign?", a: "Roughly every ten days from the start of each sign: for example Aries 1 from about 20 March, Aries 2 from 30 March and Aries 3 from 10 April. The full table of all 36 decans, with the range of start dates from 1950 to 2029, is on this page." },
       { q: "What tarot card matches my decan?", a: "In the Golden Dawn system the 36 decans match the Minor Arcana cards 2 to 10. Fire signs use Wands, water Cups, air Swords and earth Pentacles; 2 to 4 go to cardinal signs, 5 to 7 to fixed and 8 to 10 to mutable. The full list is in the tarot table on this page." },
       { q: "Is the decan the same as the sign?", a: "No. The sign is the main influence; the decan is a refinement inside it. A third-decan Leo is still a Leo, with an extra Mars (Chaldean) or Aries (triplicity) flavour." },
-      { q: "Why does another site give me a different decan?", a: "Usually because it uses the triplicity system instead of the Chaldean one, works from a date table rather than your exact degree, or counts the decans as 1 to 10 and 11 to 20 instead of 0 to 9 and 10 to 19. Sidereal sites also shift every placement by about 24 degrees." },
+      { q: "Why does another site give me a different decan?", a: "Usually because it uses the triplicity system instead of the Chaldean one, works from a date table rather than your exact degree, or counts the decans as 1 to 10 and 11 to 20 instead of 0 to 9 and 10 to 19. Sites using a different zodiac also shift every placement by about 24 degrees." },
       { q: "Are decans used in Western astrology?", a: "Yes. They go back to ancient Egypt and Hellenistic astrology and were part of the medieval essential dignities as faces. Today they are used as a fine-tuning tool in natal charts and in tarot correspondences. This calculator uses the Western tropical zodiac." },
       { q: "Is this decan calculator free, and are my details saved?", a: "It is free with no sign-up. Your birth details are used to run the calculation and are not saved to our database." },
     ],

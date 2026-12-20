@@ -220,7 +220,7 @@ export default function DecanContent() {
           <li><strong>Date-only lookups:</strong> date tables cannot handle birthdays near a boundary, and some published tables contain overlapping or impossible ranges.</li>
           <li><strong>Different degree conventions:</strong> some writers say the second decan is 11° to 20°, others 10° to 19°59&apos;. Astrologers count the first degree as 0°, so 10°00&apos; is the start of the second decan.</li>
           <li><strong>Modern planets:</strong> some tables put Uranus, Neptune or Pluto in charge of certain decans, others keep the traditional seven.</li>
-          <li><strong>Zodiac:</strong> this calculator is tropical (Western). Sidereal decans fall about 24 degrees earlier and give different results.</li>
+          <li><strong>Zodiac:</strong> this calculator uses the Western tropical zodiac. Sites built on a different zodiac place every planet about 24 degrees away and give different results.</li>
         </ul>
       </section>
 
