@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   // Real last-edit dates, so Google can see what actually changed. Update the date when a page's content changes.
   const d = (iso: string) => new Date(iso + "T00:00:00Z");
-  const TOOLS_UPDATED = d("2026-12-06"); // last change to every calculator page (report cards moved, SEO rewrites)
+  const TOOLS_UPDATED = d("2026-12-20"); // last change to every calculator page (report cards moved, SEO rewrites)
   const DAILY = new Set(["/todays-sky", "/mercury-retrograde", "/retrograde-calendar", "/moon-phase-calendar", "/void-of-course-moon", "/eclipse-calendar"]);
   const u = (path: string, priority: number, changeFrequency: "daily" | "weekly" | "monthly" | "yearly", lastModified: Date = d("2026-12-04")) => ({
     url: `${SITE.url}${path}`, lastModified, changeFrequency, priority,

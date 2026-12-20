@@ -27,6 +27,7 @@ import AstroCartoContent from "@/components/AstroCartoContent";
 import MidheavenContent from "@/components/MidheavenContent";
 import FortuneContent from "@/components/FortuneContent";
 import VertexContent from "@/components/VertexContent";
+import DecanContent from "@/components/DecanContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -56,6 +57,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/midheaven-calculator": () => <MidheavenContent />,
   "/part-of-fortune-calculator": () => <FortuneContent />,
   "/vertex-calculator": () => <VertexContent />,
+  "/decan-calculator": () => <DecanContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.
