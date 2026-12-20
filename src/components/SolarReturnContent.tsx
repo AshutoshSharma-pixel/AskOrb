@@ -221,7 +221,7 @@ export default function SolarReturnContent() {
       <section id="thirty-three">
         <h2 className={H2}>The 33-year echo: when your return Ascendant matches your natal one</h2>
         <p className={P}>
-          The way EarthThe sidereal day adds upapos;s rotation adds up against the calendar so that after 33 years the return happens at almost the same position of the sky over the horizon as at your birth. The mismatch left over is only about 3 degrees. That means in the year you turn 33 the return Ascendant and Midheaven land very close to your natal ones. The same thing happens, more loosely, at 29, 62, 66 and 70.
+          The way Earth&apos;s rotation adds up against the calendar so that after 33 years the return happens at almost the same position of the sky over the horizon as at your birth. The mismatch left over is only about 3 degrees. That means in the year you turn 33 the return Ascendant and Midheaven land very close to your natal ones. The same thing happens, more loosely, at 29, 62, 66 and 70.
         </p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[480px] text-left text-sm">
