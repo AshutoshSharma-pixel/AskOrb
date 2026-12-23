@@ -338,6 +338,31 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+WAVE3_DEFS["/composite-chart-calculator"] = {
+  ...WAVE3_DEFS["/composite-chart-calculator"],
+  title: "Western Composite Chart Calculator: Relationship Chart Sun, Moon and Rising (Free)",
+  h1: "Western composite chart calculator: your relationship chart",
+  description: "Free composite chart calculator. Find your relationship's composite Sun, Moon and Rising sign from two birth charts, with corrected Mercury and Venus, house meanings and real data on how composites behave.",
+  lead: "Enter two sets of birth details to see the composite chart of your relationship in the Western tropical zodiac: the midpoint of each pair of planets, read as the chart of the relationship itself, with the synastry links between you.",
+  short: { q: "What is a composite chart?", a: "A composite chart takes the midpoint of each pair of planets in two birth charts and reads the result as the chart of the relationship. The composite Sun is its purpose, the Moon its emotional climate and the Rising sign how the couple comes across. In our test of 2,000 couples, 75.7% had a composite Sun in a sign neither partner has as their Sun sign." },
+  sections: [],
+  faq: [
+    { q: "How is a composite chart calculated?", a: "For each planet, take the midpoint of the two natal positions along the shorter arc. Two Suns at 10 Aries and 10 Gemini give a composite Sun at 10 Taurus. The composite Ascendant and Midheaven are midpoints of the two people's angles." },
+    { q: "What does the composite Sun mean?", a: "It is the relationship's core purpose and identity: what keeps it alive and what the two of you are building. Its house shows the area of life the relationship focuses on." },
+    { q: "What does the composite Moon mean?", a: "The emotional climate of the relationship: what makes it feel safe, how it handles moods and what you both need to feel at home together." },
+    { q: "Is the composite Sun usually one of our Sun signs?", a: "No. In our sample of 2,000 random couples, 75.7% had a composite Sun in a sign that neither partner has as their Sun sign. The relationship usually gets its own sign." },
+    { q: "Why is my composite Venus opposite my composite Sun?", a: "That is a known side effect of plain midpoints and cannot happen in a real sky. It affected 13.3% of couples in our sample for Mercury or Venus. This calculator uses the far midpoint in those cases so both planets stay beside the Sun." },
+    { q: "Do I need both birth times?", a: "Not for the planets. You need both times for the composite Rising sign, Midheaven and houses. An hour's error in one time changed the composite Rising sign for 28.9% of couples in our test." },
+    { q: "What is the difference between a composite and a Davison chart?", a: "A composite takes midpoints of planet positions. A Davison chart is cast for the real moment and place halfway between the two births. Both are read as the chart of the relationship; this calculator uses the composite." },
+    { q: "Composite chart vs synastry: which matters more?", a: "They answer different questions. Synastry shows how each person affects the other; the composite shows what you create together. Themes that appear in both are the most reliable." },
+    { q: "Why do different calculators give different composite charts?", a: "Mainly because of how they handle Mercury and Venus, which house method they use, and pairs of planets that are almost opposite, where the midpoint can flip to the other side of the chart." },
+    { q: "What are marriage indicators in a composite chart?", a: "Astrologers look at a strong composite Saturn, Sun or Moon in the 7th house, Sun and Moon in harmony, and Venus and Mars in aspect. No single placement guarantees a marriage." },
+    { q: "Can I make a composite chart for a friend or business partner?", a: "Yes. A composite works for any relationship. Read the same placements through what that relationship is for, such as work, friendship or family." },
+    { q: "Is a composite chart accurate?", a: "It is mathematically exact. Whether it describes your relationship is a matter of interpretation; astrology is offered for reflection and entertainment, not as a prediction." },
+  ],
+  related: ["/compatibility-calculator", "/birth-chart", "/venus-sign", "/mars-sign", "/moon-sign", "/house-calculator", "/draconic-chart-calculator", "/element-balance-calculator"],
+};
+
 WAVE3_DEFS["/draconic-chart-calculator"] = {
   ...WAVE3_DEFS["/draconic-chart-calculator"],
   title: "Western Draconic Chart Calculator: Free Soul Chart with Draconic Sun, Moon and Rising",

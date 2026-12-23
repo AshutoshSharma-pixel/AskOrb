@@ -35,6 +35,7 @@ import ChironReturnContent from "@/components/ChironReturnContent";
 import NodalReturnContent from "@/components/NodalReturnContent";
 import DraconicContent from "@/components/DraconicContent";
 import CompatibilityContent from "@/components/CompatibilityContent";
+import CompositeContent from "@/components/CompositeContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -72,6 +73,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/north-node-return-calculator": () => <NodalReturnContent />,
   "/draconic-chart-calculator": () => <DraconicContent />,
   "/compatibility-calculator": () => <CompatibilityContent />,
+  "/composite-chart-calculator": () => <CompositeContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.

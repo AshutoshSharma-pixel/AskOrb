@@ -229,6 +229,12 @@ export function composite(A: Natal, B: Natal): Natal {
   const ascSign = asc !== undefined ? Math.floor(asc / 30) : undefined;
   const mk = (key: string, l: number, extra: Partial<Pt> = {}): Pt => ({ key, lon: norm(l), ...signOf(l), house: ascSign !== undefined ? houseOf(l, ascSign) : undefined, ...extra });
   const pts = keys.map((k) => mk(k, midpoint(get(A, k)!.lon, get(B, k)!.lon), k === "Moon" && (get(A, "Moon")!.approx || get(B, "Moon")!.approx) ? { approx: true } : {}));
+  // Mercury and Venus always stay close to the Sun in a real sky. When the near midpoint puts either one more than 90 degrees from the composite Sun, use the far midpoint (add 180), as most composite software does.
+  const cSun = pts.find((q) => q.key === "Sun")!;
+  for (let i = 0; i < pts.length; i++) {
+    const q = pts[i];
+    if ((q.key === "Mercury" || q.key === "Venus") && sepOf(q.lon, cSun.lon) > 90) pts[i] = mk(q.key, q.lon + 180);
+  }
   if (asc !== undefined) {
     pts.push(mk("Ascendant", asc, { house: 1 }), mk("Descendant", asc + 180, { house: 7 }));
     const mA = get(A, "Midheaven"), mB = get(B, "Midheaven");
