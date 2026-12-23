@@ -338,6 +338,31 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+WAVE3_DEFS["/draconic-chart-calculator"] = {
+  ...WAVE3_DEFS["/draconic-chart-calculator"],
+  title: "Western Draconic Chart Calculator: Free Soul Chart with Draconic Sun, Moon and Rising",
+  h1: "Western draconic chart calculator: your soul chart",
+  description: "Free draconic chart calculator. See your draconic Sun, Moon, Rising and every planet next to your tropical chart, with a birth date shift table and true vs mean node data.",
+  lead: "Enter your birth details to see your draconic chart: your Western birth chart turned so your North Node sits at 0° Aries, with every draconic placement shown next to your normal tropical one.",
+  short: { q: "What is a draconic chart?", a: "A draconic chart is your birth chart turned so the North Node sits at 0° Aries: every planet and angle moves back by the North Node's longitude, so signs change but aspects and houses stay the same. Astrologers read it as a soul chart beneath the personality. In our sample of 3,000 births only 9.8% had their draconic Sun in the same sign as their normal Sun." },
+  sections: [],
+  faq: [
+    { q: "How do I calculate my draconic chart?", a: "Write each position as a longitude from 0 to 360 degrees, starting at 0 Aries. Subtract your North Node's longitude from every planet and angle, add 360 if the answer is negative, and convert back to a sign and degree. The calculator above does this for you." },
+    { q: "What is my draconic Sun sign?", a: "It is your Sun's position minus your North Node's position. It differs from your normal Sun sign for about 90% of people, and the calculator above shows it along with your draconic Moon and Rising." },
+    { q: "Is my draconic Sun the same as my Sun sign?", a: "Usually not. In our sample of 3,000 births only 9.8% had the same Sun sign in both charts, mostly people born with the North Node in Aries or late Pisces." },
+    { q: "Do I need my birth time?", a: "Not for the planets, which move slowly enough that the date gives them. You need a birth time for the draconic Ascendant, Midheaven and houses, and for an accurate Moon." },
+    { q: "Does the draconic chart change aspects or houses?", a: "No. Every point moves by the same amount, so all aspects keep the same angle and orb, and with rotated house cusps every planet stays in the same house. Only the signs change." },
+    { q: "Does it use the true node or the mean node?", a: "This calculator uses the true node. Switching to the mean node changed the draconic Sun sign for 3.0% of people in our sample and at least one planet's sign for 27.7%." },
+    { q: "What does the draconic chart mean?", a: "Astrologers who use it read it as a deeper layer beneath the birth chart, often called the soul chart: core motivations and what you are reaching toward. It is read by comparing it with your normal chart, not on its own." },
+    { q: "What does the draconic Ascendant mean?", a: "It is read as your instinctive way of meeting the world, beneath the learned style of your normal Rising sign. It needs an accurate birth time." },
+    { q: "What is draconic synastry?", a: "It compares two people through their draconic charts, usually draconic planets against the other person's natal planets, Ascendant and nodes. Astrologers keep the orbs to about 2 degrees and treat it as extra colour on top of normal synastry." },
+    { q: "Can I estimate my draconic signs from my birth date?", a: "Yes, roughly. Everyone born in the same window of about 18 months shares a North Node sign and moves back by the same number of signs, or one more. The birth date table on this page lists the windows from 1958 to 2026." },
+    { q: "Who invented draconic astrology?", a: "The nodes have been called the Dragon's Head and Tail for centuries, but measuring the whole chart from the Node is a twentieth-century idea, developed into a full system by Pamela Crane, whose book appeared in 1987." },
+    { q: "Is the draconic chart a different zodiac?", a: "It is your tropical chart measured from a different starting point, the North Node, instead of the spring equinox. It is not based on the constellations." },
+  ],
+  related: ["/north-node-calculator", "/birth-chart", "/north-node-return-calculator", "/composite-chart-calculator", "/compatibility-calculator", "/element-balance-calculator", "/decan-calculator", "/transit-calculator"],
+};
+
 WAVE3_DEFS["/north-node-return-calculator"] = {
   ...ret(RETURNS[2]),
   title: "Western North Node Return Calculator: When Is My Nodal Return? Exact Dates (Free)",
