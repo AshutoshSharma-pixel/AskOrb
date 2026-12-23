@@ -31,6 +31,7 @@ import DecanContent from "@/components/DecanContent";
 import ElementBalanceContent from "@/components/ElementBalanceContent";
 import NatalRetroContent from "@/components/NatalRetroContent";
 import JupiterReturnContent from "@/components/JupiterReturnContent";
+import ChironReturnContent from "@/components/ChironReturnContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -64,6 +65,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/element-balance-calculator": () => <ElementBalanceContent />,
   "/natal-retrograde-calculator": () => <NatalRetroContent />,
   "/jupiter-return-calculator": () => <JupiterReturnContent />,
+  "/chiron-return-calculator": () => <ChironReturnContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.

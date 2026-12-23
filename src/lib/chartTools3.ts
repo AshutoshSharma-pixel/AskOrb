@@ -338,6 +338,31 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+WAVE3_DEFS["/chiron-return-calculator"] = {
+  ...ret(RETURNS[1]),
+  title: "Western Chiron Return Calculator: When Is My Chiron Return? Exact Dates (Free)",
+  h1: "Western Chiron return calculator: when is my Chiron return?",
+  description: "Free Chiron return calculator. Find the exact dates of your Chiron return, including retrograde passes, with real ages by Chiron sign and meanings by house.",
+  lead: "Enter your birth date to find every exact date of your Chiron return, when transiting Chiron reaches your natal Chiron degree in the Western tropical zodiac, including the extra passes when it turns retrograde.",
+  short: { q: "When is my Chiron return?", a: "Your Chiron return is when Chiron comes back to the exact degree it held at your birth. It happens once, around age 50: in our sample of 3,000 births the first exact pass came at 50.1 on average (48.5 to 50.9) and the last at 50.7 (up to 51.7). Two returns in three have three exact dates because Chiron turns retrograde on your degree." },
+  sections: [],
+  faq: [
+    { q: "At what age is the Chiron return?", a: "Around 50. The first exact pass comes at 50.1 on average, between 48.5 and 50.9, and the last pass at 50.7 on average, never later than 51.7. Ranges such as 46 to 53 describe the wider influence period, not the exact return." },
+    { q: "How long does a Chiron return last?", a: "One exact day if Chiron crosses your degree once, or about 7 to 12 months if it crosses three times, and up to 19 months with five passes. Astrologers read the themes across the year or so around the exact dates." },
+    { q: "Why does my Chiron return have three dates?", a: "Chiron is retrograde about five months a year. If that loop falls on your natal degree, Chiron crosses it forward, back and forward again. That happened for 66% of births in our sample; 30% had one pass and 4.5% had five." },
+    { q: "Does my Chiron sign change the age of my return?", a: "A little. Chiron in Aries, Taurus or Pisces returns earliest, at about 49.8 to 49.9 on average, and Chiron in Virgo, Libra or Scorpio latest, at about 50.4. The slow signs also give more passes." },
+    { q: "Who is having a Chiron return in 2026 and 2027?", a: "Mostly people with natal Chiron in late Aries, born from about 1974 to early 1977. Chiron moves into Taurus for good on 14 April 2027, beginning returns for those born roughly from spring 1977 to mid-1983." },
+    { q: "When is the Chiron opposition?", a: "It depends heavily on birth year, because Chiron's orbit is lopsided. In our calculations it came as early as about 13 and as late as about 36. The commonly quoted age of 25 is only an average." },
+    { q: "Is the Chiron return the same as the midlife crisis?", a: "Astrologers often link them, along with the Uranus opposition around 42. The Chiron return is better read as a midlife review: old sensitivities come up so they can be accepted and turned into wisdom." },
+    { q: "Do I need my birth time?", a: "No. Chiron moves slowly, so the date alone gives the return dates to within about a day. A birth time adds your Chiron house, which shows where the return focuses." },
+    { q: "Can you have two Chiron returns?", a: "Only if you live past about 100. Chiron's cycle is about 50 years, so most people have exactly one return." },
+    { q: "What is Chiron in astrology?", a: "Chiron is a small icy body between Saturn and Uranus, discovered in 1977 and named after the centaur healer of Greek myth. In a birth chart it marks a sensitive spot that can become a source of insight and the ability to help others." },
+    { q: "Is the Chiron return when Chiron enters my Chiron sign?", a: "Some guides count the whole time Chiron is in your natal sign. The exact return is when it reaches your natal degree, which in slow signs like Aries can come years after Chiron enters the sign." },
+    { q: "Are the dates in my time zone?", a: "The dates are calculated in UTC. Near midnight the local date can differ by one day." },
+  ],
+  related: ["/chiron-calculator", "/saturn-return-calculator", "/jupiter-return-calculator", "/transit-calculator", "/house-calculator", "/birth-chart", "/north-node-return-calculator", "/secondary-progressions-calculator"],
+};
+
 WAVE3_DEFS["/jupiter-return-calculator"] = {
   ...ret(RETURNS[0]),
   title: "Western Jupiter Return Calculator: When Is My Jupiter Return? Exact Dates (Free)",
