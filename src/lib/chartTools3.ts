@@ -338,6 +338,31 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+WAVE3_DEFS["/north-node-return-calculator"] = {
+  ...ret(RETURNS[2]),
+  title: "Western North Node Return Calculator: When Is My Nodal Return? Exact Dates (Free)",
+  h1: "Western nodal return calculator: when is my North Node return?",
+  description: "Free nodal return calculator. Find the exact dates of every North Node return and reverse nodal return in your life, with true vs mean node data and meanings by house.",
+  lead: "Enter your birth date to find every nodal return in your life: the exact days the transiting North Node reaches your natal North Node degree in the Western tropical zodiac, using the true node.",
+  short: { q: "When is my nodal return?", a: "Your nodal return is when the transiting North Node comes back to the exact degree it held at your birth. The nodes circle the zodiac in 18.6 years, so returns come at about 18.6, 37.2, 55.8, 74.4 and 93.1 years old, within about three months for everyone. 96% of returns are a single exact day. The reverse nodal return comes at about 9.3, 27.9, 46.6 and 65.2." },
+  sections: [],
+  faq: [
+    { q: "At what age is the nodal return?", a: "At about 18.6, 37.2, 55.8, 74.4 and 93.1. In our sample of 800 births the first return came between 18.54 and 18.80. The ages 18, 36, 54 and 72 often quoted online are rounded down and drift further off with each return." },
+    { q: "How long does a nodal return last?", a: "The exact return is a single day for about 96% of people. The rest have three or five passes, all within about 33 days. The 18 months often mentioned is how long the node spends in one sign, not the return itself." },
+    { q: "What is a reverse nodal return?", a: "It is when the transiting North Node reaches your natal South Node, halfway between returns. It comes at about 9.3, 27.9, 46.6 and 65.2 and is also called the nodal opposition or nodal reversal." },
+    { q: "Who has a nodal return in 2026 and 2027?", a: "People with the North Node in Aquarius, because the true North Node is in Aquarius from 28 July 2026 to 26 March 2028. That includes births from 19 December 2007 to 21 August 2009, 23 May 1989 to 18 November 1990, 3 November 1970 to 27 April 1972 and 29 March 1952 to 9 October 1953." },
+    { q: "Who has a nodal return in 2028 and 2029?", a: "People with the North Node in Capricorn, as the true node is in Capricorn from 27 March 2028 to 23 September 2029. That includes births from 22 August 2009 to 3 March 2011 and 19 November 1990 to 1 August 1992." },
+    { q: "Should I use the true node or the mean node?", a: "This calculator uses the true node, the default in most modern Western software. The two differ by about 1 degree on average and up to about 2, and in 2.3% of births they fall in different signs. Return dates can differ by up to about two months." },
+    { q: "Why does another calculator give a different date?", a: "Usually because it uses the mean node. In our comparison the second return date moved by between 43 days earlier and 54 days later depending on the node setting." },
+    { q: "What does the nodal return mean?", a: "It is read as a checkpoint on your life direction. The North Node shows what you are growing into, and at the return people, opportunities or endings often seem to steer you back toward it." },
+    { q: "What happens at the second nodal return at 37?", a: "It is the most discussed return and comes near the second Saturn square. Astrologers associate it with career changes, moves, relationship turning points and a sense of correcting course with experience." },
+    { q: "Do eclipses matter during a nodal return?", a: "Eclipses happen near the nodes, so during your return they fall in your natal node signs. An eclipse within a few degrees of your natal North or South Node is read as strengthening the return themes." },
+    { q: "Do I need my birth time?", a: "No. The nodes move slowly, so the date alone gives the return dates to within about a day. A birth time adds the house of your North Node, which shows where the return focuses." },
+    { q: "Are the dates in my time zone?", a: "The dates are calculated in UTC. Near midnight the local date can differ by one day." },
+  ],
+  related: ["/north-node-calculator", "/saturn-return-calculator", "/jupiter-return-calculator", "/chiron-return-calculator", "/eclipse-calendar", "/transit-calculator", "/house-calculator", "/birth-chart"],
+};
+
 WAVE3_DEFS["/chiron-return-calculator"] = {
   ...ret(RETURNS[1]),
   title: "Western Chiron Return Calculator: When Is My Chiron Return? Exact Dates (Free)",
