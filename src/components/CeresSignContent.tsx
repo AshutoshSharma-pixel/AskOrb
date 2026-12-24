@@ -29,6 +29,18 @@ const SEP: [string, string, string][] = [
   ["4 signs away", "13.4%", "33%"], ["5 signs away", "11.9%", "98%"], ["Opposite your Sun", "5.1%", "Always"],
 ];
 
+const LOSS: [string, string, string, string][] = [
+  ["Fire", "Aries, Leo, Sagittarius", "Gets busy. New plans, new places, sometimes anger", "Company while you slow down"],
+  ["Earth", "Taurus, Virgo, Capricorn", "Carries on. Keeps the belongings and the routine, says little", "Practical help, and permission to stop coping"],
+  ["Air", "Gemini, Libra, Aquarius", "Talks, writes and explains it, and may skip the feeling", "Someone who listens without offering an answer"],
+  ["Water", "Cancer, Scorpio, Pisces", "Feels all of it, for a long time, often in private", "A ritual, and somebody who checks on you later"],
+];
+
+// age of a parent at the child's birth, chance of the same Ceres sign
+const PARENT: [string, string][] = [
+  ["18", "30%"], ["22 or 23", "26 to 28%"], ["27", "29%"], ["32", "30%"], ["36", "30%"], ["41", "29%"], ["31 or 37", "9 to 13%"], ["Any other age from 19 to 40", "Under 1%"],
+];
+
 const HOUSES: [string, string][] = [
   ["1st", "People come to you for comfort, often before they know you"], ["2nd", "Care is tied to money, food and things that last"], ["3rd", "You look after siblings and neighbours, and nurture with words"], ["4th", "Home is where you give and need the most"],
   ["5th", "Children, play and creative work feed you"], ["6th", "Daily care: work, routines, animals"], ["7th", "You nurture through partnership, and must watch the balance"], ["8th", "You are steady in crisis, loss and shared trouble"],
@@ -95,7 +107,7 @@ export default function CeresSignContent() {
   return (
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
-        {[["quick-answer", "Quick answer"], ["by-sign", "Ceres in the 12 signs"], ["moon", "Ceres or Moon?"], ["myth", "The myth"], ["stay", "How long Ceres stays"], ["table", "Ceres signs by year"], ["sun", "Ceres and your Sun"], ["houses", "Ceres by house"], ["aspects", "Ceres aspects"], ["synastry", "Ceres in synastry"], ["rules", "Which sign does Ceres rule?"], ["return", "Ceres return"], ["now", "Where is Ceres now?"], ["self-care", "Use your Ceres sign"], ["myths", "Myths checked"], ["method", "Method"]]
+        {[["quick-answer", "Quick answer"], ["by-sign", "Ceres in the 12 signs"], ["loss", "Ceres and loss"], ["family", "Parents, children, siblings"], ["moon", "Ceres or Moon?"], ["myth", "The myth"], ["stay", "How long Ceres stays"], ["table", "Ceres signs by year"], ["sun", "Ceres and your Sun"], ["houses", "Ceres by house"], ["aspects", "Ceres aspects"], ["strong", "Is my Ceres strong?"], ["synastry", "Ceres in synastry"], ["rules", "Which sign does Ceres rule?"], ["return", "Ceres return"], ["now", "Where is Ceres now?"], ["self-care", "Use your Ceres sign"], ["myths", "Myths checked"], ["method", "Method"]]
           .map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -127,6 +139,35 @@ export default function CeresSignContent() {
         </p>
       </section>
 
+      <section id="loss">
+        <h2 className={H2}>Ceres and loss: how you let go</h2>
+        <p className={P}>Ceres is the one body in the chart whose story is about losing someone and carrying on. Astrologers therefore read the sign for how you handle a goodbye as well: a death, a breakup, a child moving out, a friendship that fades.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[620px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>Element</th><th className={TH}>Ceres in</th><th className={TH}>What you tend to do</th><th className={TH}>What helps</th></tr></thead>
+            <tbody>{LOSS.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={TD}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Two people in one family can lose the same person and grieve in opposite ways. Neither is doing it wrong. If grief is not easing, a doctor or a counsellor can help in ways a chart cannot.</p>
+      </section>
+
+      <section id="family">
+        <h2 className={H2}>Your Ceres, your parents and your children</h2>
+        <p className={P}>
+          Look up the Ceres sign of whoever raised you, then your own. The sign they had is the care they knew how to give. Yours is the care you could recognise. Where the two differ, love may have been there without arriving. We checked how often families match, and the pattern is odd:
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[420px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>Parent&apos;s age at the birth</th><th className={TH}>Chance of the same Ceres sign</th></tr></thead>
+            <tbody>{PARENT.map((r) => <tr key={r[0]} className="border-t border-white/10">{r.map((c, i) => <td key={i} className={TD}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>
+          <strong>Siblings are even stricter.</strong> Brothers and sisters born more than eleven months and less than four years apart never share a Ceres sign. That covers most siblings, and it is a good reason why the same hug, rule or packed lunch can work for one child and miss the other completely.
+        </p>
+        <p className={P}>With children, use the table of signs as a list of things to try. Ask an air child what happened, bring an earth child something to eat, move about with a fire child, and simply sit down next to a water child.</p>
+      </section>
+
       <section id="moon">
         <h2 className={H2}>Ceres or the Moon: what is the difference?</h2>
         <p className={P}>Both are linked with mothers and care, so they are easily confused. A simple way to keep them apart: the Moon is a feeling, Ceres is an action.</p>
@@ -141,7 +182,7 @@ export default function CeresSignContent() {
             </tbody>
           </table>
         </div>
-        <p className={P}>Read your <Link href="/moon-sign" className={A}>Moon sign</Link> first. If Ceres is in a different element, that can explain why the help you offer is not the help you want.</p>
+        <p className={P}>Read your <Link href="/moon-sign" className={A}>Moon sign</Link> first. If Ceres is in a different element, that can explain why the help you offer is not the help you want. That is the usual situation: only one person in four has the Moon and Ceres in the same element. Someone with a Gemini Moon and a Taurus Ceres, for example, talks through their own troubles but turns up at yours with dinner.</p>
       </section>
 
       <section id="myth">
@@ -153,7 +194,7 @@ export default function CeresSignContent() {
           This is why astrologers give Ceres more than cooking and cuddles. She also stands for separation, shared custody, children leaving home, grief, and the fact that care continues after loss. In April, Romans honoured her with a festival, the Cerealia.
         </p>
         <p className={P}>
-          In astronomy, Ceres was the first object found in the asteroid belt, by Giuseppe Piazzi on 1 January 1801. It is about 940 km across, the largest body between Mars and Jupiter, and has been classed as a dwarf planet since 2006.
+          In astronomy, Ceres was the first object found in the asteroid belt, by Giuseppe Piazzi on 1 January 1801. It is about 940 km across, the largest body between Mars and Jupiter, and has been classed as a dwarf planet since 2006. In a chart drawing its symbol is ⚳, a sickle for the harvest.
         </p>
       </section>
 
@@ -213,11 +254,29 @@ export default function CeresSignContent() {
           <li><strong>Ceres and Sun:</strong> caring is part of who you are. Others see you as a parent figure.</li>
           <li><strong>Ceres and Moon:</strong> feeling and caring run together. You notice needs early, including ones that are not yours to meet.</li>
           <li><strong>Ceres and Venus:</strong> love is shown through comfort, food and beauty.</li>
+          <li><strong>Ceres and Mercury:</strong> care comes as advice, reminders and lists.</li>
           <li><strong>Ceres and Mars:</strong> you defend the people you look after.</li>
+          <li><strong>Ceres and Jupiter:</strong> generous, sometimes more than you can afford.</li>
           <li><strong>Ceres and Saturn:</strong> responsibility came early. Reliable, and slow to ask for help.</li>
+          <li><strong>Ceres and Uranus:</strong> an unusual family, or care with plenty of distance.</li>
+          <li><strong>Ceres and Neptune:</strong> you give without counting and forget where you end.</li>
+          <li><strong>Ceres and Chiron:</strong> you give others what you missed.</li>
           <li><strong>Ceres and Pluto:</strong> the myth itself. Intense bonds, and strength around loss and letting go.</li>
         </ul>
         <p className={P}>For your planets and all twelve houses, use the <Link href="/birth-chart" className={A}>birth chart calculator</Link>.</p>
+      </section>
+
+      <section id="strong">
+        <h2 className={H2}>Is my Ceres strong?</h2>
+        <p className={P}>
+          It is if Ceres sits within 3 degrees of your Sun, your Moon or one of the four angles (Ascendant, Descendant, Midheaven, IC). That is true for about <strong>one person in ten</strong>. An angle is the most common way, at 6.6%. The Sun accounts for 2.0% and the Moon for 1.8%.
+        </p>
+        <p className={P}>
+          People with a strong Ceres are often the one others call first. Astrologers link it with nursing, teaching, cooking, farming, gardening, childcare, animals and work with the dying. The weak spot is always the same: you are so good at noticing needs that nobody thinks to ask about yours.
+        </p>
+        <p className={P}>
+          Ceres is also linked with food, and some guides go further and read eating problems from it. We do not. A chart cannot show that, and anyone who is struggling with food deserves a doctor or someone they trust.
+        </p>
       </section>
 
       <section id="synastry">
@@ -231,14 +290,14 @@ export default function CeresSignContent() {
           <li>Can each of you say, &quot;Not now, thank you&quot;?</li>
         </ol>
         <p className={P}>
-          Two people picked at random share a Ceres sign 8% of the time and an element 25% of the time. For the wider picture, use the <Link href="/compatibility-calculator" className={A}>compatibility calculator</Link>, and compare <Link href="/juno-sign" className={A}>Juno</Link> for commitment.
+          Two people picked at random share a Ceres sign 8% of the time and an element 25% of the time. For the wider picture, use the <Link href="/compatibility-calculator" className={A}>compatibility calculator</Link>, and compare <Link href="/juno-sign" className={A}>Juno</Link> for commitment. A contact between Ceres and Saturn can feel like care with conditions, and one between Ceres and Pluto like care that wants control, so talk about those two early.
         </p>
       </section>
 
       <section id="rules">
         <h2 className={H2}>Which sign does Ceres rule?</h2>
         <p className={P}>
-          There is no agreed answer. Ceres was found in 1801, long after the traditional rulers were fixed, and astrologers have proposed three signs. <strong>Virgo</strong> is the most common choice, because of the harvest and practical service. <strong>Taurus</strong> has supporters because of food, money and the body. <strong>Cancer</strong> is suggested because of mothering. In this calculator Ceres rules nothing. Mercury stays the ruler of Virgo, Venus of Taurus and the Moon of Cancer.
+          There is no agreed answer. Ceres was found in 1801, long after the traditional rulers were fixed, and astrologers have proposed three signs. <strong>Virgo</strong> is the most common choice, because of the harvest and practical service. <strong>Taurus</strong> has supporters because of food, money and the body. <strong>Cancer</strong> is suggested because of mothering. Lists that also give Ceres an exaltation or a fall disagree with each other just as much. In this calculator Ceres rules nothing. Mercury stays the ruler of Virgo, Venus of Taurus and the Moon of Cancer.
         </p>
       </section>
 
@@ -248,7 +307,7 @@ export default function CeresSignContent() {
           Ceres comes back to its birth position about every 4.6 years, though not on a fixed schedule. Seen from Earth, the first return falls between the ages of <strong>4.2 and 4.9</strong>, the second around 9.1, the third around 13.8, the fourth around 18.3 and the fifth around <strong>23</strong>. The fifth is special, because after 23 years Ceres and the Sun are both almost back where they were when you were born. About one return in seven comes as three passes instead of one.
         </p>
         <p className={P}>
-          Look at the ages: starting school, the last years of childhood, leaving home. Astrologers use a Ceres return to ask who is taking care of you now, and whether the way you care for others still fits your life.
+          Look at the ages: starting school, the last years of childhood, leaving home. Astrologers use a Ceres return to ask who is taking care of you now, and whether the way you care for others still fits your life. The slow planets matter too. When Saturn crosses your Ceres, people often describe a time of duty, such as looking after a parent. Jupiter there is read as more help and more family, Uranus as a sudden change at home, and Pluto as a deep goodbye or a new start.
         </p>
       </section>
 
@@ -262,6 +321,9 @@ export default function CeresSignContent() {
         </ul>
         <p className={P}>
           Ceres turns retrograde about every <strong>15 months</strong> and stays that way for 13 to 15 weeks. The current one, in the sign of home and family, suits questions such as who does the caring in your house and who never gets a day off.
+        </p>
+        <p className={P}>
+          The middle of this retrograde is <strong>7 January 2027</strong>, when Ceres stands opposite the Sun at 17 degrees Cancer. It is only back where it started, at 24 degrees, on 4 May 2027. You are most likely to notice it if you were born around 2 to 16 July, 1 to 14 January, 31 March to 14 April or 3 to 17 October, because Ceres is then on, opposite or square to your Sun.
         </p>
       </section>
 
@@ -285,6 +347,7 @@ export default function CeresSignContent() {
           <li><strong>&quot;People born in the same year share a Ceres sign.&quot;</strong> Ceres changes sign about three times a year. Only the long visits cover most of a year.</li>
           <li><strong>&quot;Ceres goes retrograde every 18 months.&quot;</strong> The average gap is 467 days, a little over 15 months.</li>
           <li><strong>&quot;Ceres is only about mothers.&quot;</strong> Everyone has it. It describes care from fathers, grandparents, friends and nurses just as well.</li>
+          <li><strong>&quot;Brothers and sisters close in age have the same Ceres.&quot;</strong> Not if they are between eleven months and four years apart. In 100 years of positions we found no exception.</li>
           <li><strong>&quot;Ceres shows whether you will have children.&quot;</strong> It does not. No placement does.</li>
         </ul>
         <p className={P}>There is no scientific evidence that Ceres shapes how people love. Use it as a way into a conversation that many families never have.</p>
@@ -293,7 +356,7 @@ export default function CeresSignContent() {
       <section id="method">
         <h2 className={H2}>How we worked out the numbers</h2>
         <p className={P}>
-          Positions come from the Swiss Ephemeris in the tropical zodiac. The percentages use every day from 1 January 1940 to 31 December 2019 at midnight UTC, 29,220 days, and assume births are spread evenly through the year. Lengths of stay come from 263 complete visits, and return ages from about 3,900 birth dates in that period. Sign changes in the table were calculated to the minute and are shown as UTC dates.
+          Positions come from the Swiss Ephemeris in the tropical zodiac. The percentages use every day from 1 January 1940 to 31 December 2019 at midnight UTC, 29,220 days, and assume births are spread evenly through the year. Lengths of stay come from 263 complete visits, and return ages from about 3,900 birth dates in that period. Family matches compare birth dates from 1940 to 1984 with a child born at each age of the parent, and the sibling result checks every day from 1930 to 2029. Strong Ceres figures use 20,000 random births in New York, London, Los Angeles and Berlin. Sign changes in the table were calculated to the minute and are shown as UTC dates.
         </p>
       </section>
     </div>
