@@ -198,8 +198,8 @@ export function voidOfCourse(from: Date, days: number): VocPeriod[] {
   for (let i = 0; i < ing.length; i++) {
     const end = ing[i], startWin = i === 0 ? t0 : ing[i - 1];
     const last = events.filter((e) => e.t > startWin && e.t < end).pop();
-    if (!last || end < from.getTime()) continue;
-    out.push({ start: new Date(last.t).toISOString(), end: new Date(end).toISOString(), lastAspect: last.label, fromSign: signOf(moon(end - 60000)).sign, toSign: signOf(moon(end + 60000)).sign });
+    if ((!last && i === 0) || end < from.getTime()) continue; // no aspect at all in a sign: void for the whole sign
+    out.push({ start: new Date(last ? last.t : startWin).toISOString(), end: new Date(end).toISOString(), lastAspect: last ? last.label : "none in this sign", fromSign: signOf(moon(end - 60000)).sign, toSign: signOf(moon(end + 60000)).sign });
   }
   return out;
 }

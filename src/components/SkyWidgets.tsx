@@ -2,6 +2,7 @@ import Link from "next/link";
 import { retrogradePeriods, skyNow, pos, phasesBetween, voidOfCourse, eclipsesBetween, type PlanetKey } from "@/lib/astroTools";
 import { GLYPH, PHASE_TEXT } from "@/lib/chartReading";
 import { bySign } from "@/lib/zodiac";
+import VocNow, { LocalTime } from "@/components/VocNow";
 
 const dt = (iso: string, withTime = false) => new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", ...(withTime ? { hour: "2-digit", minute: "2-digit" } : {}), timeZone: "UTC" }) + (withTime ? " UTC" : "");
 const d0 = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -143,22 +144,34 @@ export function MoonPhasesWidget() {
 
 export function VocWidget() {
   const now = new Date(), nowMs = now.getTime();
-  const periods = voidOfCourse(now, 14);
-  const cur = periods.find((p) => Date.parse(p.start) <= nowMs && nowMs < Date.parse(p.end));
-  const next = periods.find((p) => Date.parse(p.start) > nowMs);
+  const all = voidOfCourse(now, 366);
+  const soon = all.filter((p) => Date.parse(p.start) < nowMs + 14 * 86400000);
+  const months: [string, typeof all][] = [];
+  for (const p of all) {
+    const m = new Date(p.start).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+    const last = months[months.length - 1];
+    if (last && last[0] === m) last[1].push(p); else months.push([m, [p]]);
+  }
+  const len = (p: { start: string; end: string }) => { const min = Math.round((Date.parse(p.end) - Date.parse(p.start)) / 60000); return min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${min % 60} min`; };
+  const table = (rows: typeof all) => (
+    <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[680px] text-sm">
+      <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Void starts</th><th className="pr-3 font-normal">Void ends</th><th className="pr-3 font-normal">Length</th><th className="pr-3 font-normal">Moon sign</th><th className="font-normal">Last aspect</th></tr></thead>
+      <tbody>{rows.map((p) => <tr key={p.start} className="border-t border-white/10"><td className="py-2 pr-3"><LocalTime iso={p.start} /></td><td className="pr-3"><LocalTime iso={p.end} /></td><td className="pr-3">{len(p)}</td><td className="pr-3">{p.fromSign} to {p.toSign}</td><td className="text-[var(--muted)]">{p.lastAspect}</td></tr>)}</tbody></table></div>
+  );
   return (
     <div className="space-y-8">
       <section className="glass p-6" aria-label="Status now">
-        <div className="eyebrow">Right now</div>
-        <div className="font-display mt-2 text-3xl">{cur ? "The Moon is void of course" : "The Moon is not void of course"}</div>
-        <p className="mt-2 text-sm text-[#d8d3e6]">{cur ? `It has been void since ${dt(cur.start, true)} and enters ${cur.toSign} on ${dt(cur.end, true)}.` : next ? `The next void period starts on ${dt(next.start, true)} and lasts until ${dt(next.end, true)}, when the Moon enters ${next.toSign}.` : ""}</p>
+        <div className="eyebrow">Is the Moon void of course right now?</div>
+        <VocNow rows={all.slice(0, 12).map(({ start, end, toSign }) => ({ start, end, toSign }))} serverNow={nowMs} />
       </section>
       <section aria-label="Void of course times">
         <h2 className="font-display text-2xl sm:text-3xl">Void-of-course Moon times, next 14 days</h2>
-        <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[560px] text-sm">
-          <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Void starts</th><th className="pr-3 font-normal">Void ends (Moon changes sign)</th><th className="font-normal">Last aspect</th></tr></thead>
-          <tbody>{periods.map((p) => <tr key={p.start} className="border-t border-white/10"><td className="py-2 pr-3">{dt(p.start, true)}</td><td className="pr-3">{dt(p.end, true)}, enters {p.toSign}</td><td className="text-[var(--muted)]">{p.lastAspect}</td></tr>)}</tbody></table></div>
-        <p className="mt-2 text-xs text-[var(--muted)]">Times in UTC. The Moon is void of course from its last exact major aspect (conjunction, sextile, square, trine or opposition) to the Sun, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune or Pluto until it enters the next sign. Updated hourly.</p>
+        {table(soon)}
+        <p className="mt-2 text-xs text-[var(--muted)]">Times switch to your own time zone when the page loads. The Moon is void of course from its last exact major aspect (conjunction, sextile, square, trine or opposition) to the Sun, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune or Pluto until it enters the next sign. Calculated with the Swiss Ephemeris, tropical zodiac.</p>
+      </section>
+      <section aria-label="Void of course calendar for the next 12 months">
+        <h2 className="font-display text-2xl sm:text-3xl">Void-of-course calendar, next 12 months</h2>
+        <div className="mt-4 space-y-2">{months.map(([m, rows]) => <details key={m} className="glass p-4"><summary className="cursor-pointer">{m} <span className="text-sm text-[var(--muted)]">({rows.length})</span></summary>{table(rows)}</details>)}</div>
       </section>
     </div>
   );
