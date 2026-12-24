@@ -253,7 +253,7 @@ export function planetaryHours(date: string, lat: number, lon: number): { sunris
   if (!rise) return null;
   const set = Astro.SearchRiseSet(Astro.Body.Sun, obs, -1, rise.date, 2);
   const next = Astro.SearchRiseSet(Astro.Body.Sun, obs, +1, new Date(rise.date.getTime() + 3600000), 2);
-  if (!set || !next) return null;
+  if (!set || !next || set.date.getTime() - rise.date.getTime() > DAY || next.date.getTime() <= set.date.getTime()) return null; // no normal sunrise and sunset
   const weekday = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
   const dayRuler = DAY_RULER[weekday];
   let ci = CHALDEAN.indexOf(dayRuler);
