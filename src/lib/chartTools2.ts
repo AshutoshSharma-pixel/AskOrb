@@ -123,6 +123,35 @@ FOCUS_DEFS["/mars-sign"] = {
   related: ["/venus-sign", "/compatibility-calculator", "/natal-retrograde-calculator", "/mercury-sign", "/birth-chart", "/house-calculator"],
 };
 
+// Full-length Mercury page: the long content lives in components/MercurySignContent.tsx.
+FOCUS_DEFS["/mercury-sign"] = {
+  ...FOCUS_DEFS["/mercury-sign"],
+  title: "Mercury Sign Calculator: What's My Western Mercury Sign?",
+  h1: "Mercury sign calculator: what's my Western Mercury sign?",
+  description: "Find your Mercury sign from your birth date and see how you think, talk and learn. Free, with the real odds for every Sun sign and 2027 dates.",
+  lead: "Your Mercury sign shows how you think, speak and learn. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Mercury sign?", a: "Your Mercury sign is the zodiac sign Mercury was in when you were born. It describes how you think, speak, learn and make decisions. It is always your Sun sign or the sign just before or after it, and about 51% of people have it in the same sign as their Sun. Enter your birth date above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Mercury sign?", a: "Enter your birth date in the calculator above. The date is enough in most cases, because Mercury usually stays in a sign for two to three weeks. If it changed sign on your birthday, the calculator shows the time of the change." },
+    { q: "What does your Mercury sign say about you?", a: "It shows how you take in information, how you speak and write, how you learn best and how you reach decisions." },
+    { q: "Can my Mercury sign be different from my Sun sign?", a: "Yes. About 49% of people have Mercury in the sign just before or just after their Sun sign. It can never be further away than that." },
+    { q: "Do I need my birth time for my Mercury sign?", a: "Usually not. Mercury changes sign on about one day in 25. You need a birth time and place for the Mercury house." },
+    { q: "What is the rarest Mercury sign?", a: "Taurus, at 7.5% of births between 1940 and 2019, closely followed by Gemini at 7.6%. Scorpio is the most common at 9.2%. The differences are small." },
+    { q: "What is the best Mercury sign?", a: "Traditionally Virgo, where Mercury both rules and is exalted, followed by Gemini. Sagittarius and Pisces are its detriment. This describes a preference for detail or for the whole picture, not intelligence." },
+    { q: "Which Mercury signs are compatible?", a: "Signs of the same element talk most easily, followed by fire with air and earth with water. Neighbouring signs tend to misunderstand each other without noticing." },
+    { q: "What does it mean to be born with Mercury retrograde?", a: "About 19.2% of people are. Astrologers describe a mind that checks things twice, edits well and is often stronger in writing than in speech." },
+    { q: "Is being born in Mercury retrograde bad luck?", a: "No. It is a style of thinking shared by about one person in five, and it is not connected to the Mercury retrograde periods people joke about." },
+    { q: "What is Mercury combust?", a: "Mercury within about 8.5 degrees of the Sun. One person in four has it. It is read as a mind closely tied to the self, so stepping back takes effort." },
+    { q: "What is Mercury cazimi?", a: "Mercury within 17 arcminutes of the Sun's centre. Astrologers consider it a mark of unusual clarity. About 1 person in 125 is born with it." },
+    { q: "How long does Mercury stay in a sign?", a: "Two thirds of visits last 14 to 21 days. When Mercury turns retrograde, it can stay in one sign for up to 70 days." },
+    { q: "When is Mercury retrograde in 2027?", a: "From 9 February to 3 March, 10 June to 4 July and 7 to 28 October." },
+    { q: "Why does another website give me a different Mercury sign?", a: "It may use a different zodiac. This page uses the tropical zodiac, the standard in Western astrology. If Mercury changed sign on your birthday, the time zone also matters." },
+    { q: "Is this Mercury sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/venus-sign", "/mars-sign", "/mercury-retrograde", "/natal-retrograde-calculator", "/moon-sign", "/birth-chart"],
+};
+
 // Full-length Chiron page: the long content lives in components/ChironContent.tsx.
 FOCUS_DEFS["/chiron-calculator"] = {
   ...FOCUS_DEFS["/chiron-calculator"],
