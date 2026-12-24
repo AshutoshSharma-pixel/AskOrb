@@ -50,12 +50,25 @@ const LOTS: [string, string, string][] = [
   ["Nemesis", "Asc + Fortune − Saturn", "Asc + Saturn − Fortune"],
 ];
 
+const PLANETS: [string, string][] = [
+  ["Sun", "Gains through being yourself, visibility and leadership."],
+  ["Moon", "Well-being tied to home, family and how settled you feel."],
+  ["Mercury", "Resources through words, trade, skills and contacts."],
+  ["Venus", "Ease through relationships, taste and pleasure. Traditionally a helpful contact."],
+  ["Mars", "Gains through effort and courage, with some friction or haste."],
+  ["Jupiter", "Generosity, growth and good timing. The most welcome contact of all."],
+  ["Saturn", "Slow gains that last, often after a delay."],
+  ["Uranus", "Income or circumstances that change suddenly."],
+  ["Neptune", "Gains through art, care or imagination; keep an eye on the details."],
+  ["Pluto", "Deep changes in resources, and a strong will to rebuild."],
+];
+
 export default function FortuneContent() {
   return (
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
         {[["quick-answer", "What it is"], ["key-facts", "Key facts"], ["formula", "Formula"], ["sect", "Day vs night"], ["phase", "Lunar phase and house"], ["signs", "Signs"], ["houses", "Houses"],
-          ["ruler", "Ruler"], ["spirit", "Lot of Spirit"], ["systems", "House systems"], ["birth-time", "Birth time"], ["read", "How to read it"], ["history", "History"], ["method", "Method"]]
+          ["ruler", "Ruler"], ["planets", "Planets on Fortune"], ["timing", "Transits"], ["spirit", "Lot of Spirit"], ["systems", "House systems"], ["birth-time", "Birth time"], ["read", "How to read it"], ["history", "History"], ["myths", "Myths checked"], ["method", "Method"]]
           .map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -162,6 +175,32 @@ export default function FortuneContent() {
         </p>
       </section>
 
+      <section id="planets">
+        <h2 className={H2}>Planets conjunct the Part of Fortune</h2>
+        <p className={P}>
+          A planet beside Fortune colours how resources and well-being reach you. In 6,000 random charts, 15.3% had a planet within 3° of Fortune and 24.0% within 5°. Older astrologers counted any planet in the same sign, which applies to 53.4% of people: 15.9% had Venus or Jupiter there, read as support, and 15.7% had Mars or Saturn, read as a test.
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[520px] text-left text-sm">
+            <thead className="text-[#bdb3dd]"><tr><th className={TH}>Planet with Fortune</th><th className={TH}>Traditional reading</th></tr></thead>
+            <tbody>{PLANETS.map(([p, t]) => <tr key={p} className="border-t border-white/10"><td className={TD}>{p}</td><td className={TD}>{t}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>
+          Nearly half of all charts have no planet in Fortune&apos;s sign. That is not a lack of luck. It simply puts more weight on the ruler.
+        </p>
+      </section>
+
+      <section id="timing">
+        <h2 className={H2}>Transits to the Part of Fortune</h2>
+        <p className={P}>
+          Because Fortune is a point and not a body, most astrologers only count transits that land right on it. Jupiter does so about every 12 years and spends around 24 days within 1°, retrograde passes included. It is read as an opening: help, growth or a welcome offer. Saturn arrives two or three times in 80 years and stays about two months, read as a period of building slowly and living within your means. Uranus usually comes once in a lifetime, for five to six months in total, and is linked with a change of circumstances.
+        </p>
+        <p className={P}>
+          Treat these as times to review money, health habits and living conditions, not as forecasts of a windfall or a loss. The <Link href="/transit-calculator" className={A}>transit calculator</Link> shows where the planets are on any date.
+        </p>
+      </section>
+
       <section id="spirit">
         <h2 className={H2}>Lot of Fortune vs Lot of Spirit</h2>
         <p className={P}>
@@ -208,10 +247,20 @@ export default function FortuneContent() {
         </p>
       </section>
 
+      <section id="myths">
+        <h2 className={H2}>Part of Fortune myths, checked</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]">
+          <li><strong>&quot;It shows how rich you will be.&quot;</strong> No. The older meaning is the body and circumstances. Nothing in a chart predicts wealth or a lottery win.</li>
+          <li><strong>&quot;Everyone uses the same formula.&quot;</strong> Many programs ignore the night reversal, which changes the sign for most night births.</li>
+          <li><strong>&quot;A planet opposite Fortune is on the Lot of Spirit.&quot;</strong> Rarely. The two lots mirror each other across the Ascendant, not across the chart. Spirit fell within 5° of the point opposite Fortune in only 2.9% of charts.</li>
+          <li><strong>&quot;Someone&apos;s planet on your Fortune makes them lucky for you.&quot;</strong> It is a pleasant contact, and an ordinary one: 20.4% of random pairs have a Sun, Moon, Venus or Jupiter within 5° of the other&apos;s Fortune.</li>
+        </ul>
+      </section>
+
       <section id="method">
         <h2 className={H2}>Method and sample size</h2>
         <p className={P}>
-          For each of six birthplaces we drew {PF.N.toLocaleString("en-US")} random birth moments between {PF.years} and computed the Sun, Moon, Ascendant and Placidus houses with the Swiss Ephemeris in the tropical zodiac. Sect follows the Sun&apos;s position relative to the Ascendant and Descendant. Lunar phases are eight 45° sectors of the Sun-Moon distance centred on the New Moon. Birth-time sensitivity compares each chart with the same chart 15 minutes later. These figures describe the method; they make no claim that the Part of Fortune predicts wealth or health.
+          For each of six birthplaces we drew {PF.N.toLocaleString("en-US")} random birth moments between {PF.years} and computed the Sun, Moon, Ascendant and Placidus houses with the Swiss Ephemeris in the tropical zodiac. Sect follows the Sun&apos;s position relative to the Ascendant and Descendant. Lunar phases are eight 45° sectors of the Sun-Moon distance centred on the New Moon. Birth-time sensitivity compares each chart with the same chart 15 minutes later. Planet contacts use a further 6,000 random births in London, New York and Los Angeles, and pair figures use 2,000 random couples. These figures describe the method; they make no claim that the Part of Fortune predicts wealth or health.
         </p>
       </section>
     </div>

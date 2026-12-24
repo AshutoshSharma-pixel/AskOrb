@@ -38,12 +38,32 @@ const HOUSES: [string, string][] = [
   ["9th", "Rare outside the tropics in Placidus. Travel, study, publishing and belief."],
 ];
 
+const PLANETS: [string, string][] = [
+  ["Sun", "Meetings that change how you see yourself; people who recognise something in you."],
+  ["Moon", "Encounters that feel like family at once, or that stir old feelings."],
+  ["Mercury", "Turning points that arrive through a conversation, message, teacher or book."],
+  ["Venus", "Love, friendship or art that seems to find you rather than the other way round."],
+  ["Mars", "Sudden attraction, rivalry or conflict that pushes you to act."],
+  ["Jupiter", "Lucky introductions, mentors and people who open doors."],
+  ["Saturn", "Serious, lasting ties and people who teach through responsibility."],
+  ["Uranus", "Abrupt meetings and exits; change you did not see coming."],
+  ["Neptune", "Inspiring or idealised people; worth checking against the facts."],
+  ["Pluto", "Intense bonds that alter you, for better or worse."],
+];
+// how often a slow planet comes within 1 degree of a fixed point, over 80 years
+const TIMING: [string, string, string][] = [
+  ["Sun", "Once a year", "About 2 days"],
+  ["Jupiter", "About every 12 years", "About 24 days"],
+  ["Saturn", "Two or three times in 80 years", "About 2 months"],
+  ["Uranus", "Usually once in a lifetime", "About 5 to 6 months"],
+];
+
 export default function VertexContent() {
   return (
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
         {[["quick-answer", "What it is"], ["key-facts", "Key facts"], ["what", "How it is defined"], ["houses", "Which houses"], ["latitude", "Latitude and signs"], ["descendant", "Vertex vs Descendant"],
-          ["signs", "Vertex in each sign"], ["house-meaning", "Vertex in each house"], ["anti", "Anti-Vertex"], ["synastry", "Synastry"], ["birth-time", "Birth time"], ["read", "How to read it"], ["method", "Method"]]
+          ["signs", "Vertex in each sign"], ["house-meaning", "Vertex in each house"], ["anti", "Anti-Vertex"], ["synastry", "Synastry"], ["planets", "Planets on the Vertex"], ["timing", "Transits and eclipses"], ["nodes", "Vertex vs North Node"], ["birth-time", "Birth time"], ["read", "How to read it"], ["myths", "Myths checked"], ["method", "Method"]]
           .map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -162,6 +182,51 @@ export default function VertexContent() {
         </p>
       </section>
 
+      <section id="planets">
+        <h2 className={H2}>Planets conjunct your Vertex</h2>
+        <p className={P}>
+          A natal planet close to the Vertex is read as describing the kind of person or event that keeps turning up at the crossroads of your life. It is less rare than it sounds. In 6,000 random charts, 15.7% had one of the ten planets within 3° of the Vertex, and 28.4% had one within 3° of either end of the axis. The Sun itself sat that close in only 1.6%.
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[520px] text-left text-sm">
+            <thead className="text-[#bdb3dd]"><tr><th className={TH}>Planet on the Vertex</th><th className={TH}>Traditional reading</th></tr></thead>
+            <tbody>{PLANETS.map(([p, t]) => <tr key={p} className="border-t border-white/10"><td className={TD}>{p}</td><td className={TD}>{t}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>
+          If nothing sits on your axis, which is true for about seven people in ten, read the planet that rules your Vertex sign instead. For a Libra Vertex that is Venus, so the sign and house of Venus fill in the picture.
+        </p>
+      </section>
+
+      <section id="timing">
+        <h2 className={H2}>When is your Vertex activated? Transits and eclipses</h2>
+        <p className={P}>
+          Astrologers watch for moving planets that reach the degree of the natal Vertex, mainly by conjunction. The faster ones pass too often to mean much. The slower ones are rarer and stay longer. We measured how often each comes within 1° of a fixed point between 1950 and 2030, and how long it stays, retrograde passes included:
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[520px] text-left text-sm">
+            <thead className="text-[#bdb3dd]"><tr><th className={TH}>Planet</th><th className={TH}>How often it reaches your Vertex</th><th className={TH}>Time spent within 1°</th></tr></thead>
+            <tbody>{TIMING.map(([p, h, l]) => <tr key={p} className="border-t border-white/10"><td className={TD}>{p}</td><td className={TD}>{h}</td><td className={TD}>{l}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>
+          Eclipses get the most attention. On average 15 eclipses in a century fall within 3° of any given Vertex axis, about one every six or seven years. The solar eclipses of 2027 fall at 17° Aquarius on 6 February and 9° Leo on 2 August, so they touch people whose Vertex is near those degrees or the opposite ones. The <Link href="/eclipse-calendar" className={A}>eclipse calendar</Link> lists the rest.
+        </p>
+        <p className={P}>
+          The moving Vertex itself crosses your natal Vertex about once a day, as the Ascendant does, so a &quot;Vertex return&quot; on its own is not an event worth planning around.
+        </p>
+      </section>
+
+      <section id="nodes">
+        <h2 className={H2}>Vertex vs North Node: what is the difference?</h2>
+        <p className={P}>
+          Both are calculated points linked with fate, and they are easy to mix up. The North Node is read as a direction: the qualities you grow into over a lifetime, largely by choice. The Vertex is read as an arrival: a person or event that turns up and changes the route. The practical difference is just as clear. The Node moves about a degree and a half a month, so people born weeks apart share it, and it needs no birth time. The Vertex moves through the whole zodiac in a day and depends on your birthplace.
+        </p>
+        <p className={P}>
+          Only 4.0% of charts in our sample had the Vertex axis within 3° of the lunar nodes. Where they meet, astrologers read key encounters as tied closely to life direction. Find yours with the <Link href="/north-node-calculator" className={A}>North Node calculator</Link>.
+        </p>
+      </section>
+
       <section id="birth-time">
         <h2 className={H2}>How accurate does your birth time need to be?</h2>
         <p className={P}>
@@ -182,10 +247,20 @@ export default function VertexContent() {
         </p>
       </section>
 
+      <section id="myths">
+        <h2 className={H2}>Vertex myths, checked</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]">
+          <li><strong>&quot;The Vertex is always in houses 5 to 8.&quot;</strong> True at mid-latitudes in Placidus houses, false near the equator and often false in Whole Sign houses.</li>
+          <li><strong>&quot;A planet on someone&apos;s Vertex means a soulmate.&quot;</strong> About one random pair in eight has such a contact within 5°.</li>
+          <li><strong>&quot;The Vertex is the same as the Descendant.&quot;</strong> At London&apos;s latitude they are more than 10° apart in nine charts out of ten.</li>
+          <li><strong>&quot;It shows events you can&apos;t avoid.&quot;</strong> It is a symbol for meetings that feel fated. What you do with them is up to you.</li>
+        </ul>
+      </section>
+
       <section id="method">
         <h2 className={H2}>Method and sample size</h2>
         <p className={P}>
-          For each of seven birthplaces we drew {VX.N.toLocaleString("en-US")} random birth moments between {VX.years} and computed the Ascendant, Vertex and Placidus houses with the Swiss Ephemeris in the tropical zodiac. Sign shares pool the five cities outside the tropics. Latitude limits sample a full rotation of the sky at each latitude. Synastry figures pair 20,000 random London and New York charts and check the Sun, Moon, Venus, Mars and Ascendant of one against the Vertex of the other. These figures describe the geometry; they make no claim that the Vertex predicts encounters.
+          For each of seven birthplaces we drew {VX.N.toLocaleString("en-US")} random birth moments between {VX.years} and computed the Ascendant, Vertex and Placidus houses with the Swiss Ephemeris in the tropical zodiac. Sign shares pool the five cities outside the tropics. Latitude limits sample a full rotation of the sky at each latitude. Synastry figures pair 20,000 random London and New York charts and check the Sun, Moon, Venus, Mars and Ascendant of one against the Vertex of the other. Planet and node contacts use a further 6,000 random births from 1950 to 2010 in London, New York and Los Angeles, and eclipse counts cover all 449 eclipses from 1950 to 2049. These figures describe the geometry; they make no claim that the Vertex predicts encounters.
         </p>
       </section>
     </div>
