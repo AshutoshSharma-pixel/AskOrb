@@ -363,6 +363,34 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
 };
 for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
+// Full-length Ceres page: the long content lives in components/CeresSignContent.tsx.
+WAVE3_DEFS["/ceres-sign"] = {
+  ...WAVE3_DEFS["/ceres-sign"],
+  title: "Ceres Sign Calculator: Your Western Astrology Ceres Sign",
+  h1: "Ceres sign calculator: find your Western Ceres sign",
+  description: "Find your Ceres sign and house from your birth date. See how you care, what you need, a Ceres table from 1960 to 2012 and retrograde dates.",
+  lead: "Your Ceres sign shows how you look after people and what makes you feel looked after. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Ceres sign?", a: "Your Ceres sign is the zodiac sign the dwarf planet Ceres was in when you were born. In Western astrology it describes how you care for others and what you need to feel cared for. Ceres usually stays in a sign for two to three months, so you need your full birth date, including the year. Enter it above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Ceres sign?", a: "Enter your birth date in the calculator above. The full date is needed, because the same birthday can have any of the 12 Ceres signs depending on the year. If Ceres changed sign that day, the calculator shows the time of the change." },
+    { q: "What does Ceres mean in astrology?", a: "Ceres stands for nurturing: how you give care, what makes you feel cared for, food, home, parenting, and how you handle separation and return." },
+    { q: "Is Ceres an asteroid or a planet?", a: "It is a dwarf planet and also the largest object in the asteroid belt between Mars and Jupiter. It was discovered on 1 January 1801 and reclassified as a dwarf planet in 2006." },
+    { q: "What is the difference between Ceres and the Moon?", a: "The Moon describes feelings and what calms you. Ceres describes the act of caring: what you do for others and what you need done for you. The Moon carries more weight in a chart." },
+    { q: "How long does Ceres stay in a sign?", a: "Usually two to three months. In our data the median was 81 days, and 68% of visits lasted 90 days or less. When Ceres turns retrograde, it can stay for nine or ten months." },
+    { q: "Do I need my birth time for my Ceres sign?", a: "Usually not. Ceres changes sign on only about one day in 110. You need a birth time and place for the Ceres house." },
+    { q: "Which sign does Ceres rule?", a: "There is no agreed ruler. Virgo is the most common suggestion, followed by Taurus and Cancer. This site keeps the usual rulers: Mercury for Virgo, Venus for Taurus and the Moon for Cancer." },
+    { q: "What does Ceres retrograde mean in a birth chart?", a: "About 21% of people have it. Astrologers read it as care turned inward: you may find helping easier than being helped. It always happens when Ceres is opposite your Sun sign and never when it is within three signs of it." },
+    { q: "When is Ceres retrograde in 2027?", a: "Ceres is retrograde from 22 November 2026 to 23 February 2027 in Cancer. After that, the next retrograde runs from 19 March to 24 June 2028." },
+    { q: "What sign is Ceres in now?", a: "Ceres is in Cancer from 12 August 2026 to 21 May 2027. It then enters Leo, Virgo on 1 August, Libra on 5 October and Scorpio on 13 December 2027." },
+    { q: "What is a Ceres return?", a: "It is the moment Ceres comes back to its position at your birth, about every 4.6 years. The first falls between the ages of 4.2 and 4.9, and the fifth comes at around 23." },
+    { q: "What does Ceres mean in synastry?", a: "It shows who takes care of whom. If your Ceres sits on someone's Sun, Moon, Venus or Ascendant, you tend to nurture them. It works best when the care goes both ways." },
+    { q: "Does Ceres show what my mother is like?", a: "Not directly. It shows how care felt to you and how you pass it on, whoever raised you. The Moon and the 4th house are the usual places to look for family background." },
+    { q: "Is this Ceres sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/moon-sign", "/juno-sign", "/vesta-sign", "/pallas-sign", "/compatibility-calculator", "/birth-chart"],
+};
+
 WAVE3_DEFS["/composite-chart-calculator"] = {
   ...WAVE3_DEFS["/composite-chart-calculator"],
   title: "Composite Chart Calculator: Western Relationship Chart",
