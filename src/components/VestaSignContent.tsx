@@ -237,7 +237,7 @@ export default function VestaSignContent() {
 
       <section id="houses">
         <h2 className={H2}>Vesta in the houses</h2>
-        <p className={P}>The house shows where you put the fire. It needs a birth time and place, and the <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Vesta next to your planets.</p>
+        <p className={P}>The house shows where you put the fire. Add your birth time and city in the calculator above to see it. For your planets and all twelve houses, use the <Link href="/birth-chart" className={A}>birth chart calculator</Link>.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[480px] text-sm">
             <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>House</th><th className={TH}>What you tend</th></tr></thead>

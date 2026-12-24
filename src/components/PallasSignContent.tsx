@@ -223,7 +223,7 @@ export default function PallasSignContent() {
 
       <section id="houses">
         <h2 className={H2}>Pallas in the houses</h2>
-        <p className={P}>The sign is how you solve things. The house is where people come to you for it. You need a birth time and place, and the <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Pallas with everything else.</p>
+        <p className={P}>The sign is how you solve things. The house is where people come to you for it. Add your birth time and city in the calculator above to see it. For your planets and all twelve houses, use the <Link href="/birth-chart" className={A}>birth chart calculator</Link>.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[480px] text-sm">
             <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>House</th><th className={TH}>Where your strategy shows</th></tr></thead>

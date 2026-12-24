@@ -53,39 +53,36 @@ const METHOD =
 export const METHOD_NOTE = METHOD;
 
 export const TOOLS: Record<string, ToolPageDef> = {
+  // Long content lives in components/BirthChartContent.tsx.
   "/birth-chart": {
     path: "/birth-chart", mode: "chart",
-    title: "Free Birth Chart Calculator: Natal Chart, Houses & Aspects",
-    h1: "Free birth chart calculator",
+    title: "Free Birth Chart Calculator: Western Natal Chart",
+    h1: "Free birth chart calculator: your Western natal chart",
     eyebrow: "Natal chart",
-    description: "Free natal chart calculator with no sign-up. Get your chart wheel, Sun, Moon and Rising sign, planets, houses and aspects, calculated with the Swiss Ephemeris.",
+    description: "Free Western birth chart calculator with no sign-up. See your chart wheel, Sun, Moon, Rising, houses and aspects, then learn to read it in 7 steps.",
     lead: "Enter your birth date, time and city to see your full natal chart: wheel, planets, houses, aspects and a plain-language reading. No account, no email.",
     short: { q: "What is a birth chart?", a: "A birth chart (also called a natal chart) is a map of the sky at the exact moment and place you were born. It shows the zodiac sign and house of the Sun, Moon, planets and the Ascendant, and the angles (aspects) between them. Your birth time is needed for the Rising sign and houses." },
-    sections: [
-      { h: "How to read your birth chart", p: [
-        "Start with the Big 3. Your Sun sign shows your core identity, your Moon sign your emotional nature and needs, and your Rising sign (Ascendant) the way you come across and approach new situations.",
-        "Then look at the planets. Mercury describes how you think and communicate, Venus how you love and what you value, and Mars how you act and assert yourself. Jupiter and Saturn describe growth and discipline. Uranus, Neptune and Pluto move slowly, so their signs are shared by a whole generation, and their houses show where they touch your own life.",
-        "Houses are the twelve areas of life, from self (1st) and money (2nd) to partnership (7th), career (10th) and the inner life (12th). A planet in a house colours that area. Aspects are the angles between planets: conjunctions blend, trines and sextiles support, squares and oppositions create tension that drives growth.",
-        "On the wheel, the Ascendant sits on the left at the 9 o'clock position and the zodiac runs counter-clockwise from there. The Midheaven (MC) sits near the top for most birth places.",
-      ] },
-      { h: "Placidus or Whole Sign houses?", p: [
-        "Placidus is the most widely used house system in Western astrology and is the default here. Whole Sign makes the entire Rising sign the 1st house and each following sign the next house, which is simpler and favoured by many traditional astrologers.",
-        "The house system changes only the houses. The sign and degree of every planet, and the Rising sign, are identical in both. Use the toggle above the wheel to compare.",
-      ] },
-      { h: "Why birth time matters", p: [
-        "The Rising sign changes roughly every two hours, and it is the starting point of the houses, so a few minutes can change your houses and sometimes your Rising sign. The Moon moves about 13 degrees a day, so it can change sign on your birth date.",
-        "If you do not know your birth time, tick the box above. You still get your planets, and you will see which signs your Sun and Moon could be, plus a table of the Rising sign for each time of day. Your birth certificate or hospital record is the best source of an exact time.",
-      ] },
-    ],
+    sections: [],
     faq: [
-      { q: "Is this birth chart really free?", a: "Yes. There is no account, email or payment needed to calculate your chart, read the planets, houses and aspects, or share it." },
-      { q: "How accurate is the calculation?", a: "Planetary positions use the Swiss Ephemeris and are accurate to a fraction of an arcminute. The result is only as accurate as your birth data: exact time and the correct birth city matter most." },
+      { q: "Is this birth chart really free?", a: "Yes. There is no account, email or payment needed to calculate your chart, read the planets, houses and aspects, print it or share it." },
+      { q: "How do I read my birth chart?", a: "Start with your Sun, Moon and Rising sign. Then find your chart ruler, see where planets gather, and read Mercury, Venus and Mars. Finish with the houses of Jupiter and Saturn and the three tightest aspects. Look for themes that repeat." },
+      { q: "What do I need for a birth chart?", a: "Your birth date, birth city and, if possible, the exact birth time. Without the time you still get your planets by sign, but no Rising sign or houses." },
       { q: "What if I don't know my birth time?", a: "Tick \"I don't know my birth time\". You get planets and aspects, a warning if your Moon or Sun changed sign on that day, and a table of possible Rising signs. Houses and the Rising sign need a time." },
+      { q: "How accurate does my birth time need to be?", a: "Within about 5 minutes for houses and within about 15 for the Rising sign. In our test of 20,000 charts, a 15-minute error changed the Rising sign in 13% of charts and moved at least one planet to another house in 73%." },
+      { q: "How accurate is the calculation?", a: "Planetary positions use the Swiss Ephemeris and are accurate to a fraction of an arcminute. The result is only as accurate as your birth data: exact time and the correct birth city matter most." },
       { q: "What is the difference between a birth chart and a natal chart?", a: "Nothing. They are two names for the same chart, calculated for the moment and place of your birth." },
-      { q: "Does this use the tropical zodiac?", a: "Tropical, which is the Western astrology standard. Other zodiacs, which some traditions use, sit about 24 degrees behind the tropical one, so many placements would fall in a different sign." },
+      { q: "What is the difference between a birth chart and a horoscope?", a: "A daily horoscope is a general text based only on your Sun sign. A birth chart uses your date, time and place, and includes ten planets, twelve houses and the aspects between them." },
+      { q: "What does an empty house mean in a birth chart?", a: "It is normal. The average chart has 5.7 empty houses. Read an empty house through the planet that rules the sign at its start." },
+      { q: "What is a stellium?", a: "Three or more planets in the same sign or house. It puts a lot of attention on one area of life. About 68% of people have three or more planets in one sign." },
+      { q: "Should I use Placidus or Whole Sign houses?", a: "Placidus is the usual Western choice and works best with an exact birth time. Whole Sign is simpler and safer if your time is rounded or you were born far north. The switch above the wheel shows both." },
+      { q: "Why is my birth chart different on another website?", a: "Usually because of a different birth time or place, a different house system or a different zodiac. This calculator uses the tropical zodiac, the Western standard, with Placidus houses by default." },
+      { q: "Does this use the tropical zodiac?", a: "Yes. Tropical is the Western astrology standard and starts at the spring equinox. Other zodiacs, which some traditions use, sit about 24 degrees behind it, so many placements would fall in a different sign." },
+      { q: "Can two people have the same birth chart?", a: "Yes, if they are born in the same place at the same minute. Twins have nearly the same chart. Many more people share your planet signs, because the full set of ten lasts about 42 hours on average." },
+      { q: "Can a birth chart predict the future?", a: "No. It describes tendencies and themes. Astrologers use transits for timing, but there is no scientific evidence that charts predict events." },
+      { q: "Does the chart include asteroids?", a: "It includes Chiron, Black Moon Lilith, the North Node and the Part of Fortune. Ceres, Pallas, Juno and Vesta have their own free calculators on this site." },
       { q: "Are my birth details stored?", a: "The calculator does not save your birth details to our database. A share link contains your birth data in the web address, so only share it with people you trust." },
     ],
-    related: ["/big-3", "/rising-sign", "/moon-sign"],
+    related: ["/big-3", "/rising-sign", "/moon-sign", "/house-calculator", "/aspect-calculator", "/transit-calculator"],
   },
   "/big-3": {
     path: "/big-3", mode: "big3",

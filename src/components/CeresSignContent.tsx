@@ -217,7 +217,7 @@ export default function CeresSignContent() {
           <li><strong>Ceres and Saturn:</strong> responsibility came early. Reliable, and slow to ask for help.</li>
           <li><strong>Ceres and Pluto:</strong> the myth itself. Intense bonds, and strength around loss and letting go.</li>
         </ul>
-        <p className={P}>The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Ceres next to all your planets.</p>
+        <p className={P}>For your planets and all twelve houses, use the <Link href="/birth-chart" className={A}>birth chart calculator</Link>.</p>
       </section>
 
       <section id="synastry">

@@ -202,7 +202,7 @@ export default function JunoSignContent() {
             <tbody>{HOUSES.map((r) => <tr key={r[0]} className="border-t border-white/10">{r.map((c, i) => <td key={i} className={TD}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
-        <p className={P}>To spot Juno in a chart drawing, look for its symbol ⚵, a star on top of a cross. You need your birth time for the house. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Juno with all your planets.</p>
+        <p className={P}>To spot Juno in a chart drawing, look for its symbol ⚵, a star on top of a cross. You need your birth time for the house. For your planets and all twelve houses, use the <Link href="/birth-chart" className={A}>birth chart calculator</Link>.</p>
       </section>
 
       <section id="aspects">
