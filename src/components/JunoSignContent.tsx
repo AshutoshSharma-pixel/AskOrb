@@ -8,20 +8,20 @@ const A = "underline underline-offset-4";
 const UL = "mt-3 list-disc space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]";
 const OL = "mt-3 list-decimal space-y-2 pl-5 leading-[1.8] text-[#d8d3e6]";
 
-// sign, what you need to stay, what feels unfair, the promise that matters
-const SIGNS: [string, string, string, string][] = [
-  ["Aries", "Independence and an equal who says what they think", "Being held back or decided for", "I will never make you smaller"],
-  ["Taurus", "Reliability, touch and a secure base", "Broken routines and careless spending", "I will still be here"],
-  ["Gemini", "A partner who keeps talking to you", "Silence, and being left out of the loop", "I will tell you things first"],
-  ["Cancer", "A home, tenderness and family loyalty", "Coldness, or a partner who sides with others", "You come home to me"],
-  ["Leo", "Pride in each other, romance that does not stop", "Being taken for granted", "I will choose you in public"],
-  ["Virgo", "Shared work and a partner who does their part", "Carrying the whole list alone", "I will notice what needs doing"],
-  ["Libra", "Fairness, courtesy and decisions made together", "One-sided compromise", "We decide this as two"],
-  ["Scorpio", "Total honesty and depth", "Secrets, however small", "I will not hide it from you"],
-  ["Sagittarius", "Freedom, shared adventure, a common belief", "Jealous rules", "I will grow with you, not around you"],
-  ["Capricorn", "Respect, ambition and long-term plans", "Promises without follow-through", "I will do what I said"],
-  ["Aquarius", "Friendship first, and room for your own life", "Roles you never agreed to", "We make our own rules"],
-  ["Pisces", "Compassion and a feeling of being understood without words", "Harshness, and being laughed at for caring", "I will be gentle with you"],
+// sign, what you need to stay, partner who suits you, what feels unfair, the promise that matters
+const SIGNS: [string, string, string, string, string][] = [
+  ["Aries", "Independence and an equal who says what they think", "Brave, direct, has their own goals", "Being held back or decided for", "I will never make you smaller"],
+  ["Taurus", "Reliability, touch and a secure base", "Calm, steady, good with everyday life", "Broken routines and careless spending", "I will still be here"],
+  ["Gemini", "A partner who keeps talking to you", "Curious, funny, easy to talk to", "Silence, and being left out of the loop", "I will tell you things first"],
+  ["Cancer", "A home, tenderness and family loyalty", "Warm, protective, close to family", "Coldness, or a partner who sides with others", "You come home to me"],
+  ["Leo", "Pride in each other, romance that does not stop", "Generous, proud of you, playful", "Being taken for granted", "I will choose you in public"],
+  ["Virgo", "Shared work and a partner who does their part", "Thoughtful, capable, notices details", "Carrying the whole list alone", "I will notice what needs doing"],
+  ["Libra", "Fairness, courtesy and decisions made together", "Fair, considerate, good in company", "One-sided compromise", "We decide this as two"],
+  ["Scorpio", "Total honesty and depth", "Loyal, honest, not afraid of depth", "Secrets, however small", "I will not hide it from you"],
+  ["Sagittarius", "Freedom, shared adventure, a common belief", "Open-minded, optimistic, loves to learn", "Jealous rules", "I will grow with you, not around you"],
+  ["Capricorn", "Respect, ambition and long-term plans", "Responsible, ambitious, keeps their word", "Promises without follow-through", "I will do what I said"],
+  ["Aquarius", "Friendship first, and room for your own life", "Independent, original, a real friend", "Roles you never agreed to", "We make our own rules"],
+  ["Pisces", "Compassion and a feeling of being understood without words", "Gentle, imaginative, kind to everyone", "Harshness, and being laughed at for caring", "I will be gentle with you"],
 ];
 
 // sign, share of births, typical stay in days
@@ -96,7 +96,7 @@ export default function JunoSignContent() {
   return (
     <div className="mt-12 space-y-14">
       <nav className="flex flex-wrap gap-2 text-sm text-[#cfc6ea]">
-        {[["quick-answer", "Quick answer"], ["by-sign", "Juno in the 12 signs"], ["spouse", "Your future spouse?"], ["venus", "Juno or Venus?"], ["myth", "The myth"], ["stay", "Common and rare signs"], ["table", "Juno signs by year"], ["houses", "Juno by house"], ["aspects", "Juno aspects"], ["synastry", "Juno in synastry"], ["compatibility", "Compatibility"], ["retrograde", "Juno retrograde"], ["return", "Juno return"], ["now", "Where is Juno now?"], ["talk", "Talk about it"], ["myths", "Myths checked"], ["method", "Method"]]
+        {[["quick-answer", "Quick answer"], ["by-sign", "Juno in the 12 signs"], ["spouse", "Your future spouse?"], ["venus", "Juno or Venus?"], ["myth", "The myth"], ["stay", "Common and rare signs"], ["table", "Juno signs by year"], ["houses", "Juno by house"], ["aspects", "Juno aspects"], ["synastry", "Juno in synastry"], ["compatibility", "Compatibility"], ["retrograde", "Juno retrograde"], ["jealousy", "Jealousy"], ["return", "Juno return"], ["now", "Where is Juno now?"], ["talk", "Talk about it"], ["myths", "Myths checked"], ["method", "Method"]]
           .map(([id, t]) => <a key={id} href={"#" + id} className="rounded-full border border-white/15 px-3 py-1 hover:border-white/40">{t}</a>)}
       </nav>
 
@@ -116,10 +116,10 @@ export default function JunoSignContent() {
 
       <section id="by-sign">
         <h2 className={H2}>Juno in the 12 signs: what makes you stay</h2>
-        <p className={P}>Use the calculator above, then find your row. The last column is the promise that tends to mean most to that Juno sign. Not everyone gets married, and Juno applies to any bond you have agreed to keep.</p>
+        <p className={P}>Use the calculator above, then find your row. The third column describes qualities, not a zodiac sign to look for. The last column is the promise that tends to mean most to that Juno sign. Not everyone gets married, and Juno applies to any bond you have agreed to keep.</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[780px] text-sm">
-            <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>Juno in</th><th className={TH}>What you need to stay</th><th className={TH}>What feels unfair</th><th className={TH}>The promise that matters</th></tr></thead>
+          <table className="w-full min-w-[920px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className={TH}>Juno in</th><th className={TH}>What you need to stay</th><th className={TH}>A partner who suits you</th><th className={TH}>What feels unfair</th><th className={TH}>The promise that matters</th></tr></thead>
             <tbody>{SIGNS.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={TD}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
@@ -156,13 +156,13 @@ export default function JunoSignContent() {
       <section id="myth">
         <h2 className={H2}>The myth behind Juno</h2>
         <p className={P}>
-          Juno was queen of the Roman gods and protector of marriage. The Greeks called her Hera. Her husband Jupiter was unfaithful again and again, and she answered with rage, usually at the wrong person. The month of June is generally thought to be named after her, and it is still a favourite month for weddings.
+          Juno was queen of the Roman gods and protector of marriage. The Greeks called her Hera. Her husband Jupiter was unfaithful again and again, and she answered with rage, usually at the wrong person. The month of June is generally thought to be named after her, and it is still a favourite month for weddings. The Roman mint stood beside her temple as Juno Moneta, which is where our word money comes from.
         </p>
         <p className={P}>
           The story gives the asteroid both of its sides. One is loyalty, dignity and the wish for an equal. The other is jealousy, score-keeping and staying because of the title. Astrologers do not read Juno as a duty to endure. If a relationship frightens or harms you, no placement is a reason to stay in it.
         </p>
         <p className={P}>
-          In the sky, Juno is a rocky asteroid about 250 km across, between Mars and Jupiter. Karl Ludwig Harding discovered it on 1 September 1804. It was the third asteroid found, though not the third largest, as is sometimes claimed.
+          In the sky, Juno is a rocky asteroid about 250 km across, between Mars and Jupiter. Karl Ludwig Harding discovered it on 1 September 1804. It was the third asteroid found, though not the third largest, as is sometimes claimed. It is in fact the smallest of the four main asteroids in astrology. Astrologers have used it widely only since the 1970s and 1980s, so you will not find it in older textbooks.
         </p>
       </section>
 
@@ -202,7 +202,7 @@ export default function JunoSignContent() {
             <tbody>{HOUSES.map((r) => <tr key={r[0]} className="border-t border-white/10">{r.map((c, i) => <td key={i} className={TD}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
-        <p className={P}>You need your birth time for the house. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Juno with all your planets.</p>
+        <p className={P}>To spot Juno in a chart drawing, look for its symbol ⚵, a star on top of a cross. You need your birth time for the house. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows Juno with all your planets.</p>
       </section>
 
       <section id="aspects">
@@ -210,10 +210,13 @@ export default function JunoSignContent() {
         <ul className={UL}>
           <li><strong>Juno and Sun:</strong> partnership is central to who you are.</li>
           <li><strong>Juno and Moon:</strong> you want emotional safety above all, and you notice every shift in it.</li>
+          <li><strong>Juno and Mercury:</strong> you need to talk everything through. Silence worries you more than an argument.</li>
           <li><strong>Juno and Venus:</strong> attraction and commitment point the same way.</li>
           <li><strong>Juno and Mars:</strong> passion with friction. You fight for the relationship, and sometimes in it.</li>
+          <li><strong>Juno and Jupiter:</strong> the couple from the myth. You want a partner who widens your world, and may promise too much too soon.</li>
           <li><strong>Juno and Saturn:</strong> you commit late or slowly, and you mean it.</li>
           <li><strong>Juno and Uranus:</strong> you need an unusual arrangement and plenty of air.</li>
+          <li><strong>Juno and Neptune:</strong> you see the ideal first and the person second. Give it time before you sign anything.</li>
           <li><strong>Juno and Pluto:</strong> all or nothing. Trust is the lifelong subject.</li>
         </ul>
         <p className={P}>Asteroids deserve small orbs. Two degrees is enough, three for the Sun, Moon and Ascendant.</p>
@@ -243,6 +246,9 @@ export default function JunoSignContent() {
           <li><strong>Fire and water, or earth and air:</strong> one of you calls it closeness, the other calls it pressure. Spell the agreement out.</li>
           <li><strong>Opposite signs:</strong> you are missing what the other has. Strong, if neither tries to win.</li>
         </ol>
+        <p className={P}>
+          Be careful with a match if you are almost the same age. People born 30 days apart share a Juno sign <strong>72%</strong> of the time, 60 days apart 46%, and six months apart 25%. A shared sign with a classmate says little. With someone several years older or younger, the match is no longer built in.
+        </p>
       </section>
 
       <section id="retrograde">
@@ -252,6 +258,16 @@ export default function JunoSignContent() {
         </p>
         <p className={P}>
           You can almost work it out in your head. Juno turns retrograde when it stands opposite the Sun. If your Juno sign is opposite your Sun sign, it is always retrograde. If it is five signs away, it is in 96% of cases, and four signs away in 36%. Closer than three signs, it never is.
+        </p>
+      </section>
+
+      <section id="jealousy">
+        <h2 className={H2}>When Juno turns sour: jealousy and keeping score</h2>
+        <p className={P}>
+          In the myth, Juno rarely punishes Jupiter. She goes after the other women. That is the pattern to watch for: anger that lands on whoever is safest to blame. In real life it can be the friend who takes up their time, the colleague, the in-laws, or yourself.
+        </p>
+        <p className={P}>
+          Your row in the table above names the likely trigger under &quot;what feels unfair&quot;. When it goes off, try three steps. Name the promise you think was broken. Ask whether your partner ever knew it was a promise. Then say it to them, not to a friend. Many Juno grievances turn out to be agreements that only one person made.
         </p>
       </section>
 
@@ -285,7 +301,7 @@ export default function JunoSignContent() {
           <li>When did you last feel like equals?</li>
           <li>What would you like us to promise for the next year only?</li>
         </ol>
-        <p className={P}>Single? Answer them about your last relationship. The question you find hardest is usually the one that fits your Juno sign. For how you like to be cared for day to day, see your <Link href="/ceres-sign" className={A}>Ceres sign</Link>.</p>
+        <p className={P}>Single? Answer them about your last relationship. The question you find hardest is usually the one that fits your Juno sign. For how you like to be cared for day to day, see your <Link href="/ceres-sign" className={A}>Ceres sign</Link>. For the part of you that stays yours inside a relationship, see <Link href="/vesta-sign" className={A}>Vesta</Link>.</p>
       </section>
 
       <section id="myths">

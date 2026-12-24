@@ -405,6 +405,8 @@ WAVE3_DEFS["/juno-sign"] = {
     { q: "What does Juno mean in astrology?", a: "Juno stands for commitment: what you need to stay in a partnership, how you see loyalty and fairness, and where jealousy or resentment can start." },
     { q: "Is my Juno sign my soulmate's zodiac sign?", a: "There is no evidence for that. In 20,000 random pairs, one person's Sun was in the other's Juno sign 8.2% of the time, which is one in 12 and what chance alone would give. Juno describes your own needs." },
     { q: "Does Juno show who I will marry?", a: "No. It cannot name a person, a date or a place. It describes the kind of agreement that lets you feel secure and respected." },
+    { q: "Can Juno tell me when I will get married?", a: "No. Astrologers watch transits to Juno and the Juno return, about every 4.4 years, as times to look at commitment again. They cannot give you a wedding date." },
+    { q: "Why does another website give me a different Juno sign?", a: "It may use a different zodiac or less exact orbit data. If Juno changed sign close to your birth date, the time zone also matters. This page uses the tropical zodiac, the standard in Western astrology." },
     { q: "What is the difference between Juno and Venus?", a: "Venus shows what attracts you. Juno shows what keeps you committed. Only 11% of people have both in the same sign." },
     { q: "What is the rarest Juno sign?", a: "Taurus, with 4.9% of births between 1940 and 2019, followed by Gemini at 5.1%. Scorpio is the most common at 13.3%." },
     { q: "How long does Juno stay in a sign?", a: "The median is 79 days. It varies from about 53 days in Gemini to 100 days in Scorpio, and a retrograde can stretch a stay to about eleven months." },
