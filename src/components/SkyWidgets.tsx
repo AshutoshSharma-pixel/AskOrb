@@ -47,8 +47,18 @@ export function MercuryRetroWidget() {
 export function RetroCalendarWidget() {
   const now = new Date(), y = now.getUTCFullYear();
   const planets: PlanetKey[] = ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"];
+  const all = planets.flatMap((pl) => retrogradePeriods(pl, y, y + 2).map((p) => ({ pl, ...p })));
+  const cur = all.filter((p) => Date.parse(p.start) <= now.getTime() && now.getTime() < Date.parse(p.end));
+  const next = all.flatMap((p) => [{ pl: p.pl, at: p.start, to: "retrograde", sign: p.startSign }, { pl: p.pl, at: p.end, to: "direct", sign: p.endSign }])
+    .filter((e) => Date.parse(e.at) > now.getTime()).sort((m, n) => Date.parse(m.at) - Date.parse(n.at)).slice(0, 3);
   return (
     <div className="space-y-8">
+      <section className="glass p-6" aria-label="Retrograde right now">
+        <div className="eyebrow">Today, {d0(now.toISOString())}</div>
+        <h2 className="font-display mt-2 text-3xl">{cur.length === 0 ? "No planets are retrograde right now" : `${cur.length} ${cur.length === 1 ? "planet is" : "planets are"} retrograde right now`}</h2>
+        {cur.length > 0 && <ul className="mt-3 space-y-1 text-sm text-[#d8d3e6]">{cur.map((p) => <li key={p.pl}><strong>{p.pl} retrograde</strong>, {d0(p.start)} to {d0(p.end)}, {p.startSign === p.endSign ? `in ${p.startSign}` : `from ${p.startSign} back to ${p.endSign}`}</li>)}</ul>}
+        <p className="mt-4 text-sm text-[var(--muted)]">Coming up: {next.map((e) => `${e.pl} turns ${e.to} in ${e.sign} on ${d0(e.at)}`).join("; ")}.</p>
+      </section>
       {planets.map((pl) => {
         const rows = retrogradePeriods(pl, y, y + 2);
         const retroNow = pos(pl, now).speed < 0;
