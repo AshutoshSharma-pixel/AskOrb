@@ -44,6 +44,7 @@ import VocContent from "@/components/VocContent";
 import TodaysSkyContent from "@/components/TodaysSkyContent";
 import PlanetaryHoursContent from "@/components/PlanetaryHoursContent";
 import VenusSignContent from "@/components/VenusSignContent";
+import MarsSignContent from "@/components/MarsSignContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -90,6 +91,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/todays-sky": () => <TodaysSkyContent />,
   "/planetary-hours-calculator": () => <PlanetaryHoursContent />,
   "/venus-sign": () => <VenusSignContent />,
+  "/mars-sign": () => <MarsSignContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.

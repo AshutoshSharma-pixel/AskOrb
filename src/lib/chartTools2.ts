@@ -94,6 +94,35 @@ FOCUS_DEFS["/venus-sign"] = {
   related: ["/mars-sign", "/compatibility-calculator", "/juno-sign", "/moon-sign", "/natal-retrograde-calculator", "/birth-chart"],
 };
 
+// Full-length Mars page: the long content lives in components/MarsSignContent.tsx.
+FOCUS_DEFS["/mars-sign"] = {
+  ...FOCUS_DEFS["/mars-sign"],
+  title: "Mars Sign Calculator: What's My Western Mars Sign?",
+  h1: "Mars sign calculator: what's my Western Mars sign?",
+  description: "Find your Mars sign from your birth date and see what drives you, how you handle anger and who you click with. Free, with real odds and dates.",
+  lead: "Your Mars sign shows how you act, what drives you and how you handle anger. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Mars sign?", a: "Your Mars sign is the zodiac sign Mars was in when you were born. It describes how you act, what motivates you and how you deal with anger and desire. Mars is not tied to the Sun, so the same birthday can have any of the twelve signs, depending on the year. Enter your birth date above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Mars sign?", a: "Enter your birth date in the calculator above. The date is enough, because Mars usually stays in a sign for about six and a half weeks. If it changed sign on your birthday, the calculator shows the time of the change." },
+    { q: "What does your Mars sign say about you?", a: "It shows how you go after what you want, what makes you angry, how you argue and compete, and what kind of effort you can keep up." },
+    { q: "Can my Mars sign be the same as my Sun sign?", a: "Yes, but only about 14% of people have both in the same sign. Mars can be in any sign, although the ones near your Sun are more likely." },
+    { q: "Do I need my birth time for my Mars sign?", a: "Hardly ever. Mars changes sign on about one day in 53. You need a birth time and place for the Mars house." },
+    { q: "What is the rarest Mars sign?", a: "Aquarius, at 6.7% of births between 1940 and 2019, followed closely by Pisces (6.8%) and Capricorn (6.9%). Leo and Virgo are the most common, at 10.1% each." },
+    { q: "What is the strongest Mars sign?", a: "Traditionally Aries and Scorpio, which Mars rules, and Capricorn, where it is exalted. Taurus and Libra are its detriment and Cancer its fall. These labels describe comfort and style, not success." },
+    { q: "What is the difference between Mars and Venus signs?", a: "Venus shows what you like and how you attract. Mars shows what you do about it. Between two people, one person's Mars in the other's Venus sign is the classic sign of attraction." },
+    { q: "Which Mars signs are compatible?", a: "Signs of the same element share a pace, and fire with air or earth with water also work well. Signs three apart bring energy and arguments. Compare Mars with your partner's Venus as well." },
+    { q: "What does it mean to be born with Mars retrograde?", a: "About 9.4% of people are. Astrologers describe a gap between wanting and acting: more preparation, more doubt and strong focus once you begin." },
+    { q: "How can I tell if my Mars is retrograde?", a: "If your Mars is in the sign opposite your Sun, it was retrograde. If it is within three signs of your Sun, it was direct. For anything in between, use the natal retrograde calculator." },
+    { q: "How long does Mars stay in a sign?", a: "Usually between 36 and 52 days. Around a retrograde it can stay for almost eight months, as it did in Gemini from August 2022 to March 2023." },
+    { q: "How often is a Mars return?", a: "Every 23 months in 88% of cases, and otherwise after about 17 or 18 months, depending on where the retrogrades fall." },
+    { q: "Is Mars retrograde in 2027?", a: "Yes, from 10 January to 1 April 2027, starting in Virgo and ending in Leo." },
+    { q: "Why does another website give me a different Mars sign?", a: "It may use a different zodiac. This page uses the tropical zodiac, the standard in Western astrology. If Mars changed sign on your birthday, a wrong time zone can matter too." },
+    { q: "Is this Mars sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/venus-sign", "/compatibility-calculator", "/natal-retrograde-calculator", "/mercury-sign", "/birth-chart", "/house-calculator"],
+};
+
 // Full-length Chiron page: the long content lives in components/ChironContent.tsx.
 FOCUS_DEFS["/chiron-calculator"] = {
   ...FOCUS_DEFS["/chiron-calculator"],
