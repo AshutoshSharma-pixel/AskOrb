@@ -391,6 +391,35 @@ WAVE3_DEFS["/ceres-sign"] = {
   related: ["/moon-sign", "/juno-sign", "/vesta-sign", "/pallas-sign", "/compatibility-calculator", "/birth-chart"],
 };
 
+// Full-length Juno page: the long content lives in components/JunoSignContent.tsx.
+WAVE3_DEFS["/juno-sign"] = {
+  ...WAVE3_DEFS["/juno-sign"],
+  title: "Juno Sign Calculator: Your Western Marriage Asteroid",
+  h1: "Juno sign calculator: your Western astrology marriage asteroid",
+  description: "Find your Juno sign and house from your birth date. See what you need to commit, how rare your sign is, and a Juno table from 1960 to 2012.",
+  lead: "Juno, the marriage asteroid, shows what you need in order to stay committed. Enter your birth date to find your Juno sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Juno sign?", a: "Your Juno sign is the zodiac sign the asteroid Juno was in when you were born. In Western astrology it describes what you need in a committed partnership and what feels unfair to you. Juno usually stays in a sign for two to three months, so you need your full birth date, including the year. Enter it above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Juno sign?", a: "Enter your birth date in the calculator above. You need the year as well as the day, because any birthday can have any of the 12 Juno signs. If Juno changed sign that day, the calculator shows the time of the change." },
+    { q: "What does Juno mean in astrology?", a: "Juno stands for commitment: what you need to stay in a partnership, how you see loyalty and fairness, and where jealousy or resentment can start." },
+    { q: "Is my Juno sign my soulmate's zodiac sign?", a: "There is no evidence for that. In 20,000 random pairs, one person's Sun was in the other's Juno sign 8.2% of the time, which is one in 12 and what chance alone would give. Juno describes your own needs." },
+    { q: "Does Juno show who I will marry?", a: "No. It cannot name a person, a date or a place. It describes the kind of agreement that lets you feel secure and respected." },
+    { q: "What is the difference between Juno and Venus?", a: "Venus shows what attracts you. Juno shows what keeps you committed. Only 11% of people have both in the same sign." },
+    { q: "What is the rarest Juno sign?", a: "Taurus, with 4.9% of births between 1940 and 2019, followed by Gemini at 5.1%. Scorpio is the most common at 13.3%." },
+    { q: "How long does Juno stay in a sign?", a: "The median is 79 days. It varies from about 53 days in Gemini to 100 days in Scorpio, and a retrograde can stretch a stay to about eleven months." },
+    { q: "Do I need my birth time for my Juno sign?", a: "Usually not. Juno changes sign on only about one day in 105. You need a birth time and place for the Juno house." },
+    { q: "What does Juno in the 7th house mean?", a: "The 7th house is the house of partnership, so Juno is at home there. You take commitment seriously and want a clear, equal agreement. It does not guarantee a marriage." },
+    { q: "What does Juno conjunct Sun or Venus mean in synastry?", a: "It is read as recognition: the Juno person sees the other as someone to build a life with. Close Juno contacts are not rare. About one random pair in eight has at least one." },
+    { q: "What does Juno retrograde mean in a birth chart?", a: "About 21% of people have it. Astrologers read it as careful, reflective commitment and a wish to rethink the usual rules. It does not predict divorce or staying single." },
+    { q: "When is Juno retrograde in 2027?", a: "From 5 December 2027 to 26 February 2028, starting in Leo and ending in Cancer. The previous retrograde ended on 17 September 2026." },
+    { q: "What is a Juno return?", a: "The moment Juno comes back to its position at your birth, about every 4.4 years: around the ages of 4.3, 8.7, 13, 17.4 and 21.8, and so on." },
+    { q: "Does Juno matter if I am single or do not want to marry?", a: "Yes. Juno describes any bond you choose to keep, including long friendships and business partners, and it can show what you will not settle for." },
+    { q: "Is this Juno sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/venus-sign", "/compatibility-calculator", "/composite-chart-calculator", "/ceres-sign", "/vesta-sign", "/birth-chart"],
+};
+
 WAVE3_DEFS["/composite-chart-calculator"] = {
   ...WAVE3_DEFS["/composite-chart-calculator"],
   title: "Composite Chart Calculator: Western Relationship Chart",
