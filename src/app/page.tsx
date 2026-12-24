@@ -92,7 +92,7 @@ export default function Home() {
       <section className="relative mx-auto max-w-6xl px-6 py-24">
         <Reveal>
           <div className="eyebrow">Begin anywhere</div>
-          <h2 className="font-display mt-4 text-3xl sm:text-5xl max-w-xl">Five ways to ask the orb.</h2>
+          <h2 className="font-display mt-4 text-3xl sm:text-5xl max-w-xl">Six ways to ask the orb.</h2>
         </Reveal>
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {experiences.map((e, i) => (

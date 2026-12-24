@@ -26,7 +26,7 @@ export default function CityInput({
       try {
         const r = await fetch(`/api/places?q=${encodeURIComponent(value.trim())}`);
         const j = await r.json();
-        if (id === seq.current) { setItems(j.places || []); setActive(-1); setOpen(true); }
+        if (id === seq.current) { setItems(j.places || []); setActive(-1); if (box.current?.contains(document.activeElement)) setOpen(true); }
       } catch { if (id === seq.current) setItems([]); }
       finally { if (id === seq.current) setLoading(false); }
     }, 250);

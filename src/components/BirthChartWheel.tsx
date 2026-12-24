@@ -44,7 +44,7 @@ export default function BirthChartWheel({ chart, system }: { chart: ChartResult;
   const cusps = hasHouses ? (system === "placidus" && chart.cusps!.placidus ? chart.cusps!.placidus : chart.cusps!.whole) : null;
   const asc = chart.points.find((p) => p.key === "Ascendant")?.lon;
   const rot = hasHouses && asc !== undefined ? asc : 0; // Ascendant sits at 9 o'clock; no time: 0 Aries at 9 o'clock
-  const ang = (lon: number) => ((180 - (norm(lon) - rot)) * Math.PI) / 180; // counter-clockwise zodiac
+  const ang = (lon: number) => ((180 + (norm(lon) - rot)) * Math.PI) / 180; // counter-clockwise zodiac
   const pt = (lon: number, r: number) => [C + r * Math.cos(ang(lon)), C - r * Math.sin(ang(lon))] as const;
 
   const pts = useMemo(() => chart.points.filter((p) => WHEEL_PTS.has(p.key)), [chart, hasHouses]);
