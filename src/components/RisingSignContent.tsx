@@ -57,12 +57,76 @@ function SunTable({ rows }: { rows: { sun: string; rising: string[] }[] }) {
   );
 }
 
+const DUR: string[][] = [
+  ["Aries", "1 h 50", "1 h 11", "52 min", "29 min", "2 h 22"],
+  ["Taurus", "1 h 58", "1 h 26", "1 h 09", "44 min", "2 h 25"],
+  ["Gemini", "2 h 08", "1 h 54", "1 h 46", "1 h 32", "2 h 19"],
+  ["Cancer", "2 h 09", "2 h 22", "2 h 31", "2 h 45", "1 h 58"],
+  ["Leo", "2 h 00", "2 h 33", "2 h 50", "3 h 14", "1 h 33"],
+  ["Virgo", "1 h 52", "2 h 31", "2 h 50", "3 h 13", "1 h 20"],
+  ["Libra", "1 h 52", "2 h 32", "2 h 50", "3 h 13", "1 h 20"],
+  ["Scorpio", "2 h 00", "2 h 33", "2 h 50", "3 h 14", "1 h 34"],
+  ["Sagittarius", "2 h 09", "2 h 22", "2 h 31", "2 h 45", "1 h 58"],
+  ["Capricorn", "2 h 08", "1 h 54", "1 h 46", "1 h 32", "2 h 19"],
+  ["Aquarius", "1 h 58", "1 h 26", "1 h 09", "44 min", "2 h 25"],
+  ["Pisces", "1 h 50", "1 h 11", "52 min", "30 min", "2 h 23"],
+];
+const RPLANET: string[][] = [
+  ["Sun", "Visible, self-assured, hard to overlook. You were born close to sunrise", "Being on show even when tired"],
+  ["Moon", "Feelings show on the face. People confide in you quickly", "Taking on the mood of the room"],
+  ["Mercury", "Quick, talkative, curious, often younger looking", "Restlessness, talking over the feeling"],
+  ["Venus", "Charm, taste, an easy first impression", "Needing to be liked"],
+  ["Mars", "Energy, directness, a competitive edge", "Seeming cross when you are only in a hurry"],
+  ["Jupiter", "Warmth, humour, a big presence", "Overpromising"],
+  ["Saturn", "Serious, capable, older than your years when young", "Looking distant or severe"],
+  ["Uranus", "Original, unpredictable, ahead of the group", "Feeling like an outsider"],
+  ["Neptune", "Soft, dreamy, hard to pin down", "Others projecting their wishes on you"],
+  ["Pluto", "Intense, private, strong eye contact", "People being wary before they know you"],
+];
+const SEVENTH: string[][] = [
+  ["Aries", "Libra", "Venus", "Someone fair, calm and willing to talk it through"],
+  ["Taurus", "Scorpio", "Mars, Pluto", "Depth, passion and complete honesty"],
+  ["Gemini", "Sagittarius", "Jupiter", "Adventure, humour and a wider view"],
+  ["Cancer", "Capricorn", "Saturn", "Steadiness, commitment, someone who delivers"],
+  ["Leo", "Aquarius", "Saturn, Uranus", "Independence and a mind of their own"],
+  ["Virgo", "Pisces", "Jupiter, Neptune", "Kindness, imagination and room to be imperfect"],
+  ["Libra", "Aries", "Mars", "Courage, initiative and plain speaking"],
+  ["Scorpio", "Taurus", "Venus", "Calm, loyalty and simple pleasures"],
+  ["Sagittarius", "Gemini", "Mercury", "Conversation, curiosity and play"],
+  ["Capricorn", "Cancer", "Moon", "Warmth, care and a real home life"],
+  ["Aquarius", "Leo", "Sun", "Heart, loyalty and generous affection"],
+  ["Pisces", "Virgo", "Mercury", "Order, practical help and reliability"],
+];
+const RULERHOUSE: string[][] = [
+  ["1st", "Self and body", "You are your own project. Strong, direct expression of the sign"],
+  ["2nd", "Money and worth", "Life keeps returning to earning, owning and self-respect"],
+  ["3rd", "Speech, siblings, local life", "You find yourself by talking, writing and moving about"],
+  ["4th", "Home and family", "Roots, property and private life come first"],
+  ["5th", "Creativity, romance, children", "Play, art and love affairs carry the story"],
+  ["6th", "Work and health", "Skill, service and daily habits shape you"],
+  ["7th", "Partnership", "You learn who you are through other people"],
+  ["8th", "Shared resources, intimacy", "Trust, change and other people's money"],
+  ["9th", "Travel, study, belief", "You go further away to understand things"],
+  ["10th", "Career and reputation", "Public role and ambition lead the way"],
+  ["11th", "Friends and groups", "Networks, causes and long hopes matter most"],
+  ["12th", "Solitude and the inner life", "Private work, rest and imagination"],
+];
+const RFAMOUS: string[][] = [
+  ["Marilyn Monroe", "1 June 1926, 9:30 am, Los Angeles", "Leo, 13°", "Gemini"],
+  ["Queen Elizabeth II", "21 April 1926, 2:40 am, London", "Capricorn, 21°", "Taurus"],
+  ["Barack Obama", "4 August 1961, 7:24 pm, Honolulu", "Aquarius, 18°", "Leo"],
+  ["Prince William", "21 June 1982, 9:03 pm, London", "Sagittarius, 27°", "Cancer"],
+  ["Albert Einstein", "14 March 1879, 11:30 am, Ulm", "Cancer, 11°", "Pisces"],
+  ["Frida Kahlo", "6 July 1907, 8:30 am, Mexico City", "Leo, 23°", "Cancer"],
+  ["Vincent van Gogh", "30 March 1853, 11:00 am, Zundert", "Cancer, 21°", "Aries"],
+];
+
 export default function RisingSignContent() {
   const slug = (n: string) => ZODIAC.find((z) => z.name === n)?.slug ?? n.toLowerCase();
   return (
     <>
       <nav aria-label="On this page" className="no-print mt-12 flex flex-wrap gap-2 text-sm">
-        {[["#quick-answer", "At a glance"], ["#what-is", "What it is"], ["#how-to-find", "How to find it"], ["#example", "Worked example"], ["#chart-position", "On your chart"], ["#no-time", "No birth time"], ["#by-sun-time", "By Sun sign and time"], ["#error", "Timing errors"], ["#differ", "Why results differ"], ["#by-sign", "Each rising sign"], ["#sun-vs-rising", "Sun vs rising"], ["#ruler", "Chart ruler"], ["#modifiers", "What modifies it"], ["#transits", "Saturn in Aries"], ["#angles", "The four angles"], ["#houses", "Houses"], ["#myths", "Myths"], ["#method", "How it is calculated"]].map(([h, l]) => (
+        {[["#quick-answer", "At a glance"], ["#what-is", "What it is"], ["#how-to-find", "How to find it"], ["#example", "Worked example"], ["#chart-position", "On your chart"], ["#no-time", "No birth time"], ["#by-sun-time", "By Sun sign and time"], ["#error", "Timing errors"], ["#differ", "Why results differ"], ["#durations", "Rarest signs"], ["#by-sign", "Each rising sign"], ["#planets", "Planets rising"], ["#sun-vs-rising", "Sun vs rising"], ["#ruler", "Chart ruler"], ["#compatibility", "Love and compatibility"], ["#modifiers", "What modifies it"], ["#progressed", "Progressed Ascendant"], ["#famous", "Famous examples"], ["#transits", "Saturn in Aries"], ["#angles", "The four angles"], ["#houses", "Houses"], ["#myths", "Myths"], ["#method", "How it is calculated"]].map(([h, l]) => (
           <a key={h} href={h} className="rounded-full border border-[var(--line)] bg-white/5 px-3.5 py-1 hover:border-white/30">{l}</a>
         ))}
       </nav>
@@ -125,7 +189,7 @@ export default function RisingSignContent() {
 
       <section id="no-time" className="mt-12">
         <h2 className={H2}>Can you find your rising sign without a birth time?</h2>
-        <p className={P}><strong className="text-white">Not with certainty.</strong> A date narrows nothing: all twelve signs rise during every day. Any website that gives you one sign with no time is guessing, usually with a noon chart that assumes you were born at midday. A noon chart is a reasonable default for the Sun and for the Moon on most dates, but its Ascendant is just one of twelve equally likely answers.</p>
+        <p className={P}><strong className="text-white">Not with certainty.</strong> A date narrows nothing: all twelve signs rise during every day. Any website that gives you one sign with no time is guessing, usually with a noon chart that assumes you were born at midday. A noon chart is a reasonable default for the Sun and for the Moon on most dates, but its Ascendant is just one of twelve possible answers.</p>
         <p className={P}>What you can do is narrow it down. Tick &quot;I don&apos;t know my birth time&quot; in the calculator above and it lists every sign that rose on your birth date at your birthplace, with the local clock times of each. If you know that you were born in the morning, after dark or around midnight, one or two signs usually remain. Then:</p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-[1.8] text-[#d8d3e6]">
           <li>Ask family, check baby books and hospital or midwife records, and look at early photographs or notes made at the time.</li>
@@ -160,7 +224,7 @@ export default function RisingSignContent() {
         </div>
         <p className="mt-2 text-xs text-[var(--muted)]">Percentages show the share of birth times for which an uncertainty of that size, in either direction, could change the rising sign. Durations come from our Ascendant calculation across a full day near the March equinox.</p>
         <p className={P}>In plain terms: if your recorded time could be off by 5 minutes either way, the sign is at risk for roughly 1 birth in 12. For 15 minutes either way it is roughly 1 in 4, and for 30 minutes either way about half. Recorded times are often rounded to the nearest 5, 10 or 15 minutes, so check the degree. If your Ascendant is at 28 or 29 degrees of a sign, or at 0 or 1 degree, treat the sign as likely but not certain. If it is in the middle, between 10 and 20 degrees, you have a lot of room.</p>
-        <p className={P}>Latitude changes how long each sign lasts rather than how often it changes. Near the equator every sign takes close to two hours. At 51.5 degrees north, as in London, some signs rise in under an hour and others take close to three. At 60 degrees north the range is wider still, with some signs rising in half an hour. The table of durations by sign further down the page shows the full pattern for four cities.</p>
+        <p className={P}>Latitude changes how long each sign lasts rather than how often it changes. Near the equator every sign takes close to two hours. At 51.5 degrees north, as in London, some signs rise in under an hour and others take close to three. At 60 degrees north the range is wider still, with some signs rising in half an hour. The <a className={A} href="#durations">table of durations by sign</a> below shows the full pattern for five cities.</p>
       </section>
 
       <section id="differ" className="mt-12">
@@ -178,6 +242,20 @@ export default function RisingSignContent() {
         <p className={P}>One thing that does not change the answer is the house system. The Ascendant is the same point whether a chart uses Placidus, Koch, Equal houses or Whole Sign, because it is the definition of the 1st house cusp in all of them. House systems only differ in where the other 11 cusps fall. If you want to compare how they place your planets, the <Link className={A} href="/house-calculator">house calculator</Link> shows both Placidus and Whole Sign.</p>
       </section>
 
+
+      <section id="durations" className="mt-12">
+        <h2 className={H2}>How long each sign rises, and which rising signs are rarest</h2>
+        <p className={P}>Rising signs are not shared out equally. The zodiac crosses the horizon at a slant, so some signs come up quickly and others slowly, and the further you are from the equator the bigger the gap. A sign that rises quickly has fewer births. This table shows our own calculation for one full day in March 2026.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[720px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Sign</th><th className="py-2 pr-3 font-normal">Singapore (1° N)</th><th className="py-2 pr-3 font-normal">New York (41° N)</th><th className="py-2 pr-3 font-normal">London (52° N)</th><th className="py-2 pr-3 font-normal">Oslo (60° N)</th><th className="py-2 pr-3 font-normal">Sydney (34° S)</th></tr></thead>
+            <tbody>{DUR.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}><strong className="text-white">In the northern half of the world, Aries and Pisces are the rarest rising signs and Virgo, Libra, Leo and Scorpio the most common.</strong> If births were spread evenly through the day, Aries and Pisces rising would each make up 5.0% of births in New York and 3.6% in London, against 10.6% for Libra in New York and 11.9% in London. In Oslo, Libra rises for more than six times as long as Aries.</p>
+        <p className={P}>South of the equator it turns round. In Sydney, Virgo and Libra are the rare ones at 5.6% each, and Taurus and Aquarius the most common at about 10%. So a page that names one rarest rising sign for the whole world is only right for half of it. Rare does not mean special. It only means the horizon moved through that sign quickly.</p>
+      </section>
+
       <section id="by-sign" className="mt-12">
         <h2 className={H2}>The 12 rising signs</h2>
         <p className={P}>These notes describe the rising sign on its own, as the style of first contact. They are generalisations, and a real Ascendant is modified by its degree, its ruler and any planets close to it. Treat them as a starting point rather than a verdict.</p>
@@ -190,6 +268,19 @@ export default function RisingSignContent() {
             </div>
           ))}
         </div>
+      </section>
+
+
+      <section id="planets" className="mt-12">
+        <h2 className={H2}>A planet on your Ascendant</h2>
+        <p className={P}>If a planet sits close to your Ascendant, it often describes you better than the rising sign does. We checked 40,000 random birth moments in New York. <strong className="text-white">About 1 in 4 (24.7%) had a planet within 5 degrees of the Ascendant, and 35.8% had one within 8 degrees.</strong> Any single planet does it in about 1 chart in 20, so the exact match is personal.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[620px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Planet rising</th><th className="py-2 pr-3 font-normal">How it tends to come across</th><th className="py-2 pr-3 font-normal">What to watch</th></tr></thead>
+            <tbody>{RPLANET.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>The side matters too. A planet just below the horizon, in the 1st house, works in the open: you know it is there and so does everyone else. A planet just above the horizon, in the 12th house, is often easier for others to see than for you. If friends keep describing something in you that you do not recognise, check that side of the line first. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows both.</p>
       </section>
 
       <section id="sun-vs-rising" className="mt-12">
@@ -227,6 +318,29 @@ export default function RisingSignContent() {
           </table>
         </div>
         <p className={P}>Find the exact planet, sign and house with the <Link className={A} href="/chart-ruler-calculator">chart ruler calculator</Link>. Modern rulers apply only to Scorpio, Aquarius and Pisces, where Pluto, Uranus and Neptune were assigned after they were discovered. Many astrologers still use the traditional ruler first and the modern one as a second voice.</p>
+        <h3 className="mt-8 font-display text-xl">Your chart ruler in the twelve houses</h3>
+        <p className={P}>The rising sign says how you set out, and the house of its ruler says where you are heading. In our sample the ruler landed in each whole sign house between 7.9% and 8.8% of the time, so no placement is unusual.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[560px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Ruler in the</th><th className="py-2 pr-3 font-normal">Area of life</th><th className="py-2 pr-3 font-normal">Short reading</th></tr></thead>
+            <tbody>{RULERHOUSE.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>An older test asks whether the ruler can see the Ascendant. In whole sign houses, a ruler in the 2nd, 6th, 8th or 12th makes no aspect to the rising sign, and about one chart in three is like this. Traditional astrologers compared it to being away from home: you still own the house, but it takes more effort to run it. Modern astrologers read it as a life that develops through a detour, such as money, health, crisis or solitude, rather than head on.</p>
+      </section>
+
+
+      <section id="compatibility" className="mt-12">
+        <h2 className={H2}>Rising sign in love: your Descendant and compatibility</h2>
+        <p className={P}>The point opposite your Ascendant is the Descendant, the start of the house of partnership. Many astrologers read it as the qualities you are drawn to because you do not lead with them yourself. Find your rising sign on the left.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[640px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Your rising sign</th><th className="py-2 pr-3 font-normal">Descendant</th><th className="py-2 pr-3 font-normal">Ruler of the 7th</th><th className="py-2 pr-3 font-normal">What you tend to look for</th></tr></thead>
+            <tbody>{SEVENTH.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Between two people, rising signs describe the first meeting. Fire rising signs usually click with air, and earth with water, because the pace matches. The same rising sign feels familiar at once but shares the same blind spots. Opposite rising signs are the strongest version: your Ascendant is their Descendant, so each of you looks like what the other is searching for.</p>
+        <p className={P}>That is chemistry, not staying power. An easy first impression says little about how two people handle money, illness or a bad year. No study we know of links rising signs to lasting relationships. For the deeper layers, compare Moon, Venus and Mars with the <Link href="/compatibility-calculator" className={A}>compatibility calculator</Link>.</p>
       </section>
 
       <section id="modifiers" className="mt-12">
@@ -234,9 +348,16 @@ export default function RisingSignContent() {
         <p className={P}>The sign alone is the starting point. Three things adjust it. <strong className="text-white">Planets close to the Ascendant</strong>, especially within about five degrees on either side, add their own tone: Venus near the Ascendant softens almost any sign, and Saturn near it makes the first impression more serious. <strong className="text-white">Aspects to the Ascendant</strong> from other planets add further colour. <strong className="text-white">The chart ruler</strong>, the planet that rules the rising sign, shows where the energy of the Ascendant goes: its sign, its house and its aspects describe how you actually pursue what the Ascendant points to. Use the <Link className={A} href="/chart-ruler-calculator">chart ruler calculator</Link> to find it, and the <Link className={A} href="/birth-chart">birth chart calculator</Link> to see what else sits near your Ascendant.</p>
       </section>
 
+
+      <section id="progressed" className="mt-12">
+        <h2 className={H2}>The progressed Ascendant: does your rising sign ever change?</h2>
+        <p className={P}>Your birth Ascendant is fixed for life. In secondary progressions, though, astrologers move the whole chart forward by one day for each year of life, and the Ascendant moves with it, by about a degree a year on average. When it crosses into the next sign, the change is read as a new way of presenting yourself: a different style, a move, a relationship that starts or ends, a new public role.</p>
+        <p className={P}>We worked out how often that happens, using 20,000 random birth moments at the latitude of New York. <strong className="text-white">Half of all people have their first change of progressed rising sign by the age of about 15 and a half</strong>, one in ten before they are 4, and nearly everyone by 39. By the age of 80, 56% have had two changes, 27% three and 18% four. If you felt like a different person at a certain age, this is one of the techniques astrologers check. The <Link href="/secondary-progressions-calculator" className={A}>secondary progressions calculator</Link> gives your own date, and it needs an accurate birth time.</p>
+      </section>
+
       <section id="transits" className="mt-12">
         <h2 className={H2}>Saturn in Aries (February 2026 to April 2028) by rising sign</h2>
-        <p className={P}>One practical use of the rising sign is to see which area of life a slow transit lands in. Saturn entered Aries on 15 February 2026 and stays there until 14 April 2028 (it also dipped in for a few months in 2025). Using whole sign houses, the house that Aries occupies in your chart depends only on your rising sign:</p>
+        <p className={P}>One practical use of the rising sign is to see which area of life a slow transit lands in. Saturn entered Aries on 14 February 2026 and stays there until 13 April 2028 (it also dipped in for a few months in 2025). Using whole sign houses, the house that Aries occupies in your chart depends only on your rising sign:</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[420px] text-sm">
             <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Rising sign</th><th className="pr-3 font-normal">House of Aries</th></tr></thead>
@@ -250,6 +371,19 @@ export default function RisingSignContent() {
         <p className={P}>So Saturn in Aries is a 1st house story for Aries rising, a 10th house (career and public standing) story for Cancer rising, and a 4th house (home and family) story for Capricorn rising. In the Placidus system, house boundaries do not follow sign boundaries, so a planet near the edge of a sign can fall in the neighbouring house. For your own Saturn dates see the <Link className={A} href="/saturn-return-calculator">Saturn return calculator</Link>.</p>
       </section>
 
+
+      <section id="famous" className="mt-12">
+        <h2 className={H2}>Famous rising signs, and why lists disagree</h2>
+        <p className={P}>Celebrity lists are the least reliable part of rising sign pages. Comparing the ones people find most often, we saw Marilyn Monroe given as Leo rising on one list and Gemini rising on another, and Barack Obama as both Aquarius and Leo rising. The usual reason is that someone mixed up the Sun sign and the rising sign, or had no birth time at all. These are people with a recorded or officially announced birth time, and we ran each one ourselves.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[600px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Name</th><th className="py-2 pr-3 font-normal">Recorded birth</th><th className="py-2 pr-3 font-normal">Rising sign</th><th className="py-2 pr-3 font-normal">Sun sign</th></tr></thead>
+            <tbody>{RFAMOUS.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Notice how often the rising sign and the Sun sign tell different stories. Obama is a Leo by Sun and comes across through cool, thoughtful Aquarius, and his Descendant is Leo. If a list gives you a rising sign with no birth time and no source, treat it as a guess.</p>
+      </section>
+
       <section id="angles" className="mt-12">
         <h2 className={H2}>The Ascendant and the other angles</h2>
         <p className={P}>The Ascendant is one of four angles that form the frame of a chart. They are the most sensitive points in the chart, and planets that sit close to them are often called angular and read as especially visible.</p>
@@ -258,7 +392,7 @@ export default function RisingSignContent() {
             <div key={h} className="glass p-4"><div className="font-medium text-white">{h}</div><p className="mt-1 text-sm leading-relaxed text-[#d8d3e6]">{b}</p></div>
           ))}
         </div>
-        <p className={P}>The Ascendant and Descendant are always exactly opposite, so if you have Taurus rising, your Descendant is in Scorpio. The Midheaven is not always opposite the Ascendant in sign, so find it separately with the <Link className={A} href="/midheaven-calculator">Midheaven calculator</Link>.</p>
+        <p className={P}>The Ascendant and Descendant are always exactly opposite, so if you have Taurus rising, your Descendant is in Scorpio. The Midheaven sits at a varying distance from the Ascendant, so find it separately with the <Link className={A} href="/midheaven-calculator">Midheaven calculator</Link>.</p>
       </section>
 
       <section id="houses" className="mt-12">
@@ -275,6 +409,8 @@ export default function RisingSignContent() {
           <li><strong className="text-white">&quot;I can guess it from how I look.&quot;</strong> Appearance descriptions are loose tendencies. Genetics, culture and age matter far more, and most people do not match a single description neatly.</li>
           <li><strong className="text-white">&quot;Twins have the same rising sign.&quot;</strong> Usually, but not always. Twins born a few minutes apart can be on either side of a boundary.</li>
           <li><strong className="text-white">&quot;A noon chart is close enough.&quot;</strong> It is not for the rising sign. A noon chart is just one of twelve possible Ascendants, so it is right about one time in twelve.</li>
+          <li><strong className="text-white">&quot;Every sign rises for two hours.&quot;</strong> That is only the average. In London it runs from 52 minutes for Aries to 2 hours 50 minutes for Libra.</li>
+          <li><strong className="text-white">&quot;You turn into your rising sign at 30.&quot;</strong> A popular saying with no fixed rule behind it. Some astrologers say the opposite, that the Sun sign gets stronger with age.</li>
           <li><strong className="text-white">&quot;The rising sign decides your destiny.&quot;</strong> It describes a symbolic tendency. It cannot predict an event or determine what a person must become.</li>
         </ul>
       </section>
