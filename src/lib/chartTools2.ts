@@ -71,7 +71,7 @@ FOCUS_DEFS["/venus-sign"] = {
   ...FOCUS_DEFS["/venus-sign"],
   title: "Venus Sign Calculator: What's My Western Venus Sign?",
   h1: "Venus sign calculator: what's my Western Venus sign?",
-  description: "Find your Venus sign from your birth date and see how you love, what you need and who suits you. Free, with the real odds for every Sun sign.",
+  description: "Find your Venus sign from your birth date and see how you love, what you need and who suits you. Free, with aspects, houses and odds.",
   lead: "Your Venus sign shows how you love, what attracts you and what you enjoy. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
   short: { q: "What is my Venus sign?", a: "Your Venus sign is the zodiac sign Venus was in when you were born. It describes how you love, what attracts you and your taste. It is always your Sun sign or one of the two signs on either side, and only about 24% of people have it in the same sign as their Sun. Enter your birth date above to find yours." },
   sections: [],
@@ -89,9 +89,17 @@ FOCUS_DEFS["/venus-sign"] = {
     { q: "How often does Venus change sign?", a: "Every 23 to 27 days in most cases. When it is retrograde, it can stay in one sign for about four months, as it did in Leo from June to October 2023." },
     { q: "How often is a Venus return?", a: "The gap is about 10 months or about 13 months, depending on whether Venus turns retrograde in between." },
     { q: "Why does another website give me a different Venus sign?", a: "It may use a different zodiac. This page uses the tropical zodiac, the standard in Western astrology. A wrong time zone can also matter if Venus changed sign on your birthday." },
+    { q: "What does Venus rule in astrology?", a: "Love, beauty, pleasure, art, friendship and money. It rules the signs Taurus and Libra and is exalted in Pisces." },
+    { q: "Is the Venus sign or the Moon sign more important in a relationship?", a: "They cover different things. Venus describes attraction, affection and taste, which matter most at the start. The Moon describes emotional safety, which matters most when you live together." },
+    { q: "What do Venus aspects mean?", a: "They show which planets take part in how you love. Mars adds desire, Saturn adds caution and loyalty, Neptune adds romance. Between 28% and 31% of people have a major aspect from Venus to any one planet from Mars to Pluto." },
+    { q: "Can Venus square or trine the Sun in a birth chart?", a: "No. Venus is never more than about 47 degrees from the Sun, so the conjunction is the only major aspect they can form. Venus can also never square, trine or oppose Mercury at birth." },
+    { q: "What is an unaspected Venus?", a: "A Venus with no major aspect to the Sun, Moon or planets. About 6.7% of people have it. It is read as a love nature that runs on its own track and can be hard for others to read." },
+    { q: "What does Venus combust mean?", a: "Venus was within about 8.5 degrees of the Sun when you were born, which is true of about 1 person in 8. It is read as love and identity being closely tied. It does not mean you will be unlucky in love." },
+    { q: "Does a natal Venus retrograde ever turn direct?", a: "Yes, by secondary progression. For half of the people born with it this happens by the age of 22, and for all of them by 43." },
+    { q: "When is the next Venus retrograde?", a: "From 10 May to 22 June 2028, in Gemini. There is none in 2027. The last one ran from 3 October to 14 November 2026." },
     { q: "Is this Venus sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
   ],
-  related: ["/mars-sign", "/compatibility-calculator", "/juno-sign", "/moon-sign", "/natal-retrograde-calculator", "/birth-chart"],
+  related: ["/mars-sign", "/compatibility-calculator", "/mercury-sign", "/juno-sign", "/moon-sign", "/natal-retrograde-calculator", "/birth-chart"],
 };
 
 // Full-length Mars page: the long content lives in components/MarsSignContent.tsx.
