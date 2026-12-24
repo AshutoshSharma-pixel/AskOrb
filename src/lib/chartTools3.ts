@@ -452,6 +452,36 @@ WAVE3_DEFS["/pallas-sign"] = {
   related: ["/mercury-sign", "/mars-sign", "/ceres-sign", "/juno-sign", "/vesta-sign", "/birth-chart"],
 };
 
+// Full-length Vesta page: the long content lives in components/VestaSignContent.tsx.
+WAVE3_DEFS["/vesta-sign"] = {
+  ...WAVE3_DEFS["/vesta-sign"],
+  title: "Vesta Sign Calculator: Your Western Astrology Vesta Sign",
+  h1: "Vesta sign calculator: find your Western astrology Vesta sign",
+  description: "Find your Vesta sign and house from your birth date. See what you are devoted to, how you focus, how rare your sign is, and a table from 1960 to 2012.",
+  lead: "Your Vesta sign shows what you devote yourself to and how you concentrate. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Vesta sign?", a: "Your Vesta sign is the zodiac sign the asteroid Vesta was in when you were born. In Western astrology it describes devotion and focus: what you look after with care, and what you need in order to concentrate. Vesta usually stays in a sign for about two months, so you need your full birth date, including the year. Enter it above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Vesta sign?", a: "Enter your birth date in the calculator above. The year matters, because any birthday can have any of the 12 Vesta signs. If Vesta changed sign that day, the calculator shows the time of the change." },
+    { q: "What does Vesta mean in astrology?", a: "Vesta stands for devotion, focus, service and the things you hold sacred. The name comes from the Roman goddess of the hearth and its fire." },
+    { q: "What does my Vesta house mean?", a: "The house shows the area of life where your devotion is most visible, for example work in the 6th or 10th house and family in the 4th. You need a birth time and place to find it." },
+    { q: "Is Vesta my purpose in life?", a: "It is a clue, not an instruction. Vesta shows what you tend with care over time. Your Sun, Midheaven and North Node are also read for purpose." },
+    { q: "How is Vesta different from Saturn?", a: "Saturn is duty: you do it because you must. Vesta is devotion: you do it because it feels like yours to look after." },
+    { q: "Does Vesta mean celibacy?", a: "No. The idea comes from the Vestal Virgins of Rome. Today most astrologers read Vesta as focus, independence and choosing freely what you commit to." },
+    { q: "What is the rarest Vesta sign?", a: "Scorpio, with 6.5% of births between 1940 and 2019, followed by Capricorn at 7.0%. Gemini is the most common at 10.3%." },
+    { q: "How long does Vesta stay in a sign?", a: "The median is 69 days. A retrograde can stretch a stay to eight or nine months. The longest between 1940 and 2019 was 290 days." },
+    { q: "Do I need my birth time for my Vesta sign?", a: "Usually not. Vesta changes sign on only about one day in 90. You need a birth time and place for the house." },
+    { q: "What sign does Vesta rule?", a: "There is no agreed ruler. Virgo is the usual suggestion, and some astrologers add Scorpio." },
+    { q: "What does Vesta mean in synastry?", a: "It shows loyalty, shared purpose and the need for private time. About one random pair in eight has one person's Vesta within three degrees of the other's Sun, Moon, Venus or Mars." },
+    { q: "What does Vesta retrograde mean in a birth chart?", a: "About 18.2% of people have it. It is read as a private kind of devotion, or a calling that takes longer to find." },
+    { q: "When is Vesta retrograde?", a: "The last Vesta retrograde ran from 25 August to 28 November 2026. The next is from 15 December 2027 to 19 March 2028, in Leo." },
+    { q: "What sign is Vesta in now?", a: "Vesta is in Aries from 13 May 2026 to 16 February 2027, then in Taurus until 1 May 2027." },
+    { q: "What does the Vesta symbol look like?", a: "It shows a flame burning on an altar, often drawn as a V shape above a short base." },
+    { q: "Is this Vesta sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/ceres-sign", "/juno-sign", "/pallas-sign", "/moon-sign", "/midheaven-calculator", "/birth-chart"],
+};
+
 WAVE3_DEFS["/composite-chart-calculator"] = {
   ...WAVE3_DEFS["/composite-chart-calculator"],
   title: "Composite Chart Calculator: Western Relationship Chart",
