@@ -38,6 +38,7 @@ import CompatibilityContent from "@/components/CompatibilityContent";
 import CompositeContent from "@/components/CompositeContent";
 import MercuryRetroContent from "@/components/MercuryRetroContent";
 import RetroCalendarContent from "@/components/RetroCalendarContent";
+import MoonPhaseContent from "@/components/MoonPhaseContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -78,6 +79,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/composite-chart-calculator": () => <CompositeContent />,
   "/mercury-retrograde": () => <MercuryRetroContent />,
   "/retrograde-calendar": () => <RetroCalendarContent />,
+  "/moon-phase-calendar": () => <MoonPhaseContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.

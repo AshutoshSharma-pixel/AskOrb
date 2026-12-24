@@ -110,12 +110,17 @@ export function MoonPhasesWidget() {
   const ev = phasesBetween(now, 12);
   const full = ev.filter((e) => e.name === "Full Moon"), nw = ev.filter((e) => e.name === "New Moon");
   const NAME: Record<string, string> = { "Full Moon": "Full Moon", "New Moon": "New Moon" };
+  const COMMON: Record<string, string> = { "New Moon": "New Moon", "Waxing Crescent": "Waxing crescent", "First Quarter": "First quarter", "Waxing Gibbous": "Waxing gibbous", "Full Moon": "Full Moon", Disseminating: "Waning gibbous", "Last Quarter": "Last quarter", Balsamic: "Waning crescent" };
+  const USE: Record<string, string> = {
+    "New Moon": "choosing one intention and starting quietly", "Waxing Crescent": "taking a first small step", "First Quarter": "making a decision and dealing with the first obstacle", "Waxing Gibbous": "refining and practising",
+    "Full Moon": "seeing results, celebrating and being honest", Disseminating: "sharing what you learned and saying thank you", "Last Quarter": "cutting back and letting go", Balsamic: "finishing, tidying and resting",
+  };
   return (
     <div className="space-y-8">
       <section className="glass p-6" aria-label="Moon tonight">
         <div className="eyebrow">Moon today</div>
-        <div className="font-display mt-2 text-3xl">{sky.phase.name}, {sky.phase.illumination}% lit</div>
-        <p className="mt-2 text-sm text-[#d8d3e6]">The Moon is in {sky.moon.sign} at {sky.moon.deg}°. The next New Moon is {nw[0] ? `on ${dt(nw[0].at, true)} in ${nw[0].sign}` : "later"} and the next Full Moon is {full[0] ? `on ${dt(full[0].at, true)} in ${full[0].sign}` : "later"}.</p>
+        <div className="font-display mt-2 text-3xl">{COMMON[sky.phase.name] ?? sky.phase.name}, {sky.phase.illumination}% lit</div>
+        <p className="mt-2 text-sm text-[#d8d3e6]">The Moon is in {sky.moon.sign} at {sky.moon.deg}°. The next New Moon is {nw[0] ? `on ${dt(nw[0].at, true)} in ${nw[0].sign}` : "later"} and the next Full Moon is {full[0] ? `on ${dt(full[0].at, true)} in ${full[0].sign}` : "later"}.{USE[sky.phase.name] ? ` This phase is traditionally used for ${USE[sky.phase.name]}.` : ""}</p>
       </section>
       {[["Full Moon dates", full], ["New Moon dates", nw]].map(([title, rows]) => (
         <section key={title as string} aria-label={title as string}>
