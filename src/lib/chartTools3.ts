@@ -422,6 +422,36 @@ WAVE3_DEFS["/juno-sign"] = {
   related: ["/venus-sign", "/compatibility-calculator", "/composite-chart-calculator", "/ceres-sign", "/vesta-sign", "/birth-chart"],
 };
 
+// Full-length Pallas page: the long content lives in components/PallasSignContent.tsx.
+WAVE3_DEFS["/pallas-sign"] = {
+  ...WAVE3_DEFS["/pallas-sign"],
+  title: "Pallas Sign Calculator: Your Western Astrology Pallas Sign",
+  h1: "Pallas sign calculator: find your Western Pallas Athena sign",
+  description: "Find your Pallas sign and house from your birth date. See how you solve problems, how rare your sign is, and a Pallas table from 1960 to 2012.",
+  lead: "Your Pallas Athena sign shows how you solve problems, plan and create. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Pallas sign?", a: "Your Pallas sign is the zodiac sign the asteroid Pallas was in when you were born. In Western astrology it describes how you recognise patterns, solve problems and use strategy. Pallas usually stays in a sign for two to three months, so you need your full birth date, including the year. Enter it above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Pallas sign?", a: "Enter your birth date in the calculator above. You need the year as well as the day, because any birthday can have any of the 12 Pallas signs. If Pallas changed sign that day, the calculator shows the time of the change." },
+    { q: "What does Pallas mean in astrology?", a: "Pallas stands for strategy, pattern recognition, craft and fair judgment. It shows how you work out a solution when the obvious one does not work." },
+    { q: "Is Pallas the same as Pallas Athena?", a: "Yes. The asteroid is officially called 2 Pallas. Astrologers often say Pallas Athena or Pallas Athene, after the Greek goddess of wisdom." },
+    { q: "How is Pallas different from Mercury?", a: "Mercury describes how you think, speak and learn in general. Pallas is about strategy: seeing the pattern and choosing the move. Only 11% of people have both in the same sign." },
+    { q: "Does Pallas show how intelligent I am?", a: "No. It describes a style of problem solving, not an amount of intelligence. No sign is better than another." },
+    { q: "What is the rarest Pallas sign?", a: "Cancer, with 4.5% of births between 1940 and 2019, followed by Gemini at 4.8%. Aquarius is the most common at 13.1%." },
+    { q: "How long does Pallas stay in a sign?", a: "The median is 79 days, from about 53 days in Cancer to 103 in Aquarius. A retrograde can stretch a stay to eleven months, but it did not exceed a year between 1940 and 2019." },
+    { q: "Do I need my birth time for my Pallas sign?", a: "Usually not. Pallas changes sign on only about one day in 100. You need a birth time and place for the Pallas house." },
+    { q: "What sign does Pallas rule?", a: "There is no agreed ruler. Libra is suggested most often, followed by Aquarius, Leo and Virgo." },
+    { q: "What does Pallas say about my career?", a: "It shows which kind of problem holds your interest, for example people, systems, materials or ideas. For career direction, read it with your Midheaven and 10th house." },
+    { q: "What does Pallas mean in synastry?", a: "It shows how two people think together. Your Pallas on someone's Mercury is good for planning, and on their Sun it helps them use their strengths. About one random pair in nine has a close contact." },
+    { q: "What does Pallas retrograde mean in a birth chart?", a: "About 22.5% of people have it. It is read as an inward, unusual way of solving problems that can be hard to explain to others." },
+    { q: "When is Pallas retrograde in 2027?", a: "It is not. The last Pallas retrograde ended on 1 December 2026, and the next runs from 25 January to 2 May 2028." },
+    { q: "What sign is Pallas in now?", a: "Pallas is in Aries from 26 April 2026 to 8 March 2027. It then moves through Taurus, Gemini, Cancer, Leo and Virgo, and reaches Libra on 23 December 2027." },
+    { q: "What does the Pallas symbol look like?", a: "It is a spearhead, drawn as a diamond or triangle, on top of a cross. It stands for Athena's spear." },
+    { q: "Is this Pallas sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/mercury-sign", "/mars-sign", "/ceres-sign", "/juno-sign", "/vesta-sign", "/birth-chart"],
+};
+
 WAVE3_DEFS["/composite-chart-calculator"] = {
   ...WAVE3_DEFS["/composite-chart-calculator"],
   title: "Composite Chart Calculator: Western Relationship Chart",

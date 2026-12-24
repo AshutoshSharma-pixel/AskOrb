@@ -48,6 +48,7 @@ import MarsSignContent from "@/components/MarsSignContent";
 import MercurySignContent from "@/components/MercurySignContent";
 import CeresSignContent from "@/components/CeresSignContent";
 import JunoSignContent from "@/components/JunoSignContent";
+import PallasSignContent from "@/components/PallasSignContent";
 import AspectCalcContent from "@/components/AspectCalcContent";
 import HouseCalcContent from "@/components/HouseCalcContent";
 import ChartRulerContent from "@/components/ChartRulerContent";
@@ -98,6 +99,7 @@ const EXTRA: Record<string, () => ReactNode> = { "/saturn-return-calculator": ()
   "/mercury-sign": () => <MercurySignContent />,
   "/ceres-sign": () => <CeresSignContent />,
   "/juno-sign": () => <JunoSignContent />,
+  "/pallas-sign": () => <PallasSignContent />,
   "/big-3": () => <BigThreeContent /> };
 
 // Every calculator, grouped, linked from every calculator page so each one gets internal links from the whole set.
