@@ -290,3 +290,28 @@ export function planetReturns(birth: Date, planet: PlanetKey, minAge: number, ma
   return { natal: { sign: sg.sign, deg: sg.deg, min: sg.min, retro: pos(planet, birth).speed < 0 }, returns };
 }
 void swissHouses;
+
+// ---------- Live sky feed ----------
+/** Six-hourly positions for the next two weeks plus upcoming sign changes and phases, so the browser can show the exact current sky from a cached page. */
+export function skyFeed(now: Date) {
+  const H = 3600000, step = 6 * H, start = Math.floor((now.getTime() - DAY) / step) * step, count = 65;
+  const keys: PlanetKey[] = ["Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto", "Chiron", "North Node"];
+  const SLOW: Partial<Record<PlanetKey, number>> = { Jupiter: 1, Saturn: 1, Uranus: 2, Neptune: 2, Pluto: 2, Chiron: 1, "North Node": 1 };
+  const bodies = keys.map((key) => {
+    const lon = Array.from({ length: count }, (_, i) => Math.round(pos(key, new Date(start + i * step)).lon * 10000) / 10000);
+    const signAt = (t: number) => Math.floor(norm(pos(key, new Date(t)).lon) / 30);
+    const jump = SLOW[key] ? SLOW[key]! * DAY : step, want = key === "Moon" ? 7 : SLOW[key] ? 1 : 3;
+    const changes: { at: string; sign: SignName; retro: boolean }[] = [];
+    let t = now.getTime(), s = signAt(t);
+    for (const limit = t + 25 * 365 * DAY; changes.length < want && t < limit; t += jump) {
+      const n = signAt(t + jump);
+      if (n === s) continue;
+      const from = s, at = new Date(root(t, t + jump, (x) => (signAt(x) === from ? -1 : 1)));
+      changes.push({ at: at.toISOString(), sign: SIGNS[n], retro: key !== "North Node" && pos(key, at).speed < 0 });
+      s = n;
+    }
+    return { key: key as string, lon, changes };
+  });
+  const phases = phasesBetween(now, 2).map((p) => ({ name: p.name as string, at: p.at, sign: p.sign as string }));
+  return { start, step, bodies, phases };
+}

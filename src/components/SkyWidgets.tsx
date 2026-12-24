@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { retrogradePeriods, skyNow, pos, phasesBetween, voidOfCourse, eclipsesBetween, type PlanetKey } from "@/lib/astroTools";
+import { retrogradePeriods, skyNow, skyFeed, SIGN_LIST, pos, phasesBetween, voidOfCourse, eclipsesBetween, type PlanetKey } from "@/lib/astroTools";
 import { GLYPH, PHASE_TEXT } from "@/lib/chartReading";
 import { bySign } from "@/lib/zodiac";
 import VocNow, { LocalTime } from "@/components/VocNow";
+import LiveSky from "@/components/LiveSky";
 
 const dt = (iso: string, withTime = false) => new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", ...(withTime ? { hour: "2-digit", minute: "2-digit" } : {}), timeZone: "UTC" }) + (withTime ? " UTC" : "");
 const d0 = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
@@ -79,31 +80,8 @@ export function RetroCalendarWidget() {
 }
 
 export function SkyWidget() {
-  const s = skyNow(new Date());
-  const moonSign = bySign(s.moon.sign);
-  return (
-    <div className="space-y-8">
-      <section className="glass p-6" aria-label="Moon today">
-        <div className="eyebrow">Moon today</div>
-        <div className="font-display mt-2 text-3xl"><span aria-hidden>{moonSign.glyph}</span> Moon in {s.moon.sign}</div>
-        <p className="mt-2 text-sm text-[#d8d3e6]">{s.moon.deg}°{String(s.moon.min).padStart(2, "0")}′. It moves into the next sign on {dt(s.nextMoonSign, true)}. Phase: <strong>{s.phase.name}</strong>, {s.phase.illumination}% lit. People born under this phase are described as {PHASE_TEXT[s.phase.name]}.</p>
-        <ul className="mt-4 grid gap-2 text-sm sm:grid-cols-2">{s.phases.map((p) => <li key={p.name}><strong>{p.name}</strong>: {dt(p.at, true)}</li>)}</ul>
-      </section>
-      <section aria-label="Planet positions">
-        <h2 className="font-display text-2xl sm:text-3xl">Planet positions right now</h2>
-        <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[420px] text-sm">
-            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Body</th><th className="pr-3 font-normal">Sign</th><th className="pr-3 font-normal">Position</th><th className="font-normal">Motion</th></tr></thead>
-            <tbody>{s.bodies.map((b) => (
-              <tr key={b.key} className="border-t border-white/10"><td className="py-2 pr-3"><span className="mr-1 text-[var(--gold)]" aria-hidden>{GLYPH[b.key]}</span>{b.key}</td>
-                <td className="pr-3"><Link className="underline-offset-4 hover:underline" href={`/astrology/${bySign(b.sign).slug}`}>{b.sign}</Link></td>
-                <td className="pr-3">{b.deg}°{String(b.min).padStart(2, "0")}′</td><td className="text-[var(--muted)]">{b.retro ? "Retrograde ℞" : b.retro === false ? "Direct" : "-"}</td></tr>))}</tbody>
-          </table>
-        </div>
-        <p className="mt-2 text-xs text-[var(--muted)]">Updated hourly. Times in UTC. Tropical zodiac. Calculated with the Swiss Ephemeris.</p>
-      </section>
-    </div>
-  );
+  const now = new Date(), feed = skyFeed(now);
+  return <LiveSky serverNow={now.getTime()} feed={{ ...feed, signs: [...SIGN_LIST], slugs: SIGN_LIST.map((x) => bySign(x).slug), bodies: feed.bodies.map((b) => ({ ...b, glyph: GLYPH[b.key] ?? "" })) }} />;
 }
 
 export function MoonPhasesWidget() {
