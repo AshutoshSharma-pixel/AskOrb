@@ -270,7 +270,7 @@ export default function CompatibilityContent() {
             <tbody>{HARD.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
-        <p className={P}>Before you worry, look at how common they are. <strong className="text-white">96.1% of our random pairs had at least one of these twelve, and the typical pair had three.</strong> Pairs with five or more averaged the same overall score, 67.5 rounded, as pairs with two or fewer. A list of difficult aspects with no numbers beside it will frighten almost everyone who reads it.</p>
+        <p className={P}>Before you worry, look at how common they are. <strong className="text-white">96.1% of our random pairs had at least one of these twelve, and the typical pair had three.</strong> Pairs with five or six of them averaged the same overall score, 67.5, as pairs with two or fewer. A list of difficult aspects with no numbers beside it will frighten almost everyone who reads it.</p>
         <p className={P}><strong className="text-white">A chart cannot tell you whether someone is safe.</strong> Some articles link certain aspects with control or violence. There is no evidence for that, and the reverse is just as risky: no good aspect excuses bad behaviour. If a partner frightens you, controls your money or cuts you off from people, take that as the red flag and talk to someone you trust or a local support service.</p>
       </section>
 
@@ -399,7 +399,7 @@ export default function CompatibilityContent() {
         <p className={P}>Queen Elizabeth II (born 21 April 1926, 2:40 am, London) and Prince Philip (born 10 June 1921, recorded as 9:46 pm, Corfu) were married from 1947 until his death in 2021. We ran them through this calculator.</p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-[1.8] text-[#d8d3e6]">
           <li><strong className="text-white">Overall score: 67.</strong> That is almost exactly the typical score for two strangers, 68.</li>
-          <li><strong className="text-white">Attraction 78 and commitment 74</strong> were the high points. <strong className="text-white">Emotional bond, 54,</strong> was the lowest, below the typical 62.</li>
+          <li><strong className="text-white">Attraction, 78,</strong> stood out against a typical 69. Commitment came to 74, just under the typical 76. <strong className="text-white">Emotional bond, 54,</strong> was the lowest, below the typical 62.</li>
           <li><strong className="text-white">Both Moons are in Leo,</strong> in each other&apos;s 7th house, the area of partnership. Only 7.4% of our pairs have a personal planet in the 7th both ways.</li>
           <li><strong className="text-white">Both have Capricorn Rising:</strong> duty and composure as a shared public manner.</li>
           <li><strong className="text-white">The hard part is real too.</strong> Her Saturn squares his Moon within about 2 degrees, the classic picture of feelings kept in check, and her Mars opposes his Moon.</li>
@@ -409,11 +409,12 @@ export default function CompatibilityContent() {
 
       <section id="studies">
         <h2 className={H2}>Does astrological compatibility work? What studies found</h2>
-        <p className={P}>Three large checks have been made on real marriages, and none found an effect. All of them tested Sun signs.</p>
+        <p className={P}>Researchers have checked real marriage records several times. All four studies below tested Sun signs. Three found no reliable effect, and the fourth found a tiny one that its authors put down to belief.</p>
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-[1.8] text-[#d8d3e6]">
-          <li><strong className="text-white">Michigan, 1971.</strong> The psychologist Bernard Silverman compared marriage and divorce records with the matches two astrologers recommended. The predictions did not fit the data.</li>
+          <li><strong className="text-white">Michigan, 1971.</strong> The psychologist Bernard Silverman compared marriage and divorce records with astrologers&apos; ideas about which signs suit each other. The predictions did not fit the records.</li>
           <li><strong className="text-white">England and Wales, 2007.</strong> David Voas used the 2001 census, with about ten million married couples. No combination of signs was more common than chance would give. <a href="https://www.manchester.ac.uk/discover/news/love-not-in-the-stars/" className={A} target="_blank" rel="noopener noreferrer">University of Manchester summary</a>.</li>
           <li><strong className="text-white">Sweden, 2020.</strong> Jonas Helgertz and Kirk Scott followed roughly 66,000 marriages between 1968 and 2001. Couples with supposedly good signs were not more likely to marry, and there was no consistent difference in divorce. <a href="https://doi.org/10.1186/s41118-020-00103-5" className={A} target="_blank" rel="noopener noreferrer">Read the paper in Genus</a>.</li>
+          <li><strong className="text-white">Spain, 2019.</strong> A working paper by Cornaglia, Oppedisano and Prummer found that couples with matching signs married about one percent more often. The authors explain it by people believing in astrology, not by the stars.</li>
         </ul>
         <p className={P}>This fits what we see from the inside: in our own scoring, Sun signs move the result by less than four points. The full chart comparison on this page has not been tested in the same way, as far as we know, so we make no claim that it predicts anything. What it can do is give two people a list of specific things to talk about.</p>
       </section>
