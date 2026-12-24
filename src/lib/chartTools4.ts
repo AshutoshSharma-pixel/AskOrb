@@ -11,8 +11,8 @@ const std = (extra: { q: string; a: string }[]) => [
 export const WAVE4_DEFS: Record<string, ToolPageDef> = {
   "/lunar-return-calculator": {
     path: "/lunar-return-calculator", mode: "none", widget: "lunar",
-    title: "Western Lunar Return Calculator: Monthly Moon Return Chart and Dates", h1: "Western lunar return calculator: your monthly Moon return chart", eyebrow: "Monthly forecast",
-    description: "Free tropical lunar return calculator. Get the exact date and time of your next 13 lunar returns, with the chart, rising sign and Moon house, plus data from 81,000 real returns.",
+    title: "Lunar Return Calculator: Western Moon Return Chart (Free)", h1: "Western lunar return calculator: your monthly Moon return chart", eyebrow: "Monthly forecast",
+    description: "Free tropical lunar return calculator. Get the exact date and time of your next 13 lunar returns, with the chart, rising sign and Moon house.",
     lead: "Your lunar return happens about every 27.3 days, when the Moon comes back to the exact degree it held at your birth. Enter your birth details to get the exact moments and the chart for each month.",
     short: { q: "What is a lunar return?", a: "A lunar return is the moment the transiting Moon returns to the exact zodiac degree it occupied when you were born, about every 27.3 days. Astrologers cast a chart for that moment and read its rising sign, Moon house and aspects as the emotional theme of the month ahead." },
     sections: [],
@@ -33,8 +33,8 @@ export const WAVE4_DEFS: Record<string, ToolPageDef> = {
 
   "/secondary-progressions-calculator": {
     path: "/secondary-progressions-calculator", mode: "none", widget: "progress",
-    title: "Western Secondary Progressions Calculator: Progressed Chart, Moon and Lunar Phase", h1: "Western secondary progressions calculator: your progressed chart, Moon and lunar phase", eyebrow: "Progressed chart",
-    description: "Free tropical secondary progressions calculator. See your progressed Sun, Moon, angles and lunar phase for any date, progressed aspects and sign changes, with data from 1,200 charts.",
+    title: "Progressed Chart Calculator: Western Secondary Progressions", h1: "Western secondary progressions calculator: your progressed chart, Moon and lunar phase", eyebrow: "Progressed chart",
+    description: "Free tropical progressed chart calculator. See your progressed Sun, Moon, angles and lunar phase for any date, with aspects and sign changes.",
     lead: "Secondary progressions show how your chart develops over the years. Enter your birth details and a date to see your progressed Sun, Moon and planets, the aspects they make to your natal chart, and when they change sign.",
     short: { q: "What are secondary progressions?", a: "Secondary progressions move your birth chart forward using a day-for-a-year rule: the sky on the 30th day after your birth is read as your chart at age 30. The progressed Moon changes sign about every 2 to 2.5 years and the progressed Sun about every 30, and astrologers read them as chapters of inner development." },
     sections: [],
@@ -54,8 +54,8 @@ export const WAVE4_DEFS: Record<string, ToolPageDef> = {
   },
 
   "/aspect-calculator": {
-    path: "/aspect-calculator", mode: "aspects", title: "Western Natal Aspect Calculator: Birth Chart Aspects, Orbs and Grid", h1: "Western natal aspect calculator: your birth chart aspects, orbs and grid", eyebrow: "Natal aspects",
-    description: "Free Western aspect calculator. See every major aspect in your birth chart with exact orbs, an aspect grid, applying or separating motion, and how your count compares with 20,000 real charts.",
+    path: "/aspect-calculator", mode: "aspects", title: "Aspect Calculator: Western Birth Chart Aspects and Orbs", h1: "Western natal aspect calculator: your birth chart aspects, orbs and grid", eyebrow: "Natal aspects",
+    description: "Free Western aspect calculator. See every major aspect in your birth chart with exact orbs, an aspect grid and applying or separating motion.",
     lead: "Aspects are the angles between the planets in your chart. Enter your birth details to see every conjunction, sextile, square, trine and opposition in a grid and a sorted list with exact orbs, then compare your chart with a large sample.",
     short: { q: "What is an aspect in astrology?", a: "An aspect is the angle between two planets or points in a chart. The five major aspects are the conjunction (0 degrees), sextile (60), square (90), trine (120) and opposition (180). The smaller the orb, the distance from the exact angle, the stronger the aspect. A typical chart has about 11 major aspects between the ten planets." },
     sections: [],
@@ -77,8 +77,8 @@ export const WAVE4_DEFS: Record<string, ToolPageDef> = {
   },
 
   "/house-calculator": {
-    path: "/house-calculator", mode: "houses", title: "Western House Calculator: Your 12 Houses in Placidus or Whole Sign", h1: "Western house calculator: your 12 houses in Placidus or Whole Sign", eyebrow: "Houses",
-    description: "Free Western astrology house calculator. Find your 12 houses, cusps and planets in each house, and compare Placidus with Whole Sign for your exact birth time and city.",
+    path: "/house-calculator", mode: "houses", title: "House Calculator: Your 12 Western Astrology Houses (Free)", h1: "Western house calculator: your 12 houses in Placidus or Whole Sign", eyebrow: "Houses",
+    description: "Free Western astrology house calculator. Find your 12 houses, cusps and planets in each, and compare Placidus with Whole Sign for your birth time.",
     lead: "Houses show which area of life each part of your chart speaks to. Enter your birth date, exact time and city to see your twelve tropical houses in Placidus or Whole Sign, and see which planets change house between the two.",
     short: { q: "What are the houses in Western astrology?", a: "The houses divide your birth chart into twelve areas of life, such as money, home, relationships and career. They depend on your exact birth time and place, and on the house system used. In our test of random births, about 97% of charts at New York have at least one planet in a different house under Placidus than under Whole Sign." },
     sections: [],
@@ -101,8 +101,8 @@ export const WAVE4_DEFS: Record<string, ToolPageDef> = {
 
   "/astrocartography-calculator": {
     path: "/astrocartography-calculator", mode: "none", widget: "astromap",
-    title: "Western Astrocartography Calculator: Free Astro Map, Planet Lines and Relocation", h1: "Western astrocartography calculator: your astro map and planet lines", eyebrow: "Astro map",
-    description: "Free Western astrocartography calculator. Draw all 48 planet lines on a world map, see which cities sit near your Venus, Jupiter and Sun lines, with data from 3,000 charts.",
+    title: "Astrocartography Calculator: Free Western Astro Map", h1: "Western astrocartography calculator: your astro map and planet lines", eyebrow: "Astro map",
+    description: "Free Western astrocartography calculator. Draw all 48 planet lines on a world map and see which cities sit near your Venus, Jupiter and Sun lines.",
     lead: "Astrocartography maps where each planet was rising, setting, overhead or underfoot at the moment you were born. Enter your birth details to draw your lines on a world map, check any city and see the places that stand out for love, career and home.",
     short: { q: "What is astrocartography?", a: "Astrocartography is a Western astrology technique, popularised by Jim Lewis from the late 1970s, that maps where on Earth each planet in your birth chart sat on one of the four angles: rising (ASC), setting (DSC), overhead (MC) or underfoot (IC). A line near a place is read as a theme that place brings out in you. It is a symbolic tool, not a scientifically validated one." },
     sections: [],

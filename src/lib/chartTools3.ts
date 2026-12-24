@@ -150,7 +150,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/big-3", "/moon-sign", "/rising-sign", "/decan-calculator", "/birth-chart", "/chart-ruler-calculator", "/compatibility-calculator"],
   },
   "/chart-ruler-calculator": {
-    path: "/chart-ruler-calculator", mode: "ruler", title: "Western Chart Ruler Calculator: Ruling Planet, Sign and House", h1: "Western chart ruler calculator: your ruling planet, its sign and house", eyebrow: "Chart ruler",
+    path: "/chart-ruler-calculator", mode: "ruler", title: "Chart Ruler Calculator: Western Ruling Planet and House", h1: "Western chart ruler calculator: your ruling planet, its sign and house", eyebrow: "Chart ruler",
     description: "Find your chart ruler, the planet that rules your Rising sign, with its tropical sign, house, dignity and traditional and modern versions. Free, no sign-up.",
     lead: "Your chart ruler is the planet that rules your Rising sign. Enter your birth details to find it, see the sign and house it sits in, and read what that placement means.",
     short: { q: "What is my chart ruler?", a: "Your chart ruler is the planet that rules your Rising sign (Ascendant). Aries Rising has Mars, Taurus and Libra have Venus, Gemini and Virgo have Mercury, Cancer has the Moon, Leo has the Sun, Sagittarius has Jupiter and Capricorn has Saturn. Scorpio, Aquarius and Pisces Rising have two: Mars or Pluto, Saturn or Uranus, and Jupiter or Neptune. You need an exact birth time to know your Rising sign." },
@@ -172,8 +172,8 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/rising-sign", "/birth-chart", "/big-3", "/house-calculator", "/natal-retrograde-calculator", "/sun-sign-calculator", "/transit-calculator"],
   },
   "/element-balance-calculator": {
-    path: "/element-balance-calculator", mode: "elements", title: "Western Element Balance Calculator: What Is My Dominant Element? (Free)", h1: "Western element balance calculator: what is my dominant element?", eyebrow: "Elements",
-    description: "Free element calculator: count your planets in fire, earth, air and water and cardinal, fixed and mutable. Find your dominant and missing element, with data from 100,000 charts.",
+    path: "/element-balance-calculator", mode: "elements", title: "Element Calculator: Your Dominant Element, Western Chart", h1: "Western element balance calculator: what is my dominant element?", eyebrow: "Elements",
+    description: "Free element calculator: count your planets in fire, earth, air and water, find your dominant and missing element, and compare with 100,000 charts.",
     lead: "Enter your birth details to count your ten planets by element and modality in the Western tropical zodiac. You get your dominant element, any missing element and your modality balance, with real data on how common each result is.",
     short: { q: "What is my dominant element in astrology?", a: "Count your ten planets, the Sun through Pluto, by the element of their sign: fire (Aries, Leo, Sagittarius), earth (Taurus, Virgo, Capricorn), air (Gemini, Libra, Aquarius) and water (Cancer, Scorpio, Pisces). The element with the most planets is your dominant element, and one with none is a missing element. In our sample of 100,000 charts, 21% were missing an element and the Sun's element was the dominant one only 57% of the time." },
     sections: [],
@@ -194,7 +194,7 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/birth-chart", "/big-3", "/sun-sign-calculator", "/moon-sign", "/rising-sign", "/decan-calculator", "/house-calculator", "/compatibility-calculator"],
   },
   "/natal-retrograde-calculator": {
-    path: "/natal-retrograde-calculator", mode: "retro", title: "Western Natal Retrograde Calculator: Which Planets Were Retrograde When I Was Born? (Free)", h1: "Western natal retrograde calculator: which planets were retrograde at my birth?", eyebrow: "Natal retrogrades",
+    path: "/natal-retrograde-calculator", mode: "retro", title: "Natal Retrograde Calculator: Western Birth Chart Planets", h1: "Western natal retrograde calculator: which planets were retrograde at my birth?", eyebrow: "Natal retrogrades",
     description: "Free natal retrograde calculator. See which planets were retrograde when you were born, with sign, house and meaning, plus real odds from 80 years of data.",
     lead: "Enter your birth details to see which planets were retrograde when you were born, in the Western tropical zodiac, with the sign, house and meaning of each and how common your result is.",
     short: { q: "Which planets were retrograde when I was born?", a: "A planet is retrograde in your birth chart if it appeared to move backward from Earth at your birth; charts mark it with Rx. The Sun and Moon never are. From 1950 to 2029, Mercury was retrograde on 19.2% of days, Venus 7.3% and Mars 9.6%, while Jupiter to Pluto were retrograde 30% to 44% of the time. The average chart has 2.3 retrograde planets, and 11% of people have none." },
@@ -234,8 +234,8 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/todays-sky", "/void-of-course-moon", "/moon-phase-calendar"],
   },
   "/vertex-calculator": {
-    path: "/vertex-calculator", mode: "focus", focus: "Vertex", title: "Western Vertex Sign Calculator (Astrology): Vertex, Anti-Vertex and House (Free)", h1: "Western Vertex calculator: find your astrology Vertex sign", eyebrow: "Vertex",
-    description: "Free astrology Vertex calculator in the tropical zodiac. Find your Vertex and Anti-Vertex sign, degree and house, planets on the axis and distance from the Descendant, with data from 105,000 charts.",
+    path: "/vertex-calculator", mode: "focus", focus: "Vertex", title: "Vertex Calculator: Your Western Astrology Vertex Sign", h1: "Western Vertex calculator: find your astrology Vertex sign", eyebrow: "Vertex",
+    description: "Free astrology Vertex calculator in the tropical zodiac. Find your Vertex and Anti-Vertex sign, degree and house, with data from 105,000 charts.",
     lead: "The Vertex is a point on the western side of your birth chart linked to encounters that feel fated. Enter your exact birth details to find your Vertex and Anti-Vertex sign, degree and house, and any planet sitting on the axis.",
     short: { q: "What is the Vertex in astrology?", a: "The Vertex is the point where the prime vertical crosses the ecliptic in the west of the chart. Astrologers read its sign and house as the kind of people and turning points that arrive from outside rather than by choice. It needs an exact birth time and place, and the Anti-Vertex sits exactly opposite." },
     sections: [],
@@ -256,8 +256,8 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/rising-sign", "/compatibility-calculator", "/house-calculator", "/birth-chart", "/part-of-fortune-calculator", "/midheaven-calculator", "/transit-calculator", "/composite-chart-calculator"],
   },
   "/part-of-fortune-calculator": {
-    path: "/part-of-fortune-calculator", mode: "focus", focus: "Part of Fortune", title: "Western Part of Fortune Calculator: Lot of Fortune Sign, House and Lot of Spirit (Free)", h1: "Western Part of Fortune calculator: find your Lot of Fortune", eyebrow: "Part of Fortune",
-    description: "Free tropical Part of Fortune calculator with the correct day or night formula. Get your Lot of Fortune sign, degree and house, its ruler and the Lot of Spirit, with data from 90,000 charts.",
+    path: "/part-of-fortune-calculator", mode: "focus", focus: "Part of Fortune", title: "Part of Fortune Calculator: Western Lot Sign and House", h1: "Western Part of Fortune calculator: find your Lot of Fortune", eyebrow: "Part of Fortune",
+    description: "Free tropical Part of Fortune calculator with the correct day or night formula. Get your Lot of Fortune sign, degree, house, ruler and Lot of Spirit.",
     lead: "The Part of Fortune is a calculated point astrologers have used for two thousand years. Enter your exact birth details to get its sign, degree and house, with the right formula for a day or night birth, its ruler and the Lot of Spirit.",
     short: { q: "What is the Part of Fortune?", a: "The Part of Fortune (Lot of Fortune) is a point found from the Ascendant, Sun and Moon. In a day chart it is Ascendant + Moon − Sun, and in a night chart Ascendant + Sun − Moon. Traditionally it stands for the body, health and material circumstances; its house shows where gains and well-being tend to gather." },
     sections: [],
@@ -314,8 +314,8 @@ export const WAVE3_DEFS: Record<string, ToolPageDef> = {
     related: ["/north-node-calculator", "/birth-chart", "/north-node-return-calculator"],
   },
   "/decan-calculator": {
-    path: "/decan-calculator", mode: "decans", title: "Western Decan Calculator: What Is My Decan? Sun, Moon and Rising Decans (Free)", h1: "Western decan calculator: what is my decan?", eyebrow: "Decans",
-    description: "Free tropical decan calculator. Find the decan and Chaldean decan ruler of your Sun, Moon, Rising sign and every planet, with decan dates for all 36 decans, triplicity rulers and Golden Dawn tarot cards.",
+    path: "/decan-calculator", mode: "decans", title: "Decan Calculator: What Is My Decan? Western Zodiac (Free)", h1: "Western decan calculator: what is my decan?", eyebrow: "Decans",
+    description: "Free tropical decan calculator. Find the decan and decan ruler of your Sun, Moon, Rising sign and every planet, with dates for all 36 decans.",
     lead: "Every zodiac sign splits into three decans of 10 degrees, each with its own ruling planet. Enter your birth details to find the decan and decan ruler of your Sun, Moon, Rising sign and every planet, in the Western tropical zodiac.",
     short: { q: "What is a decan in astrology?", a: "A decan is a 10-degree third of a zodiac sign: 0 to 9 degrees is the first decan, 10 to 19 the second and 20 to 29 the third, giving 36 decans in all. Each has a ruling planet that adds a second flavour to anything placed there. In the traditional Chaldean system the rulers follow the order of the seven classical planets, starting with Mars at 0 degrees Aries." },
     sections: [],
@@ -340,9 +340,9 @@ for (const a of ASTEROIDS) WAVE3_DEFS[a.path] = ast(a);
 for (const r of RETURNS) WAVE3_DEFS[r.path] = ret(r);
 WAVE3_DEFS["/composite-chart-calculator"] = {
   ...WAVE3_DEFS["/composite-chart-calculator"],
-  title: "Western Composite Chart Calculator: Relationship Chart Sun, Moon and Rising (Free)",
+  title: "Composite Chart Calculator: Western Relationship Chart",
   h1: "Western composite chart calculator: your relationship chart",
-  description: "Free composite chart calculator. Find your relationship's composite Sun, Moon and Rising sign from two birth charts, with corrected Mercury and Venus, house meanings and real data on how composites behave.",
+  description: "Free composite chart calculator. Find your relationship's composite Sun, Moon and Rising sign from two birth charts, with meanings by sign and house.",
   lead: "Enter two sets of birth details to see the composite chart of your relationship in the Western tropical zodiac: the midpoint of each pair of planets, read as the chart of the relationship itself, with the synastry links between you.",
   short: { q: "What is a composite chart?", a: "A composite chart takes the midpoint of each pair of planets in two birth charts and reads the result as the chart of the relationship. The composite Sun is its purpose, the Moon its emotional climate and the Rising sign how the couple comes across. In our test of 2,000 couples, 75.7% had a composite Sun in a sign neither partner has as their Sun sign." },
   sections: [],
@@ -365,9 +365,9 @@ WAVE3_DEFS["/composite-chart-calculator"] = {
 
 WAVE3_DEFS["/draconic-chart-calculator"] = {
   ...WAVE3_DEFS["/draconic-chart-calculator"],
-  title: "Western Draconic Chart Calculator: Free Soul Chart with Draconic Sun, Moon and Rising",
+  title: "Draconic Chart Calculator: Your Western Soul Chart (Free)",
   h1: "Western draconic chart calculator: your soul chart",
-  description: "Free draconic chart calculator. See your draconic Sun, Moon, Rising and every planet next to your tropical chart, with a birth date shift table and true vs mean node data.",
+  description: "Free draconic chart calculator. See your draconic Sun, Moon, Rising and every planet next to your tropical chart, with a birth date shift table.",
   lead: "Enter your birth details to see your draconic chart: your Western birth chart turned so your North Node sits at 0° Aries, with every draconic placement shown next to your normal tropical one.",
   short: { q: "What is a draconic chart?", a: "A draconic chart is your birth chart turned so the North Node sits at 0° Aries: every planet and angle moves back by the North Node's longitude, so signs change but aspects and houses stay the same. Astrologers read it as a soul chart beneath the personality. In our sample of 3,000 births only 9.8% had their draconic Sun in the same sign as their normal Sun." },
   sections: [],
@@ -390,9 +390,9 @@ WAVE3_DEFS["/draconic-chart-calculator"] = {
 
 WAVE3_DEFS["/north-node-return-calculator"] = {
   ...ret(RETURNS[2]),
-  title: "Western North Node Return Calculator: When Is My Nodal Return? Exact Dates (Free)",
+  title: "North Node Return Calculator: Western Nodal Return Dates",
   h1: "Western nodal return calculator: when is my North Node return?",
-  description: "Free nodal return calculator. Find the exact dates of every North Node return and reverse nodal return in your life, with true vs mean node data and meanings by house.",
+  description: "Free nodal return calculator. Find the exact dates of every North Node return in your life, with true vs mean node data and meanings by house.",
   lead: "Enter your birth date to find every nodal return in your life: the exact days the transiting North Node reaches your natal North Node degree in the Western tropical zodiac, using the true node.",
   short: { q: "When is my nodal return?", a: "Your nodal return is when the transiting North Node comes back to the exact degree it held at your birth. The nodes circle the zodiac in 18.6 years, so returns come at about 18.6, 37.2, 55.8, 74.4 and 93.1 years old, within about three months for everyone. 96% of returns are a single exact day. The reverse nodal return comes at about 9.3, 27.9, 46.6 and 65.2." },
   sections: [],
@@ -415,7 +415,7 @@ WAVE3_DEFS["/north-node-return-calculator"] = {
 
 WAVE3_DEFS["/chiron-return-calculator"] = {
   ...ret(RETURNS[1]),
-  title: "Western Chiron Return Calculator: When Is My Chiron Return? Exact Dates (Free)",
+  title: "Chiron Return Calculator: Exact Western Dates and Ages",
   h1: "Western Chiron return calculator: when is my Chiron return?",
   description: "Free Chiron return calculator. Find the exact dates of your Chiron return, including retrograde passes, with real ages by Chiron sign and meanings by house.",
   lead: "Enter your birth date to find every exact date of your Chiron return, when transiting Chiron reaches your natal Chiron degree in the Western tropical zodiac, including the extra passes when it turns retrograde.",
@@ -440,9 +440,9 @@ WAVE3_DEFS["/chiron-return-calculator"] = {
 
 WAVE3_DEFS["/jupiter-return-calculator"] = {
   ...ret(RETURNS[0]),
-  title: "Western Jupiter Return Calculator: When Is My Jupiter Return? Exact Dates (Free)",
+  title: "Jupiter Return Calculator: Exact Western Dates and Ages",
   h1: "Western Jupiter return calculator: when is my Jupiter return?",
-  description: "Free Jupiter return calculator. Find the exact dates of every Jupiter return in your life, including retrograde passes, with real return ages and meanings by house.",
+  description: "Free Jupiter return calculator. Find the exact dates of every Jupiter return in your life, with retrograde passes, real ages and meanings by house.",
   lead: "Enter your birth date to find every Jupiter return in your life: the exact days transiting Jupiter reaches your natal Jupiter degree, in the Western tropical zodiac, including the extra passes when it turns retrograde.",
   short: { q: "When is my Jupiter return?", a: "Your Jupiter return is when Jupiter comes back to the exact degree it held at your birth. Jupiter's cycle is 11.86 years, so returns fall at about 11.7, 23.6, 35.6, 47.5, 59.3, 71.1 and 82.8 years old, a little earlier each time than the 12, 24, 36 usually quoted. About 3 returns in 10 have three exact dates because Jupiter turns retrograde on your degree." },
   sections: [],

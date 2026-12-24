@@ -24,12 +24,12 @@ const FOCUS: Focus[] = [
     motion: "The Nodes move backward through the zodiac and take about 18.6 years to complete a cycle, spending about a year and a half in each sign. Your South Node is always in the opposite sign. This calculator uses the True Node, which can differ from the Mean Node by up to about 1.5 degrees.",
     extra: "The North Node is a calculated point, not a planet: it marks where the Moon's orbit crosses the Sun's path.", related: ["/birth-chart", "/big-3", "/saturn-return-calculator"],
     faqExtra: [{ q: "What is my South Node?", a: "It is always the sign opposite your North Node. For example, North Node in Leo means South Node in Aquarius." }] },
-  { path: "/lilith-calculator", key: "Lilith", label: "Black Moon Lilith", title: "Black Moon Lilith Calculator: Find Your Lilith Sign (Free)", h1: "Black Moon Lilith calculator: find your Lilith sign", eyebrow: "Black Moon Lilith",
+  { path: "/lilith-calculator", key: "Lilith", label: "Black Moon Lilith", title: "Black Moon Lilith Calculator: Find Your Lilith Sign (Free)", h1: "Western Black Moon Lilith calculator: find your Lilith sign", eyebrow: "Black Moon Lilith",
     themes: "raw instinct, independence and the parts of you that resist being tamed",
     motion: "Black Moon Lilith is the Moon's mean apogee, the point in its orbit farthest from Earth. It moves through a sign in about nine months. There are several points called Lilith in astrology, and this calculator uses the Mean Black Moon Lilith, the most common one.",
     extra: "Lilith is a calculated point, not a planet or a body you can see.", related: ["/moon-sign", "/birth-chart", "/chiron-calculator"],
     faqExtra: [{ q: "Which Lilith does this use?", a: "The Mean Black Moon Lilith (mean lunar apogee). Other versions, such as the True or Osculating Lilith or the asteroid Lilith, give different positions." }] },
-  { path: "/chiron-calculator", key: "Chiron", label: "Chiron", title: "Chiron Sign Calculator: Find Your Chiron Sign (Free)", h1: "Chiron calculator: find your Chiron sign", eyebrow: "Chiron",
+  { path: "/chiron-calculator", key: "Chiron", label: "Chiron", title: "Chiron Sign Calculator: Find Your Chiron Sign (Free)", h1: "Western Chiron calculator: find your Chiron sign", eyebrow: "Chiron",
     themes: "an old sensitivity, often called the wounded healer, that can become a source of insight and care for others",
     motion: "Chiron takes about 50 years to orbit the Sun and spends anywhere from about a year and a half to eight years in a sign, so your Chiron sign is shared by many people born in the same years.",
     extra: "Chiron is a small body between Saturn and Uranus, discovered in 1977.", related: ["/birth-chart", "/saturn-return-calculator", "/lilith-calculator"],
@@ -69,8 +69,8 @@ export const FOCUS_DEFS: Record<string, ToolPageDef> = Object.fromEntries(FOCUS.
 // Full-length Chiron page: the long content lives in components/ChironContent.tsx.
 FOCUS_DEFS["/chiron-calculator"] = {
   ...FOCUS_DEFS["/chiron-calculator"],
-  title: "Chiron Calculator: Your Chiron Sign, House, Degree (Free)",
-  h1: "Chiron calculator: find your Chiron sign",
+  title: "Chiron Calculator: Your Western Chiron Sign and House",
+  h1: "Western Chiron calculator: find your Chiron sign",
   description: "Free Chiron calculator: find your Chiron sign, degree, house and retrograde status, plus sign dates for every birth year. Birth date only for the sign.",
   lead: "Find your Chiron sign, the exact degree, whether Chiron was retrograde and, with a birth time, your Chiron house. It is free, needs only a birth date for the sign and saves nothing.",
   short: { q: "What is my Chiron sign?", a: "Your Chiron sign is the zodiac sign Chiron occupied at your birth. Chiron, the wounded healer, spends from about two to nine years in a sign, so it follows your birth year closely. In December 2026 it is in Aries and moves into Taurus on 14 April 2027. Enter your birth date above for your exact sign, degree and retrograde status." },
@@ -101,8 +101,8 @@ FOCUS_DEFS["/chiron-calculator"] = {
 
 FOCUS_DEFS["/lilith-calculator"] = {
   ...FOCUS_DEFS["/lilith-calculator"],
-  title: "Black Moon Lilith Calculator: Your Lilith Sign and House (Free)",
-  h1: "Black Moon Lilith calculator: find your Lilith sign",
+  title: "Black Moon Lilith Calculator: Western Lilith Sign and House",
+  h1: "Western Black Moon Lilith calculator: find your Lilith sign",
   description: "Free Black Moon Lilith calculator: find your Lilith sign, degree and house, with sign dates for every birth year and Mean vs True explained. No sign-up.",
   lead: "Find your Black Moon Lilith sign and degree from your birth date, and your Lilith house with a birth time. It shows Mean Lilith by default with a switch to True Lilith, is free and saves nothing.",
   short: { q: "What is my Black Moon Lilith sign?", a: "Your Black Moon Lilith sign is the zodiac sign of the Moon's mean apogee at your birth. It changes sign about every nine months, so it follows your birth date closely. In December 2026 it is in Capricorn and moves into Aquarius on 11 June 2027. Enter your birth date above for your exact sign and degree." },
@@ -133,9 +133,9 @@ FOCUS_DEFS["/lilith-calculator"] = {
 
 FOCUS_DEFS["/north-node-calculator"] = {
   ...FOCUS_DEFS["/north-node-calculator"],
-  title: "North Node Calculator: Your North and South Node Sign and House (Free)",
-  h1: "North Node calculator: find your North and South Node",
-  description: "Free North Node calculator: find your North Node and South Node sign, degree and house, with sign dates for every birth year, True vs Mean Node and nodal return ages. No sign-up.",
+  title: "North Node Calculator: Western North Node Sign and House",
+  h1: "Western North Node calculator: find your North and South Node",
+  description: "Free North Node calculator: find your North and South Node sign, degree and house, with sign dates for every birth year and nodal return ages. No sign-up.",
   lead: "Find your North Node and South Node sign and degree from your birth date, and your node house with a birth time. It shows the True Node with a switch to the Mean Node, is free and saves nothing.",
   short: { q: "What is my North Node sign?", a: "Your North Node sign is the zodiac sign of the Moon's ascending node at your birth. It changes sign about every 18 months, so it follows your birth date closely. In December 2026 the True North Node is in Aquarius, with the South Node in Leo, until 26 March 2028. Enter your birth date above for your exact sign and degree." },
   sections: [
@@ -172,8 +172,8 @@ FOCUS_DEFS["/north-node-calculator"] = {
 export const MISC_DEFS: Record<string, ToolPageDef> = {
   "/compatibility-calculator": {
     path: "/compatibility-calculator", mode: "none", widget: "synastry",
-    title: "Western Compatibility Calculator: Birth Chart Synastry and Love Score (Free)", h1: "Western compatibility calculator: birth chart synastry", eyebrow: "Synastry",
-    description: "Free birth chart compatibility calculator. Compare two full charts, not just Sun signs, with scores for emotion, attraction, communication, commitment and destiny, real score benchmarks and the composite chart.",
+    title: "Birth Chart Compatibility Calculator: Western Synastry", h1: "Western compatibility calculator: birth chart synastry", eyebrow: "Synastry",
+    description: "Free birth chart compatibility calculator. Compare two full charts, not just Sun signs, with a love score, five area scores and your composite chart.",
     lead: "Enter two sets of birth details to compare the full charts in the Western tropical zodiac. You get an overall score, five area scores with the aspects behind each one, the strongest links between you and your composite Sun, Moon and Rising.",
     short: { q: "Are we compatible in astrology?", a: "Compatibility in astrology comes from synastry: the aspects between one person's planets and the other's, not just the two Sun signs. In our test of 1,500 random couples the typical score was 68, half fell between 64 and 71 and the top 10% reached 75 or more. Sun signs barely mattered: square Suns averaged 67.8 and trine Suns 67.5." },
     sections: [],
@@ -195,7 +195,7 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
   },
   "/saturn-return-calculator": {
     path: "/saturn-return-calculator", mode: "none", widget: "saturn",
-    title: "Saturn Return Calculator: Exact Dates and Ages (Free)", h1: "Saturn return calculator", eyebrow: "Saturn return",
+    title: "Saturn Return Calculator: Exact Western Dates and Ages", h1: "Western Saturn return calculator", eyebrow: "Saturn return",
     description: "Free Saturn return calculator: exact dates and ages of your first, second and third return, with every retrograde pass. Birth date only, no sign-up.",
     lead: "Enter your birth date to find the exact dates of your first, second and third Saturn return, including every retrograde pass and your age at each one. It is free, needs no birth time and saves nothing.",
     short: { q: "When is my Saturn return?", a: "Your first Saturn return falls when transiting Saturn comes back to its exact birth degree, at about age 28.4 to 30.4, and is felt from roughly 27 to 31. The second comes at 58.2 to 59.7 and the third at 87.3 to 88.8. Saturn sometimes crosses your degree three times because of its retrograde loop, so you may have one date or three. The calculator above lists every pass with your age." },
@@ -248,8 +248,8 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
   },
   "/transit-calculator": {
     path: "/transit-calculator", mode: "none", widget: "transits",
-    title: "Western Transit Chart Calculator: Today's Transits to Your Birth Chart", h1: "Western transit calculator: today's transits to your birth chart", eyebrow: "Transits",
-    description: "Free tropical transit chart calculator. See every planet aspecting your birth chart today or on any date, with orbs, houses and real data on how long transits last.",
+    title: "Transit Chart Calculator: Today's Western Transits (Free)", h1: "Western transit calculator: today's transits to your birth chart", eyebrow: "Transits",
+    description: "Free tropical transit chart calculator. See every planet aspecting your birth chart today or on any date, with orbs, houses and how long transits last.",
     lead: "Transits compare where the planets are in the sky with your birth chart. Enter your birth details to see what is active today, or pick any date between 1900 and 2100.",
     short: { q: "What is a transit in astrology?", a: "A transit is the current position of a planet compared with your birth chart. When a moving planet forms an aspect to one of your natal planets or angles, astrologers say it is activating that part of your chart. Slow planets set themes that last months or years, and fast planets act as short triggers." },
     sections: [],
@@ -271,8 +271,8 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
   },
   "/mercury-retrograde": {
     path: "/mercury-retrograde", mode: "none", widget: "retro-mercury",
-    title: "Is Mercury Retrograde Right Now? Western Dates 2026 to 2031 and Shadow Periods", h1: "Is Mercury retrograde right now? Western dates and shadow periods", eyebrow: "Mercury retrograde",
-    description: "See if Mercury is retrograde today, updated hourly. Exact Mercury retrograde 2027 dates and every one to 2031, with shadow periods, cazimi, signs and rising sign houses.",
+    title: "Is Mercury Retrograde Right Now? Western Dates 2026 to 2031", h1: "Is Mercury retrograde right now? Western dates and shadow periods", eyebrow: "Mercury retrograde",
+    description: "See if Mercury is retrograde today, updated hourly. Exact Mercury retrograde 2027 dates and every one to 2031, with shadow periods, signs and degrees.",
     lead: "Today's status, updated every hour, and every Mercury retrograde with its exact dates, degrees and shadow periods in the Western tropical zodiac.",
     short: { q: "What is Mercury retrograde?", a: "Mercury retrograde is a period of about three weeks, three or four times a year, when Mercury appears to move backwards through the zodiac as seen from Earth. Astrologers link it with communication, travel and technology, and read it as a time to review and double-check. In 2027 it runs from 9 February to 3 March, 10 June to 4 July and 7 to 28 October." },
     sections: [],
@@ -333,9 +333,9 @@ export const MISC_DEFS: Record<string, ToolPageDef> = {
 // Full-length Midheaven page: the long content lives in components/MidheavenContent.tsx.
 FOCUS_DEFS["/midheaven-calculator"] = {
   ...FOCUS_DEFS["/midheaven-calculator"],
-  title: "Western Midheaven Calculator: Your MC Sign, Degree, Ruler and IC (Free)",
+  title: "Midheaven Calculator: Your Western MC Sign, Ruler and IC",
   h1: "Western Midheaven calculator: find your MC sign",
-  description: "Free tropical Midheaven calculator. Find your MC sign and degree, its ruler, house and IC, with data from 160,000 birth moments on MC vs 10th house and rising sign. No sign-up.",
+  description: "Free tropical Midheaven calculator. Find your MC sign and degree, its ruler, house and IC, with data from 160,000 birth moments. No sign-up.",
   lead: "Your Midheaven (MC) shows your public direction: career style, reputation and what you want to be known for. Enter your birth date, exact time and city to see your MC sign and degree, its ruler, its house and the IC opposite it.",
   short: { q: "What is my Midheaven sign?", a: "Your Midheaven sign is the zodiac sign on the MC, the degree of the zodiac that was culminating above your birthplace when you were born. Astrologers read it as your career style and public image. The MC spends about 1 hour 51 minutes to 2 hours 8 minutes in each sign, so it needs your exact birth time and place." },
   sections: [],

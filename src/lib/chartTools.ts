@@ -115,8 +115,8 @@ export const TOOLS: Record<string, ToolPageDef> = {
   },
   "/rising-sign": {
     path: "/rising-sign", mode: "rising", riseTable: true,
-    title: "Rising Sign Calculator: What's My Ascendant? (Free)",
-    h1: "Rising sign calculator: what's my Ascendant?",
+    title: "Rising Sign Calculator: What's My Western Ascendant?",
+    h1: "Western rising sign calculator: what's my Ascendant?",
     eyebrow: "Ascendant",
     description: "Free rising sign calculator. Find your Ascendant sign and degree from your birth time and place, or see every possible rising sign if you don't know your time.",
     lead: "Your rising sign (Ascendant) is the sign on the eastern horizon when you were born. Enter your birth date, time and city to find it, or tick unknown time to see every possibility.",
