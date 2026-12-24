@@ -66,6 +66,34 @@ export const FOCUS_DEFS: Record<string, ToolPageDef> = Object.fromEntries(FOCUS.
   return [f.path, def];
 }));
 
+// Full-length Venus page: the long content lives in components/VenusSignContent.tsx.
+FOCUS_DEFS["/venus-sign"] = {
+  ...FOCUS_DEFS["/venus-sign"],
+  title: "Venus Sign Calculator: What's My Western Venus Sign?",
+  h1: "Venus sign calculator: what's my Western Venus sign?",
+  description: "Find your Venus sign from your birth date and see how you love, what you need and who suits you. Free, with the real odds for every Sun sign.",
+  lead: "Your Venus sign shows how you love, what attracts you and what you enjoy. Enter your birth date to find the sign and exact degree. Add a time and city to see the house.",
+  short: { q: "What is my Venus sign?", a: "Your Venus sign is the zodiac sign Venus was in when you were born. It describes how you love, what attracts you and your taste. It is always your Sun sign or one of the two signs on either side, and only about 24% of people have it in the same sign as their Sun. Enter your birth date above to find yours." },
+  sections: [],
+  faq: [
+    { q: "How do I find my Venus sign?", a: "Enter your birth date in the calculator above. The sign needs only the date, because Venus usually stays in a sign for about 25 days. If it changed sign on your birthday, the calculator shows the time of the change." },
+    { q: "What does your Venus sign say about you?", a: "It shows how you give and receive affection, what kind of person attracts you, what you find beautiful and how you like to spend money." },
+    { q: "Can my Venus sign be different from my Sun sign?", a: "Yes, and it usually is. About 24% of people have both in the same sign, 58% have Venus one sign away and 18% have it two signs away. It can never be further." },
+    { q: "Do I need my birth time for my Venus sign?", a: "Almost never. Venus changes sign on about one day in 29. You need a birth time and place for the Venus house." },
+    { q: "What is the rarest Venus sign?", a: "Sagittarius, at about 7.0% of births between 1940 and 2019, closely followed by Pisces at 7.1%, and Taurus and Libra at 7.2% each. Aries is the most common at 9.9%." },
+    { q: "Which Venus signs are most compatible?", a: "Signs of the same element (fire, earth, air or water) get along most easily, followed by fire with air and earth with water. Half of all random pairs meet that test, so compare the full charts as well." },
+    { q: "What is the best sign for Venus?", a: "Traditionally Taurus and Libra, which Venus rules, and Pisces, where it is exalted. Aries, Scorpio and Virgo are considered harder, which means love takes a less obvious route and not that it fails." },
+    { q: "What does it mean to be born with Venus retrograde?", a: "About 7.2% of people are. Astrologers describe them as slow to trust, thoughtful about relationships and original in taste. It is a style and not a curse." },
+    { q: "What is the difference between Venus and Mars signs?", a: "Venus shows what you like and how you attract. Mars shows how you pursue it. When one person's Venus is in the same sign as the other's Mars, astrologers expect chemistry." },
+    { q: "Is my Venus sign my love language?", a: "They are related ideas, but there is no fixed list. Different sites give the same Venus sign different love languages. Read what your sign needs and compare it with your own experience." },
+    { q: "How often does Venus change sign?", a: "Every 23 to 27 days in most cases. When it is retrograde, it can stay in one sign for about four months, as it did in Leo from June to October 2023." },
+    { q: "How often is a Venus return?", a: "The gap is about 10 months or about 13 months, depending on whether Venus turns retrograde in between." },
+    { q: "Why does another website give me a different Venus sign?", a: "It may use a different zodiac. This page uses the tropical zodiac, the standard in Western astrology. A wrong time zone can also matter if Venus changed sign on your birthday." },
+    { q: "Is this Venus sign calculator free?", a: "Yes. No sign-up or email is needed, and your birth details are not saved to our database." },
+  ],
+  related: ["/mars-sign", "/compatibility-calculator", "/juno-sign", "/moon-sign", "/natal-retrograde-calculator", "/birth-chart"],
+};
+
 // Full-length Chiron page: the long content lives in components/ChironContent.tsx.
 FOCUS_DEFS["/chiron-calculator"] = {
   ...FOCUS_DEFS["/chiron-calculator"],
