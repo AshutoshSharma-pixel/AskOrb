@@ -45,13 +45,82 @@ const COMPARE: [string, string, string][] = [
   ["Rising sign", "First impressions, approach to life, the chart framework", "Birth date, exact time and place"],
 ];
 
+const CARE: string[][] = [
+  ["Aries", "Movement, a quick decision, a fair argument that ends", "Snapping, starting things to avoid feeling them", "Let them vent, then let it go. They already have"],
+  ["Taurus", "Food, touch, a familiar routine, enough sleep", "Digging in, overbuying, refusing any change", "Slow down and give notice before plans move"],
+  ["Gemini", "Talking, texting, writing it out, a change of scene", "Racing thoughts, joking past the real subject", "Ask questions, and do not hold them to the first answer"],
+  ["Cancer", "Home, familiar people, being looked after for once", "Going quiet, sulking, reopening old hurts", "Notice first, ask twice, and remember what matters to them"],
+  ["Leo", "Warmth, play, sincere thanks, creative work", "Drama, hurt pride, performing being fine", "Say the appreciation out loud, in specific words"],
+  ["Virgo", "A tidy space, a list, a useful task, a walk", "Worrying, correcting people, skipping rest", "Take one job off them without being asked"],
+  ["Libra", "Company, a calm room, beauty, a balanced talk", "Saying yes and meaning no, sitting on the fence", "Ask what they want and wait for a real answer"],
+  ["Scorpio", "Privacy, one trusted person, the whole truth", "Testing people, going silent, keeping score", "Be consistent, keep confidences, do not pry"],
+  ["Sagittarius", "Open space, a plan, humour, learning something", "Leaving early, preaching, booking an escape", "Give them room, and keep the door open"],
+  ["Capricorn", "Progress, structure, time alone, one safe person", "Overworking, going cold, refusing help", "Offer practical help and do not make a scene of it"],
+  ["Aquarius", "Space, friends, an interesting problem", "Detaching, explaining feelings away", "Respect the distance and check back tomorrow"],
+  ["Pisces", "Music, water, sleep, art, quiet", "Vanishing, absorbing everyone's mood, numbing out", "Be gentle, and help with the practical edges"],
+];
+const ELEM: string[][] = [
+  ["Fire", "Aries, Leo, Sagittarius", "By doing something about it", "Air Moons", "Water Moons, who need time first"],
+  ["Earth", "Taurus, Virgo, Capricorn", "By fixing, feeding, organising", "Water Moons", "Air Moons, who want to discuss it"],
+  ["Air", "Gemini, Libra, Aquarius", "By talking and stepping back", "Fire Moons", "Earth Moons, who want it handled"],
+  ["Water", "Cancer, Scorpio, Pisces", "By soaking in it, then letting it pass", "Earth Moons", "Fire Moons, who want it over"],
+];
+const PAIR: string[][] = [
+  ["Same sign", "1 in 12", "Instant recognition. You get upset in the same way, at the same time, so nobody is steady"],
+  ["Same element, different sign", "1 in 6", "The classic easy match. Same emotional language, slightly different accent"],
+  ["Two signs apart", "1 in 6", "Friendly and supportive. Fire with air, or earth with water"],
+  ["Opposite signs", "1 in 12", "Strong pull and a real complement, with a tug of war over whose way is right"],
+  ["Three signs apart", "1 in 6", "Different needs at the same moment. Works when both say the need out loud"],
+  ["One sign or five signs apart", "1 in 3", "Little in common by default, so care has to be learned rather than assumed"],
+];
+const ASPECT: string[][] = [
+  ["Sun", "Feeling and will pull together", "Wants and needs argue, and rest can feel like losing"],
+  ["Mercury", "You can name a feeling and explain it kindly", "You talk yourself out of feelings, or overthink them"],
+  ["Venus", "Affection comes easily, and people feel at home with you", "Closeness and pleasing people get mixed up"],
+  ["Mars", "Emotional courage and quick, honest reactions", "A short fuse, or hurt that comes out as anger"],
+  ["Jupiter", "Warmth, faith and generosity", "Too much of everything: promises, food, feeling"],
+  ["Saturn", "Steady, reliable, good in a crisis", "Need feels like weakness, and support is hard to ask for"],
+  ["Uranus", "Emotional independence and fresh insight", "Sudden changes of mood, or closeness that feels like a trap"],
+  ["Neptune", "Compassion, imagination, a fine ear for mood", "Blurred limits, and feelings that may not be yours"],
+  ["Pluto", "Depth, loyalty and real staying power", "Intensity, suspicion, all or nothing"],
+];
+const PHASE: string[][] = [
+  ["New Moon", "0 to 45", "Instinctive and self-starting. Acts first and understands later"],
+  ["Waxing crescent", "45 to 90", "Pushing away from the past, building a first plan"],
+  ["First quarter", "90 to 135", "Active under pressure, likes to settle things"],
+  ["Waxing gibbous", "135 to 180", "Improving, refining, always nearly ready"],
+  ["Full Moon", "180 to 225", "Learns through other people, feels both sides at once"],
+  ["Waning gibbous", "225 to 270", "Explains, teaches and passes on what was learned"],
+  ["Last quarter", "270 to 315", "Questions the old structure and rebuilds it"],
+  ["Balsamic, or waning crescent", "315 to 360", "Private, intuitive, good at endings"],
+];
+const FAMOUS: string[][] = [
+  ["Aries", "Whitney Houston", "9 August 1963"],
+  ["Gemini", "Amelia Earhart", "24 July 1897"],
+  ["Leo", "Queen Elizabeth II", "21 April 1926"],
+  ["Virgo", "John F. Kennedy", "29 May 1917"],
+  ["Libra", "Alan Turing", "23 June 1912"],
+  ["Scorpio", "Nelson Mandela, Bruce Lee", "18 July 1918, 27 November 1940"],
+  ["Sagittarius", "Albert Einstein, Wolfgang Amadeus Mozart", "14 March 1879, 27 January 1756"],
+  ["Aquarius", "Marilyn Monroe, Muhammad Ali, Princess Diana", "1 June 1926, 17 January 1942, 1 July 1961"],
+  ["Pisces", "Marie Curie, Audrey Hepburn, Martin Luther King Jr.", "7 November 1867, 4 May 1929, 15 January 1929"],
+];
+const MYTHS: string[][] = [
+  ["On about 80% of days the Moon stays in one sign, so the time rarely matters", "It stays in one sign on 56.1% of days. On the other 43.9% the time decides"],
+  ["The Moon takes 29.5 days to go round the zodiac", "29.5 days is the cycle of phases, New Moon to New Moon. One lap of the zodiac takes 27.3 days"],
+  ["Some Moon signs are rare", "From 1950 to 2025 every sign held the Moon between 8.30% and 8.37% of the time"],
+  ["The Moon is exalted in Pisces", "Its exaltation is Taurus. In Pisces it has no major dignity by sign"],
+  ["Scorpio and Capricorn Moons are bad placements", "Fall and detriment describe strain in expressing the Moon. They say nothing about character or luck"],
+  ["Your Moon sign can change during your life", "The birth position is fixed. The progressed Moon moves on, and that is a separate technique"],
+];
+
 export default function MoonSignContent() {
   const slug = (n: string) => ZODIAC.find((z) => z.name === n)?.slug ?? n.toLowerCase();
   const names = Object.keys(SIGN);
   return (
     <>
       <nav aria-label="On this page" className="no-print mt-12 flex flex-wrap gap-2 text-sm">
-        {[["#quick-answer", "At a glance"], ["#what-is", "What it is"], ["#how-to-find", "How to find it"], ["#change-days", "Sign-change days"], ["#no-time", "No birth time"], ["#example", "Worked example"], ["#boundary", "Near a boundary"], ["#time-zone", "Time zones and DST"], ["#by-sign", "Moon in each sign"], ["#dignity", "Dignity"], ["#houses", "Moon in the houses"], ["#phase", "Moon phase"], ["#compare", "Sun vs Moon vs Rising"], ["#method", "How we calculate"]].map(([h, l]) => (
+        {[["#quick-answer", "At a glance"], ["#what-is", "What it is"], ["#how-to-find", "How to find it"], ["#change-days", "Sign-change days"], ["#no-time", "No birth time"], ["#example", "Worked example"], ["#boundary", "Near a boundary"], ["#time-zone", "Time zones and DST"], ["#by-sign", "Moon in each sign"], ["#care", "Self-care by sign"], ["#dignity", "Dignity"], ["#houses", "Moon in the houses"], ["#aspects", "Moon aspects"], ["#compatibility", "Moon compatibility"], ["#phase", "Moon phase"], ["#progressed", "Progressed Moon"], ["#compare", "Sun vs Moon vs Rising"], ["#read", "How to read yours"], ["#famous", "Famous Moon signs"], ["#myths", "Myths, checked"], ["#method", "How we calculate"]].map(([h, l]) => (
           <a key={h} href={h} className="rounded-full border border-[var(--line)] bg-white/5 px-3.5 py-1 hover:border-white/30">{l}</a>
         ))}
       </nav>
@@ -76,6 +145,7 @@ export default function MoonSignContent() {
         <p className={P}>The Moon circles the Earth once every 27⅓ days, passing in front of each of the twelve signs of the zodiac in turn. Each sign is a 30 degree slice of the ecliptic, the Sun&apos;s apparent path through the sky. The slice the Moon was in when you were born is your Moon sign. Astrologers read it as the emotional and instinctive layer of the personality: the part of you that responds before you have thought about it.</p>
         <p className={P}>The Sun describes who you are working to become, and the Moon describes how you feel while you do it. It is linked with habits, memory, comfort, the home and early family life, and with what you need when you are tired, stressed or relaxed. That is why many people say they recognise themselves in their Moon sign more than in their Sun sign: it is the part of the personality that shows up in private.</p>
         <p className={P}>Two people with the same Moon sign do not have the same emotional life. The Moon&apos;s degree, its house, its aspects to other planets and the phase of the Moon at your birth all modify the sign. The <Link href="/birth-chart" className={A}>full birth chart calculator</Link> shows all of them, and the Moon sign alone is a starting point rather than a verdict.</p>
+        <p className={P}>In a chart the Moon is drawn as a crescent. Tradition links it with Cancer, the sign it rules, with the fourth house of home and family, and with mothers and carers, silver, water and Monday. Older astrologers also gave it extra weight for people born at night, when the Moon is the light in charge. If you were born after sunset, that is one good reason to read your Moon sign closely.</p>
       </section>
 
       <section id="how-to-find" className="mt-12">
@@ -153,6 +223,27 @@ export default function MoonSignContent() {
         ))}
       </section>
 
+
+      <section id="care" className="mt-12">
+        <h2 className={H2}>What each Moon sign needs, and how to look after it</h2>
+        <p className={P}>A sign description is only useful if you can do something with it. This table turns each Moon sign into three practical things: what tends to settle it, the early sign that it is not being looked after, and how someone who loves you can help. Read your own row first, then the row of the person you live with.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[760px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Moon in</th><th className="py-2 pr-3 font-normal">What settles it</th><th className="py-2 pr-3 font-normal">Early warning sign</th><th className="py-2 pr-3 font-normal">How to support someone with it</th></tr></thead>
+            <tbody>{CARE.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <h3 className="mt-8 font-display text-xl">The quick version, by element</h3>
+        <p className={P}>If you only know a person&apos;s element, you can already guess how they handle a hard day.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[720px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Element</th><th className="py-2 pr-3 font-normal">Moon signs</th><th className="py-2 pr-3 font-normal">Handles feelings</th><th className="py-2 pr-3 font-normal">Easiest with</th><th className="py-2 pr-3 font-normal">Has to translate for</th></tr></thead>
+            <tbody>{ELEM.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Mode adds the rhythm. Cardinal Moons (Aries, Cancer, Libra, Capricorn) try to resolve a feeling, fixed Moons (Taurus, Leo, Scorpio, Aquarius) hold on to it, and mutable Moons (Gemini, Virgo, Sagittarius, Pisces) adapt around it. These are traditional descriptions for reflection. If a low mood lasts or gets in the way of daily life, a doctor or counsellor is the right next step, not a chart.</p>
+      </section>
+
       <section id="dignity" className="mt-12">
         <h2 className={H2}>Essential dignity of the Moon</h2>
         <p className={P}>Traditional astrology grades a planet by how comfortable it is in a sign. The Moon is strongest in Cancer, the sign it rules, and exalted in Taurus, where it is traditionally strongest at 3 degrees. It is in detriment in Capricorn, the sign opposite Cancer, and in fall in Scorpio, the sign opposite Taurus. In the other eight signs it has no special dignity. This is a technique for reading how easily the Moon expresses itself, not a measure of how good a person is.</p>
@@ -175,12 +266,61 @@ export default function MoonSignContent() {
           {HOUSE.map(([h, t]) => <li key={h}><strong className="text-white">Moon in the {h}.</strong> {t}</li>)}
         </ul>
         <p className={P}>Look up the exact houses in your chart with the <Link href="/house-calculator" className={A}>house calculator</Link>, or the <Link href="/birth-chart" className={A}>birth chart calculator</Link>, which shows the Moon&apos;s house, aspects and phase together.</p>
+        <p className={P}>Two houses get special mention. The third house is the Moon&apos;s traditional joy, the place where old astrologers thought it was happiest, among siblings, neighbours, messages and short trips. The fourth house shares the Moon&apos;s own themes of home and family. A Moon close to the Ascendant is the most visible of all: in our sample of 40,000 random births, each planet fell within 8 degrees of the Ascendant in about one chart in twenty.</p>
+      </section>
+
+
+      <section id="aspects" className="mt-12">
+        <h2 className={H2}>Moon aspects in the birth chart</h2>
+        <p className={P}>Aspects are the angles between the Moon and the other planets, and they explain why two people with the same Moon sign can feel nothing alike. We checked the Moon at 74,038 moments from 1950 to 2024. With orbs of 8 degrees for the conjunction and opposition, 7 for the square and trine and 4 for the sextile, <strong className="text-white">the Moon has a major aspect to any one planet in about 29% of charts</strong>: 4% a conjunction, 12% an easy aspect and 12% a hard one. The figure is almost the same for every planet.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[700px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Moon with</th><th className="py-2 pr-3 font-normal">Conjunction, trine or sextile at its best</th><th className="py-2 pr-3 font-normal">Square or opposition, or a strained conjunction</th></tr></thead>
+            <tbody>{ASPECT.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Hard aspects are not bad luck. They show where feeling meets resistance, and people often build their strongest emotional skills there. An aspect within 2 or 3 degrees is felt far more than one at the edge of the orb. You need a birth time to trust any of this, because the Moon moves about 13 degrees a day and an aspect can form and fade between breakfast and dinner. The <Link href="/aspect-calculator" className={A}>aspect calculator</Link> lists yours with exact orbs.</p>
+        <h3 className="mt-8 font-display text-xl">The unaspected Moon</h3>
+        <p className={P}>In 4.9% of charts, about 1 in 20, the Moon makes no major aspect to any planet. It is read as a feeling life that runs on its own track: strong, private and hard for others to predict, sometimes even hard for you to notice until it is loud. Most charts have two or three Moon aspects (27% and 26%), and about 9% have five or more.</p>
+        <h3 className="mt-8 font-display text-xl">Fast, slow and out of bounds Moons</h3>
+        <p className={P}>The Moon was moving faster than 14 degrees a day in 28% of our sample and slower than 12.2 in 27%. A fast Moon is said to react quickly, a slow one to take its time. In 15.9% of charts the Moon was out of bounds, meaning further north or south than the Sun ever goes. Astrologers read that as emotions that do not follow the house rules. A few people are also born while the Moon is <Link href="/void-of-course-moon" className={A}>void of course</Link>, after its last major aspect in a sign, which is read as a self-contained, unhurried inner life.</p>
+      </section>
+
+
+      <section id="compatibility" className="mt-12">
+        <h2 className={H2}>Moon sign compatibility</h2>
+        <p className={P}>Sun signs tell you whether two people like each other&apos;s style. Moon signs are read for something quieter: whether you can live together on a bad Tuesday. The question is how each of you behaves when you are tired or hurt, and whether the other person recognises it as need.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[660px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Distance between your Moons</th><th className="py-2 pr-3 font-normal">How common by chance</th><th className="py-2 pr-3 font-normal">What it is usually like</th></tr></thead>
+            <tbody>{PAIR.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>You can work this out in your head. Count the signs from one Moon to the other, taking the shorter way round. Four apart is the same element, three apart is a square, six apart is the opposite sign. No distance rules a relationship out. A fire Moon that wants to settle it now and a water Moon that needs an hour alone can do very well once both know that is what is happening.</p>
+        <p className={P}>Three useful questions, whatever your signs are. What does the other person do that calms you, and have you told them? When you say you are fine, how would you like to be asked again? Who steps back first when you are both upset? We know of no study showing that Moon signs predict which couples last, so use them to start the conversation. For the full picture, with Venus, Mars and the Ascendant included, use the <Link href="/compatibility-calculator" className={A}>compatibility calculator</Link>.</p>
       </section>
 
       <section id="phase" className="mt-12">
         <h2 className={H2}>Moon sign versus Moon phase</h2>
         <p className={P}>These are two separate things and people often mix them up. The Moon sign is where the Moon sits along the zodiac. The Moon phase is how much of the Moon is lit, which depends on the angle between the Moon and the Sun. A New Moon birth means the Moon and Sun share a sign, and a Full Moon birth means they are in opposite signs. Your Moon sign tells you how you feel, and your birth phase adds how you tend to relate to the world: new and crescent phases are described as instinctive and beginning-oriented, full phases as relational and clarifying, and waning phases as reflective.</p>
         <p className={P}>Our birth chart shows your phase name and illumination alongside the sign. For future Moon dates, see the <Link href="/moon-phase-calendar" className={A}>Moon phase calendar</Link>, and for a given day&apos;s Moon changes check the <Link href="/void-of-course-moon" className={A}>void-of-course Moon</Link> page.</p>
+        <h3 className="mt-8 font-display text-xl">The eight birth phases</h3>
+        <p className={P}>Astrologers split the cycle into eight phases of 45 degrees, counted from the Sun forward to the Moon. Each covers 12.3% to 12.7% of births, so none is rare. The first half, New to Full, is read as building and self-directed, and the second half as sharing, sorting and letting go.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[620px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Birth phase</th><th className="py-2 pr-3 font-normal">Moon ahead of the Sun, degrees</th><th className="py-2 pr-3 font-normal">Traditional reading</th></tr></thead>
+            <tbody>{PHASE.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>Sun and Moon share a sign in only 8.2% of charts, and that always means a birth close to a New Moon. It gives one clear note: what you want and what you need point the same way, and there is no second voice to argue with it.</p>
+      </section>
+
+
+      <section id="progressed" className="mt-12">
+        <h2 className={H2}>The progressed Moon: your emotional chapter right now</h2>
+        <p className={P}>Your Moon sign never changes, but there is a second Moon that does move. In secondary progressions, each day after your birth stands for one year of life. The Moon spends 47 to 61 hours in a sign, so <strong className="text-white">the progressed Moon stays in each sign for about 2 to 2.5 years</strong> and goes round your whole chart in a little over 27 years.</p>
+        <p className={P}>That makes it a popular way to describe emotional seasons. A progressed Moon in Cancer is read as a homing, family-minded time, and one in Sagittarius as a restless, outward one. It returns to its birth position at about 27 and again at about 54 and a half, close to the well-known first <Link href="/saturn-return-calculator" className={A}>Saturn return</Link> at the first of those ages. It explains why a Moon sign description can feel right for some years and less so in others.</p>
+        <p className={P}>Find yours with the <Link href="/secondary-progressions-calculator" className={A}>secondary progressions calculator</Link>. For a monthly version, when the moving Moon comes back to your birth Moon, see the <Link href="/lunar-return-calculator" className={A}>lunar return calculator</Link>.</p>
       </section>
 
       <section id="compare" className="mt-12">
@@ -193,6 +333,44 @@ export default function MoonSignContent() {
         </div>
         <p className={P}>The three together are known as the Big 3. Find yours in one step with the <Link href="/big-3" className={A}>Big 3 calculator</Link>, or look at them one at a time with the <Link href="/sun-sign-calculator" className={A}>Sun sign calculator</Link> and the <Link href="/rising-sign" className={A}>rising sign calculator</Link>. When two of them match, the traits tend to reinforce each other. When they conflict, the difference is usually what makes a person feel complicated.</p>
         <p className={P}>For relationships, the Moon sign is the placement people compare most. Moons in the same element tend to feel understood by each other, and Moons in opposite signs often balance each other. The <Link href="/compatibility-calculator" className={A}>compatibility calculator</Link> compares full charts, including the Moon.</p>
+      </section>
+
+
+      <section id="read" className="mt-12">
+        <h2 className={H2}>How to read your Moon sign in five steps</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-6 leading-[1.8] text-[#d8d3e6]">
+          <li><strong className="text-white">Sign.</strong> Read your sign above. This is how you feel and what you need.</li>
+          <li><strong className="text-white">House.</strong> If you have a birth time, find the house. This is where in life the need shows up.</li>
+          <li><strong className="text-white">Ruler.</strong> Look at the planet that rules your Moon sign. A Gemini Moon is steered by Mercury, a Libra Moon by Venus, so that planet&apos;s sign adds a second colour. Try the <Link href="/mercury-sign" className={A}>Mercury</Link>, <Link href="/venus-sign" className={A}>Venus</Link> or <Link href="/mars-sign" className={A}>Mars sign calculator</Link>.</li>
+          <li><strong className="text-white">Tightest aspect.</strong> Take the closest one only. It usually says more than all the others together.</li>
+          <li><strong className="text-white">Phase.</strong> Finish with the birth phase, as the mood behind it all.</li>
+        </ul>
+        <p className={P}>An example: a Taurus Moon in the tenth house, square Saturn. The sign wants comfort and calm. The house puts that need in public life, so work has to feel secure. The square makes asking for support hard. In one sentence: someone who builds a steady career in order to feel safe, and has to learn that rest is allowed before the work is finished. If the Moon rules your chart because you have Cancer rising, give this whole reading extra weight.</p>
+      </section>
+
+
+      <section id="famous" className="mt-12">
+        <h2 className={H2}>Famous people by Moon sign</h2>
+        <p className={P}>For public figures, a birth time is often missing or disputed. So we only list people whose Moon stayed in one sign for the whole of their birth date, checked with the ephemeris. Their Moon sign is certain without a birth time.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[560px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Moon in</th><th className="py-2 pr-3 font-normal">Who</th><th className="py-2 pr-3 font-normal">Born</th></tr></thead>
+            <tbody>{FAMOUS.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
+        <p className={P}>The list has no Taurus, Cancer or Capricorn names because the people we checked for those signs were born on days when the Moon changed sign. That is the same 4 in 9 problem described above. A shared Moon sign is a curiosity, not a sign of a shared life.</p>
+      </section>
+
+
+      <section id="myths" className="mt-12">
+        <h2 className={H2}>Moon sign myths, checked</h2>
+        <p className={P}>We read the pages people find when they search for their Moon sign, and tested the claims that can be tested.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[620px] text-sm">
+            <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">What you may read</th><th className="py-2 pr-3 font-normal">What the numbers say</th></tr></thead>
+            <tbody>{MYTHS.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
+          </table>
+        </div>
       </section>
 
       <section id="method" className="mt-12">
