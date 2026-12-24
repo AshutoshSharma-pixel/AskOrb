@@ -209,15 +209,17 @@ export type EclipseRow = { kind: "Solar" | "Lunar"; type: string; at: string; si
 export function eclipsesBetween(fromYear: number, toYear: number): EclipseRow[] {
   const out: EclipseRow[] = [];
   const end = Date.UTC(toYear + 1, 0, 1);
+  // zodiac position at the exact New or Full Moon (the degree astrologers use), not at the eclipse peak
+  const exact = (peak: Date, angle: 0 | 180) => Astro.SearchMoonPhase(angle, new Date(peak.getTime() - DAY), 2)?.date ?? peak;
   let s = Astro.SearchGlobalSolarEclipse(new Date(Date.UTC(fromYear, 0, 1)));
   while (s.peak.date.getTime() < end) {
-    const sg = signOf(pos("Sun", s.peak.date).lon);
+    const sg = signOf(pos("Sun", exact(s.peak.date, 0)).lon);
     out.push({ kind: "Solar", type: ({ partial: "Partial", annular: "Annular", total: "Total", hybrid: "Hybrid" } as Record<string, string>)[s.kind] ?? s.kind, at: s.peak.date.toISOString(), sign: sg.sign, deg: sg.deg });
     s = Astro.NextGlobalSolarEclipse(s.peak);
   }
   let l = Astro.SearchLunarEclipse(new Date(Date.UTC(fromYear, 0, 1)));
   while (l.peak.date.getTime() < end) {
-    const sg = signOf(pos("Moon", l.peak.date).lon);
+    const sg = signOf(pos("Moon", exact(l.peak.date, 180)).lon);
     out.push({ kind: "Lunar", type: ({ penumbral: "Penumbral", partial: "Partial", total: "Total" } as Record<string, string>)[l.kind] ?? l.kind, at: l.peak.date.toISOString(), sign: sg.sign, deg: sg.deg });
     l = Astro.NextLunarEclipse(l.peak);
   }

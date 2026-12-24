@@ -167,19 +167,22 @@ export function VocWidget() {
 export function EclipseWidget() {
   const y = new Date().getUTCFullYear(), rows = eclipsesBetween(y, y + 3), nowMs = Date.now();
   const upcoming = rows.filter((r) => Date.parse(r.at) > nowMs);
+  const nextOf = (k: "Solar" | "Lunar") => upcoming.find((r) => r.kind === k);
+  const other = upcoming[0] && nextOf(upcoming[0].kind === "Solar" ? "Lunar" : "Solar");
+  const days = upcoming[0] ? Math.round((Date.parse(upcoming[0].at) - nowMs) / 86400000) : 0;
   return (
     <div className="space-y-8">
       <section className="glass p-6" aria-label="Next eclipse">
         <div className="eyebrow">Next eclipse</div>
         {upcoming[0] && <><div className="font-display mt-2 text-3xl">{upcoming[0].type} {upcoming[0].kind.toLowerCase()} eclipse</div>
-        <p className="mt-2 text-sm text-[#d8d3e6]">{dt(upcoming[0].at, true)}, at {upcoming[0].deg}° {upcoming[0].sign}.</p></>}
+        <p className="mt-2 text-sm text-[#d8d3e6]">{dt(upcoming[0].at, true)}, at {upcoming[0].deg}° {upcoming[0].sign}{days > 1 ? `, in ${days} days` : ""}.{other ? ` The next ${other.kind.toLowerCase()} eclipse is ${other.type.toLowerCase()}, on ${dt(other.at)} at ${other.deg}° ${other.sign}.` : ""}</p></>}
       </section>
       <section aria-label="Eclipse dates">
         <h2 className="font-display text-2xl sm:text-3xl">Eclipse dates, {y} to {y + 3}</h2>
         <div className="mt-4 overflow-x-auto"><table className="w-full min-w-[520px] text-sm">
           <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Date (peak, UTC)</th><th className="pr-3 font-normal">Eclipse</th><th className="font-normal">Zodiac position</th></tr></thead>
           <tbody>{rows.map((r) => <tr key={r.at} className={`border-t border-white/10 ${Date.parse(r.at) < nowMs ? "opacity-50" : ""}`}><td className="py-2 pr-3">{dt(r.at, true)}</td><td className="pr-3">{r.type} {r.kind.toLowerCase()}</td><td className="text-[var(--muted)]">{r.deg}° {r.sign}</td></tr>)}</tbody></table></div>
-        <p className="mt-2 text-xs text-[var(--muted)]">Eclipse type and peak time from astronomy-engine; zodiac positions from the Swiss Ephemeris, tropical zodiac. Whether an eclipse is visible depends on where you are.</p>
+        <p className="mt-2 text-xs text-[var(--muted)]">Eclipse type and peak time from astronomy-engine; zodiac positions at the exact New or Full Moon from the Swiss Ephemeris, tropical zodiac. Whether an eclipse is visible depends on where you are.</p>
       </section>
     </div>
   );
