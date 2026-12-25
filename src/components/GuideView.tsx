@@ -19,6 +19,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "will-my-ex-come-back-astrology": ["dream-about-your-ex", "dream-about-cheating", "dream-about-your-crush"],
     "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
     "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
+    "6th-house-astrology": ["recurring-dreams-meaning", "dream-about-teeth-falling-out", "dream-about-being-chased"],
     "7th-house-astrology": ["dream-about-your-ex", "dream-about-your-crush", "dream-about-cheating"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
     "snake-dream-meaning": ["saturn-return-astrology", "north-node-astrology-soul-purpose"],
@@ -49,6 +50,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   };
   // Tool box shown after the intro of each astrology guide.
   const GUIDE_BOX: Record<string, { title: string; text: string; href: string; label: string }> = {
+    "6th-house-astrology": { title: "What is in your 6th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 6th house" },
     "7th-house-astrology": { title: "What is in your 7th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 7th house" },
   };
   const box = GUIDE_BOX[g.slug] || { title: "See this in your own chart", text: "Calculate your chart free, or ask the chart chat one question.", href: "/birth-chart", label: "Get my birth chart" };
@@ -183,7 +185,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
 
       <div className="mt-12 flex flex-wrap gap-3 text-sm">
         {g.related.map((r) => (
-          <Link key={r} href={r} className="glass px-4 py-2 hover:border-white/25">{r.replace("/", "").replace("reports/", "").replace("dreams/", "").replace(/-/g, " ") || "home"}</Link>
+          <Link key={r} href={r} className="glass px-4 py-2 hover:border-white/25">{r.replace("/", "").replace("reports/", "").replace("dreams/", "").replace("guides/", "").replace(/-/g, " ") || "home"}</Link>
         ))}
       </div>
 

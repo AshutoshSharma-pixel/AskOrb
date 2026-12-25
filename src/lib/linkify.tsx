@@ -14,6 +14,7 @@ const RULES: { re: RegExp; href: string }[] = [
   { re: /someone you haven't seen in years|dream(?:s|ing)? (?:about|of) someone from your past/i, href: "/dreams/dream-about-someone-you-havent-seen-in-years" },
   { re: /dream(?:s|ing)? about someone\b(?! (?:who|you|else|from|cheating))/i, href: "/dreams/dream-about-someone" },
   { re: /snake dreams?\b|dream(?:s|ing)? (?:about|of) (?:a )?snakes?\b/i, href: "/dreams/snake-dream-meaning" },
+  { re: /\b(?:6th|sixth) house\b/i, href: "/guides/6th-house-astrology" },
   { re: /\b(?:7th|seventh) house\b/i, href: "/guides/7th-house-astrology" },
   { re: /free (?:AskOrb )?dream interpreter/i, href: "/dream" },
   { re: /dream chat/i, href: "/ask?mode=dream" },

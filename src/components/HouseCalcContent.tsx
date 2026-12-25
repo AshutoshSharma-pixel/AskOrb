@@ -93,7 +93,7 @@ export default function HouseCalcContent() {
       <section id="twelve">
         <h2 className={H2}>The 12 houses and what they cover</h2>
         <p className={P}>
-          Signs describe a style, planets describe a drive, and houses describe the stage where it plays out. Read together, Mars in Gemini in the 6th house is quick, talkative effort (Gemini) spent on work and routine (6th house). The same Mars in the 10th house puts that effort into career and public life.
+          Signs describe a style, planets describe a drive, and houses describe the stage where it plays out. Read together, Mars in Gemini in the <Link className={A} href="/guides/6th-house-astrology">6th house</Link> is quick, talkative effort (Gemini) spent on work and routine (6th house). The same Mars in the 10th house puts that effort into career and public life.
         </p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">

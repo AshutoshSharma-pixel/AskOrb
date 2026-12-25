@@ -25,6 +25,553 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    "slug": "6th-house-astrology",
+    "section": "guides",
+    "title": "6th House in Astrology: Work, Health and Daily Life",
+    "description": "The 6th house in astrology covers your daily work, routines, health habits and pets. See what each sign and planet means there, and if an empty one matters.",
+    "keywords": [
+      "6th house astrology",
+      "6th house in astrology",
+      "sixth house astrology",
+      "6th house meaning",
+      "what does the 6th house represent",
+      "planets in 6th house",
+      "empty 6th house",
+      "stellium in 6th house",
+      "6th house ruler",
+      "venus in 6th house",
+      "saturn in 6th house",
+      "jupiter in 6th house",
+      "moon in 6th house",
+      "sun in 6th house",
+      "mars in 6th house",
+      "6th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "16 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 6th house in astrology is the part of your birth chart that describes everyday life: the work you do each day, your routines, the way you look after your body, the people you work alongside, and your pets. It is less about big goals and more about what a normal Tuesday looks like.",
+      "To read it, take the sign on the 6th house, then the planet that rules that sign, then any planets inside. If there are none inside, that is ordinary. In our test of 60,000 calculated charts, close to half had an empty 6th house.",
+      "One thing to be clear about from the start: this house is often called the house of health, but it cannot diagnose anything. It describes habits. For symptoms, see a doctor."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 6th house represent?",
+        "p": [
+          "Think of the 6th house as maintenance. A home, a body, a job and a dog all need small, repeated care, and none of it wins applause. That repeated care is what this house is about.",
+          "Work comes first: tasks, tools, deadlines, colleagues, and anyone who works for you. Then routines: when you wake, how you eat, how tidy your desk is. Then health habits, meaning the things you do regularly to stay well. Then service, both paid and unpaid. And finally pets and small animals.",
+          "Older astrology was much harsher about it. Ancient writers called this place Bad Fortune and gave it illness, injury and slavery. By 1647, the English astrologer William Lilly was filing sickness, servants and small livestock here. That is where pets come from: they are the modern version of the small animals that a household kept and cared for.",
+          "The tone softened in the twentieth century, when astrologers began to connect the 6th house with Virgo, the sixth sign, and with Mercury, its ruler. That gave it the themes of skill, order and improvement. The two pictures fit together better than they seem to. Look after the small things and life runs. Ignore them and they become the problem."
+        ]
+      },
+      {
+        "id": "which-house",
+        "short": "6th or 10th house?",
+        "h": "6th house or 10th house: which one is your career?",
+        "p": [
+          "This is the most common mix up. The 6th house is the job. The 10th house is the career. One is what you do between nine and five. The other is what you become known for.",
+          "Albert Einstein's chart shows the difference well, because his birth time is on record. His Moon is in Sagittarius in the 6th house, while his Sun, Mercury, Venus and Saturn are high in the chart, in the 9th and 10th depending on the house system. In 1905, the year of his most famous papers, his day job was examining applications at the patent office in Bern. The daily work and the reputation were two different things.",
+          "Several other houses share the subject of work and health, so use this table to look in the right place."
+        ],
+        "table": {
+          "caption": "Which house to read for work, money and health questions",
+          "head": [
+            "Your question",
+            "House to read",
+            "Why"
+          ],
+          "rows": [
+            [
+              "What is my daily work like?",
+              "6th",
+              "Tasks, routine, tools and colleagues"
+            ],
+            [
+              "What am I known for?",
+              "10th",
+              "Career, public role and reputation"
+            ],
+            [
+              "How do I earn and keep money?",
+              "2nd",
+              "Income, possessions and what you value"
+            ],
+            [
+              "Who works for me or helps me?",
+              "6th",
+              "Staff, assistants and services you rely on"
+            ],
+            [
+              "Who is my business partner?",
+              "7th",
+              "Equals who work with you under an agreement"
+            ],
+            [
+              "How strong is my basic energy?",
+              "1st",
+              "The body itself and your vitality"
+            ],
+            [
+              "How do I look after my body?",
+              "6th",
+              "Food, movement, sleep and check ups as habits"
+            ],
+            [
+              "Where do I need rest and retreat?",
+              "12th",
+              "Sleep, solitude, hospitals and time away"
+            ],
+            [
+              "What about my pets?",
+              "6th",
+              "Small animals; horses and other large animals go to the 12th in older books"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 6th house?",
+        "p": [
+          "You need your birth date, birth city and birth time. Run a free birth chart and look at the lower right part of the wheel, just below the horizon line. The 6th house sits under the 7th house, next to the Descendant.",
+          "There is also a shortcut by rising sign, which is exact if you use Whole Sign houses. Count six signs starting with your rising sign as number one. Aries rising gives Virgo. Taurus rising gives Libra. The table in the next section lists all twelve.",
+          "If your 6th house has a different sign from the table, you are probably looking at a Placidus chart. That is normal, and we explain it further down."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "6th house signs: how you work and what wears you out",
+        "p": [
+          "The sign on your 6th house describes your working style. It tells you which kind of routine you can keep without a fight, and which kind you will abandon by the second week.",
+          "The last column shows when the Sun passes through that sign each year. Many astrologers treat that month as your natural time to clean up, book the check up and fix the schedule."
+        ],
+        "table": {
+          "caption": "6th house signs with rising sign, ruling planet, working style and yearly Sun dates",
+          "head": [
+            "Sign on the 6th house",
+            "Ruler",
+            "You work best with",
+            "Watch for",
+            "Sun there, about"
+          ],
+          "rows": [
+            [
+              "Aries (Scorpio rising)",
+              "Mars",
+              "Short sprints, clear targets, some competition",
+              "Rushing, then crashing",
+              "20 Mar to 19 Apr"
+            ],
+            [
+              "Taurus (Sagittarius rising)",
+              "Venus",
+              "A steady pace, good tools, comfort",
+              "Staying too long in a dull job",
+              "20 Apr to 20 May"
+            ],
+            [
+              "Gemini (Capricorn rising)",
+              "Mercury",
+              "Variety, conversation, several projects",
+              "Ten open tasks, none finished",
+              "21 May to 20 Jun"
+            ],
+            [
+              "Cancer (Aquarius rising)",
+              "Moon",
+              "A team that feels like family",
+              "Taking the office mood home",
+              "21 Jun to 22 Jul"
+            ],
+            [
+              "Leo (Pisces rising)",
+              "Sun",
+              "Ownership, praise, visible results",
+              "Doing more to be noticed",
+              "23 Jul to 22 Aug"
+            ],
+            [
+              "Virgo (Aries rising)",
+              "Mercury",
+              "Systems, detail, useful work",
+              "Fixing what is already fine",
+              "23 Aug to 22 Sep"
+            ],
+            [
+              "Libra (Taurus rising)",
+              "Venus",
+              "Calm, fairness, a pleasant space",
+              "Avoiding a needed argument",
+              "23 Sep to 22 Oct"
+            ],
+            [
+              "Scorpio (Gemini rising)",
+              "Mars, Pluto",
+              "Deep focus, privacy, hard problems",
+              "Refusing to hand anything over",
+              "23 Oct to 21 Nov"
+            ],
+            [
+              "Sagittarius (Cancer rising)",
+              "Jupiter",
+              "Freedom, travel, a reason to care",
+              "Promising more than the week holds",
+              "22 Nov to 21 Dec"
+            ],
+            [
+              "Capricorn (Leo rising)",
+              "Saturn",
+              "Structure, responsibility, long projects",
+              "Treating rest as laziness",
+              "22 Dec to 19 Jan"
+            ],
+            [
+              "Aquarius (Virgo rising)",
+              "Saturn, Uranus",
+              "Flexible hours, new methods",
+              "Dropping routines once they work",
+              "20 Jan to 17 Feb"
+            ],
+            [
+              "Pisces (Libra rising)",
+              "Jupiter, Neptune",
+              "Quiet, imagination, helping people",
+              "Losing track of time and limits",
+              "18 Feb to 19 Mar"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 6th house ruler",
+        "h": "The 6th house ruler: what your daily work is really for",
+        "p": [
+          "The 6th house ruler is the planet that rules the sign on this house. Find it in your chart and note which house it is in. That house shows what your daily effort feeds.",
+          "Say Gemini is on your 6th house. Mercury is the ruler. If Mercury is in your 4th house, your work and your home are closely tied: you may work from home, in a family business, or with property and food.",
+          "Use the traditional ruler first for Scorpio (Mars), Aquarius (Saturn) and Pisces (Jupiter). In our charts, the ruler landed in each of the twelve houses about equally often, so none of these is unusual."
+        ],
+        "table": {
+          "caption": "What the 6th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Your daily work tends to",
+            "A habit that helps"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Be part of who you are",
+              "Keep one hobby that is not useful"
+            ],
+            [
+              "2nd house",
+              "Center on earning and security",
+              "Review money on a fixed day"
+            ],
+            [
+              "3rd house",
+              "Run on writing, talking or short trips",
+              "Batch messages instead of grazing"
+            ],
+            [
+              "4th house",
+              "Happen at home or involve family",
+              "Shut a door when work is over"
+            ],
+            [
+              "5th house",
+              "Mix with play, art, sport or children",
+              "Protect time for unpaid fun"
+            ],
+            [
+              "6th house",
+              "Be a craft you keep refining",
+              "Decide in advance what done means"
+            ],
+            [
+              "7th house",
+              "Depend on a partner or on clients",
+              "Agree on roles in writing"
+            ],
+            [
+              "8th house",
+              "Involve money that is shared, crisis or research",
+              "Plan recovery after intense periods"
+            ],
+            [
+              "9th house",
+              "Link to teaching, travel, law or publishing",
+              "Turn big ideas into weekly steps"
+            ],
+            [
+              "10th house",
+              "Lead straight to your reputation",
+              "Choose tasks by where they lead"
+            ],
+            [
+              "11th house",
+              "Happen in groups, networks or causes",
+              "Say no to one meeting a week"
+            ],
+            [
+              "12th house",
+              "Go on behind the scenes or in care settings",
+              "Track the hours nobody sees"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 6th",
+        "h": "Planets in the 6th house",
+        "p": [
+          "A planet here colors your ordinary days. You notice it in how you handle a full inbox more than in dramatic events.",
+          "Sun in the 6th house. Being useful makes you feel like yourself. You take pride in doing a job well and can struggle on days with nothing to do. In a Placidus chart it means you were born in roughly the first two hours after sunset. Remember that you are more than your output.",
+          "Moon in the 6th house. Your mood and your routine move together. A good week at work calms you, and a bad atmosphere follows you home. Regular meals, regular sleep and an animal to look after often help more than a new productivity system.",
+          "Mercury in the 6th house. Mercury is comfortable here. You are good at lists, tools, editing, explaining and noticing mistakes. The weak spot is an overbusy mind that keeps working after the laptop is closed.",
+          "Venus in the 6th house. You want work to be pleasant: kind colleagues, a nice space, some beauty in the task. You are often the person who keeps a team friendly. Romance can begin at work. Be careful not to say yes just to stay liked.",
+          "Mars in the 6th house. In ancient astrology this was the house where Mars was happiest, called its joy, because hard and difficult work gave it something to do. You attack tasks. You may also clash with slow colleagues or push through tiredness. Physical movement is a good outlet.",
+          "Jupiter in the 6th house. You tend to find work, help and good colleagues when you need them, and you may enjoy teaching or improving things for others. The habit to watch is taking on too much because it all sounds interesting.",
+          "Saturn in the 6th house. You are serious, reliable and often the one who stays late. Responsibility can feel heavy early in life, and skill builds slowly until it is hard to match. This is a placement for mastery. Schedule rest as firmly as you schedule work.",
+          "Uranus in the 6th house. Fixed hours and close supervision are hard for you. Freelance work, technology, shift changes and odd schedules can suit you better. Aim for a flexible routine, not the absence of one.",
+          "Neptune in the 6th house. You are drawn to work that helps, heals or creates. Boundaries at work can blur, and vague tasks tire you. Written instructions and clear hours protect you.",
+          "Pluto in the 6th house. You work with great intensity and can rebuild a broken system from nothing. Power struggles with bosses or colleagues are the usual difficulty. Choose what deserves that intensity.",
+          "Other points. The North Node in the 6th house suggests growth through practical, steady service. Chiron here is often read as sensitivity about work or the body that turns into skill at helping others. Lilith here can show a refusal to be treated as the help."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 6th house",
+        "h": "Empty 6th house: is something missing?",
+        "p": [
+          "No. In our sample, 48 percent of New York charts, 50 percent of London charts and 47 percent of Sydney charts had none of the ten planets in the 6th house. You still have a job, a body and possibly a cat.",
+          "An empty 6th house usually means that daily life is not where your chart puts its pressure. Read the sign on the house and then its ruler, as described above.",
+          "You may see advice to look at Mercury for any empty 6th house, since Mercury rules Virgo. That treats everyone the same. If your own 6th house is in Taurus, Venus is your ruler, and it tells you much more."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "Stellium in the 6th house",
+        "p": [
+          "Three or more planets in one house is usually called a stellium. About 8 percent of New York charts in our sample had one in the 6th house, or roughly one person in twelve.",
+          "It often describes someone who cannot leave a thing half done. People rely on you, and you may have trouble relaxing until every job is finished, which it never is. The opposite house, the 12th, holds the balancing skill: stopping, resting and letting things be unfinished.",
+          "Read the planets one at a time and check which signs they are in. Three planets spread over two signs work less like a single block than three planets in one sign."
+        ]
+      },
+      {
+        "id": "house-systems",
+        "short": "Why websites differ",
+        "h": "Why your 6th house sign can change between websites",
+        "p": [
+          "With the 7th house, the sign stays the same in Placidus and Whole Sign, because both are tied to the Descendant. The 6th house is different. Its starting line moves, so even the sign can change.",
+          "We checked how often. In New York it happened in one chart in four. In London it was more than one in three, because Placidus houses become more uneven as you move away from the equator.",
+          "If your two charts disagree, read both signs and ask which one describes your working week. Then choose one system and stay with it. You can compare them for your own birth in our house calculator."
+        ],
+        "table": {
+          "caption": "6th house in 20,000 random charts per city, ten planets, births from 1950 to 2010",
+          "head": [
+            "What we counted",
+            "New York",
+            "London",
+            "Sydney"
+          ],
+          "rows": [
+            [
+              "Empty 6th house (Placidus)",
+              "47.9%",
+              "49.7%",
+              "46.9%"
+            ],
+            [
+              "Exactly one planet (Placidus)",
+              "30.5%",
+              "28.0%",
+              "33.1%"
+            ],
+            [
+              "Three or more planets (Placidus)",
+              "8.0%",
+              "9.2%",
+              "6.5%"
+            ],
+            [
+              "Sign on the house differs between Placidus and Whole Sign",
+              "24.7%",
+              "36.0%",
+              "18.9%"
+            ],
+            [
+              "Planets in the house differ between the two",
+              "48.9%",
+              "51.4%",
+              "52.0%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "health",
+        "short": "Health, honestly",
+        "h": "Does the 6th house show health problems?",
+        "p": [
+          "Traditional astrology links each sign with part of the body, and the 6th house with the lower belly and the intestines. That is a historical idea, not anatomy. No planet in your 6th house means that you have, or will get, an illness.",
+          "There is a famous study on exactly this trap. Researchers in Canada looked at hospital records for about 10.7 million people in Ontario. They searched through common diagnoses until every zodiac sign had two that seemed to be linked to it. Then they tested those links on the other half of the people. Most disappeared, and once the number of tests was taken into account, none held up. The authors wrote it as a warning about how easy it is to find patterns by accident.",
+          "The study used Sun signs, not houses. But the lesson applies to any page that tells you Mars in the 6th house means fevers. If you search long enough, something will seem to fit.",
+          "What the 6th house is good for is a better question about habits. Which routine do you keep? Which one do you drop when you are stressed? What would make it easier? Take symptoms, test results and medication to a doctor or pharmacist, whatever a chart says."
+        ]
+      },
+      {
+        "id": "routine",
+        "short": "Build a routine",
+        "h": "How to use your 6th house to build a routine that lasts",
+        "p": [
+          "Start smaller than you want to. In a study from University College London, 96 people each added one simple daily habit. On average it took 66 days before the habit felt automatic, but the range ran from 18 days to an estimated 254. If yours is slow, nothing is wrong with you.",
+          "Next, match the habit to the element of your 6th house sign. Fire signs do better with a challenge or a timer. Earth signs like the same time and the same place every day. Air signs keep a habit when there is a person, a podcast or a checklist attached. Water signs keep it when it calms them or helps somebody.",
+          "Then attach it to something you already do, such as after coffee or before the shower. A fixed cue does more than motivation.",
+          "Here is an example. Dan has Sagittarius rising, so Taurus is on his 6th house and Venus rules it. He has failed at 5 am workouts three times. Taurus suggests slow, comfortable and repeatable, so he tries a twenty minute walk on the same route after lunch, in good shoes, with music he likes. The chart did not make him healthier. It gave him permission to stop copying somebody else's routine."
+        ]
+      },
+      {
+        "id": "work-evidence",
+        "short": "Job and career choice",
+        "h": "Can the 6th house tell you which job to choose?",
+        "p": [
+          "It can help you describe the conditions you work well in. It cannot name a job, and it should never decide who gets one.",
+          "Research on signs and work is clear on that point. One team compared zodiac signs with job performance for 32,878 employees in China and found no connection. The same researchers found that some people there still judged Virgos unfairly in dating and in a simulated hiring test, because of a stereotype. Virgo is the sign most often linked with the 6th house, so that is worth remembering.",
+          "A fair way to use your chart is to write down three conditions from your 6th house sign, ruler and planets, such as quiet, variety and clear feedback. Then compare them with the best and the worst job you have had. If the list fits your experience, use it in your next search. If it does not, trust your experience."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "When someone's planets fall in your 6th house",
+        "p": [
+          "In a comparison of two charts, a person whose planets land in your 6th house tends to become part of your daily life. You share tasks, errands, workouts or a workplace. It is less glamorous than a 7th house contact, and it is often what makes living together easy.",
+          "Their Sun here can encourage your better habits. Their Moon here often shows care through practical help. Their Venus makes ordinary days pleasant. Their Mars can energize your routine or nag you about the dishes.",
+          "The risk is that one person becomes the helper and the other the one who is helped. If that sounds familiar, the fix is a conversation about who does what."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "6th house transits in 2027 and profection years",
+        "p": [
+          "A transit is a planet passing through your 6th house now. It tends to put work, routines and habits on the agenda for a while. Slower planets stay longer and are noticed more. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 6th house for Pisces rising. Then it moves into Virgo, the 6th house for Aries rising, until 24 August 2028. It is a good time to improve a job or learn a skill, and an easy time to overcommit.",
+          "Saturn is in Aries until 13 April 2028, the 6th house for Scorpio rising. Expect more responsibility and a push to fix whatever routine is not working.",
+          "Uranus is in Gemini, the 6th house for Capricorn rising, until May 2033, apart from a short break in late 2032. Schedules, tools and jobs may change more than once. Pluto is in Aquarius, the 6th house for Virgo rising, until the 2040s, which is a slow rebuild of how you work.",
+          "There is also a yearly method called profections. The 6th house leads the year when you are 5, 17, 29, 41, 53, 65 or 77. Astrologers read it as a year of work, repair and practical care."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 6th house mean in astrology?",
+        "a": "It covers daily life: work, routines, health habits, service, colleagues and pets. It describes how you handle ordinary responsibilities."
+      },
+      {
+        "q": "How do I find my 6th house in astrology?",
+        "a": "Calculate your birth chart with your date, exact time and place of birth. In Whole Sign houses, it is the sixth sign counting from your rising sign. In Placidus, look for the section numbered 6, just below the horizon on the right."
+      },
+      {
+        "q": "What body part does the 6th house rule?",
+        "a": "Older astrology linked it with the lower belly and intestines, and modern books usually say digestion. This is symbolic. It does not mean that you have a problem there."
+      },
+      {
+        "q": "Which planet is good in the 6th house?",
+        "a": "Mercury and Mars are the traditional favorites. Mercury suits skill and detail, and ancient astrologers said that Mars had its joy here. Jupiter and Venus are usually read as making work easier."
+      },
+      {
+        "q": "What does it mean to have many planets in the 6th house?",
+        "a": "Work, habits and being useful take up a lot of your attention. About 8 percent of charts have three or more planets here. The task is to learn when to stop."
+      },
+      {
+        "q": "Is an empty 6th house bad?",
+        "a": "No. Close to half of all charts have one. Read the sign on the house and the planet that rules it."
+      },
+      {
+        "q": "Is the 6th house bad luck?",
+        "a": "Ancient astrologers called it Bad Fortune because it covered illness and slavery. Modern astrologers read it as the house of work, care and improvement."
+      },
+      {
+        "q": "What is the luckiest house in astrology?",
+        "a": "Traditionally the 5th house, called Good Fortune, and the 11th house, called Good Spirit. No house has been shown to bring luck."
+      },
+      {
+        "q": "Which house is worst for the Sun?",
+        "a": "Traditional astrologers considered the 6th and 12th houses weak for the Sun, because they do not connect easily with the rising sign. Many capable people have it there. Read it as quiet usefulness, not as a flaw."
+      },
+      {
+        "q": "What is the rarest placement in a birth chart?",
+        "a": "Not a planet in the 6th house. Each planet falls there in roughly 7 to 11 percent of charts. Rarity comes from exact combinations, not from a single house."
+      },
+      {
+        "q": "What is the difference between the 6th and 10th house?",
+        "a": "The 6th house is your daily work. The 10th house is your career, public role and reputation."
+      },
+      {
+        "q": "Why does the 6th house rule pets?",
+        "a": "In older astrology it ruled the small animals that a household kept. Pets took their place, and they fit the theme of daily care."
+      },
+      {
+        "q": "Can the 6th house predict illness?",
+        "a": "No. No house or sign has been shown to predict illness. If you are worried about your health, talk to a doctor."
+      },
+      {
+        "q": "Is the 6th house the same as Virgo?",
+        "a": "No. They share themes, because Virgo is the sixth sign. But your 6th house can be in any of the twelve signs, depending on your birth time and place."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Astrological signs and health: how multiple testing creates false links",
+        "by": "Austin, Mamdani, Juurlink and Hux, Journal of Clinical Epidemiology, 2006",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/16895820/"
+      },
+      {
+        "title": "Astrological stereotypes and discrimination in China",
+        "by": "Lu, Liu, Liao and Wang, Journal of Personality and Social Psychology, 2020",
+        "href": "https://mitsloan.mit.edu/node/27349"
+      },
+      {
+        "title": "How long does it take to form a habit?",
+        "by": "Phillippa Lally and colleagues, University College London, 2009",
+        "href": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+      },
+      {
+        "title": "The sixth house: sickness, servants and small cattle",
+        "by": "William Lilly, Christian Astrology, 1647 (1852 edition)",
+        "href": "https://sacred-texts.com/astro/aia/aia32.htm"
+      },
+      {
+        "title": "Our 6th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/rising-sign",
+      "/chart-ruler-calculator",
+      "/guides/7th-house-astrology"
+    ],
+    "cta": [
+      "pastlife",
+      "compat"
+    ],
+    "ctaTitle": "Go further with your own chart",
+    "ctaSub": "The Past Life Report reads your Saturn and lunar nodes. The Compatibility Report shows which of your houses another person's planets fall in, the 6th included."
+  },
+  {
     "slug": "7th-house-astrology",
     "section": "guides",
     "title": "7th House in Astrology: Meaning, Signs and Planets",

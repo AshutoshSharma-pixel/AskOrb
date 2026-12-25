@@ -95,7 +95,7 @@ export default function Angel666Content() {
           </table>
         </div>
         <p className={P}>
-          In tarot, 6 is the Lovers, the card of choice and union, and each suit&apos;s Six card is about generosity, nostalgia, victory or moving on. In Western astrology, 6 is linked with Venus, the planet of love and harmony, and with Virgo, the sixth sign, and the 6th house of the birth chart, which covers daily routines, work and health. That is why the angel number reading of 666 is so focused on balancing care for others with care for yourself. Your <Link className={A} href="/house-calculator">house placements</Link> and <Link className={A} href="/venus-sign">Venus sign</Link> add personal context.
+          In tarot, 6 is the Lovers, the card of choice and union, and each suit&apos;s Six card is about generosity, nostalgia, victory or moving on. In Western astrology, 6 is linked with Venus, the planet of love and harmony, and with Virgo, the sixth sign, and the <Link className={A} href="/guides/6th-house-astrology">6th house</Link> of the birth chart, which covers daily routines, work and health. That is why the angel number reading of 666 is so focused on balancing care for others with care for yourself. Your <Link className={A} href="/house-calculator">house placements</Link> and <Link className={A} href="/venus-sign">Venus sign</Link> add personal context.
         </p>
       </section>
 
