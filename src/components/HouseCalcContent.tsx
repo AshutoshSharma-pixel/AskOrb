@@ -247,7 +247,7 @@ export default function HouseCalcContent() {
       <section id="empty">
         <h2 className={H2}>What an empty house means</h2>
         <p className={P}>
-          An empty house is not a missing part of life. Every house has a sign on its cusp, and that sign has a ruling planet somewhere in the chart. Read the house through its ruler. If your 7th house is empty with Taurus on the cusp, look at where Venus is placed and what it aspects, and that tells you how partnership works for you. The more planets a house holds, the more that area of life is in the foreground, but a house with no planets can still be an easy and productive one.
+          An empty house is not a missing part of life. Every house has a sign on its cusp, and that sign has a ruling planet somewhere in the chart. Read the house through its ruler. If your <Link className={A} href="/guides/7th-house-astrology">7th house</Link> is empty with Taurus on the cusp, look at where Venus is placed and what it aspects, and that tells you how partnership works for you. The more planets a house holds, the more that area of life is in the foreground, but a house with no planets can still be an easy and productive one.
         </p>
         <p className={P}>
           Planets in houses also work together with <Link href="/big-3" className={A}>your Big 3</Link> and the <Link href="/natal-retrograde-calculator" className={A}>retrograde planets</Link> in your chart, which add a second layer on top of house placement.

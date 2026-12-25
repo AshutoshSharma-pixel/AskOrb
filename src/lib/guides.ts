@@ -25,6 +25,517 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    "slug": "7th-house-astrology",
+    "section": "guides",
+    "title": "7th House in Astrology: Meaning, Signs and Planets",
+    "description": "The 7th house in astrology rules marriage, partners, contracts and open rivals. See what every sign and planet means there, and what an empty 7th house says.",
+    "keywords": [
+      "7th house astrology",
+      "7th house in astrology",
+      "seventh house astrology",
+      "7th house meaning",
+      "planets in 7th house",
+      "empty 7th house",
+      "7th house ruler",
+      "moon in 7th house",
+      "saturn in 7th house",
+      "venus in 7th house",
+      "jupiter in 7th house",
+      "sun in 7th house",
+      "mars in 7th house",
+      "descendant sign",
+      "7th house marriage"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "16 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 7th house in astrology is the part of your birth chart that describes one to one relationships: marriage and long term partners, business partners, contracts, and people who oppose you openly. It begins at the Descendant, the point where the sky was setting in the west when you were born, so its sign is always opposite your rising sign.",
+      "To read it, look at three things in this order: the sign on the 7th house, the planet that rules that sign, and any planets inside the house. If there are no planets inside, nothing is wrong. In our own test of 20,000 random births, almost half of all charts had an empty 7th house.",
+      "This guide explains each of those steps in plain language, with tables for all twelve signs and all twelve ruler positions, real numbers from calculated charts, and a clear line between what the 7th house can describe and what it cannot promise."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 7th house represent?",
+        "p": [
+          "The 1st house is you. The 7th house is the person facing you. That is the simplest way to remember what belongs here: any relationship where two sides meet as equals and something is agreed, spoken or unspoken.",
+          "Marriage and committed partners come first. Dating, flirting and the thrill of a new crush belong to the 5th house. The 7th begins when both people decide that this is now an us, with or without a wedding.",
+          "Business partners, clients, agents, lawyers and advisers belong here too, because they work with you under an agreement. So do the agreements themselves: contracts, negotiations, settlements and divorces.",
+          "Then there are open enemies. It sounds strange next to marriage until you notice what they have in common. A rival, an opponent in court and a spouse all stand directly in front of you, and you know who they are. Hidden enemies belong to the 12th house.",
+          "This mix is old. In 1647 the English astrologer William Lilly listed marriage, love questions, lawsuits, contracts, wars, duels and open enemies together under the 7th house, along with thieves and runaways. Modern astrology kept the partners and the contracts, and added an idea that Lilly did not use: the 7th house as a mirror, showing qualities you notice in others before you see them in yourself."
+        ]
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 7th house?",
+        "p": [
+          "You need your birth date, your birth city and your birth time, as exact as possible. The Descendant moves through a whole sign in about two hours, so a rough time can put the wrong sign on your 7th house.",
+          "Run a free birth chart and find the Ascendant, usually marked ASC or AC on the left side. The 7th house starts at the exact opposite point on the right, marked DSC or DC. The sign there is your 7th house sign.",
+          "If you already know your rising sign, you can skip the chart. Aries rising always has Libra on the 7th house, Taurus rising has Scorpio, Gemini rising has Sagittarius, Cancer rising has Capricorn, Leo rising has Aquarius and Virgo rising has Pisces. The same pairs work in reverse.",
+          "No birth time? You can still read Venus and the Moon, which describe how you love and what makes you feel safe. The 7th house itself will have to wait until you find the time, for example on a full birth certificate."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "7th house signs: what each sign says about partners",
+        "p": [
+          "The sign on your 7th house describes the style of relationship you look for and often the kind of person who catches your attention. It does not mean your partner must have that Sun sign. Someone with Capricorn here may marry a Pisces who is steady, private and good with money.",
+          "Read the last column twice. The trait you complain about in partners is often one you have not owned in yourself."
+        ],
+        "table": {
+          "caption": "7th house signs, the rising sign that goes with each, the ruling planet, and what to look for",
+          "head": [
+            "Sign on the 7th house",
+            "Ruler",
+            "What you look for in a partner",
+            "Where it goes wrong"
+          ],
+          "rows": [
+            [
+              "Aries (Libra rising)",
+              "Mars",
+              "Directness, courage, someone who decides",
+              "Picking fighters, then wanting peace"
+            ],
+            [
+              "Taurus (Scorpio rising)",
+              "Venus",
+              "Calm, loyalty, comfort, physical warmth",
+              "Mistaking steady for stuck"
+            ],
+            [
+              "Gemini (Sagittarius rising)",
+              "Mercury",
+              "Wit, conversation, curiosity",
+              "Talking about feelings instead of feeling them"
+            ],
+            [
+              "Cancer (Capricorn rising)",
+              "Moon",
+              "Care, home, emotional honesty",
+              "Being looked after, or managed, like a child"
+            ],
+            [
+              "Leo (Aquarius rising)",
+              "Sun",
+              "Warmth, confidence, someone who shines",
+              "Resenting the attention they get"
+            ],
+            [
+              "Virgo (Pisces rising)",
+              "Mercury",
+              "Reliability, practical help, good sense",
+              "Feeling corrected rather than loved"
+            ],
+            [
+              "Libra (Aries rising)",
+              "Venus",
+              "Fairness, charm, a true equal",
+              "Leaving them to keep the peace alone"
+            ],
+            [
+              "Scorpio (Taurus rising)",
+              "Mars, Pluto",
+              "Depth, loyalty, intensity",
+              "Tests, jealousy, control"
+            ],
+            [
+              "Sagittarius (Gemini rising)",
+              "Jupiter",
+              "Freedom, humor, a bigger world",
+              "Promises made too quickly"
+            ],
+            [
+              "Capricorn (Cancer rising)",
+              "Saturn",
+              "Maturity, ambition, someone who stays",
+              "Respect without tenderness"
+            ],
+            [
+              "Aquarius (Leo rising)",
+              "Saturn, Uranus",
+              "Friendship, independence, fresh ideas",
+              "Closeness kept at arm's length"
+            ],
+            [
+              "Pisces (Virgo rising)",
+              "Jupiter, Neptune",
+              "Kindness, imagination, forgiveness",
+              "Rescuing, or being rescued"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-common",
+        "short": "How common is yours?",
+        "h": "Which 7th house sign is most common?",
+        "p": [
+          "Signs do not rise and set at the same speed, so they do not share the 7th house equally. We calculated 20,000 random birth moments between 1950 and 2010 for each of three cities. At New York, Taurus is on the 7th house more than twice as often as Virgo. At London the gap is more than three to one. South of the equator it flips.",
+          "This is geography, not character. If you were born in Europe or North America with Virgo or Libra on the 7th house, you have one of the rarer placements for your part of the world. That makes it unusual, not better or worse."
+        ],
+        "table": {
+          "caption": "Share of births with each sign on the 7th house, by city",
+          "head": [
+            "Sign on the 7th house",
+            "New York",
+            "London",
+            "Sydney"
+          ],
+          "rows": [
+            [
+              "Aries",
+              "10.2%",
+              "11.8%",
+              "5.5%"
+            ],
+            [
+              "Taurus",
+              "10.8%",
+              "12.0%",
+              "6.9%"
+            ],
+            [
+              "Gemini",
+              "10.4%",
+              "10.7%",
+              "8.4%"
+            ],
+            [
+              "Cancer",
+              "7.9%",
+              "7.4%",
+              "9.7%"
+            ],
+            [
+              "Leo",
+              "6.2%",
+              "4.7%",
+              "10.0%"
+            ],
+            [
+              "Virgo",
+              "4.9%",
+              "3.6%",
+              "10.1%"
+            ],
+            [
+              "Libra",
+              "5.0%",
+              "3.6%",
+              "9.8%"
+            ],
+            [
+              "Scorpio",
+              "6.1%",
+              "4.9%",
+              "9.8%"
+            ],
+            [
+              "Sagittarius",
+              "7.9%",
+              "7.0%",
+              "9.5%"
+            ],
+            [
+              "Capricorn",
+              "9.7%",
+              "10.8%",
+              "8.1%"
+            ],
+            [
+              "Aquarius",
+              "10.6%",
+              "11.8%",
+              "6.7%"
+            ],
+            [
+              "Pisces",
+              "10.4%",
+              "11.8%",
+              "5.5%"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 7th house ruler",
+        "h": "The 7th house ruler and where it lands",
+        "p": [
+          "The 7th house ruler is the planet that rules the sign on your 7th house. It is the most useful part of the reading and the part that most people skip. The sign says what you look for. The ruler says where in life the relationship actually happens.",
+          "Do not confuse it with your chart ruler, which is the planet that rules your rising sign. If you have Aries rising, Mars is your chart ruler and Venus is your 7th house ruler.",
+          "For signs with two rulers, start with the traditional one: Mars for Scorpio, Saturn for Aquarius and Jupiter for Pisces. Add Pluto, Uranus or Neptune as a second layer. Then find the house where that planet sits and use the table. In our sample the ruler was spread almost evenly across all twelve houses, so no position is normal or strange."
+        ],
+        "table": {
+          "caption": "What the 7th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Relationships tend to",
+            "Good question to ask"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Come looking for you, and shape your identity",
+              "Who am I when I am single?"
+            ],
+            [
+              "2nd house",
+              "Involve money, security and shared values",
+              "Do we agree on what is worth paying for?"
+            ],
+            [
+              "3rd house",
+              "Begin through talk, neighbors, siblings or study",
+              "Do we still have things to say?"
+            ],
+            [
+              "4th house",
+              "Center on home and family",
+              "Whose family rules are we living by?"
+            ],
+            [
+              "5th house",
+              "Grow out of romance, fun or shared creativity",
+              "Do we still play?"
+            ],
+            [
+              "6th house",
+              "Begin at work, or run on daily routine and help",
+              "Is the work shared fairly?"
+            ],
+            [
+              "7th house",
+              "Take a leading place in life",
+              "Can I choose this freely, not from fear?"
+            ],
+            [
+              "8th house",
+              "Go deep, with trust, sex or shared money at stake",
+              "What are we not saying?"
+            ],
+            [
+              "9th house",
+              "Cross borders of country, culture or belief",
+              "Do we want the same future?"
+            ],
+            [
+              "10th house",
+              "Link to career, status or public life",
+              "Would this work without the audience?"
+            ],
+            [
+              "11th house",
+              "Begin as friendship or within a group",
+              "Are we friends as well as partners?"
+            ],
+            [
+              "12th house",
+              "Stay private, or bring up old patterns",
+              "What am I hiding, and from whom?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 7th",
+        "h": "Planets in the 7th house",
+        "p": [
+          "A planet inside the 7th house describes what you meet through other people. You may live it out yourself, or keep choosing partners who live it out for you. The closer the planet is to the Descendant, the louder it is.",
+          "Sun in the 7th house. You discover who you are through partnership, and you often prefer to decide things together. In Placidus houses this means you were born late in the day, in the last third of the time between midday and sunset. The task is to keep an identity that does not depend on being half of a couple.",
+          "Moon in the 7th house. Closeness feels like safety. You read a partner's mood quickly and may adjust before anyone asks. It is a warm placement, as long as somebody looks after your needs as well.",
+          "Mercury in the 7th house. Talk is the glue. You want a partner who thinks, answers and argues well. Silence bothers you more than disagreement. Put important agreements in writing.",
+          "Venus in the 7th house. You value harmony and are often easy to love. Partnership suits you. The risk is smoothing over a problem until it is too big to smooth over.",
+          "Mars in the 7th house. Relationships have energy: attraction, honesty, competition. You may choose strong personalities or stir up a little friction to feel alive. It works best when arguments have rules and nobody keeps score.",
+          "Jupiter in the 7th house. Partners widen your world through travel, learning, optimism or opportunity. It is traditionally a fortunate placement. Watch for promising too much, or believing that the next person will be better.",
+          "Saturn in the 7th house. Commitment is serious, and it may come later or be tested early. This placement has a gloomy reputation that it does not deserve. It tends to suit people who would rather have one solid bond than several exciting ones.",
+          "Uranus in the 7th house. You need room. Relationships can begin suddenly, look unusual from outside, or work best with separate rooms, cities or schedules. Say early how much freedom you need.",
+          "Neptune in the 7th house. You see the best in people, sometimes before it is there. At its best this is compassion. At its worst it is falling in love with potential. Check facts as well as feelings.",
+          "Pluto in the 7th house. Partnerships change you. They can be intense, loyal and difficult to leave. Trust and power are the themes, so both people need to be able to say no.",
+          "Points count too. The North Node in the 7th house suggests growth through partnership, the South Node a habit of leaning on it. Chiron here is often read as an old hurt around rejection that can make you wise about relationships."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 7th house",
+        "h": "Empty 7th house: does it mean no marriage?",
+        "p": [
+          "No. It is the most common situation of all. In our sample, 49 percent of New York charts and 52 percent of London charts had none of the ten planets in the 7th house. If an empty 7th house prevented marriage, about half of the world would be single for life.",
+          "There are ten planets and twelve houses, so some houses are always empty. An empty house means that the subject is not where your chart concentrates its energy. You can still care about it deeply.",
+          "To read an empty 7th house, use its sign and then its ruler. If Gemini is on your 7th house and Mercury is in your 10th house, relationships run on conversation and are likely to connect with your career or your public life. That is already a full reading.",
+          "Some guides tell you to look at Venus for any empty 7th house, because Venus rules Libra and Libra is the seventh sign. Venus is worth reading in every chart, but the ruler of your own 7th house sign is more personal."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "Stellium in the 7th house",
+        "p": [
+          "Three or more planets in the 7th house is usually called a stellium. It is unusual but not extremely rare: about 7 percent of our New York charts had one. Exactly two planets appeared in 13 percent, and a single planet in 31 percent.",
+          "With so much here, other people play a large part in your story. You may do your best work in a pair, attract strong characters, or find that every big decision involves somebody else's opinion. The balancing work is on the other side of the chart, in the 1st house: knowing what you want before you ask what they want.",
+          "Read the planets one at a time, beginning with the one closest to the Descendant. Then look at whether they get along. Venus with Saturn says something quite different from Venus with Uranus."
+        ]
+      },
+      {
+        "id": "house-systems",
+        "short": "Placidus or Whole Sign?",
+        "h": "Why your 7th house can change between websites",
+        "p": [
+          "Two websites can show different planets in your 7th house, and both can be correct. They are using different house systems. Placidus divides the sky by time, so houses vary in size. Whole Sign gives one complete sign to each house.",
+          "We compared the two on the same charts. In 49 percent of New York births, the list of planets in the 7th house changed. In 27 percent, the house went from empty to occupied or the other way round.",
+          "A well known example is Barack Obama, whose birth certificate gives 7:24 pm on 4 August 1961 in Honolulu. In Placidus, his 7th house holds Uranus, Pluto and Mars, and his Sun falls in the 6th. In Whole Sign, the 7th house holds the Sun, Mercury and Uranus. The birth moment is the same and so are the planet positions. Only the dividing lines moved.",
+          "Pick one system and stay with it while you learn. The sign on the Descendant and its ruler do not change between the two, which is another good reason to start with them. You can compare both for your own birth in our house calculator."
+        ]
+      },
+      {
+        "id": "marriage",
+        "short": "Marriage and spouse",
+        "h": "Can the 7th house predict marriage or your spouse?",
+        "p": [
+          "It can describe. It cannot promise. Astrologers use the 7th house to talk about what you expect from a partner, how you commit and what you find difficult. It will not give you a name, a face, a wedding date or a guarantee.",
+          "The largest test of astrology and love that we know of was carried out by David Voas at the University of Manchester. He used the 2001 census to study the birthdays of about 20 million married people in England and Wales, and found no tendency for any Sun signs to marry each other more than chance would predict. That study looked at Sun signs, not houses, because a census does not record birth times. But we do not know of any good study showing that the 7th house predicts marriage either.",
+          "So use it the way you would use a thoughtful friend's question. If your chart says that you admire independence and then complain about distance, does that sound true? If yes, you have something to work with. If not, leave it.",
+          "Ideas such as a certain planet giving a beautiful spouse, or a certain planet ruling out marriage, come from old rule books. They have never been shown to work, and they have worried a lot of people for no reason."
+        ]
+      },
+      {
+        "id": "compatibility",
+        "short": "Two charts together",
+        "h": "The 7th house in compatibility",
+        "p": [
+          "When you compare two charts, look at whose planets fall in whose 7th house. If your partner's Sun, Moon, Venus or Mars lands in yours, you are likely to see them as partner material quickly. If it is one sided, one of you may think couple while the other is still thinking friend.",
+          "It is common. In our own comparison of 1,500 random pairs, close to half had at least one of those contacts, and only about 7 percent had it in both directions. So enjoy it, but do not treat it as proof of a soulmate.",
+          "Your partner's rising sign matters here as well. If it is the same as your 7th house sign, each of you naturally plays the role the other is drawn to. Our compatibility calculator checks all of this for two birth charts at once."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "7th house transits: who has them in 2027",
+        "p": [
+          "A transit is a planet moving through your 7th house now. It is a season in which relationships get more attention, not an appointment with fate. The Moon passes through in about two and a half days each month and the Sun in about a month each year. The slower planets leave the bigger marks.",
+          "Jupiter is in Leo until 26 July 2027. That puts it in the 7th house for Aquarius rising, a period often linked with meeting helpful people or deepening a bond. It then moves into Virgo, the 7th house for Pisces rising, until 24 August 2028.",
+          "Saturn is in Aries until 13 April 2028, which is the 7th house for Libra rising. Saturn asks whether a commitment is real. Weak agreements tend to show their cracks, and good ones become more solid.",
+          "Uranus stays in Gemini, the 7th house for Sagittarius rising, until 22 May 2033, apart from a short visit to Cancer in late 2032. Expect a wish for more freedom, or a different kind of relationship from the last one.",
+          "These dates use Whole Sign houses. In Placidus the timing shifts with your exact Descendant degree. There is also a yearly method called profections, in which the 7th house takes the lead at ages 6, 18, 30, 42, 54, 66 and 78."
+        ]
+      },
+      {
+        "id": "read-it",
+        "short": "Read yours in 5 steps",
+        "h": "How to read your 7th house in five steps",
+        "p": [
+          "One. Write down the sign on your Descendant and one line from the sign table that rings true.",
+          "Two. Find the ruler of that sign, then its house, and add the line from the ruler table.",
+          "Three. Add any planets in the 7th house. If there are none, move on without worrying.",
+          "Four. Check Venus for how you love and Saturn for how you commit, wherever they are in the chart.",
+          "Five. Compare the result with your last two important relationships, not with your hopes. Keep what matches.",
+          "Here is a made up example. Maya has Cancer rising, so Capricorn is on her 7th house and Saturn is its ruler. Saturn sits in her 9th house, and the 7th is empty. The reading: she looks for a partner who is grown up and dependable, and she tends to find that person through study, travel or a different culture. The warning is that she may settle for respect when she also needs tenderness. She thinks of her last two partners, one from another country and one she met at university, and decides that the last sentence is the useful one."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 7th house mean in astrology?",
+        "a": "It is the house of one to one relationships: marriage, long term partners, business partners, contracts and open rivals. It begins at the Descendant, opposite your rising sign."
+      },
+      {
+        "q": "How do I find out my 7th house?",
+        "a": "Calculate your birth chart with your date, exact time and place of birth. The sign opposite your rising sign is on your 7th house. Any planets between the 7th and 8th house lines are inside it."
+      },
+      {
+        "q": "Is it good to have no planets in the 7th house for marriage?",
+        "a": "It is neither good nor bad. About half of all charts have an empty 7th house. Read the sign on the house and the planet that rules it instead."
+      },
+      {
+        "q": "Which planet should not be in the 7th house?",
+        "a": "No planet is forbidden. Mars, Saturn, Uranus and Pluto are often described as harder, because they bring conflict, delay, change or intensity, but each also has strengths, such as honesty, loyalty, freedom and depth."
+      },
+      {
+        "q": "Which planet is best in the 7th house?",
+        "a": "Traditionally Venus and Jupiter, for harmony and generosity. Saturn is underrated for relationships that last."
+      },
+      {
+        "q": "Which planet in the 7th house gives a beautiful spouse?",
+        "a": "Old books say Venus. There is no evidence that any placement predicts how a partner looks. Venus here says more about how much you value charm and harmony."
+      },
+      {
+        "q": "What is the 7th house ruler?",
+        "a": "The planet that rules the sign on your 7th house. For example, if Leo is there, the Sun is the ruler, and the house where your Sun sits shows where relationships tend to unfold."
+      },
+      {
+        "q": "Is the 7th house the same as the Descendant?",
+        "a": "The Descendant is the exact degree where the 7th house begins in most house systems. The 7th house is the whole area that follows it."
+      },
+      {
+        "q": "What is the difference between the 5th and 7th house?",
+        "a": "The 5th house covers romance, dating and fun. The 7th house covers commitment, when two people agree to be partners."
+      },
+      {
+        "q": "Why does the 7th house rule enemies?",
+        "a": "Because an open rival stands directly opposite you, as a partner does. The house covers every face to face relationship with something at stake, friendly or not."
+      },
+      {
+        "q": "What is the luckiest house in astrology?",
+        "a": "Traditional astrologers gave that name to the 5th house, called Good Fortune, and the 11th, called Good Spirit. The 7th is one of the four angular houses, which makes it strong rather than lucky."
+      },
+      {
+        "q": "Can the 7th house tell me when I will get married?",
+        "a": "No. Astrologers watch transits such as Jupiter or Saturn crossing the 7th house for relationship themes, but no method has been shown to predict a wedding date."
+      },
+      {
+        "q": "Do I need my birth time for the 7th house?",
+        "a": "Yes. The sign on the 7th house changes about every two hours. Without a birth time, read your Venus and Moon instead."
+      },
+      {
+        "q": "What does it mean if someone's planets are in my 7th house?",
+        "a": "You are likely to see that person as a potential partner, in love or work. It is a common contact, found in close to half of random pairs in our test, so it is a good sign but not proof."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Love not in the stars: 20 million married people",
+        "by": "University of Manchester, on David Voas, 2007",
+        "href": "https://www.manchester.ac.uk/discover/news/love-not-in-the-stars/"
+      },
+      {
+        "title": "The seventh house and its questions",
+        "by": "William Lilly, Christian Astrology, 1647 (1852 edition)",
+        "href": "https://sacred-texts.com/astro/aia/aia33.htm"
+      },
+      {
+        "title": "Our 7th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      },
+      {
+        "title": "Our compatibility sample",
+        "by": "AskOrb: 1,500 random pairs, method on the compatibility page",
+        "href": "https://askorbs.com/compatibility-calculator"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/rising-sign",
+      "/compatibility-calculator",
+      "/juno-sign"
+    ],
+    "cta": [
+      "marriage",
+      "soulmate",
+      "compat"
+    ],
+    "ctaTitle": "See your own 7th house, read for you",
+    "ctaSub": "Each report calculates your real Descendant, its ruler, Venus and Saturn from your birth details."
+  },
+  {
     slug: "will-my-ex-come-back-astrology",
     title: "Will My Ex Come Back? What Western Astrology Can (and Cannot) Tell You",
     description:

@@ -162,7 +162,7 @@ export default function BirthChartContent() {
       <section id="empty">
         <h2 className={H2}>What do empty houses mean?</h2>
         <p className={P}>
-          Ten planets cannot fill twelve houses, so everyone has empty ones. In our test, 93% of charts had between four and seven. An empty 7th house does not mean you will stay single, and an empty 10th does not mean no career.
+          Ten planets cannot fill twelve houses, so everyone has empty ones. In our test, 93% of charts had between four and seven. An <Link className={A} href="/guides/7th-house-astrology">empty 7th house</Link> does not mean you will stay single, and an empty 10th does not mean no career.
         </p>
         <p className={P}>
           To read one, look at the sign at the start of the house, find the planet that rules that sign and see where it is. If your empty 7th house begins in Leo, look at your Sun. With the Sun in the 11th house, love may begin among friends.

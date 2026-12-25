@@ -19,6 +19,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "will-my-ex-come-back-astrology": ["dream-about-your-ex", "dream-about-cheating", "dream-about-your-crush"],
     "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
     "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
+    "7th-house-astrology": ["dream-about-your-ex", "dream-about-your-crush", "dream-about-cheating"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
     "snake-dream-meaning": ["saturn-return-astrology", "north-node-astrology-soul-purpose"],
     "dream-about-someone": ["will-my-ex-come-back-astrology", "north-node-astrology-soul-purpose"],
@@ -46,6 +47,11 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "dream-about-teeth-falling-out": ["pastlife"],
     "dream-about-being-chased": ["pastlife"],
   };
+  // Tool box shown after the intro of each astrology guide.
+  const GUIDE_BOX: Record<string, { title: string; text: string; href: string; label: string }> = {
+    "7th-house-astrology": { title: "What is in your 7th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 7th house" },
+  };
+  const box = GUIDE_BOX[g.slug] || { title: "See this in your own chart", text: "Calculate your chart free, or ask the chart chat one question.", href: "/birth-chart", label: "Get my birth chart" };
   const more = guidesIn(section).filter((x) => x.slug !== g.slug);
 
   return (
@@ -71,6 +77,16 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
           <div className="flex flex-wrap gap-2">
             <Link href="/dream" className="btn btn-primary !px-5 !py-2.5 text-sm">Interpret my dream</Link>
             <Link href="/ask?mode=dream" className="btn btn-ghost !px-5 !py-2.5 text-sm">Open dream chat</Link>
+          </div>
+        </aside>
+      )}
+
+      {section === "guides" && (
+        <aside aria-label="Chart tools" className="no-print glass mt-10 flex flex-wrap items-center justify-between gap-4 p-5">
+          <p className="min-w-0 flex-1 basis-64 text-sm leading-relaxed text-[#d8d3e6]"><span className="font-display text-lg text-white">{box.title}</span><br />{box.text}</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href={box.href} className="btn btn-primary !px-5 !py-2.5 text-sm">{box.label}</Link>
+            <Link href="/ask?mode=astro" className="btn btn-ghost !px-5 !py-2.5 text-sm">Open chart chat</Link>
           </div>
         </aside>
       )}

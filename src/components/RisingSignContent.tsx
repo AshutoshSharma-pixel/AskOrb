@@ -332,7 +332,7 @@ export default function RisingSignContent() {
 
       <section id="compatibility" className="mt-12">
         <h2 className={H2}>Rising sign in love: your Descendant and compatibility</h2>
-        <p className={P}>The point opposite your Ascendant is the Descendant, the start of the house of partnership. Many astrologers read it as the qualities you are drawn to because you do not lead with them yourself. Find your rising sign on the left.</p>
+        <p className={P}>The point opposite your Ascendant is the Descendant, the start of the <Link className={A} href="/guides/7th-house-astrology">7th house</Link>, the house of partnership. Many astrologers read it as the qualities you are drawn to because you do not lead with them yourself. Find your rising sign on the left.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[640px] text-sm">
             <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Your rising sign</th><th className="py-2 pr-3 font-normal">Descendant</th><th className="py-2 pr-3 font-normal">Ruler of the 7th</th><th className="py-2 pr-3 font-normal">What you tend to look for</th></tr></thead>

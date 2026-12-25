@@ -310,7 +310,7 @@ export default function CompatibilityContent() {
         <ul className="mt-3 list-disc space-y-2 pl-6 leading-[1.8] text-[#d8d3e6]">
           <li><strong className="text-white">Your Moon:</strong> what you need in order to feel safe, and what you do when you do not.</li>
           <li><strong className="text-white">Your Venus and Mars:</strong> how you show love and how you go after it.</li>
-          <li><strong className="text-white">Your 7th house:</strong> the sign on it, its ruling planet and any planets inside describe what you expect from a partner, and what you tend to see in them instead of in yourself.</li>
+          <li><strong className="text-white">Your <Link className={A} href="/guides/7th-house-astrology">7th house</Link>:</strong> the sign on it, its ruling planet and any planets inside describe what you expect from a partner, and what you tend to see in them instead of in yourself.</li>
           <li><strong className="text-white">Your Saturn:</strong> where you hold back, criticise or commit.</li>
         </ul>
         <p className={P}>You can see all of these on your free <Link href="/birth-chart" className={A}>birth chart</Link>. If the same problem has followed you through several relationships, the answer is usually here and not in any one partner&apos;s chart.</p>
