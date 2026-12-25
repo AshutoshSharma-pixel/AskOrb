@@ -2266,8 +2266,9 @@ export const GUIDES: Guide[] = [
         "h": "Stellium by house: where it plays out",
         "p": [
           "The house shows the part of life that keeps asking for your attention.",
-          "Some houses have a full guide with every planet and sign: the 2nd house of money, the 6th house of work and the 7th house of partners.",
-          "There is also one for the 8th house of trust and one for the 11th house of friends."
+          "Some houses have a full guide with every planet and sign: the 2nd house of money, the 4th house of home and the 5th house of love and play.",
+          "For work and partners, see the 6th house, the 7th house and the 10th house of career.",
+          "The deeper and wider ones are the 8th house of trust, the 11th house of friends and the 12th house of rest and dreams."
         ],
         "table": {
           "caption": "What a stellium means in each house",
@@ -2605,6 +2606,1794 @@ export const GUIDES: Guide[] = [
     ],
     "ctaTitle": "See what your busiest corner is asking for",
     "ctaSub": "These reports read your whole chart, including the planets that sit together and the empty space across from them."
+  },
+  {
+    "slug": "12th-house-astrology",
+    "section": "guides",
+    "title": "12th House in Astrology: Rest, Secrets and Dreams",
+    "description": "The 12th house in astrology covers rest, solitude, dreams, secrets and hidden habits. See what each sign and planet means there, and why it is not a curse.",
+    "keywords": [
+      "12th house astrology",
+      "12th house in astrology",
+      "twelfth house astrology",
+      "12th house meaning",
+      "planets in 12th house",
+      "sun in 12th house",
+      "moon in 12th house",
+      "venus in 12th house",
+      "mars in 12th house",
+      "saturn in 12th house",
+      "pluto in 12th house",
+      "jupiter in 12th house",
+      "stellium in 12th house",
+      "empty 12th house",
+      "12th house synastry",
+      "12th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "12 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 12th house in astrology is the part of your birth chart that describes what happens out of sight: rest, sleep, dreams, solitude, secrets, and the habits you do not notice until somebody points them out.",
+      "It is the last house, and it has the worst press. Ancient astrologers called it the place of the Bad Spirit. Modern ones call it the house of the unconscious. Most people with planets here are neither cursed nor mystical. They need more time alone than others, and they work well where nobody is watching.",
+      "This guide covers the meaning, all twelve signs and rulers, every planet, and a surprising story: the one large study that found something in this part of the sky, and what happened when others checked it."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 12th house represent?",
+        "p": [
+          "Start with the picture. The 12th house is the piece of sky just above the eastern horizon. Whatever stands there has already risen, but at dawn it is lost in the glare. That is a good image for the whole house: present, but hard to see.",
+          "In daily life it covers sleep and rest, being alone, private worries, secrets kept and secrets kept from you, and places apart from ordinary life, such as hospitals, retreats, monasteries and prisons. It also covers work done behind the scenes, and help given without credit.",
+          "In inner life it covers dreams, imagination, prayer or meditation, old grief, and what astrologers call self undoing. That means the small ways in which you get in your own way.",
+          "Modern astrologers link the house with Pisces, the twelfth sign, and with Jupiter and Neptune, its rulers. Traditional astrologers said that Saturn had its joy here, because Saturn does not mind being alone."
+        ]
+      },
+      {
+        "id": "not-this-house",
+        "short": "4th, 8th or 12th?",
+        "h": "4th, 8th or 12th house? Three kinds of private",
+        "p": [
+          "These three houses are all about private life, and people mix them up. Here is the difference."
+        ],
+        "table": {
+          "caption": "How the three private houses differ",
+          "head": [
+            "Topic",
+            "4th house",
+            "8th house",
+            "12th house"
+          ],
+          "rows": [
+            [
+              "Who knows about it",
+              "Your family",
+              "One trusted person",
+              "Often nobody, sometimes not even you"
+            ],
+            [
+              "A secret",
+              "A family story",
+              "Something shared in confidence",
+              "Something you have not admitted"
+            ],
+            [
+              "An ending",
+              "Leaving home",
+              "A loss that changes you",
+              "A quiet fading out"
+            ],
+            [
+              "Fear",
+              "Not belonging",
+              "Being betrayed",
+              "Losing control, or being forgotten"
+            ],
+            [
+              "What helps",
+              "A safe home",
+              "Honest talk",
+              "Rest, solitude, a dream journal"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 12th house?",
+        "p": [
+          "You need your birth date, city and exact time. On a free birth chart, find the Ascendant on the left side. The 12th house is the slice directly above it.",
+          "In Whole Sign houses, it is the sign before your rising sign. If you are Leo rising, your 12th house is Cancer. If you are Aries rising, it is Pisces.",
+          "A quick clue for the Sun: in the most common house system, people born in the first two hours or so after sunrise usually have the Sun in the 12th house.",
+          "This house is easy to get wrong when the birth time is rounded. A planet close to the Ascendant can move from the 12th to the 1st house within minutes. Our sample shows the effect of the system too: Placidus and Whole Sign gave a different sign here in 25 percent of New York charts and 37 percent of London charts."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "12th house signs: how you rest, hide and recharge",
+        "p": [
+          "The sign on this house shows what you keep behind the curtain. The last column is a way to rest that suits you, which is the most practical use of this house."
+        ],
+        "table": {
+          "caption": "12th house signs, the rising sign and ruler for each, and a kind of rest that suits you",
+          "head": [
+            "Sign on the 12th house",
+            "Ruler",
+            "What you hide",
+            "How you get in your own way",
+            "Rest that works"
+          ],
+          "rows": [
+            [
+              "Aries (Taurus rising)",
+              "Mars",
+              "Anger and competitiveness",
+              "Pushing until something breaks",
+              "Hard exercise, alone"
+            ],
+            [
+              "Taurus (Gemini rising)",
+              "Venus",
+              "How much comfort matters",
+              "Staying busy to avoid stillness",
+              "Good food, slow music, a garden"
+            ],
+            [
+              "Gemini (Cancer rising)",
+              "Mercury",
+              "Restless thoughts",
+              "Overthinking at night",
+              "Writing it down before bed"
+            ],
+            [
+              "Cancer (Leo rising)",
+              "Moon",
+              "Needing care",
+              "Looking after everybody first",
+              "A quiet evening at home, phone off"
+            ],
+            [
+              "Leo (Virgo rising)",
+              "Sun",
+              "Wanting to be admired",
+              "Playing small, then resenting it",
+              "Making something just for you"
+            ],
+            [
+              "Virgo (Libra rising)",
+              "Mercury",
+              "Worry and self criticism",
+              "Fixing what is not broken",
+              "A tidy room and no task list"
+            ],
+            [
+              "Libra (Scorpio rising)",
+              "Venus",
+              "Fear of conflict",
+              "Agreeing, then disappearing",
+              "Beauty: a museum, a bath, a walk"
+            ],
+            [
+              "Scorpio (Sagittarius rising)",
+              "Mars, Pluto",
+              "Deep feelings under a joke",
+              "Keeping everything in",
+              "One honest talk, or therapy"
+            ],
+            [
+              "Sagittarius (Capricorn rising)",
+              "Jupiter",
+              "A wish to run away",
+              "Planning escapes instead of breaks",
+              "A day trip without a purpose"
+            ],
+            [
+              "Capricorn (Aquarius rising)",
+              "Saturn",
+              "Pressure and duty",
+              "Never saying that it is too much",
+              "Time off that is in the calendar"
+            ],
+            [
+              "Aquarius (Pisces rising)",
+              "Saturn, Uranus",
+              "Feeling different",
+              "Leaving before you are left out",
+              "Reading, tinkering, the night sky"
+            ],
+            [
+              "Pisces (Aries rising)",
+              "Jupiter, Neptune",
+              "Tenderness",
+              "Absorbing other people's moods",
+              "Water, sleep, silence"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 12th house ruler",
+        "h": "The 12th house ruler: where hidden things surface",
+        "p": [
+          "Find the planet that rules the sign on your 12th house, and see where it is. That house is where private matters tend to come into the open, for better or worse.",
+          "Say that you are Libra rising with Virgo on the 12th house. Mercury is the ruler. With Mercury in the 10th house, private worry tends to show at work, and quiet research may also become your career."
+        ],
+        "table": {
+          "caption": "What the 12th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Hidden matters surface through",
+            "A gentle correction"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Your face and your body",
+              "Say that you are tired before it shows"
+            ],
+            [
+              "2nd house",
+              "Money leaks and secret spending",
+              "Look at the account once a week"
+            ],
+            [
+              "3rd house",
+              "Unsent messages, sibling history",
+              "Send the short, honest version"
+            ],
+            [
+              "4th house",
+              "Family secrets, sleep, home",
+              "Make one room calm"
+            ],
+            [
+              "5th house",
+              "Secret crushes, private art",
+              "Show one person what you made"
+            ],
+            [
+              "6th house",
+              "Tiredness and stress at work",
+              "Book rest like an appointment"
+            ],
+            [
+              "7th house",
+              "Things you do not tell a partner",
+              "Start with the smallest one"
+            ],
+            [
+              "8th house",
+              "Old grief, shared money, trust",
+              "Get skilled help, not just advice"
+            ],
+            [
+              "9th house",
+              "Doubts about belief or study",
+              "Ask the question out loud"
+            ],
+            [
+              "10th house",
+              "Behind the scenes work",
+              "Take credit for one thing"
+            ],
+            [
+              "11th house",
+              "Feeling alone in a group",
+              "Meet friends one at a time"
+            ],
+            [
+              "12th house",
+              "Solitude itself",
+              "Balance it with one regular plan"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 12th",
+        "h": "Planets in the 12th house",
+        "p": [
+          "A planet here works backstage. Other people may see it before you do.",
+          "Sun in the 12th house. You may feel invisible even when you are doing well. You are often at your best away from the spotlight, in research, care, art or strategy. Learning to be seen is a slow and worthwhile project.",
+          "Moon in the 12th house. You feel a great deal and mention little of it. Moods can come from other people, so ask yourself whether this feeling is yours. Sleep matters more for you than for most.",
+          "Mercury in the 12th house. You think in pictures and hunches, and speak after a pause. Good for writing, coding, puzzles and secrets. Say your idea in the meeting, not in the corridor afterwards.",
+          "Venus in the 12th house. Love is private, sometimes hidden, sometimes given to people who cannot return it. You are kind without needing thanks. Choose somebody who is available in daylight.",
+          "Mars in the 12th house. Anger goes underground and comes out as tiredness, sarcasm or a headache. You can work very hard unseen. Physical outlets help, and so does saying no early.",
+          "Jupiter in the 12th house. Often described as a guardian angel, meaning that help arrives late but arrives. It is also a real talent for hope. It should not replace a plan.",
+          "Saturn in the 12th house. Traditional astrology was fond of this one. You may carry a quiet fear or guilt that nobody else knows about. You also have the discipline for long solitary work. Many people find that it gets lighter with age.",
+          "Uranus in the 12th house. Sudden insights, odd dreams and an independent streak that surprises people who thought you were quiet.",
+          "Neptune in the 12th house. Imagination and compassion with very thin walls. Wonderful for art and healing work. Be careful with alcohol, with escape in general, and with people who need rescuing every week.",
+          "Pluto in the 12th house. Strong feelings kept in a locked room. You may sense undercurrents that others deny. Opening the door slowly, with someone you trust, is better than waiting for it to burst.",
+          "Other points. Chiron here often describes a private hurt that makes you a gifted listener. The North Node here suggests growing through rest, faith and letting go. Lilith here can show a strength that you have hidden to keep the peace."
+        ]
+      },
+      {
+        "id": "gauquelin",
+        "short": "A surprising study",
+        "h": "The study that found something in the 12th house",
+        "p": [
+          "Here is a story that most guides leave out. In the 1950s, the French researcher Michel Gauquelin collected thousands of birth times. He reported that sports champions were born more often when Mars was in two parts of the sky: just after rising and just after its highest point. The first of those is roughly the 12th house. The second is roughly the 9th.",
+          "By his count, about 22 percent of champions had Mars in those zones, compared with 17 percent expected by chance. In traditional astrology, both were supposed to be weak places, so the result was odd for everybody, astrologers included.",
+          "Skeptics and supporters argued about it for forty years. Later tests gave mixed results. Critics showed that the way champions were chosen for the lists could create the effect, and most scientists consider it unproven.",
+          "So we cannot tell you that a 12th house planet makes you successful. We can tell you that the old label, the worst house in the chart, was never supported by evidence either."
+        ]
+      },
+      {
+        "id": "is-it-bad",
+        "short": "Is it bad?",
+        "h": "Is the 12th house bad? Hidden enemies and self undoing",
+        "p": [
+          "The frightening words come from old books, written when prison, exile and plague were everyday fears. They describe a world, not your future.",
+          "Hidden enemies is better read as hidden influences: the coworker who smiles and complains, but also the habit that costs you an hour every night. The second kind is much more common.",
+          "This house does not predict illness, prison or addiction. If you are worried about your mental health, sleep or drinking, please talk to a doctor. You deserve better than a symbol."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 12th house",
+        "h": "Empty 12th house: no karma, or no inner life?",
+        "p": [
+          "Neither. Between 47 and 48 percent of our 60,000 sample charts had no planet in the 12th house. You still dream, rest and keep a secret or two.",
+          "You may have read that an empty 12th house means that your soul has finished its karma. That is a belief, not something a chart can show. The useful reading is simpler: look at the sign, then at its ruler."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "12th house stellium",
+        "p": [
+          "Three or more planets here is a stellium. We found one in 6 to 8 percent of charts.",
+          "You probably need more solitude than your friends understand. You may have a rich inner world, a creative or spiritual life, or work in a place that most people never see. The risk is vanishing: from groups, from opportunities, from your own calendar.",
+          "The 6th house opposite is the balance. Regular meals, a fixed bedtime and one weekly commitment keep the door open."
+        ]
+      },
+      {
+        "id": "solitude-research",
+        "short": "What research says",
+        "h": "How much time alone is good for you? What researchers found",
+        "p": [
+          "This is the 12th house question, and it has been studied. In 2023, researchers followed 178 adults in the United Kingdom and the United States for up to 21 days and recorded how many hours they spent alone.",
+          "On days with more time alone, people felt less stressed and more free to be themselves. They also felt lonelier and less satisfied. Both were true at once. The researchers found no ideal number of hours.",
+          "One thing did make a difference. When people had chosen to be alone, the bad effects shrank or disappeared. So the question to ask is not am I alone too much, but did I choose this."
+        ]
+      },
+      {
+        "id": "dreams",
+        "short": "Dreams",
+        "h": "The 12th house and your dreams",
+        "p": [
+          "This is the house of sleep, so a dream journal is its natural tool. Keep a notebook by the bed, write three lines before you touch your phone, and note one feeling.",
+          "After two weeks, look for what repeats. Recurring dreams often point to something that you already know and have not dealt with. You can describe one to our free dream interpreter and see which questions come up."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "12th house synastry: when their planets fall in your 12th house",
+        "p": [
+          "When another person's planets land here, the connection can feel dreamlike, familiar and hard to explain. Astrologers often call it a past life feeling. There may be compassion, or a relationship that stays private.",
+          "It can also be confusing. You may not see the person clearly. Before you trust the feeling, check the facts: are they available, honest, and the same on Tuesday as on Saturday?"
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "12th house transits in 2027 and profection years",
+        "p": [
+          "A slow planet in this house marks the end of a chapter before a new one starts at the Ascendant. Rest and finish things. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 12th house for Virgo rising, and then in Virgo until 24 August 2028, the 12th for Libra rising. Quiet support, and good timing for a retreat.",
+          "Saturn is in Aries until 13 April 2028, the 12th house for Taurus rising. Clear out what is old, because Saturn reaches your own sign next.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 12th for Cancer rising. Pluto is in Aquarius until the 2040s, the 12th for Pisces rising, a long and private kind of change.",
+          "In the yearly method called profections, the 12th house leads at ages 11, 23, 35, 47, 59, 71 and 83. It is a year for finishing, resting and preparing. The next birthday starts again at the 1st house."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 12th house mean in astrology?",
+        "a": "It covers what is out of sight: rest, sleep, dreams, solitude, secrets and the habits you do not notice in yourself."
+      },
+      {
+        "q": "Is the 12th house bad?",
+        "a": "No. Old texts gave it frightening names. Today it is read as the house of rest and inner life. It asks for time alone and honesty with yourself."
+      },
+      {
+        "q": "What does it mean if you have planets in your 12th house?",
+        "a": "Those planets work quietly. You may not notice them, and others may. They often show talents that you use behind the scenes."
+      },
+      {
+        "q": "How do I find my 12th house?",
+        "a": "Calculate your chart with your exact birth time. The 12th house is just above the Ascendant. In Whole Sign houses, it is the sign before your rising sign."
+      },
+      {
+        "q": "What does Sun in the 12th house mean?",
+        "a": "You shine away from the spotlight and need time alone. Many people with it were born in the first two hours after sunrise."
+      },
+      {
+        "q": "What does Moon in the 12th house mean?",
+        "a": "Strong private feelings, vivid dreams and a tendency to absorb other people's moods."
+      },
+      {
+        "q": "What does Venus in the 12th house mean?",
+        "a": "Quiet, generous and sometimes secret love. The lesson is to choose people who are truly available."
+      },
+      {
+        "q": "What does an empty 12th house mean?",
+        "a": "Nothing bad and nothing special. Almost half of all charts have one. Read the sign and its ruler."
+      },
+      {
+        "q": "What are hidden enemies in the 12th house?",
+        "a": "An old term. Today it is read as hidden influences, including your own habits."
+      },
+      {
+        "q": "Is the 12th house about past lives?",
+        "a": "Some astrologers read it that way. That is a spiritual belief and cannot be proven. It can still be a meaningful way to reflect."
+      },
+      {
+        "q": "What does a 12th house stellium mean?",
+        "a": "A great need for solitude and a rich inner life. It appeared in 6 to 8 percent of our sample charts."
+      },
+      {
+        "q": "What happens in a 12th house profection year?",
+        "a": "A year for rest, closing chapters and preparing. It comes at ages 11, 23, 35, 47, 59, 71 and 83."
+      },
+      {
+        "q": "Which planet does well in the 12th house?",
+        "a": "Tradition says Saturn, which has its joy there. Modern astrologers add Neptune and Jupiter."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Solitude and socializing, a 21 day diary study",
+        "by": "Weinstein and colleagues, Scientific Reports, 2023",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698034"
+      },
+      {
+        "title": "The Mars effect",
+        "by": "Overview of Gauquelin's claim and the later tests, Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Mars_effect"
+      },
+      {
+        "title": "The Mars effect in retrospect",
+        "by": "Jan Willem Nienhuys, a critical review, 1997",
+        "href": "https://skepsis.nl/mars-effect/"
+      },
+      {
+        "title": "Our 12th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/dream",
+      "/guides/6th-house-astrology",
+      "/guides/8th-house-astrology"
+    ],
+    "cta": [
+      "pastlife",
+      "soulmate"
+    ],
+    "ctaTitle": "Look behind the curtain",
+    "ctaSub": "The Past Life Report reads your nodes, Saturn and the quiet corners of your chart. The Soulmate Report shows what you look for in love, including what you do not say."
+  },
+  {
+    "slug": "10th-house-astrology",
+    "section": "guides",
+    "title": "10th House in Astrology: Career and Reputation",
+    "description": "The 10th house in astrology covers career, reputation and public life. See what each sign and planet means there, and how it differs from the Midheaven.",
+    "keywords": [
+      "10th house astrology",
+      "10th house in astrology",
+      "tenth house astrology",
+      "10th house meaning",
+      "planets in 10th house",
+      "sun in 10th house",
+      "saturn in 10th house",
+      "moon in 10th house",
+      "venus in 10th house",
+      "mars in 10th house",
+      "jupiter in 10th house",
+      "pluto in 10th house",
+      "stellium in 10th house",
+      "empty 10th house",
+      "10th house career",
+      "10th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "10 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 10th house in astrology is the part of your birth chart that describes your career, your reputation and your place in the world. It shows what you are known for by people who do not know you personally.",
+      "It sits at the top of the chart, where the Sun stands at midday. Everything there is in full view. That makes it a house of recognition, and also of responsibility, because people can see what you do.",
+      "Below you will find tables for all twelve signs and rulers, each planet, the difference between the 10th house and the Midheaven, and a study that may change the way you think about your job."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 10th house represent?",
+        "p": [
+          "Career is the short answer, but the house is wider than a job. It covers your profession, your title, your public image, your achievements and the mark you leave. A person who raises four children, runs a village choir or campaigns for a park has a 10th house life as well.",
+          "It also covers authority: bosses, the government, the parent who set the rules, and you, on the day when you become the one in charge. How you feel about being told what to do is a 10th house subject.",
+          "Modern astrologers link the house with Capricorn and Saturn, which adds patience, structure and time. Older astrologers thought of kings and honors as well. Both ideas fit. Recognition is pleasant, and it usually takes years."
+        ]
+      },
+      {
+        "id": "midheaven",
+        "short": "10th house or Midheaven?",
+        "h": "10th house vs Midheaven: what is the difference?",
+        "p": [
+          "The Midheaven, or MC, is a point. The 10th house is an area. In Placidus and similar systems, the MC is where the 10th house begins, so the two share a sign.",
+          "In Whole Sign houses, they can separate. We checked 20,000 charts per city. The Midheaven fell inside the Whole Sign 10th house in 56 percent of New York charts, 39 percent of London charts and 66 percent of Sydney charts. In almost all the rest it landed in the 9th or the 11th house.",
+          "If yours are in different signs, read both. The 10th house sign describes the kind of work. The Midheaven describes the direction, and what people remember about you. Our Midheaven calculator goes deeper into that point."
+        ]
+      },
+      {
+        "id": "not-this-house",
+        "short": "Which career house?",
+        "h": "2nd, 6th or 10th? The three career houses",
+        "p": [
+          "Career questions usually need three houses, not one."
+        ],
+        "table": {
+          "caption": "What each career house tells you",
+          "head": [
+            "Question",
+            "House",
+            "Example"
+          ],
+          "rows": [
+            [
+              "What am I known for?",
+              "10th",
+              "She is the one who built the clinic"
+            ],
+            [
+              "What do I do all day?",
+              "6th",
+              "Emails, patients, planning, repairs"
+            ],
+            [
+              "How do I get paid?",
+              "2nd",
+              "Salary, commission, sales"
+            ],
+            [
+              "Who opens doors for me?",
+              "11th",
+              "Former colleagues, a mentor, a group"
+            ],
+            [
+              "Do I work alone or with a partner?",
+              "7th",
+              "A business partner, clients"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 10th house?",
+        "p": [
+          "Look at the top of your free birth chart. In most systems, the line marked MC is where the house starts.",
+          "With Whole Sign houses, count ten signs from your rising sign, starting with the rising sign itself. Aries rising has Capricorn. Cancer rising has Aries. Virgo rising has Gemini.",
+          "People born in the two hours or so before midday usually have the Sun in the 10th house in Placidus.",
+          "No other houses disagree as much between systems as the 10th and the 4th. Placidus and Whole Sign gave a different sign in 44 percent of our New York charts, 62 percent of London charts and 34 percent of Sydney charts. So do not worry if two websites disagree about your career sign."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "10th house signs: careers, reputation and leadership style",
+        "p": [
+          "The careers here are examples to think with, not a list to choose from. The style matters more than the title."
+        ],
+        "table": {
+          "caption": "10th house signs, the rising sign and ruler for each, with work styles and examples",
+          "head": [
+            "Sign on the 10th house",
+            "Ruler",
+            "You are known for",
+            "How you lead",
+            "Fields that often fit"
+          ],
+          "rows": [
+            [
+              "Aries (Cancer rising)",
+              "Mars",
+              "Courage and speed",
+              "From the front",
+              "Startups, sport, emergency work"
+            ],
+            [
+              "Taurus (Leo rising)",
+              "Venus",
+              "Quality and reliability",
+              "Calmly, without drama",
+              "Food, design, finance, building"
+            ],
+            [
+              "Gemini (Virgo rising)",
+              "Mercury",
+              "Words and quick thinking",
+              "By explaining",
+              "Media, teaching, sales, technology"
+            ],
+            [
+              "Cancer (Libra rising)",
+              "Moon",
+              "Care and loyalty",
+              "Like family",
+              "Health, hospitality, childcare, property"
+            ],
+            [
+              "Leo (Scorpio rising)",
+              "Sun",
+              "Presence and warmth",
+              "By inspiring",
+              "Performance, management, events"
+            ],
+            [
+              "Virgo (Sagittarius rising)",
+              "Mercury",
+              "Skill and precision",
+              "By example and detail",
+              "Science, editing, medicine, operations"
+            ],
+            [
+              "Libra (Capricorn rising)",
+              "Venus",
+              "Fairness and taste",
+              "Through agreement",
+              "Law, design, HR, diplomacy"
+            ],
+            [
+              "Scorpio (Aquarius rising)",
+              "Mars, Pluto",
+              "Depth and nerve",
+              "Quietly, with control",
+              "Research, psychology, finance, investigation"
+            ],
+            [
+              "Sagittarius (Pisces rising)",
+              "Jupiter",
+              "Vision and honesty",
+              "With big ideas",
+              "Education, travel, publishing, law"
+            ],
+            [
+              "Capricorn (Aries rising)",
+              "Saturn",
+              "Results and discipline",
+              "With structure",
+              "Business, engineering, public service"
+            ],
+            [
+              "Aquarius (Taurus rising)",
+              "Saturn, Uranus",
+              "Originality",
+              "As an equal",
+              "Technology, science, social change"
+            ],
+            [
+              "Pisces (Gemini rising)",
+              "Jupiter, Neptune",
+              "Imagination and kindness",
+              "With empathy",
+              "Art, music, care, charity"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 10th house ruler",
+        "h": "The 10th house ruler: where your career grows from",
+        "p": [
+          "Here is a method that works even with an empty 10th house. Take the planet that rules the sign on your 10th house, and see which house it is in.",
+          "For example, Pisces rising has Sagittarius on the 10th house, so Jupiter is the ruler. With Jupiter in the 3rd house, writing or teaching may build the career. With Jupiter in the 4th, it may be a family business or property."
+        ],
+        "table": {
+          "caption": "What the 10th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Careers tend to grow through",
+            "A move worth trying"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Your own name and personality",
+              "Become the face of something"
+            ],
+            [
+              "2nd house",
+              "Money, products, a sellable skill",
+              "Raise your price once"
+            ],
+            [
+              "3rd house",
+              "Writing, speaking, local contacts",
+              "Publish one useful thing a month"
+            ],
+            [
+              "4th house",
+              "Home, family, land, history",
+              "Work from home, or on homes"
+            ],
+            [
+              "5th house",
+              "Creativity, children, sport, play",
+              "Turn a hobby into a small project"
+            ],
+            [
+              "6th house",
+              "Skill, service, health, daily craft",
+              "Get the qualification"
+            ],
+            [
+              "7th house",
+              "Clients, partners, advising",
+              "Find someone who has the other half of the skill"
+            ],
+            [
+              "8th house",
+              "Finance, crisis, research, psychology",
+              "Take the hard case"
+            ],
+            [
+              "9th house",
+              "Study, travel, law, publishing",
+              "Look abroad, or go back to school"
+            ],
+            [
+              "10th house",
+              "A clear path upward",
+              "Ask for the bigger role"
+            ],
+            [
+              "11th house",
+              "Networks, teams, causes",
+              "Tell people what you want to do"
+            ],
+            [
+              "12th house",
+              "Behind the scenes, care, art",
+              "Choose quiet work that matters to you"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 10th",
+        "h": "Planets in the 10th house",
+        "p": [
+          "Planets here are visible. People often describe you with the words that belong to them.",
+          "Sun in the 10th house. You want to do something that counts, and you are uncomfortable being overlooked. Leadership comes naturally. Remember that you are also a person on Sunday.",
+          "Moon in the 10th house. The public reads your moods, so work feels personal. You are good at sensing what people need. Your career may change several times, like the tide, and still make sense.",
+          "Mercury in the 10th house. You are known for what you say, write or know. Two careers at once is not unusual. Keep one clear sentence about what you do.",
+          "Venus in the 10th house. People like to work with you, and charm opens doors. Good for art, beauty, design, diplomacy and anything with clients. Watch for being so agreeable that no one knows your opinion.",
+          "Mars in the 10th house. Ambition with an engine. You compete, start things and dislike slow bosses. Choose battles, because everyone can see them.",
+          "Jupiter in the 10th house. A traditional sign of public goodwill and growth. Opportunities come through trust and generosity. Do not say yes to every one.",
+          "Saturn in the 10th house. The house that Saturn is linked with. Early responsibility, a slow climb and a fear of failing in public. The usual pattern is that you overtake people later, because you kept going.",
+          "Uranus in the 10th house. An unusual path, sudden changes and a need for freedom. You may be early to a new field. Nine to five can feel like a costume.",
+          "Neptune in the 10th house. You may be known for imagination or kindness, and yet be unsure what your job really is. People may project an ideal on you. Write down your role and your limits.",
+          "Pluto in the 10th house. Power is a theme, in your bosses and then in you. You can rebuild a career completely. Use influence openly and you will be trusted with more.",
+          "Other points. The North Node here suggests growing by stepping into public responsibility. Chiron here can show an old hurt about recognition. Lilith here can show someone who will not be managed quietly."
+        ]
+      },
+      {
+        "id": "job-career-calling",
+        "short": "Job, career or calling?",
+        "h": "Job, career or calling? A study worth knowing",
+        "p": [
+          "In 1997, Amy Wrzesniewski and her colleagues asked 196 employees how they saw their work. Most people clearly fitted one of three groups. For some, work was a job, a way to pay for life. For some it was a career, a ladder. For some it was a calling, work that felt meaningful in itself.",
+          "The groups were about the same size. The striking part was a set of 24 college administrative assistants who did the same kind of work. They split evenly as well. So the title did not decide whether it was a job or a calling. The way people related to it made the difference.",
+          "This matters for the 10th house. Your chart cannot tell you which profession will make you happy. It can help you ask what you want to be known for, and that is a question you can answer in many different jobs."
+        ]
+      },
+      {
+        "id": "parents",
+        "short": "Parents",
+        "h": "Mother or father? The 10th house and your parents",
+        "p": [
+          "Astrologers have never agreed. Older Western books often gave the 10th house to the mother and the 4th to the father. Many modern ones do the opposite.",
+          "A better question is who taught you what success looks like. That person, whoever it was, is your 10th house parent. Notice whether you are still trying to impress them."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 10th house",
+        "h": "Empty 10th house: no career?",
+        "p": [
+          "No. In our sample, 46 to 48 percent of charts had no planet in the 10th house. Look at the people around you who have good careers. By simple arithmetic, close to half of them have an empty one.",
+          "An empty 10th house often means that you do not need your work to define you. Use the ruler table above. It gives more useful information than a planet would."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "10th house stellium",
+        "p": [
+          "Three or more planets here is a stellium. It appeared in 6 to 7 percent of our charts.",
+          "Work and achievement take up a lot of room, and people expect things from you. You can reach a high position. You can also forget to eat lunch for ten years.",
+          "The opposite 4th house is your balance: a home where nobody asks for results."
+        ]
+      },
+      {
+        "id": "fame",
+        "short": "Fame",
+        "h": "Does the 10th house show fame?",
+        "p": [
+          "Astrologers look here for public recognition, along with the Midheaven and planets near it. Plenty of famous people have strong planets in this house. So do plenty of people whom you have never heard of.",
+          "We know of no solid evidence that a chart can predict fame. If you want to be visible, the old recipe still works better than a placement: make something good, show it often, and keep going."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "10th house transits in 2027 and profection years",
+        "p": [
+          "Slow planets here can bring a new role, a promotion or a rethink. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 10th house for Scorpio rising, and then in Virgo until 24 August 2028, the 10th for Sagittarius rising. A good time to apply, launch and be seen.",
+          "Saturn is in Aries until 13 April 2028, the 10th house for Cancer rising. More responsibility, slower rewards, lasting results.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 10th for Virgo rising, so the path may change direction. Pluto is in Aquarius until the 2040s, the 10th for Taurus rising, which slowly changes what success means to you.",
+          "In the yearly method called profections, the 10th house leads at ages 9, 21, 33, 45, 57, 69 and 81. It is a year in which work and reputation come to the front."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 10th house mean in astrology?",
+        "a": "It describes your career, reputation, public image and achievements. It shows what the wider world knows you for."
+      },
+      {
+        "q": "Is the 10th house the same as the Midheaven?",
+        "a": "No. The Midheaven is a point and the 10th house is an area. In Placidus they start together. In Whole Sign houses they can be in different signs."
+      },
+      {
+        "q": "How do I find my 10th house?",
+        "a": "Look at the top of your birth chart. In Whole Sign houses, count ten signs from your rising sign, and count the rising sign as one."
+      },
+      {
+        "q": "What does the Sun in the 10th house mean?",
+        "a": "A wish to achieve something visible and to lead. In Placidus, it is common among people born in the two hours before midday."
+      },
+      {
+        "q": "What does Saturn in the 10th house mean?",
+        "a": "A slow, serious and often successful climb. Early pressure turns into authority later."
+      },
+      {
+        "q": "What does Venus in the 10th house mean?",
+        "a": "People like working with you. Careers in art, beauty, design or client work may fit well."
+      },
+      {
+        "q": "What does an empty 10th house mean?",
+        "a": "Nothing bad. Almost half of all charts have one. Look at the ruler of the sign on that house."
+      },
+      {
+        "q": "Which house shows my career?",
+        "a": "The 10th for career and reputation, the 6th for daily work and the 2nd for income. Read them together."
+      },
+      {
+        "q": "Does the 10th house show the mother or the father?",
+        "a": "Traditions disagree. Read it as the parent who shaped your ideas about success."
+      },
+      {
+        "q": "What does a 10th house stellium mean?",
+        "a": "Career and public life take a central place. It appeared in 6 to 7 percent of our sample charts."
+      },
+      {
+        "q": "Can the 10th house tell me which job to choose?",
+        "a": "Not exactly. It suggests a style and a direction. Your skills, needs and opportunities should decide."
+      },
+      {
+        "q": "What is a 10th house profection year?",
+        "a": "A year focused on work and reputation. It comes at ages 9, 21, 33, 45, 57, 69 and 81."
+      },
+      {
+        "q": "Which sign rules the 10th house?",
+        "a": "Capricorn is linked with it in general. In your chart it is the sign on your own 10th house."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Jobs, careers and callings, 1997",
+        "by": "Wrzesniewski, McCauley, Rozin and Schwartz, Journal of Research in Personality",
+        "href": "https://works.swarthmore.edu/fac-psychology/193"
+      },
+      {
+        "title": "Our 10th house and Midheaven sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/midheaven-calculator",
+      "/birth-chart",
+      "/house-calculator",
+      "/guides/2nd-house-astrology",
+      "/guides/6th-house-astrology"
+    ],
+    "cta": [
+      "pastlife",
+      "compat"
+    ],
+    "ctaTitle": "Read your direction as a whole",
+    "ctaSub": "The Past Life Report reads your North Node and Saturn, two of the clearest signs of direction. The Compatibility Report helps with a partner in love or in business."
+  },
+  {
+    "slug": "5th-house-astrology",
+    "section": "guides",
+    "title": "5th House in Astrology: Love, Play and Children",
+    "description": "The 5th house in astrology covers romance, creativity, children, play and pleasure. See what each sign and planet means there, and what an empty one says.",
+    "keywords": [
+      "5th house astrology",
+      "5th house in astrology",
+      "fifth house astrology",
+      "5th house meaning",
+      "planets in 5th house",
+      "venus in 5th house",
+      "sun in 5th house",
+      "moon in 5th house",
+      "mars in 5th house",
+      "saturn in 5th house",
+      "jupiter in 5th house",
+      "pluto in 5th house",
+      "stellium in 5th house",
+      "empty 5th house",
+      "5th house synastry",
+      "5th house children",
+      "5th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "10 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 5th house in astrology is the part of your birth chart that describes what you do for joy: romance, creativity, children, play, performance, hobbies and pleasure. If nobody paid you, praised you or needed you, this is what you would still do.",
+      "Ancient astrologers called it the place of Good Fortune and said that Venus was happiest here. It is one of the two houses that tradition calls lucky. The other is the 11th.",
+      "This guide explains the signs, rulers and planets, the difference between a 5th house romance and a 7th house relationship, and what research says about people who keep a hobby."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 5th house represent?",
+        "p": [
+          "One idea holds it together: things that come out of you. A song, a painting, a joke, a flirtation, a goal in a football match, a child. They carry something of yours into the world.",
+          "So it covers dating, crushes and the early sparkle of love. It covers art and performance. It covers children, your own and those you teach, coach or love. It covers games, sport, parties and holidays, and it covers risk, including gambling.",
+          "Modern astrologers link it with Leo, the fifth sign, and with the Sun. That adds warmth, pride and the wish to be seen. Your own 5th house may be in a very different sign, and then joy takes a different form."
+        ]
+      },
+      {
+        "id": "love",
+        "short": "5th or 7th house love?",
+        "h": "5th house love vs 7th house love",
+        "p": [
+          "This is the question people ask most about this house. Both are love, but they do different jobs."
+        ],
+        "table": {
+          "caption": "How 5th house romance differs from a 7th house relationship",
+          "head": [
+            "Theme",
+            "5th house",
+            "7th house"
+          ],
+          "rows": [
+            [
+              "The feeling",
+              "Butterflies",
+              "Being on the same team"
+            ],
+            [
+              "What it looks like",
+              "Dates, flirting, passion, fun",
+              "Living together, contracts, marriage"
+            ],
+            [
+              "Main question",
+              "Do I feel alive with you?",
+              "Can we build a life?"
+            ],
+            [
+              "If it is missing",
+              "The relationship becomes all duty",
+              "The romance never lands anywhere"
+            ],
+            [
+              "How to feed it",
+              "Plan something playful",
+              "Have the serious talk"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 5th house?",
+        "p": [
+          "On a birth chart wheel, the 5th house is in the lower part, to the right of the very bottom. Our free birth chart shows it when you enter your date, exact time and city.",
+          "In Whole Sign houses, count five signs and start with your rising sign. Aries rising has Leo. Gemini rising has Libra. Scorpio rising has Pisces.",
+          "If you were born roughly between two and four hours before midnight, the Sun is probably in your 5th house in Placidus.",
+          "In our charts, Placidus and Whole Sign disagreed about the 5th house sign in 39 percent of New York births, 57 percent of London births and 31 percent of Sydney births. Read both signs if yours differ. One of them will probably sound like you on a good day."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "5th house signs: how you flirt, play and create",
+        "p": [
+          "Look for the sign on your 5th house. The last column is a small idea for a dull week."
+        ],
+        "table": {
+          "caption": "5th house signs, the rising sign and ruler for each, with a small idea for more joy",
+          "head": [
+            "Sign on the 5th house",
+            "Ruler",
+            "How you flirt",
+            "How you create and play",
+            "Try this week"
+          ],
+          "rows": [
+            [
+              "Aries (Sagittarius rising)",
+              "Mars",
+              "Directly, you make the first move",
+              "In fast bursts, competitively",
+              "A race, a dare, a new class"
+            ],
+            [
+              "Taurus (Capricorn rising)",
+              "Venus",
+              "Slowly, with food and touch",
+              "With your hands and senses",
+              "Cook something from scratch"
+            ],
+            [
+              "Gemini (Aquarius rising)",
+              "Mercury",
+              "With jokes and messages",
+              "With words, games, variety",
+              "Write a funny letter"
+            ],
+            [
+              "Cancer (Pisces rising)",
+              "Moon",
+              "By caring for them",
+              "From memory and feeling",
+              "Make an old family recipe"
+            ],
+            [
+              "Leo (Aries rising)",
+              "Sun",
+              "Generously, with style",
+              "On a stage, real or imagined",
+              "Perform something for a friend"
+            ],
+            [
+              "Virgo (Taurus rising)",
+              "Mercury",
+              "With small useful favors",
+              "Carefully, with good technique",
+              "Make something badly on purpose"
+            ],
+            [
+              "Libra (Gemini rising)",
+              "Venus",
+              "With charm and compliments",
+              "With a partner, and with taste",
+              "Visit a gallery, dress up"
+            ],
+            [
+              "Scorpio (Cancer rising)",
+              "Mars, Pluto",
+              "With long eye contact",
+              "Intensely, often in private",
+              "Show someone the secret project"
+            ],
+            [
+              "Sagittarius (Leo rising)",
+              "Jupiter",
+              "With laughter and plans",
+              "On a grand scale",
+              "Go somewhere without a map"
+            ],
+            [
+              "Capricorn (Virgo rising)",
+              "Saturn",
+              "Cautiously, then loyally",
+              "Seriously, for years",
+              "Play a game with no goal"
+            ],
+            [
+              "Aquarius (Libra rising)",
+              "Saturn, Uranus",
+              "As a friend first",
+              "With odd ideas and new tools",
+              "Join a strange workshop"
+            ],
+            [
+              "Pisces (Scorpio rising)",
+              "Jupiter, Neptune",
+              "Dreamily, with songs",
+              "With images, music, fantasy",
+              "Finish one small piece"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 5th house ruler",
+        "h": "The 5th house ruler: where your joy goes to work",
+        "p": [
+          "The planet that rules the sign on your 5th house shows where your playfulness wants to travel. Find that planet and look at its house.",
+          "Take Taurus rising with Virgo on the 5th house. Mercury is the ruler. With Mercury in the 2nd house, a hobby may become income. With Mercury in the 11th, joy may arrive through a group of friends."
+        ],
+        "table": {
+          "caption": "What the 5th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Joy and romance often come through",
+            "Do more of this"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Being yourself in public",
+              "Wear the thing you like"
+            ],
+            [
+              "2nd house",
+              "Beautiful objects, paid creativity",
+              "Sell one thing you made"
+            ],
+            [
+              "3rd house",
+              "Writing, talking, short trips",
+              "Take the class down the road"
+            ],
+            [
+              "4th house",
+              "Home, cooking, family fun",
+              "Have a game night"
+            ],
+            [
+              "5th house",
+              "Art, dating and play for their own sake",
+              "Protect one free evening"
+            ],
+            [
+              "6th house",
+              "Craft, sport, people at work",
+              "Practice a little every day"
+            ],
+            [
+              "7th house",
+              "A partner who plays along",
+              "Plan the date yourself"
+            ],
+            [
+              "8th house",
+              "Deep passion, private art",
+              "Let one person in"
+            ],
+            [
+              "9th house",
+              "Travel, study, other cultures",
+              "Learn a song in another language"
+            ],
+            [
+              "10th house",
+              "Creative work with an audience",
+              "Put your name on it"
+            ],
+            [
+              "11th house",
+              "Groups, bands, teams, friends",
+              "Join, do not just follow"
+            ],
+            [
+              "12th house",
+              "Secret projects, imagination",
+              "Keep a private sketchbook"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 5th",
+        "h": "Planets in the 5th house",
+        "p": [
+          "A planet here shows how you enjoy yourself, and how you behave when you like someone.",
+          "Sun in the 5th house. You need to create or perform something to feel like yourself. Children often like you. The risk is taking a quiet room personally.",
+          "Moon in the 5th house. Your mood lifts when you play, make or love. Romance is emotional and a little nostalgic. Rest from being entertaining is allowed.",
+          "Mercury in the 5th house. Wit is your way of flirting. You think best when it feels like a game. Good for writing, teaching children and puzzles.",
+          "Venus in the 5th house. This was called Venus's joy, the house where she was most at home. Charm, art and a talent for being in love. Ask now and then whether you love the person or the feeling.",
+          "Mars in the 5th house. Hot, fast and competitive, in love and in sport. You chase, and you enjoy it. Practice staying after the chase is over.",
+          "Jupiter in the 5th house. Generous fun, many interests, often a warm link with children. Traditionally called lucky, which is a reason to be careful around casinos, not a reason to visit them.",
+          "Saturn in the 5th house. You may have grown up too soon, or learned that play must be earned. Romance is careful. Creative confidence arrives later, and it lasts. It does not mean that you will have no love or no children.",
+          "Uranus in the 5th house. Sudden crushes, original art, and a need for freedom while dating. Routine kills the mood, so invent a new routine every few months.",
+          "Neptune in the 5th house. A huge imagination, and a habit of falling for potential. Put the fantasy into music, film or fiction, and look at the person as they are.",
+          "Pluto in the 5th house. Love and art go deep, and jealousy can too. What you make can move people. Let somebody win a game sometimes.",
+          "Other points. The North Node here suggests growing by creating something with your own name on it. Chiron here often goes back to someone who told you that you were not talented. Lilith here can show a boldness that others once tried to calm down."
+        ]
+      },
+      {
+        "id": "children",
+        "short": "Children",
+        "h": "Does the 5th house predict children?",
+        "p": [
+          "It describes your relationship with children and with creating, and nothing more precise than that. It cannot tell you whether you will have children, how many or when. Anyone who promises that from a chart is guessing.",
+          "An empty 5th house, or Saturn in it, is not a sign of infertility. Fertility is a medical question, and a doctor can answer it far better than a planet.",
+          "Many people live this house entirely through students, nieces, nephews, animals, books or music. That counts."
+        ]
+      },
+      {
+        "id": "hobby-research",
+        "short": "What research says",
+        "h": "A hobby and happiness: what a study of 93,263 people found",
+        "p": [
+          "Astrology says that joy needs a house of its own. Research supports the practical side of that idea.",
+          "In 2023, scientists at University College London and partner institutions put together data from 93,263 people aged 65 and over in 16 countries. People who had a hobby reported better health, more happiness, higher life satisfaction and fewer symptoms of depression.",
+          "The differences were modest, and it is hard to prove which came first, since happy people may also start more hobbies. But the pattern was similar in very different countries. So if you have been putting off the choir or the pottery class, consider this your permission."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 5th house",
+        "h": "Empty 5th house: no love life, no children?",
+        "p": [
+          "No to both. About 47 to 48 percent of our 60,000 sample charts had no planet here. People with an empty 5th house fall in love, paint and have large families every day.",
+          "Check the sign on the house, then the ruler, then Venus for love. An empty house often means that joy comes easily enough and does not need to be a project."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "5th house stellium",
+        "p": [
+          "Three or more planets here is a stellium. We counted one in 6 to 9 percent of charts.",
+          "You probably have more ideas, crushes or performances in you than one life can hold. You bring color to any room. Bills, admin and other people's turn to speak may be harder.",
+          "The 11th house opposite gives balance: making something together, for a purpose larger than applause."
+        ]
+      },
+      {
+        "id": "risk",
+        "short": "Risk and gambling",
+        "h": "The 5th house and gambling",
+        "p": [
+          "Old texts put games of chance here, and some websites use it to pick lucky days for betting. Please do not. No chart improves the odds, and a run of good transits has never beaten a casino.",
+          "A healthier reading is creative risk: showing the work, asking them out, trying the thing you may be bad at. If gambling has stopped being fun, talk to someone or call a gambling helpline in your country."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "5th house synastry: when their planets fall in your 5th house",
+        "p": [
+          "In a comparison of two charts, this is one of the happiest contacts. The other person makes you feel attractive, funny and younger. You want to go out and do things.",
+          "It is excellent for romance and creative work. For a long relationship, look for some 4th, 7th or Saturn contact as well, so that somebody remembers to pay the rent."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "5th house transits in 2027 and profection years",
+        "p": [
+          "A slow planet here changes how you love and create. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 5th house for Aries rising, and then in Virgo until 24 August 2028, the 5th for Taurus rising. More invitations, more ideas, more fun.",
+          "Saturn is in Aries until 13 April 2028, the 5th house for Sagittarius rising. Dating gets more serious, and so does practice. Good for finishing a large creative project.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 5th for Aquarius rising, and it can bring surprising attractions. Pluto is in Aquarius until the 2040s, the 5th for Libra rising.",
+          "In the yearly method called profections, the 5th house leads at ages 4, 16, 28, 40, 52, 64 and 76. Many people remember 28 or 40 as a year of romance, creativity or children. Do you?"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 5th house mean in astrology?",
+        "a": "It covers romance, creativity, children, play, hobbies and pleasure. It shows what you do for joy."
+      },
+      {
+        "q": "Is the 5th house about love or sex?",
+        "a": "It is about dating, attraction and fun, and that can include sex. Deep intimacy is the 8th house and commitment is the 7th."
+      },
+      {
+        "q": "How do I find my 5th house?",
+        "a": "Calculate your birth chart with your exact birth time. In Whole Sign houses, count five signs and start with your rising sign."
+      },
+      {
+        "q": "What does Venus in the 5th house mean?",
+        "a": "A natural talent for romance, charm and art. Traditional astrology said that Venus had its joy here."
+      },
+      {
+        "q": "What does Saturn in the 5th house mean?",
+        "a": "A careful approach to love and play. Confidence often grows with age. It does not mean no children or no romance."
+      },
+      {
+        "q": "What does Mars in the 5th house mean?",
+        "a": "Passion, competition and a taste for the chase. Good energy for sport and performance."
+      },
+      {
+        "q": "What does an empty 5th house mean?",
+        "a": "Nothing bad. Close to half of all charts have one. Read the sign on the house and its ruler."
+      },
+      {
+        "q": "Does the 5th house show how many children I will have?",
+        "a": "No. No method in astrology has been shown to predict that. It describes how you relate to children and to creating."
+      },
+      {
+        "q": "Is the 5th house lucky?",
+        "a": "Tradition calls it Good Fortune. There is no evidence that it brings luck, and it is not a reason to gamble."
+      },
+      {
+        "q": "What does a 5th house stellium mean?",
+        "a": "Creativity, romance and play take a central place in life. It appeared in 6 to 9 percent of our sample charts."
+      },
+      {
+        "q": "What does it mean when someone's planets are in my 5th house?",
+        "a": "Fun, attraction and creative energy between you. It is one of the most playful contacts in a comparison of two charts."
+      },
+      {
+        "q": "What is a 5th house profection year?",
+        "a": "A year that highlights romance, creativity and children. It comes at ages 4, 16, 28, 40, 52, 64 and 76."
+      },
+      {
+        "q": "Which sign rules the 5th house?",
+        "a": "Leo is linked with it in general, and the Sun with it. In your chart it is the sign on your own 5th house."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hobbies and wellbeing in 16 countries, 2023",
+        "by": "Mak and colleagues, Nature Medicine",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504079/"
+      },
+      {
+        "title": "Our 5th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/venus-sign",
+      "/compatibility-calculator",
+      "/guides/7th-house-astrology",
+      "/guides/11th-house-astrology"
+    ],
+    "cta": [
+      "soulmate",
+      "compat",
+      "marriage"
+    ],
+    "ctaTitle": "See how you fall in love",
+    "ctaSub": "These reports read your 5th house of romance together with Venus, Mars and the 7th house of partnership."
+  },
+  {
+    "slug": "4th-house-astrology",
+    "section": "guides",
+    "title": "4th House in Astrology: Home, Family and Roots",
+    "description": "The 4th house in astrology covers home, family, roots and private life. See what each sign and planet means there, and whether it shows your mother or father.",
+    "keywords": [
+      "4th house astrology",
+      "4th house in astrology",
+      "fourth house astrology",
+      "4th house meaning",
+      "planets in 4th house",
+      "moon in 4th house",
+      "sun in 4th house",
+      "saturn in 4th house",
+      "venus in 4th house",
+      "mars in 4th house",
+      "pluto in 4th house",
+      "jupiter in 4th house",
+      "stellium in 4th house",
+      "empty 4th house",
+      "imum coeli",
+      "IC astrology",
+      "4th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "11 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 4th house in astrology is the part of your birth chart that describes home, family, roots and private life. It shows where you come from, what makes you feel safe, and what kind of home you build once the choice is yours.",
+      "It is the lowest part of the chart, the sky beneath your feet at the moment of your birth. Nobody sees it, and everything else stands on it.",
+      "Below you will find all twelve signs and rulers, every planet, the old argument about whether this house is your mother or your father, and an idea from psychology that costs nothing and takes one family dinner."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 4th house represent?",
+        "p": [
+          "It represents the family you grew up in, the home you live in now, and the feeling of belonging somewhere. It covers parents and ancestors, houses and land, childhood, traditions, and who you are when the front door is closed.",
+          "Older astrologers added the end of things: old age, conclusions, what remains. That sounds gloomy, but the idea is simple. Roots are where a life starts, and where it returns.",
+          "Modern astrologers link the house with Cancer, the fourth sign, and with the Moon. That adds care, memory and food. If your own 4th house is in Aquarius or Aries, home will feel different, and that is not a fault."
+        ]
+      },
+      {
+        "id": "ic",
+        "short": "The IC",
+        "h": "What is the IC, or Imum Coeli?",
+        "p": [
+          "IC is short for the Latin words for the bottom of the sky. It is the point exactly opposite the Midheaven. In Placidus and similar systems, the 4th house begins there.",
+          "The Midheaven is what strangers know about you. The IC is what your oldest friend knows. Astrologers read its sign as the mood of your early home and the thing that calms you down.",
+          "In Whole Sign houses, the IC can fall outside the 4th house. In our charts it stayed inside in 56 percent of New York births, 39 percent in London and 66 percent in Sydney. Otherwise it was nearly always in the 3rd or the 5th."
+        ]
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 4th house?",
+        "p": [
+          "Look at the bottom of your free birth chart. The line marked IC, opposite the MC, is the start of the 4th house in most charts.",
+          "For Whole Sign houses, count four signs beginning with your rising sign. Aries rising has Cancer. Libra rising has Capricorn. Pisces rising has Gemini.",
+          "People born in the two hours or so before midnight usually have the Sun in the 4th house in Placidus.",
+          "You do need a birth time. A difference of an hour can change the sign. House systems also disagree here more than almost anywhere: Placidus and Whole Sign gave a different sign in 44 percent of New York charts and 62 percent of London charts."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "4th house signs: the home you came from and the home you need",
+        "p": [
+          "Read the third column as a memory and the fourth as a wish list. The two are often different, and that is the interesting part."
+        ],
+        "table": {
+          "caption": "4th house signs, the rising sign and ruler for each, and what makes home feel like home",
+          "head": [
+            "Sign on the 4th house",
+            "Ruler",
+            "The early home may have felt",
+            "The home you need now",
+            "A detail that helps"
+          ],
+          "rows": [
+            [
+              "Aries (Capricorn rising)",
+              "Mars",
+              "Busy, loud, independent",
+              "Space to move and decide",
+              "A punch bag or a workbench"
+            ],
+            [
+              "Taurus (Aquarius rising)",
+              "Venus",
+              "Steady, practical, comfortable",
+              "Calm, nature, good food",
+              "A heavy table, real plants"
+            ],
+            [
+              "Gemini (Pisces rising)",
+              "Mercury",
+              "Talkative, full of books and people",
+              "Conversation and flexibility",
+              "Shelves, and a place to talk"
+            ],
+            [
+              "Cancer (Aries rising)",
+              "Moon",
+              "Emotional, protective, close",
+              "Softness and privacy",
+              "Family photos, a full freezer"
+            ],
+            [
+              "Leo (Taurus rising)",
+              "Sun",
+              "Proud, warm, dramatic",
+              "A place to host and to shine",
+              "One beautiful showpiece"
+            ],
+            [
+              "Virgo (Gemini rising)",
+              "Mercury",
+              "Orderly, useful, a little critical",
+              "Things that work, a clean corner",
+              "A place for everything"
+            ],
+            [
+              "Libra (Cancer rising)",
+              "Venus",
+              "Polite, pleasant, conflict avoided",
+              "Beauty and fairness",
+              "Good light, shared chores"
+            ],
+            [
+              "Scorpio (Leo rising)",
+              "Mars, Pluto",
+              "Intense, private, with unspoken things",
+              "A door that locks",
+              "A room that is only yours"
+            ],
+            [
+              "Sagittarius (Virgo rising)",
+              "Jupiter",
+              "Open, funny, often on the move",
+              "Freedom and a view",
+              "A map on the wall"
+            ],
+            [
+              "Capricorn (Libra rising)",
+              "Saturn",
+              "Responsible, serious, hard working",
+              "Security you built yourself",
+              "Something old that lasts"
+            ],
+            [
+              "Aquarius (Scorpio rising)",
+              "Saturn, Uranus",
+              "Unusual, or a bit distant",
+              "Your own rules",
+              "Friends who have a key"
+            ],
+            [
+              "Pisces (Sagittarius rising)",
+              "Jupiter, Neptune",
+              "Dreamy, artistic, sometimes unclear",
+              "Peace, music, water",
+              "A place to do nothing"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 4th house ruler",
+        "h": "The 4th house ruler: where you feel at home",
+        "p": [
+          "The planet that rules the sign on your 4th house shows where you go to feel that you belong. It is often a better clue than the house itself.",
+          "For Leo rising, Scorpio is on the 4th house, so Mars is the ruler. If Mars is in the 9th house, you may feel at home abroad, or on a campus. If it is in the 6th, a workshop or a hospital ward may feel more like home than your living room does."
+        ],
+        "table": {
+          "caption": "What the 4th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "You feel at home",
+            "A question for you"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "In your own skin",
+              "What did you inherit in your face and temper?"
+            ],
+            [
+              "2nd house",
+              "When something is paid off",
+              "How much is enough?"
+            ],
+            [
+              "3rd house",
+              "In your neighborhood, near siblings",
+              "Who lives within ten minutes?"
+            ],
+            [
+              "4th house",
+              "At home, with family nearby",
+              "What tradition will you keep?"
+            ],
+            [
+              "5th house",
+              "Where there is laughter",
+              "When did the family last play?"
+            ],
+            [
+              "6th house",
+              "In a good routine",
+              "What does your morning need?"
+            ],
+            [
+              "7th house",
+              "With your partner",
+              "Is it shared, or are you a guest?"
+            ],
+            [
+              "8th house",
+              "Where hard truths are allowed",
+              "What does nobody mention?"
+            ],
+            [
+              "9th house",
+              "Far from where you started",
+              "Which place abroad felt familiar?"
+            ],
+            [
+              "10th house",
+              "At work, or in public",
+              "Who sees you off duty?"
+            ],
+            [
+              "11th house",
+              "Among chosen family",
+              "Who would you call at 3 am?"
+            ],
+            [
+              "12th house",
+              "Alone, or somewhere quiet",
+              "Where do you go to hear yourself?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 4th",
+        "h": "Planets in the 4th house",
+        "p": [
+          "A planet in the 4th house describes both an early influence and a present need.",
+          "Sun in the 4th house. Family and origin are central to who you are, whether you followed them or fought them. You often come into your own in the second half of life.",
+          "Moon in the 4th house. Many astrologers think that the Moon is at home here. You feel the mood of a house at the door. Moving is hard, and so is a home without peace.",
+          "Mercury in the 4th house. A home full of talk, books or news. You think best at your own table. You may be the one who keeps the family history.",
+          "Venus in the 4th house. You make places beautiful and people comfortable. Peace at home matters so much that you may avoid a needed argument.",
+          "Mars in the 4th house. Energy at home, sometimes as conflict, sometimes as renovation. If you grew up with shouting, you may have promised yourself something different. A project gives the heat somewhere to go.",
+          "Jupiter in the 4th house. A generous or large family, an open door, sometimes a move far away that turned out well. Watch for a house that is larger than the budget.",
+          "Saturn in the 4th house. Early duty, strictness, or a parent who was missing or tired. It can feel cold. Over time you often become the solid one, and you build the security that you did not have.",
+          "Uranus in the 4th house. Moves, changes or a family that did things its own way. Home for you is people and freedom, more than walls.",
+          "Neptune in the 4th house. A home that was loving but unclear, artistic, or marked by something nobody explained. You may idealize the past. Ask relatives for facts, kindly.",
+          "Pluto in the 4th house. Power, secrets or a great loss in the family story. You may be the person who ends an old pattern. That is heavy work, and support makes it lighter.",
+          "Other points. The North Node here suggests growing by making a home and a private life. Chiron here often describes an old ache about belonging. Lilith here can show the one who would not play the family role."
+        ]
+      },
+      {
+        "id": "mother-father",
+        "short": "Mother or father?",
+        "h": "Is the 4th house mother or father?",
+        "p": [
+          "Astrologers have disagreed for centuries. William Lilly, writing in 1647, gave the 4th house to the father. Many modern astrologers give it to the mother, because of the link with Cancer and the Moon.",
+          "There is a practical way out. Read the 4th house as the parent who made the home, and the 10th as the parent who represented the outside world. In some families, that is one person. In others it is a grandparent, two mothers, an older sister or a foster parent.",
+          "The chart shows your experience, not a verdict on your parents. Siblings with different charts can describe the same house in different ways, and all of them can be right."
+        ]
+      },
+      {
+        "id": "family-stories",
+        "short": "What research says",
+        "h": "Do you know? What family stories do for us",
+        "p": [
+          "At Emory University, the psychologists Marshall Duke and Robyn Fivush wrote twenty questions about family history, such as how your parents met. They are things that a child could only know if somebody had told the story.",
+          "In their study of 66 teenagers, those who knew more of the answers showed higher emotional wellbeing and a stronger sense of identity, even when the researchers took general family functioning into account. The authors were careful to say that more research was needed.",
+          "Knowing the answers is probably not magic. Families that tell stories also spend time together. Still, it is a lovely 4th house exercise. At the next meal, ask one older person one question. Where did you live when you were ten? What went wrong, and what happened next?"
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 4th house",
+        "h": "Empty 4th house: no family, no home?",
+        "p": [
+          "No. In our 60,000 charts, 47 percent had no planet in the 4th house. An empty 4th house does not mean a broken family, and a full one does not promise a happy family.",
+          "Read the sign, then the ruler, then the Moon. The Moon tells you what comfort means to you, wherever it stands."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "4th house stellium",
+        "p": [
+          "Three or more planets here is a stellium. We found one in 6 to 8 percent of charts.",
+          "Family, home, land or ancestry take a great deal of your energy. You may be the center of the clan, work from home, or carry a story that began before you. Leaving can feel like betrayal, even if it is just a move across town.",
+          "The opposite 10th house is your balance. You are allowed a life in public that your family does not quite understand."
+        ]
+      },
+      {
+        "id": "make-home",
+        "short": "Use it",
+        "h": "How to make a home that fits your 4th house",
+        "p": [
+          "Take ten minutes and look at your home as a guest. What does it say about you, and is it true?",
+          "Then use the element of your 4th house sign. Fire signs, Aries, Leo and Sagittarius, need light, activity and space to host. Earth signs, Taurus, Virgo and Capricorn, need order, quality and nature.",
+          "Air signs, Gemini, Libra and Aquarius, need conversation, books and fresh air. Water signs, Cancer, Scorpio and Pisces, need privacy, softness and quiet.",
+          "Change one corner, not the whole house. One chair where you feel safe is a 4th house."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "4th house transits in 2027 and profection years",
+        "p": [
+          "Slow planets here often go with moves, repairs, births, or a new role in the family. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 4th house for Taurus rising, and then in Virgo until 24 August 2028, the 4th for Gemini rising. More space, or more people in it.",
+          "Saturn is in Aries until 13 April 2028, the 4th house for Capricorn rising. Repair the foundations, literally or not. Older relatives may need you.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 4th for Pisces rising, so a move you did not plan is possible. Pluto is in Aquarius until the 2040s, the 4th for Scorpio rising.",
+          "In the yearly method called profections, the 4th house leads at ages 3, 15, 27, 39, 51, 63 and 75. It is a year for home and family matters."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 4th house mean in astrology?",
+        "a": "It covers home, family, roots, childhood and private life. It shows what makes you feel safe."
+      },
+      {
+        "q": "Is the 4th house mother or father?",
+        "a": "Traditions disagree. Older Western texts say father and many modern ones say mother. A useful middle way is the parent who made the home."
+      },
+      {
+        "q": "What is the IC in astrology?",
+        "a": "The Imum Coeli, the lowest point of the chart, opposite the Midheaven. In Placidus it is where the 4th house begins."
+      },
+      {
+        "q": "How do I find my 4th house?",
+        "a": "Look at the bottom of your birth chart. In Whole Sign houses, count four signs and start with your rising sign. You need your birth time."
+      },
+      {
+        "q": "What does Moon in the 4th house mean?",
+        "a": "Strong attachment to home and family, and a sharp sense for moods. Peace at home is essential for you."
+      },
+      {
+        "q": "What does Saturn in the 4th house mean?",
+        "a": "Early responsibility or distance in the family. Later in life, it often becomes a talent for building real security."
+      },
+      {
+        "q": "What does Pluto in the 4th house mean?",
+        "a": "A powerful or hidden family story. You may be the one who changes an old pattern."
+      },
+      {
+        "q": "What does an empty 4th house mean?",
+        "a": "Nothing bad. About 47 percent of our sample charts had one. Read the sign on the house, its ruler and the Moon."
+      },
+      {
+        "q": "Does the 4th house show where I should live?",
+        "a": "Not on a map. It describes the kind of home that suits you. For places, astrologers use astrocartography."
+      },
+      {
+        "q": "Does the 4th house rule real estate?",
+        "a": "Yes, it is the traditional house of land, houses and property. No placement can tell you when to buy."
+      },
+      {
+        "q": "What does a 4th house stellium mean?",
+        "a": "Home, family or ancestry take a central place in life. It appeared in 6 to 8 percent of our sample charts."
+      },
+      {
+        "q": "What is a 4th house profection year?",
+        "a": "A year that brings home and family forward. It comes at ages 3, 15, 27, 39, 51, 63 and 75."
+      },
+      {
+        "q": "Which sign rules the 4th house?",
+        "a": "Cancer is linked with it in general, and the Moon with it. In your chart it is the sign on your own 4th house."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Do you know? Family history and wellbeing",
+        "by": "Fivush, Duke and Bohanek, Emory University, reported in 2010",
+        "href": "https://phys.org/news/2010-03-children-benefit-relatives.html"
+      },
+      {
+        "title": "The twenty family questions",
+        "by": "Robyn Fivush, Psychology Today, 2016",
+        "href": "https://www.psychologytoday.com/us/blog/the-stories-of-our-lives/201611/the-do-you-know-20-questions-about-family-stories"
+      },
+      {
+        "title": "Our 4th house and IC sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/moon-sign",
+      "/astrocartography-calculator",
+      "/guides/10th-house-astrology"
+    ],
+    "cta": [
+      "pastlife",
+      "marriage"
+    ],
+    "ctaTitle": "Understand what you carry with you",
+    "ctaSub": "The Past Life Report reads the oldest patterns in your chart. The Marriage Report shows the kind of home that you build with a partner."
   },
   {
     "slug": "6th-house-astrology",
@@ -5102,6 +6891,355 @@ export const GUIDES: Guide[] = [
     "ctaSub": "What it did, where it was and how you felt. AskOrb asks the questions that matter and gives you a personal reading."
   },
   {
+    "slug": "dream-about-tornadoes",
+    "section": "dreams",
+    "title": "Dreams About Tornadoes: Meaning and What to Do",
+    "description": "Dreams about tornadoes usually point to a strong emotion or a change that feels out of control. See what each version means, from hiding to surviving one.",
+    "keywords": [
+      "dreams about tornadoes",
+      "tornado dream meaning",
+      "dreaming of tornadoes",
+      "tornado dream",
+      "what does it mean to dream about a tornado",
+      "dream of multiple tornadoes",
+      "dream of surviving a tornado",
+      "dream of hiding from a tornado",
+      "spiritual meaning of tornado in dream",
+      "biblical meaning of tornado in dream",
+      "recurring tornado dreams",
+      "dream of tornado and family",
+      "black tornado dream meaning"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "10 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "Dreams about tornadoes usually point to one of two things: a strong emotion that you have not let out, or a change that you cannot control. The tornado is the force. The useful question is whose force it is, yours or somebody else's.",
+      "It is not a prediction. Dreaming of a storm does not mean that one is coming, for you or for your family.",
+      "This guide goes through the common versions, such as hiding, being chased, saving someone and surviving. It also covers what researchers have noticed about storms in dreams, and a simple exercise that a therapist might use with this exact dream."
+    ],
+    "sections": [
+      {
+        "id": "quick-guide",
+        "short": "At a glance",
+        "h": "Tornado dream meaning at a glance",
+        "p": [
+          "Start with the line that is closest to your dream."
+        ],
+        "table": {
+          "caption": "What different tornado dreams often mean",
+          "head": [
+            "In the dream",
+            "It often points to",
+            "Ask yourself"
+          ],
+          "rows": [
+            [
+              "A tornado far away",
+              "A worry you can see coming",
+              "What am I hoping will miss me?"
+            ],
+            [
+              "A tornado coming straight at you",
+              "A problem that needs a decision",
+              "What have I been putting off?"
+            ],
+            [
+              "Hiding in a basement",
+              "Protecting yourself, or avoiding",
+              "Am I safe, or am I just quiet?"
+            ],
+            [
+              "Being lifted or carried away",
+              "Feeling swept along",
+              "Who or what is steering?"
+            ],
+            [
+              "Several tornadoes",
+              "Too many pressures at once",
+              "Which one is actually near?"
+            ],
+            [
+              "Trying to save someone",
+              "Worry or responsibility for them",
+              "What can I really do for them?"
+            ],
+            [
+              "Surviving it",
+              "Strength you have already shown",
+              "What did I get through?"
+            ],
+            [
+              "The damage afterwards",
+              "Loss, clearing, a new start",
+              "What is worth rebuilding?"
+            ],
+            [
+              "Chasing the tornado",
+              "A wish for change or excitement",
+              "Am I bored, or angry?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "why",
+        "short": "Why a tornado?",
+        "h": "Why do I dream about tornadoes?",
+        "p": [
+          "Of all storms, a tornado is the best picture of something sudden, powerful and unfair. It can destroy one house and leave the next one standing. When life feels like that, the image is ready made.",
+          "Common triggers are a breakup, a new job, a move, family fights, money trouble, illness, or news that you cannot stop reading. Films and weather alerts matter as well. If you watched a disaster movie last night, that may be the whole explanation.",
+          "If you live where tornadoes happen, the dream can also be plain memory and preparation. The United States has more than 1,200 of them in a typical year, according to NOAA. Spring dreams in Oklahoma are not the same as spring dreams in Oslo."
+        ]
+      },
+      {
+        "id": "research",
+        "short": "What research says",
+        "h": "What do studies say about tornado dreams?",
+        "p": [
+          "In a survey of 1,181 Canadian university students, published in 2003, 18 percent said that they had dreamed of tornadoes or strong winds at some time. Men and women reported it equally often. Dreams of floods or tidal waves were less common, at 12 percent, and earthquakes at 11 percent.",
+          "The psychiatrist Ernest Hartmann noticed that big natural forces, such as tidal waves and gales, often appear in dreams after a trauma, even in people who have never seen one. His idea was that when one feeling is stronger than everything else, the mind looks for a picture large enough to hold it.",
+          "A 2022 paper on dreams in psychotherapy went one step further. It suggested that the storm may stand for energy that the dreamer has not expressed, such as anger, power or despair. The author described three patients and said clearly that this cannot be applied to everyone. It is an idea worth testing on your own dream, not a rule."
+        ]
+      },
+      {
+        "id": "whose-force",
+        "short": "The key exercise",
+        "h": "The key question: what if the tornado is you?",
+        "p": [
+          "In that paper, one young woman had dreamed of a tornado again and again from the age of 10 to 17. When she was asked to describe it, she said that it was angry. Her thoughts then went to her parents' fights, and to the anger that she had always pushed away.",
+          "You can try the same thing in five minutes, while awake and calm. Describe the tornado in three adjectives. Then imagine that it can speak, and let it finish this sentence: I am here because.",
+          "If the answer is something like I am furious, or I am tired of being ignored, the storm may be your own feeling. In that case, you do not need a better shelter. You need a safe way to say it.",
+          "If the exercise frightens you, or brings up memories of something bad that happened, stop. Do it with a therapist instead."
+        ]
+      },
+      {
+        "id": "chased",
+        "short": "Chased or running",
+        "h": "Being chased by a tornado, or running from one",
+        "p": [
+          "Running from a tornado is a stress dream with a special detail. You cannot reason with it, hit it or outrun it for long. That usually matches a situation that you have been avoiding because it seems too large.",
+          "Notice where you ran. Toward a person? They may be the one to ask for help. Into a car that would not start? You may feel that you have no way out. In circles? Perhaps you are solving the same problem in the same way."
+        ]
+      },
+      {
+        "id": "hiding",
+        "short": "Hiding",
+        "h": "Hiding from a tornado: basement, bathroom, closet",
+        "p": [
+          "Going to a shelter is the right thing to do in a real tornado, so this dream can be sensible. You are keeping something precious safe until the danger has passed.",
+          "It can also show avoidance. The difference is the feeling. In a good shelter, you feel relief and wait. In a bad one, you listen to the noise and wish that somebody would do something.",
+          "If the walls shook but held, you are probably stronger than you think. If the shelter fell apart, look at what usually holds you up, and whether it needs repair."
+        ]
+      },
+      {
+        "id": "house",
+        "short": "It hits your house",
+        "h": "A tornado hitting your house",
+        "p": [
+          "A house in a dream often stands for your private life. A tornado there usually points to home: a conflict, a separation, money, or a secret that has come out.",
+          "The part of the house can help. The roof may be about protection and plans. The kitchen is about family. The bedroom is about rest or your relationship. The childhood home is about something old that has returned.",
+          "If your home stayed standing while others were damaged, you may feel guilty about being fine when others are not."
+        ]
+      },
+      {
+        "id": "people",
+        "short": "Family and others",
+        "h": "Tornado dreams with your family, partner, ex or children",
+        "p": [
+          "Trying to save your children, or being unable to reach them, is one of the most upsetting versions. It nearly always reflects love and responsibility. It is not a sign that something will happen to them.",
+          "A partner who runs away or does not believe you may show that you feel alone with a problem. An ex in the storm may stand for the old chaos, not for a wish to return.",
+          "If you could not find someone, ask when you last had a real conversation with them. A phone call is a very good answer to this dream."
+        ]
+      },
+      {
+        "id": "many",
+        "short": "Many tornadoes",
+        "h": "Dreaming of multiple tornadoes",
+        "p": [
+          "Two tornadoes often go with two choices, or with two people pulling at you. Three or more usually mean overload.",
+          "Try this. Write down everything that worries you, as many lines as you need. Then mark each one as near, far or not mine. Most lists have only one or two storms that are truly near."
+        ]
+      },
+      {
+        "id": "survive",
+        "short": "Surviving or dying",
+        "h": "Surviving a tornado, or dying in one",
+        "p": [
+          "Surviving is a good dream, even if your heart is racing when you wake up. It often comes near the end of a hard time. Notice what you did right, because it may be what you need again.",
+          "Dying in a tornado dream is not a death omen. Many people wake up at that moment. It often goes with the end of a role, a relationship or a plan, or with plain exhaustion.",
+          "If you wake up with thoughts of not wanting to live, please do not treat it as a dream symbol. Tell someone today, or contact a crisis line in your country."
+        ]
+      },
+      {
+        "id": "colors",
+        "short": "Color and size",
+        "h": "Black, white, fire and water tornadoes",
+        "p": [
+          "There is no research on tornado colors, so take these as loose associations."
+        ],
+        "table": {
+          "caption": "Loose associations for unusual tornadoes in dreams",
+          "head": [
+            "Type of tornado",
+            "It may suggest"
+          ],
+          "rows": [
+            [
+              "Black or very dark",
+              "Fear of the unknown, grief, a feeling without a name"
+            ],
+            [
+              "White",
+              "A change that is not entirely bad, or a feeling of awe"
+            ],
+            [
+              "Fire tornado",
+              "Anger or passion that feeds itself"
+            ],
+            [
+              "Water tornado",
+              "Sadness or emotion that keeps rising"
+            ],
+            [
+              "Small dust devil",
+              "A minor drama that looks big from close up"
+            ],
+            [
+              "Huge and slow",
+              "A long problem that everybody can see"
+            ],
+            [
+              "A tornado that never touches the ground",
+              "A threat that may not happen"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "spiritual",
+        "short": "Spiritual meaning",
+        "h": "What is the spiritual meaning of a tornado in a dream?",
+        "p": [
+          "In many traditions, wind stands for spirit, breath and change. A whirlwind joins sky and earth, so people often read it as a powerful message or a turning point.",
+          "A gentle spiritual reading is this: something is being cleared. The dream asks what you would keep if you could only carry one bag. The answer is often more useful than the storm."
+        ]
+      },
+      {
+        "id": "biblical",
+        "short": "Biblical meaning",
+        "h": "Biblical meaning of tornadoes in dreams",
+        "p": [
+          "The Bible does not explain tornado dreams, but whirlwinds appear in important moments. Elijah is taken up to heaven in a whirlwind in 2 Kings 2:11. God answers Job out of a whirlwind in Job 38:1. In Hosea 8:7, those who sow the wind reap the whirlwind.",
+          "So the image has at least three meanings: the presence of God, an answer in the middle of suffering, and the consequences of one's own actions. In 1 Kings 19, Elijah then learns that God was not in the wind, but in a quiet voice after it.",
+          "A Christian reading might be to ask what you hear once the noise has passed. If the dream worries you, pray about it or talk to a pastor. It is not proof of punishment."
+        ]
+      },
+      {
+        "id": "real-storm",
+        "short": "If you lived through one",
+        "h": "Tornado nightmares after a real tornado",
+        "p": [
+          "If you or your child has been through a tornado, nightmares in the following weeks are common. They often fade over some months as the memory settles.",
+          "Get help if they continue for more than a month, if you avoid sleep, or if storms and sirens cause panic during the day. These can be signs of post traumatic stress, which can be treated.",
+          "A practical step helps too. Know the difference between a watch, which means that tornadoes are possible, and a warning, which means that one has been seen or shown on radar. Having a plan often calms the nights."
+        ]
+      },
+      {
+        "id": "recurring",
+        "short": "If it repeats",
+        "h": "How to stop recurring tornado dreams",
+        "p": [
+          "Recurring dreams tend to stay until the feeling behind them has been heard. First name the pressure. Second, take one small action during the day, such as a call, a refusal or an appointment.",
+          "Third, rewrite the ending. While awake, write the dream down, change it so that you feel safe or strong, and picture the new version for ten minutes a day. This method is called imagery rehearsal, and therapists use it for nightmares.",
+          "If you do not want to stop them at all, keep a dream journal. Many people notice that their tornadoes get smaller as life gets calmer. It is a private weather report."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about tornadoes?",
+        "a": "Usually a strong emotion that has not come out, or a change that feels out of your control. The distance and the ending of the dream show how close it feels."
+      },
+      {
+        "q": "Are tornado dreams a warning?",
+        "a": "Not of a real storm. They can be a sign that your stress is high, and that is worth listening to."
+      },
+      {
+        "q": "Why do I keep dreaming about tornadoes?",
+        "a": "Because the pressure or feeling behind the dream is still there. Dealing with it, or changing the ending of the dream on paper, often helps."
+      },
+      {
+        "q": "What does it mean to dream of surviving a tornado?",
+        "a": "Usually resilience. You may be near the end of a hard time, or you are discovering that you can cope."
+      },
+      {
+        "q": "What does it mean to dream of multiple tornadoes?",
+        "a": "Overload. Several problems or demands are competing for you at the same time."
+      },
+      {
+        "q": "What does it mean to dream of a tornado and family?",
+        "a": "Worry about them, tension at home, or a strong sense of responsibility. It does not predict harm."
+      },
+      {
+        "q": "What is the spiritual meaning of a tornado dream?",
+        "a": "Change, clearing and a power greater than yourself. Many people read it as a turning point."
+      },
+      {
+        "q": "What is the biblical meaning of a tornado in a dream?",
+        "a": "The Bible has no fixed meaning for it. Whirlwinds appear with God's presence, as in Job 38:1, and with consequences, as in Hosea 8:7."
+      },
+      {
+        "q": "Do tornado dreams mean anxiety?",
+        "a": "Often they go with stress or worry. One dream does not mean that you have an anxiety disorder."
+      },
+      {
+        "q": "How common are dreams about tornadoes?",
+        "a": "In a 2003 survey of 1,181 students, 18 percent had dreamed of tornadoes or strong winds at least once."
+      },
+      {
+        "q": "What does it mean to dream of being inside a tornado?",
+        "a": "That you feel swept up in something, or that you are in the calm center of a noisy situation. Your feeling in the dream decides which."
+      },
+      {
+        "q": "Is it bad to die in a tornado dream?",
+        "a": "No. It is not an omen. It often stands for the end of a phase, or for being worn out."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The typical dreams of Canadian university students",
+        "by": "Nielsen and colleagues, Dreaming, 2003",
+        "href": "https://dreamscience.ca/en/documents/publications/_2003_Nielsen_Reprint_D_13_211-235_TDQ.pdf"
+      },
+      {
+        "title": "Dreams with natural elements in psychotherapy",
+        "by": "International Journal of Dream Research, 2022",
+        "href": "https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/download/90096/85957/241294"
+      },
+      {
+        "title": "Tornadoes",
+        "by": "NOAA, National Oceanic and Atmospheric Administration",
+        "href": "https://www.noaa.gov/resource-collections/tornadoes"
+      },
+      {
+        "title": "Whirlwind in the Bible",
+        "by": "Bible Hub: 2 Kings 2:11, Job 38:1 and Hosea 8:7",
+        "href": "https://biblehub.com/topical/w/whirlwind.htm"
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-being-chased",
+      "/dreams/recurring-dreams-meaning",
+      "/dreams/dream-about-someone-who-died"
+    ],
+    "cta": [],
+    "ctaTitle": "Tell us about the storm in your dream",
+    "ctaSub": "Where you were, who was with you and how it ended. AskOrb asks the questions that matter and gives you a personal reading."
+  },
+  {
     "slug": "snake-dream-meaning",
     "section": "dreams",
     "title": "Snake Dream Meaning: Bites, Colors, House and More",
@@ -6507,6 +8645,7 @@ export const GUIDES: Guide[] = [
     "related": [
       "/dream",
       "/dreams/dream-about-teeth-falling-out",
+      "/dreams/dream-about-tornadoes",
       "/dreams/dream-about-your-ex",
       "/blog/how-to-remember-your-dreams"
     ],

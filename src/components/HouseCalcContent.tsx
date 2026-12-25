@@ -203,11 +203,11 @@ export default function HouseCalcContent() {
           </table>
         </div>
         <p className={P}>
-          At New York only {NY.mc10}% of charts have the Midheaven in the Whole Sign 10th house. At London it is {LON.mc10}%. Whole Sign astrologers handle this by treating the Midheaven as a sensitive point and reading it by its own sign, separate from the 10th house. If career is your main question, check both the 10th house and the Midheaven sign.
+          At New York only {NY.mc10}% of charts have the Midheaven in the Whole Sign 10th house. At London it is {LON.mc10}%. Whole Sign astrologers handle this by treating the Midheaven as a sensitive point and reading it by its own sign, separate from the <Link className={A} href="/guides/10th-house-astrology">10th house</Link>. If career is your main question, check both the 10th house and the Midheaven sign.
         </p>
         <h3 className={H3}>Planets behind the Ascendant</h3>
         <p className={P}>
-          Another gap shows up around the Ascendant. Say your Ascendant is at 20 degrees Leo and you have a planet at 10 degrees Leo. Under Placidus that planet sits just before the Ascendant, so it is in the 12th house. Under Whole Sign it is in the 1st house, because the whole of Leo is the 1st house. In our sample, roughly {NY.behind}% of charts have at least one planet in the rising sign but behind the Ascendant degree, so for about one chart in three the 1st and 12th houses read differently between the two systems.
+          Another gap shows up around the Ascendant. Say your Ascendant is at 20 degrees Leo and you have a planet at 10 degrees Leo. Under Placidus that planet sits just before the Ascendant, so it is in the <Link className={A} href="/guides/12th-house-astrology">12th house</Link>. Under Whole Sign it is in the 1st house, because the whole of Leo is the 1st house. In our sample, roughly {NY.behind}% of charts have at least one planet in the rising sign but behind the Ascendant degree, so for about one chart in three the 1st and 12th houses read differently between the two systems.
         </p>
       </section>
 

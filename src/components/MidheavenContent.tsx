@@ -91,7 +91,7 @@ export default function MidheavenContent() {
           </table>
         </div>
         <p className={P}>
-          The sign is only the first layer. The house your MC ruler sits in, planets close to the MC and planets in the 10th house all change how the sign plays out, so two people with a Leo MC can do very different work.
+          The sign is only the first layer. The house your MC ruler sits in, planets close to the MC and planets in the <Link className={A} href="/guides/10th-house-astrology">10th house</Link> all change how the sign plays out, so two people with a Leo MC can do very different work.
         </p>
       </section>
 
@@ -211,7 +211,7 @@ export default function MidheavenContent() {
       <section id="ic">
         <h2 className={H2}>The IC: the other end of the axis</h2>
         <p className={P}>
-          The Imum Coeli, &quot;bottom of the sky&quot;, is always the exact opposite degree of the MC: an MC at 12° Leo means an IC at 12° Aquarius. In quadrant house systems it is the 4th house cusp. Astrologers read it as roots, home, family background and private life, the base the public MC grows from. A Capricorn MC with a Cancer IC, for instance, is read as ambition built on a strong need for security at home.
+          The Imum Coeli, &quot;bottom of the sky&quot;, is always the exact opposite degree of the MC: an MC at 12° Leo means an IC at 12° Aquarius. In quadrant house systems it is the <Link className={A} href="/guides/4th-house-astrology">4th house</Link> cusp. Astrologers read it as roots, home, family background and private life, the base the public MC grows from. A Capricorn MC with a Cancer IC, for instance, is read as ambition built on a strong need for security at home.
         </p>
         <p className={P}>
           Because the two are a single axis, a planet on the IC also opposes the MC, and transits to one touch the other. Your <Link href="/house-calculator" className={A}>4th and 10th houses</Link> fill in the detail.

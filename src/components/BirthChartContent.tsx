@@ -106,7 +106,7 @@ export default function BirthChartContent() {
           <li><strong>Chart ruler:</strong> Virgo is ruled by Mercury, which is retrograde in Taurus in the 8th house. This person thinks slowly and thoroughly, and is drawn to private or difficult subjects.</li>
           <li><strong>Where it gathers:</strong> five of the ten planets are in earth signs, and only one each in fire and air. Practical first, enthusiastic later.</li>
           <li><strong>Venus and Mars:</strong> Venus in Aries falls in love fast. Mars in Pisces acts gently. That is a real contradiction, and contradictions are normal.</li>
-          <li><strong>Jupiter and Saturn:</strong> Jupiter in Cancer in the 10th house suggests a career in looking after people. Saturn in Capricorn in the 5th suggests that play has to be learned.</li>
+          <li><strong>Jupiter and Saturn:</strong> Jupiter in Cancer in the <Link className={A} href="/guides/10th-house-astrology">10th house</Link> suggests a career in looking after people. Saturn in Capricorn in the 5th suggests that play has to be learned.</li>
           <li><strong>Tightest aspects:</strong> Jupiter opposite Uranus (0.4 degrees) wants security and freedom at once. Sun trine Saturn (0.6 degrees) gives staying power.</li>
           <li><strong>The repeat:</strong> earth signs, Virgo Rising and Sun trine Saturn all say <em>reliable</em>. That is the headline. The T-square to Venus in Aries is the surprise underneath.</li>
         </ul>

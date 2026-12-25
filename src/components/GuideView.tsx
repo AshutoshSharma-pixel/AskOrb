@@ -25,6 +25,11 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "2nd-house-astrology": ["dream-about-teeth-falling-out", "recurring-dreams-meaning"],
     "spider-dream-meaning": ["moon-in-scorpio", "8th-house-astrology"],
     "stellium-astrology": ["recurring-dreams-meaning"],
+    "12th-house-astrology": ["recurring-dreams-meaning", "spider-dream-meaning", "dream-about-someone-who-died"],
+    "10th-house-astrology": ["dream-about-being-chased", "dream-about-teeth-falling-out"],
+    "5th-house-astrology": ["dream-about-your-crush", "dream-about-being-pregnant"],
+    "4th-house-astrology": ["dream-about-someone-who-died", "dream-about-tornadoes"],
+    "dream-about-tornadoes": ["4th-house-astrology", "saturn-return-astrology"],
     "6th-house-astrology": ["recurring-dreams-meaning", "dream-about-teeth-falling-out", "dream-about-being-chased"],
     "7th-house-astrology": ["dream-about-your-ex", "dream-about-your-crush", "dream-about-cheating"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
@@ -42,6 +47,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   };
   // Astrology reports shown next to the Dream Report on each dream page.
   const DREAM_REPORTS: Record<string, ReportKind[]> = {
+    "dream-about-tornadoes": ["pastlife", "soulmate"],
     "spider-dream-meaning": ["pastlife", "soulmate"],
     "snake-dream-meaning": ["pastlife", "soulmate"],
     "dream-about-someone": ["soulmate", "compat"],
@@ -62,6 +68,10 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "8th-house-astrology": { title: "What is in your 8th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 8th house" },
     "2nd-house-astrology": { title: "What is in your 2nd house?", text: "Calculate it free, or ask the chart chat one question about money.", href: "/house-calculator", label: "Find my 2nd house" },
     "stellium-astrology": { title: "Do you have a stellium?", text: "Get your free chart and count the planets in each sign and house, or ask the chart chat to do it.", href: "/birth-chart", label: "Check my chart" },
+    "12th-house-astrology": { title: "What is in your 12th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 12th house" },
+    "10th-house-astrology": { title: "What is in your 10th house?", text: "Calculate it free, or ask the chart chat one question about your career.", href: "/house-calculator", label: "Find my 10th house" },
+    "5th-house-astrology": { title: "What is in your 5th house?", text: "Calculate it free, or ask the chart chat one question about love.", href: "/house-calculator", label: "Find my 5th house" },
+    "4th-house-astrology": { title: "What is in your 4th house?", text: "Calculate it free, or ask the chart chat one question about home and family.", href: "/house-calculator", label: "Find my 4th house" },
     "6th-house-astrology": { title: "What is in your 6th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 6th house" },
     "7th-house-astrology": { title: "What is in your 7th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 7th house" },
   };

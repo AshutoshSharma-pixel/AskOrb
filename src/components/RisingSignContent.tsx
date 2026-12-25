@@ -280,7 +280,7 @@ export default function RisingSignContent() {
             <tbody>{RPLANET.map((r) => <tr key={r[0]} className="border-t border-white/10 align-top">{r.map((c, i) => <td key={i} className={i === 0 ? "py-2 pr-3 text-white" : "py-2 pr-3"}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
-        <p className={P}>The side matters too. A planet just below the horizon, in the 1st house, works in the open: you know it is there and so does everyone else. A planet just above the horizon, in the 12th house, is often easier for others to see than for you. If friends keep describing something in you that you do not recognise, check that side of the line first. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows both.</p>
+        <p className={P}>The side matters too. A planet just below the horizon, in the 1st house, works in the open: you know it is there and so does everyone else. A planet just above the horizon, in the <Link className={A} href="/guides/12th-house-astrology">12th house</Link>, is often easier for others to see than for you. If friends keep describing something in you that you do not recognise, check that side of the line first. The <Link href="/birth-chart" className={A}>birth chart calculator</Link> shows both.</p>
       </section>
 
       <section id="sun-vs-rising" className="mt-12">
