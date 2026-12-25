@@ -6,6 +6,7 @@ import ReportCTA from "@/components/ReportCTA";
 import { SITE } from "@/lib/site";
 import ReadMore from "@/components/ReadMore";
 import { linkify } from "@/lib/linkify";
+import type { ReportKind } from "@/lib/reports";
 
 export default function GuideView({ slug, section }: { slug: string; section: "guides" | "dreams" }) {
   const g = bySlugGuide(slug, section);
@@ -30,12 +31,25 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "dream-about-teeth-falling-out": ["saturn-return-astrology"],
     "dream-about-being-pregnant": ["when-will-i-get-lucky-astrology"],
   };
+  // Astrology reports shown next to the Dream Report on each dream page.
+  const DREAM_REPORTS: Record<string, ReportKind[]> = {
+    "dream-about-someone": ["soulmate", "compat"],
+    "dream-about-your-ex": ["soulmate", "compat"],
+    "dream-about-your-crush": ["soulmate", "compat"],
+    "dream-about-cheating": ["marriage", "compat"],
+    "dream-about-being-pregnant": ["marriage", "pastlife"],
+    "dream-about-someone-you-havent-seen-in-years": ["soulmate", "pastlife"],
+    "recurring-dreams-meaning": ["pastlife", "soulmate"],
+    "dream-about-someone-who-died": ["pastlife"],
+    "dream-about-teeth-falling-out": ["pastlife"],
+    "dream-about-being-chased": ["pastlife"],
+  };
   const more = guidesIn(section).filter((x) => x.slug !== g.slug);
 
   return (
-    <article className="mx-auto max-w-2xl px-6 pt-36 pb-10">
+    <article className="mx-auto max-w-4xl px-6 pt-36 pb-10">
       <JsonLd data={[
-        { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description, datePublished: g.date, dateModified: g.updated, wordCount: guideWords(g), inLanguage: "en", mainEntityOfPage: url, author: { "@type": "Organization", name: "AskOrb" }, publisher: { "@type": "Organization", name: "AskOrb", url: SITE.url } },
+        { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description, datePublished: g.date, dateModified: g.updated, wordCount: guideWords(g), inLanguage: "en", mainEntityOfPage: url, keywords: g.keywords.join(", "), ...(g.sources ? { citation: g.sources.map((x) => ({ "@type": "CreativeWork", name: x.title, ...(x.href ? { url: x.href } : {}) })) } : {}), author: { "@type": "Organization", name: "AskOrb" }, publisher: { "@type": "Organization", name: "AskOrb", url: SITE.url } },
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
         { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE.url }, { "@type": "ListItem", position: 2, name: hub.name, item: `${SITE.url}${hub.href}` }, { "@type": "ListItem", position: 3, name: g.title, item: url }] },
       ]} />
@@ -49,15 +63,15 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
         ))}
       </div>
 
-      <nav aria-label="Contents" className="glass mt-10 p-6">
-        <div className="eyebrow">In this guide</div>
-        <ol className="mt-4 space-y-2 text-sm">
-          {g.sections.map((s) => (
-            <li key={s.id}><a href={`#${s.id}`} className="text-[#d8d3e6] hover:text-[var(--gold)]">{s.h}</a></li>
-          ))}
-          <li><a href="#faq" className="text-[#d8d3e6] hover:text-[var(--gold)]">Frequently asked questions</a></li>
-        </ol>
-      </nav>
+      {section === "dreams" && (
+        <aside aria-label="Dream tools" className="no-print glass mt-10 flex flex-wrap items-center justify-between gap-4 p-5">
+          <p className="min-w-0 flex-1 basis-64 text-sm leading-relaxed text-[#d8d3e6]"><span className="font-display text-lg text-white">Had this dream?</span><br />Get a free reading, or ask the dream chat one question.</p>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/dream" className="btn btn-primary !px-5 !py-2.5 text-sm">Interpret my dream</Link>
+            <Link href="/ask?mode=dream" className="btn btn-ghost !px-5 !py-2.5 text-sm">Open dream chat</Link>
+          </div>
+        </aside>
+      )}
 
       {g.sections.map((s) => (
         <section key={s.id} id={s.id} className="mt-12 scroll-mt-28">
@@ -94,12 +108,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
         <ReportCTA kinds={g.cta} title={g.ctaTitle} sub={g.ctaSub} />
         </>
       ) : (
-        <section className="glass mt-12 p-8 text-center">
-          <div className="eyebrow">Free dream interpreter</div>
-          <h3 className="font-display mt-3 text-2xl sm:text-3xl">{g.ctaTitle}</h3>
-          <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[var(--muted)]">{g.ctaSub}</p>
-          <Link href="/dream" className="btn btn-primary mt-6">Interpret my dream free</Link>
-        </section>
+        <ReportCTA dream kinds={DREAM_REPORTS[g.slug] || ["soulmate", "pastlife"]} title={g.ctaTitle} sub={g.ctaSub} />
       )}
 
       <section id="faq" className="mt-16 scroll-mt-28">
@@ -115,15 +124,40 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
       </section>
 
       {g.sources && (
-        <section id="sources" className="mt-12">
-          <h2 className="font-display text-xl">Research mentioned in this guide</h2>
-          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--muted)]">
-            {g.sources.map((x) => (
-              <li key={x.label}>{x.href ? <a href={x.href} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-white">{x.label}</a> : x.label}</li>
-            ))}
-          </ul>
+        <section id="sources" className="mt-14">
+          <div className="eyebrow">Sources</div>
+          <h2 className="font-display mt-2 text-xl">Research behind this guide</h2>
+          <ol className="mt-5 grid gap-3 sm:grid-cols-2">
+            {g.sources.map((x, i) => {
+              const body = (
+                <>
+                  <span className="font-display text-sm text-[var(--gold)]">{i + 1}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-sm leading-snug text-[#d8d3e6]">{x.title}</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-[var(--muted)]">{x.by}</span>
+                  </span>
+                  {x.href && <span aria-hidden="true" className="text-sm text-[var(--violet-soft)]">↗</span>}
+                </>
+              );
+              const cls = "glass flex h-full items-start gap-3 !rounded-2xl p-4";
+              return (
+                <li key={x.title}>
+                  {x.href ? <a href={x.href} target="_blank" rel="noopener" className={`${cls} transition-all hover:border-white/25`}>{body}</a> : <div className={cls}>{body}</div>}
+                </li>
+              );
+            })}
+          </ol>
         </section>
       )}
+
+      <nav aria-label="Contents" className="no-print mt-12">
+        <div className="eyebrow">Jump to a section</div>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {g.sections.map((s) => (
+            <li key={s.id}><a href={`#${s.id}`} className="block rounded-2xl border border-[var(--line)] bg-white/[0.03] px-3 py-1 text-xs text-[var(--muted)] transition-colors hover:border-white/25 hover:text-white">{s.short || s.h}</a></li>
+          ))}
+        </ul>
+      </nav>
 
       <p className="mt-12 text-xs leading-relaxed text-[var(--muted)]">
         AskOrb readings are for reflection and entertainment. They are not medical, legal, financial or mental health advice and cannot predict another person's choices.
@@ -149,7 +183,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
           <Link href={hub.href} className="mt-5 inline-block text-sm text-[var(--violet-soft)] hover:text-white">All {hub.name.toLowerCase()} →</Link>
         </section>
       )}
-      <div className="-mx-6"><ReadMore slugs={CROSS[g.slug] || []} title={section === "dreams" ? "Related astrology guides" : "Related dream meanings"} /></div>
+      <div className="-mx-6"><ReadMore wide slugs={CROSS[g.slug] || []} title={section === "dreams" ? "Related astrology guides" : "Related dream meanings"} /></div>
     </article>
   );
 }

@@ -1,7 +1,8 @@
 import type { ReportKind } from "@/lib/reports";
 
 export type GuideTable = { caption: string; head: string[]; rows: string[][] };
-export type GuideSection = { id: string; h: string; p: string[]; table?: GuideTable };
+export type GuideSection = { id: string; h: string; p: string[]; table?: GuideTable; short?: string };
+export type GuideSource = { title: string; by: string; href?: string };
 export type Guide = {
   slug: string;
   section?: "guides" | "dreams";
@@ -15,7 +16,7 @@ export type Guide = {
   intro: string[];
   sections: GuideSection[];
   faq: { q: string; a: string }[];
-  sources?: { label: string; href?: string }[];
+  sources?: GuideSource[];
   related: string[];
   cta: ReportKind[];
   ctaTitle: string;
@@ -732,6 +733,7 @@ export const GUIDES: Guide[] = [
     "sections": [
       {
         "id": "quick-guide",
+        "short": "By person",
         "h": "Dreaming about someone: a quick guide by person",
         "p": [
           "Use this table as a starting point, not a verdict. The third column matters most, because the same person can mean different things to two different dreamers."
@@ -799,6 +801,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "thinking-about-you",
+        "short": "Are they thinking of you?",
         "h": "If you dream about someone, are they thinking about you?",
         "p": [
           "No, not as far as anyone has been able to show. Your dream is made by your sleeping brain from material that is already in your head. Nothing about the other person's thoughts is needed to explain why they were in it.",
@@ -809,6 +812,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "why-that-person",
+        "short": "Why that person",
         "h": "Why did you dream about that person?",
         "p": [
           "Researchers call the main explanation the continuity hypothesis: dreams tend to carry on with whatever fills your waking life. The people you spend time with, worry about and argue with in your head are the people most likely to appear. In practice there are five common triggers.",
@@ -821,6 +825,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "numbers",
+        "short": "Who we dream about",
         "h": "Who do people actually dream about?",
         "p": [
           "Mostly people they know. In a study published in the Journal of Sleep Research in 2000, 33 adults recorded 320 dreams and answered questions about every character. Named people the dreamer knew made up 48 percent of characters. Another 35 percent were known only by role, such as a policeman or a friend of a friend. Only 16 percent were completely new.",
@@ -831,6 +836,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "partner",
+        "short": "Partner",
         "h": "Dreaming about your partner",
         "p": [
           "For people in a relationship this is one of the most common versions, and usually the least mysterious. You share a bed, a kitchen and a calendar, so of course they appear. Ordinary dreams about a partner are a sign of a shared life more than a message.",
@@ -840,6 +846,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "friends-family",
+        "short": "Friends and family",
         "h": "Dreaming about a friend or family member",
         "p": [
           "A friend in a dream often stands for the kind of support they give you. The friend who always says yes may turn up when you are being too cautious, and the one who tells you the truth may turn up when you are avoiding it. If you argued in the dream, ask whether something small went unsaid recently. If nothing did, the argument may be with yourself.",
@@ -849,6 +856,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "coworker-boss",
+        "short": "Coworker or boss",
         "h": "Dreaming about a coworker or boss",
         "p": [
           "Work people take up a lot of waking hours, so they take up dream space too. A boss is a ready made symbol for being judged. If yours was angry, disappointed or oddly kind in the dream, look at how you have been judging yourself.",
@@ -857,6 +865,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "stranger",
+        "short": "Stranger",
         "h": "Dreaming about a stranger",
         "p": [
           "A stranger is a blank space, which makes the action more important than the identity. Ask what they were doing. A stranger who helps may show that you want support and do not know who to ask. A stranger who follows you may be a worry you have not named yet, and our guide to dreams about being chased covers that one in detail.",
@@ -866,6 +875,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "dislike-celebrity",
+        "short": "Dislike or celebrity",
         "h": "Dreaming about someone you dislike, or a celebrity",
         "p": [
           "Few things are more annoying than giving a good night's sleep to somebody you cannot stand. Dislike is a strong emotion, though, and strong emotions are what dreams tend to use. The dream may be replaying a boundary they crossed, or picking up a similar situation now with a different person in the role.",
@@ -875,6 +885,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "past-people",
+        "short": "Ex, crush, past",
         "h": "Dreaming about an ex, a crush, or someone from your past",
         "p": [
           "These versions are common enough that each has its own full guide on AskOrb, so here is only the one line answer for each.",
@@ -884,6 +895,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "what-happened",
+        "short": "What happened",
         "h": "What happened in the dream matters as much as who",
         "p": [
           "Once you know who it was, look at the plot. The same person can carry opposite meanings depending on what they did.",
@@ -897,6 +909,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "someone-dreams-about-you",
+        "short": "They dreamed of you",
         "h": "What does it mean when someone dreams about you?",
         "p": [
           "It means you are somewhere in their mind, for the same ordinary reasons that people turn up in yours: they saw you, talked about you, worry about you, like you, or connect you with a feeling. The dream belongs to the person who had it. What you did in it is their brain's writing, so you do not need to apologise for how you behaved.",
@@ -907,6 +920,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "same-person",
+        "short": "Same person again",
         "h": "Why do you keep dreaming about the same person?",
         "p": [
           "Because whatever they represent has not settled yet, or because they are still a daily part of your life. Repetition means the topic is live. It does not mean the person is sending you anything.",
@@ -917,6 +931,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "spiritual",
+        "short": "Spiritual meaning",
         "h": "The spiritual meaning of dreaming about someone",
         "p": [
           "Many traditions see dreams about a person as a meeting. Some people understand them as a soul connection, a message, a visit from someone who has died, or a nudge to pray for or contact somebody. If that is part of your faith or practice, the dream can be meaningful to you without a laboratory agreeing.",
@@ -926,6 +941,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "read-your-own",
+        "short": "Read your dream",
         "h": "How to read your own dream in five steps",
         "p": [
           "One. Write it down before you look at your phone, including who was there, where you were and what happened last. Two or three lines are enough.",
@@ -934,11 +950,12 @@ export const GUIDES: Guide[] = [
           "Four. Take their name out and read it again. If the note says \"someone I respect was disappointed and I could not explain\", ask where that is true this week, with anybody.",
           "Five. Choose the smallest helpful action. It might be a text to a friend, an early night, a conversation you have delayed, or nothing at all.",
           "Here is a made up example. You dream that a former flatmate locks you out and laughs. The feeling is humiliation. She is the one who always left you out of plans. Without her name, the note reads: I was shut out and nobody took it seriously. That matches Thursday's meeting, where a decision was made without you. The dream was never about the flatmate.",
-          "If you would like a second opinion, describe the dream to our free dream interpreter. It asks about the person and the feeling before it offers a reading."
+          "If you would like a second opinion, describe the dream to our free dream interpreter for a full reading, or put a single question to the dream chat."
         ]
       },
       {
         "id": "tell-them",
+        "short": "Should you tell them?",
         "h": "Should you tell someone you dreamed about them?",
         "p": [
           "If the dream was kind or funny and you are on good terms, go ahead. Sharing dreams can bring people closer. In a small 2019 study led from Swansea University, with 27 pairs of friends or partners, people who listened to and discussed the other person's dream felt more empathy for them afterwards.",
@@ -948,6 +965,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "id": "stop",
+        "short": "How to stop",
         "h": "How to stop dreaming about someone",
         "p": [
           "You cannot choose your dreams, but you can change what feeds them. Give the person a set time earlier in the evening: write what you think about them, then close the notebook. Keep their photos and profiles out of the last hour before sleep. Do not order yourself to forget them, for the reasons above.",
@@ -1002,38 +1020,26 @@ export const GUIDES: Guide[] = [
         "a": "People do report it, mostly couples and close friends who share the same days, places and worries, which gives them similar material to dream with. Shared dreaming in the literal sense has not been demonstrated."
       },
       {
+        "q": "Are soulmate dreams real?",
+        "a": "The dreams are real, but there is no evidence that they reveal a soulmate. They usually show what you want from love: to be chosen, understood and safe. Use that as a description of what to look for, not proof about one person."
+      },
+      {
+        "q": "Why should you not tell someone your dreams?",
+        "a": "The idea that telling a dream makes it come true, or spoils it, is folklore. The practical reasons to keep one private are simpler: it could embarrass the other person, worry them, or say something you would rather say directly."
+      },
+      {
         "q": "Why did the person in my dream look different?",
         "a": "That is common. In one study, dreamers recognised known characters by simply knowing who they were almost as often as by their face. Go by who you felt it was."
       }
     ],
     "sources": [
-      {
-        "label": "Kahn, Stickgold, Pace-Schott and Hobson (2000), Dreaming and waking consciousness: a character recognition study, Journal of Sleep Research 9, 317 to 325"
-      },
-      {
-        "label": "Schredl and Wood (2021), partners and ex-partners in dreams: a diary study",
-        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161826/"
-      },
-      {
-        "label": "Wegner, Wenzlaff and Kozak (2004), Dream rebound, Psychological Science, reported by Science News",
-        "href": "https://www.sciencenews.org/article/suppressed-thoughts-rebound-dreams"
-      },
-      {
-        "label": "Blagrove and colleagues (2011), the dream-lag effect in REM sleep, PLoS ONE",
-        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202556/"
-      },
-      {
-        "label": "Selterman and colleagues (2014), Dreaming of You, summarised by the British Psychological Society",
-        "href": "https://www.bps.org.uk/research-digest/be-careful-while-you-sleep-dreams-jealousy-and-infidelity-spell-relationship"
-      },
-      {
-        "label": "Blagrove and colleagues (2019), dream sharing and empathy, Frontiers in Psychology",
-        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6596280/"
-      },
-      {
-        "label": "Discover Magazine, interview with Deirdre Barrett on faces in dreams",
-        "href": "https://www.discovermagazine.com/are-the-faces-we-see-in-dreams-borrowed-from-real-life-48460"
-      }
+      {"title": "Dreaming and waking consciousness: a character recognition study", "by": "Kahn and colleagues, Journal of Sleep Research, 2000"},
+      {"title": "Partners and ex-partners in dreams: a diary study", "by": "Schredl and Wood, 2021", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161826/"},
+      {"title": "Suppressed thoughts rebound in dreams", "by": "Science News, on Wegner and colleagues, 2004", "href": "https://www.sciencenews.org/article/suppressed-thoughts-rebound-dreams"},
+      {"title": "The dream-lag effect in REM sleep", "by": "Blagrove and colleagues, PLoS ONE, 2011", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202556/"},
+      {"title": "Dreams of jealousy and the next day's rows", "by": "British Psychological Society, on Selterman and colleagues, 2014", "href": "https://www.bps.org.uk/research-digest/be-careful-while-you-sleep-dreams-jealousy-and-infidelity-spell-relationship"},
+      {"title": "Dream sharing and empathy", "by": "Blagrove and colleagues, Frontiers in Psychology, 2019", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6596280/"},
+      {"title": "Are the faces in dreams borrowed from real life?", "by": "Discover Magazine, with Deirdre Barrett", "href": "https://www.discovermagazine.com/are-the-faces-we-see-in-dreams-borrowed-from-real-life-48460"}
     ],
     "related": [
       "/dream",
