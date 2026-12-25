@@ -25,6 +25,2588 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    "slug": "11th-house-astrology",
+    "section": "guides",
+    "title": "11th House in Astrology: Friends, Groups and Hopes",
+    "description": "The 11th house in astrology covers friends, groups, networks and long term hopes. See what each sign and planet means there, and what an empty one says.",
+    "keywords": [
+      "11th house astrology",
+      "11th house in astrology",
+      "eleventh house astrology",
+      "11th house meaning",
+      "planets in 11th house",
+      "venus in 11th house",
+      "saturn in 11th house",
+      "sun in 11th house",
+      "jupiter in 11th house",
+      "moon in 11th house",
+      "mars in 11th house",
+      "stellium in 11th house",
+      "empty 11th house",
+      "11th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "13 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 11th house in astrology is the part of your birth chart that describes friends, groups, networks and your hopes for the future. It shows the kind of people you gather around you, the role you play in a group, and what you are working toward when nobody is paying you to.",
+      "Ancient astrologers thought highly of it. They called it the place of the Good Spirit and said that Jupiter was happiest there. So when people ask for the luckiest house in astrology, this is one of the two traditional answers.",
+      "Below you will find what the house covers, how to read it step by step, tables for all twelve signs and rulers, and some useful research on how long a real friendship takes to grow."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 11th house represent?",
+        "p": [
+          "It covers the people you choose, as opposed to the people you were born to or married. Friends come first. Then the wider circle: clubs, teams, online communities, professional networks, causes, and that one group chat that never sleeps.",
+          "It also covers hopes and long range goals. That sounds like a separate subject, but it is the same one seen from another side. Most large hopes need other people. You cannot start a band, win an election or change a town alone.",
+          "Money appears here too, in a specific way. The 11th house comes right after the 10th house of career, so astrologers read it as what your career brings in: support, bonuses, referrals and the income of your employer or business. Your own wallet is still the 2nd house.",
+          "Modern astrologers link the house with Aquarius, the eleventh sign, and with Saturn and Uranus, its two rulers. That adds the themes of technology, reform and being different together. It is a helpful association, but it does not mean your own 11th house is in Aquarius."
+        ]
+      },
+      {
+        "id": "not-this-house",
+        "short": "Which house is it?",
+        "h": "11th house or another house? Where different people belong",
+        "p": [
+          "Friendship touches several houses, which is why guides disagree. This table keeps them apart."
+        ],
+        "table": {
+          "caption": "Which house describes which kind of relationship",
+          "head": [
+            "The person",
+            "House",
+            "The bond is about"
+          ],
+          "rows": [
+            [
+              "Friends and members of your group",
+              "11th",
+              "Shared interests and shared hopes"
+            ],
+            [
+              "Siblings, neighbors, classmates",
+              "3rd",
+              "Everyday contact and talk"
+            ],
+            [
+              "A crush or a casual date",
+              "5th",
+              "Attraction and fun"
+            ],
+            [
+              "A colleague you did not choose",
+              "6th",
+              "Getting the work done"
+            ],
+            [
+              "A spouse or business partner",
+              "7th",
+              "A commitment between two people"
+            ],
+            [
+              "A best friend who knows everything",
+              "11th and 8th",
+              "Friendship that has become deep trust"
+            ],
+            [
+              "Your audience or the public",
+              "10th",
+              "Being seen, not being known"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 11th house?",
+        "p": [
+          "Calculate a free birth chart with your birth date, exact time and city. The 11th house sits in the upper left part of the wheel, between the 10th house at the top and the 12th house, which touches the Ascendant.",
+          "In Whole Sign houses you can also count from your rising sign. The 11th house is the sign two before it. If you have Cancer rising, go back past Gemini to Taurus, and that is your 11th house.",
+          "The sign can differ between house systems more often here than in most houses. In our test of New York births, Placidus and Whole Sign gave a different sign on the 11th house 39 percent of the time. In London it was 57 percent. If your chart and the count above disagree, you have not made a mistake. Read both and see which one sounds like your friendships."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "11th house signs: how you make friends",
+        "p": [
+          "The sign on the 11th house shows how you enter a group and what kind of friend you are once you are in it. The third column is the practical one: where people like you are likely to be found."
+        ],
+        "table": {
+          "caption": "11th house signs, the rising sign and ruler for each, and where to look for your people",
+          "head": [
+            "Sign on the 11th house",
+            "Ruler",
+            "Your style as a friend",
+            "Where to find your people",
+            "Watch for"
+          ],
+          "rows": [
+            [
+              "Aries (Gemini rising)",
+              "Mars",
+              "You start things and push friends to be braver",
+              "Sport, competitions, anything new",
+              "Falling out over small things"
+            ],
+            [
+              "Taurus (Cancer rising)",
+              "Venus",
+              "Loyal, calm, always there with food",
+              "Long running groups, cooking, music, gardens",
+              "Staying in circles you have outgrown"
+            ],
+            [
+              "Gemini (Leo rising)",
+              "Mercury",
+              "The connector who knows everyone",
+              "Classes, book clubs, events with a lot of talk",
+              "Many contacts, few confidants"
+            ],
+            [
+              "Cancer (Virgo rising)",
+              "Moon",
+              "Friends become family",
+              "Through family, neighbors and small dinners",
+              "Taking a late reply personally"
+            ],
+            [
+              "Leo (Libra rising)",
+              "Sun",
+              "Generous, funny, a natural host",
+              "Theater, dance, creative projects",
+              "Needing to be the center"
+            ],
+            [
+              "Virgo (Scorpio rising)",
+              "Mercury",
+              "You help, organize and remember details",
+              "Volunteering, workshops, shared projects",
+              "Becoming the unpaid manager"
+            ],
+            [
+              "Libra (Sagittarius rising)",
+              "Venus",
+              "The peacemaker who includes everyone",
+              "Arts, social clubs, friends of friends",
+              "Avoiding honest disagreement"
+            ],
+            [
+              "Scorpio (Capricorn rising)",
+              "Mars, Pluto",
+              "Few friends, kept for life",
+              "Small groups with a serious purpose",
+              "Testing people in secret"
+            ],
+            [
+              "Sagittarius (Aquarius rising)",
+              "Jupiter",
+              "Open to anyone with a good story",
+              "Travel, study, languages, faith or philosophy",
+              "Promising to visit and never going"
+            ],
+            [
+              "Capricorn (Pisces rising)",
+              "Saturn",
+              "Reliable, older friends, long loyalty",
+              "Professional groups, committees, mentoring",
+              "Friendship that feels like networking"
+            ],
+            [
+              "Aquarius (Aries rising)",
+              "Saturn, Uranus",
+              "Accepting, original, a bit hard to reach",
+              "Online communities, causes, science, fandoms",
+              "Loving people in general more than in person"
+            ],
+            [
+              "Pisces (Taurus rising)",
+              "Jupiter, Neptune",
+              "Kind, forgiving, a good listener",
+              "Music, art, healing, charity",
+              "Rescuing friends who do not want change"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 11th house ruler",
+        "h": "The 11th house ruler: where your friends come from",
+        "p": [
+          "Take the planet that rules the sign on your 11th house and find which house it is in. That tells you where your circle tends to begin and what it tends to do for you.",
+          "With Taurus on the 11th house, Venus is the ruler. If Venus is in your 6th house, work is where you make friends. If it is in the 9th, you may make them in other countries or while studying."
+        ],
+        "table": {
+          "caption": "What the 11th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Friends often come through",
+            "What to try"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "You making the first move",
+              "Invite people first, they are waiting for it"
+            ],
+            [
+              "2nd house",
+              "Shared taste, business or money goals",
+              "Agree early on who pays for what"
+            ],
+            [
+              "3rd house",
+              "Neighborhood, siblings, messages, classes",
+              "Reply in full once a day"
+            ],
+            [
+              "4th house",
+              "Family, home, people from your past",
+              "Host something small and regular"
+            ],
+            [
+              "5th house",
+              "Hobbies, art, dating, children",
+              "Join for the fun, stay for the people"
+            ],
+            [
+              "6th house",
+              "Work, health routines, helping",
+              "Suggest lunch away from the desk"
+            ],
+            [
+              "7th house",
+              "Your partner or a business partner",
+              "Keep some friends who are only yours"
+            ],
+            [
+              "8th house",
+              "A crisis you went through together",
+              "Let people see you before the crisis"
+            ],
+            [
+              "9th house",
+              "Travel, study, belief, other cultures",
+              "Take the course, go on the trip"
+            ],
+            [
+              "10th house",
+              "Career and public life",
+              "Mentor someone, and ask to be mentored"
+            ],
+            [
+              "11th house",
+              "Groups you already belong to",
+              "Choose two groups and go deeper"
+            ],
+            [
+              "12th house",
+              "Quiet places, retreats, care work",
+              "One to one meetings beat parties"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 11th",
+        "h": "Planets in the 11th house",
+        "p": [
+          "A planet in the 11th house shows what you bring to a group, or what friends tend to bring out in you.",
+          "Sun in the 11th house. You feel most yourself as part of something larger. People often hand you the lead. The question to keep asking is whether a goal is yours or the group's.",
+          "Moon in the 11th house. Friends are your emotional home. Your need for company rises and falls, so a small steady circle suits you better than a large busy one.",
+          "Mercury in the 11th house. You think out loud with others and introduce people to each other. Ideas come in conversation. Follow up on the good ones before the next chat begins.",
+          "Venus in the 11th house. This is one of the most searched placements, and one of the most pleasant. You are easy to like, and love often starts as friendship or through friends. Watch for keeping someone in the friend group to avoid telling them the truth.",
+          "Mars in the 11th house. You energize a team and get plans moving. You can also turn a group into a contest. Give yourself a role with something to do.",
+          "Jupiter in the 11th house. In ancient astrology this was Jupiter's favorite place, known as its joy. Doors often open through people you know, and you are generous in return. The risk is a very wide circle with very little time for each person.",
+          "Saturn in the 11th house. You may have few friends, make them slowly, or feel like an outsider early in life. The ones who stay, stay for decades. This is not a curse. It is a preference for quality that takes time to pay off.",
+          "Uranus in the 11th house. Your friends are a mixed collection and none of them fit a type. Friendships can start and stop suddenly. You do best in groups that do not ask you to match.",
+          "Neptune in the 11th house. You see the ideal version of a group, and you are hurt when real people run it. Creative and charitable circles suit you. Be careful with leaders who promise too much.",
+          "Pluto in the 11th house. Friendship is intense for you, and groups can involve power struggles. You may leave a whole circle and rebuild. You also have the ability to change a group from the inside.",
+          "Other points. The North Node in the 11th house suggests growing through cooperation. Chiron here often describes an old feeling of not fitting in that later makes you good at including others. Lilith here can show someone who refuses to shrink to be accepted."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 11th house",
+        "h": "Empty 11th house: does it mean no friends?",
+        "p": [
+          "No. In our sample of 60,000 charts, 47 to 48 percent had none of the ten planets in the 11th house. That is close to half of everyone, and close to half of everyone is not friendless.",
+          "Read the sign on the house and then its ruler, as shown above. That gives you a full answer.",
+          "Ignore advice that tells you to look at Uranus for any empty 11th house. Uranus stays in one sign for about seven years, so that reading would be the same for millions of people your age. Your own house ruler is far more personal."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "Stellium in the 11th house",
+        "p": [
+          "Three or more planets here is usually called a stellium. It appeared in 6 to 8 percent of our charts, depending on the city.",
+          "Your life tends to be organized around people: teams, movements, communities, a large online presence, or a friend group that works like a family. You may struggle to say what you want without checking what everyone else thinks.",
+          "The opposite house, the 5th, is the balance. It asks what you would make or do purely because you love it, even if nobody joined in."
+        ]
+      },
+      {
+        "id": "friendship-research",
+        "short": "How long friendship takes",
+        "h": "How long does it take to make a friend? What research says",
+        "p": [
+          "A chart can describe your style. It cannot do the hours for you, and the hours have actually been counted.",
+          "In 2018, Jeffrey Hall at the University of Kansas studied adults who had recently moved, and then new university students, and compared the time people spent together with how close they became. The results are averages, but they are encouraging. If a new friendship feels thin, it may simply be young."
+        ],
+        "table": {
+          "caption": "Approximate hours together at each stage of friendship, from the 2018 study",
+          "head": [
+            "Stage",
+            "Hours together, about",
+            "What that looks like"
+          ],
+          "rows": [
+            [
+              "Casual friend",
+              "50",
+              "A two hour meetup every week for about six months"
+            ],
+            [
+              "Friend",
+              "90",
+              "The same meetup for almost a year"
+            ],
+            [
+              "Close friend",
+              "More than 200",
+              "Weekly for about two years, or a very busy summer"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-friends",
+        "short": "Use it to find friends",
+        "h": "How to use your 11th house to find your people",
+        "p": [
+          "Look at the element of your 11th house sign and choose a setting that suits it.",
+          "Fire signs, Aries, Leo and Sagittarius, make friends by doing something exciting side by side. Choose a team, a stage or a trip. Earth signs, Taurus, Virgo and Capricorn, make friends by being useful over time. Choose a garden, a workshop or a committee.",
+          "Air signs, Gemini, Libra and Aquarius, make friends through ideas. Choose a class, a debate or an online community that also meets in person. Water signs, Cancer, Scorpio and Pisces, make friends when it feels safe. Choose something small, regular and quiet.",
+          "Then use the most important lesson from the research: change the setting. Hours spent only at work counted for less than hours spent hanging out. If you like a colleague, have dinner."
+        ]
+      },
+      {
+        "id": "hopes",
+        "short": "Hopes and goals",
+        "h": "11th house hopes: can it tell you if your wish will come true?",
+        "p": [
+          "Old books call this the house of hopes and wishes, and some guides promise that a good planet here grants them. We would not go that far. No study has shown that a house can predict which wishes come true.",
+          "What it can do is help you see the shape of your hope. Write down one goal for the next five years. Then ask three 11th house questions. Who already does this? Who would be glad if you succeeded? Who can you help with their version of it?",
+          "If you cannot name anybody for any of the three, the next step is not more effort. It is one new person."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "When someone's planets fall in your 11th house",
+        "p": [
+          "In a comparison of two charts, a person whose planets land in your 11th house tends to feel like a friend first. You like their company, share hopes, and meet each other's circles.",
+          "In love, this is a quieter sign than the 5th or 7th house, and one that lasts well. Couples with this contact often say that they are friends as well as partners. If you have only this contact and no attraction elsewhere, it may simply be a great friendship."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "11th house transits in 2027 and profection years",
+        "p": [
+          "When a slow planet moves through your 11th house, your circle and your goals tend to change. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 11th house for Libra rising. It then moves into Virgo, the 11th house for Scorpio rising, until 24 August 2028. Say yes to invitations, and then choose a few.",
+          "Saturn is in Aries until 13 April 2028, the 11th house for Gemini rising. You may find out who your real friends are, and lose some interest in the rest.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 11th house for Leo rising, and it often brings new kinds of friends or a break with an old group.",
+          "In the yearly method called profections, the 11th house leads when you are 10, 22, 34, 46, 58, 70 or 82. Astrologers read it as a year of friends, support and plans."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 11th house mean in astrology?",
+        "a": "It covers friends, groups, networks and hopes for the future. It shows how you belong and what you want to build with others."
+      },
+      {
+        "q": "Is the 11th house good or bad?",
+        "a": "It is traditionally one of the best houses. Ancient astrologers called it the Good Spirit and said that Jupiter rejoiced there. In practice it depends on how you use it."
+      },
+      {
+        "q": "What is the luckiest house in astrology?",
+        "a": "Tradition gives two answers: the 11th house, called Good Spirit, and the 5th, called Good Fortune. No house has been shown to bring luck."
+      },
+      {
+        "q": "How do I find my 11th house in astrology?",
+        "a": "Calculate your birth chart with your date, exact time and place of birth. In Whole Sign houses, it is the sign two before your rising sign."
+      },
+      {
+        "q": "What does it mean to have an empty 11th house?",
+        "a": "Nothing bad. Close to half of all charts have one. Read the sign on the house and the planet that rules it."
+      },
+      {
+        "q": "What does Venus in the 11th house mean?",
+        "a": "You make friends easily, enjoy groups, and often find love through friends or with someone who was a friend first."
+      },
+      {
+        "q": "Is Saturn in the 11th house bad for friendships?",
+        "a": "No. It usually describes fewer, slower and longer friendships. It can feel lonely when you are young and improve with age."
+      },
+      {
+        "q": "What does Jupiter in the 11th house mean?",
+        "a": "Support and opportunities tend to come through people you know. Jupiter was said to have its joy here."
+      },
+      {
+        "q": "What does a stellium in the 11th house mean?",
+        "a": "Three or more planets there. People, teams and shared goals take a central place in your life. It appeared in about 6 to 8 percent of our test charts."
+      },
+      {
+        "q": "Does the 11th house rule money?",
+        "a": "Partly. It is read as what your career brings in and the support you receive. Your own earnings and possessions belong to the 2nd house."
+      },
+      {
+        "q": "Does the 11th house rule social media?",
+        "a": "Modern astrologers usually place online communities here, because it is the house of groups and networks. Your public image is the 10th house."
+      },
+      {
+        "q": "Which planet rules the 11th house?",
+        "a": "The planet that rules the sign on your own 11th house. In general, Saturn and Uranus are linked with it through Aquarius."
+      },
+      {
+        "q": "Is the 11th house about soulmates?",
+        "a": "Not directly. It is about friendship and shared hopes. For partners, look at the 7th house and at Venus."
+      }
+    ],
+    "sources": [
+      {
+        "title": "How many hours does it take to make a friend?",
+        "by": "Jeffrey Hall, University of Kansas, 2018",
+        "href": "https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend"
+      },
+      {
+        "title": "Our 11th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/compatibility-calculator",
+      "/guides/7th-house-astrology",
+      "/guides/6th-house-astrology"
+    ],
+    "cta": [
+      "soulmate",
+      "compat"
+    ],
+    "ctaTitle": "See who belongs in your life",
+    "ctaSub": "The Soulmate Report reads who you are drawn to. The Compatibility Report shows where another person lands in your chart, friends included."
+  },
+  {
+    "slug": "moon-in-scorpio",
+    "section": "guides",
+    "title": "Moon in Scorpio: Meaning, Love and 2027 Dates",
+    "description": "A Moon in Scorpio feels deeply, hides it well and trusts slowly. See what a Scorpio Moon means in love, by Sun sign and by house, plus every 2027 date.",
+    "keywords": [
+      "moon in scorpio",
+      "scorpio moon",
+      "scorpio moon meaning",
+      "moon in scorpio meaning",
+      "scorpio moon woman",
+      "scorpio moon man",
+      "scorpio moon sign",
+      "moon in scorpio compatibility",
+      "scorpio moon traits",
+      "full moon in scorpio 2027",
+      "is scorpio moon rare",
+      "scorpio moon celebrities",
+      "moon in scorpio dates 2027"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "12 min read",
+    "tag": "Moon Signs",
+    "intro": [
+      "A Moon in Scorpio means that your feelings are strong, private and slow to change. You notice what other people try to hide, you take your time before trusting anyone, and once you do trust, you are hard to shake off. From outside you may look calm. Inside there is rarely a small feeling.",
+      "In astrology the Moon describes how you react, what you need to feel safe and how you behave with people who know you well. Scorpio is a fixed water sign, traditionally ruled by Mars and in modern astrology also by Pluto. Water feels, fixed holds on, and Mars protects.",
+      "This guide covers the traits, love, compatibility, all twelve Sun sign combinations and all twelve houses. It also has something practical: every date in 2027 when the Moon is in Scorpio, including two full moons."
+    ],
+    "sections": [
+      {
+        "id": "glance",
+        "short": "At a glance",
+        "h": "Scorpio Moon at a glance",
+        "p": [
+          "If you only read one part, read this table. The rest of the page explains it."
+        ],
+        "table": {
+          "caption": "Scorpio Moon summary",
+          "head": [
+            "Question",
+            "Short answer"
+          ],
+          "rows": [
+            [
+              "What it feels like",
+              "Strong emotions, mostly kept private"
+            ],
+            [
+              "What you need",
+              "Loyalty, honesty, time alone, a door that closes"
+            ],
+            [
+              "Best quality",
+              "You stay when things get hard"
+            ],
+            [
+              "Hardest habit",
+              "Testing people without telling them"
+            ],
+            [
+              "Under stress",
+              "You go quiet, watch closely and remember everything"
+            ],
+            [
+              "Element and mode",
+              "Water, fixed"
+            ],
+            [
+              "Ruling planet",
+              "Mars, with Pluto in modern astrology"
+            ],
+            [
+              "Traditional strength",
+              "Fall, meaning the Moon is less at ease here"
+            ],
+            [
+              "How common",
+              "About 1 person in 12"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "traits",
+        "short": "Traits",
+        "h": "Scorpio Moon traits: what it is like from the inside",
+        "p": [
+          "You read people. You notice the pause before an answer, the change in a voice, the name someone avoids. You are often right about the feeling. You are less often right about the reason, and that difference matters.",
+          "You keep your own counsel. Friends may tell you things they have told nobody else, and then realize that they know very little about you. This is not coldness. It is caution.",
+          "You remember. Kindness from years ago still counts with you, and so does a betrayal. Letting go is possible, but it happens on your schedule and usually in private.",
+          "You are good in a crisis. Illness, grief, a breakup, a secret coming out: many people step back, and you step closer. Difficult feelings do not frighten you as much as fake ones do.",
+          "The shadow side is control. When you feel unsafe you may test people, go silent, check details or hold on too tightly. The need underneath is simple. You want to know whether this person will still be there. Asking works better than testing."
+        ]
+      },
+      {
+        "id": "fall",
+        "short": "Why it is called weak",
+        "h": "Is a Moon in Scorpio bad? What fall really means",
+        "p": [
+          "In traditional astrology the Moon is strongest in Cancer, its own sign, and in Taurus, where it is exalted. Scorpio is opposite Taurus, so the Moon there is said to be in its fall. Guides often turn this into a warning.",
+          "Fall does not mean bad person or bad life. It means that the planet is doing its job in a place that does not make it easy. The Moon wants comfort. Scorpio asks what is really going on. You can still find comfort, but only after the truth is on the table.",
+          "There is a real advantage. A Moon that is used to strong feelings does not panic when one arrives. Many people with this placement are the calm one in a family emergency."
+        ]
+      },
+      {
+        "id": "love",
+        "short": "Love",
+        "h": "Scorpio Moon in love",
+        "p": [
+          "You do not do casual very well. You may try, but you either lose interest or fall completely. You want to be chosen clearly, and you want a partner who can talk about difficult things without running.",
+          "Early on you ask good questions and answer very few. That is the first thing to watch, because a kind person may think you are not interested. Share one true thing each time you ask for one.",
+          "Jealousy is the best known problem. It usually appears when you sense that something is being kept from you. Say what you noticed and ask about it, without the conclusion attached. You were quiet after that call, is everything all right? is a question. Who was that? is a trial.",
+          "When you are secure, you are one of the most devoted partners in the zodiac: protective, affectionate in private and very hard to scare away."
+        ]
+      },
+      {
+        "id": "woman-man",
+        "short": "Woman and man",
+        "h": "Scorpio Moon woman and Scorpio Moon man",
+        "p": [
+          "The Moon works the same way for everyone. What changes is how other people respond to it.",
+          "A Scorpio Moon woman is often called intense or too much for the same behavior that earns a man the word deep. She usually has a small circle, strong instincts and little patience for games. She opens up when she sees that her privacy is respected.",
+          "A Scorpio Moon man may have been taught to hide feelings, and this Moon already hides them. So he can seem distant while feeling a great deal. Watch what he does: he remembers, he shows up, he protects. He opens up when nobody pushes him to do it in public.",
+          "These are patterns, not rules. Two people with this Moon can be very different, as the names further down this page show."
+        ]
+      },
+      {
+        "id": "compatibility",
+        "short": "Compatibility",
+        "h": "Scorpio Moon compatibility with every Moon sign",
+        "p": [
+          "Two Moon signs show whether you feel at ease together day to day. This is one part of a relationship, not the whole of it. To compare two full charts, use our compatibility calculator."
+        ],
+        "table": {
+          "caption": "Scorpio Moon with each other Moon sign",
+          "head": [
+            "Their Moon",
+            "Ease",
+            "What it is like"
+          ],
+          "rows": [
+            [
+              "Aries",
+              "Medium",
+              "Both ruled by Mars. Direct meets hidden, and quick anger meets long memory"
+            ],
+            [
+              "Taurus",
+              "Strong pull",
+              "Your opposite. They calm you, and you deepen them. Both are stubborn"
+            ],
+            [
+              "Gemini",
+              "Takes work",
+              "They talk about feelings lightly, and you do not"
+            ],
+            [
+              "Cancer",
+              "Very easy",
+              "They care openly and do not mock what you feel"
+            ],
+            [
+              "Leo",
+              "Takes work",
+              "They want feelings shown, and you want them protected"
+            ],
+            [
+              "Virgo",
+              "Easy",
+              "Reliable and discreet, which is what you trust"
+            ],
+            [
+              "Libra",
+              "Medium",
+              "They avoid conflict, and you can smell it"
+            ],
+            [
+              "Scorpio",
+              "Very deep",
+              "You understand each other at once, and can both go silent for days"
+            ],
+            [
+              "Sagittarius",
+              "Medium",
+              "They need room. You need reassurance. Honesty helps"
+            ],
+            [
+              "Capricorn",
+              "Easy",
+              "Private, loyal and serious, like you, but cooler"
+            ],
+            [
+              "Aquarius",
+              "Takes work",
+              "They step back to think just when you want closeness"
+            ],
+            [
+              "Pisces",
+              "Very easy",
+              "They feel what you do not say"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "sun-signs",
+        "short": "With your Sun sign",
+        "h": "Scorpio Moon with your Sun sign, and the Moon phase you were born under",
+        "p": [
+          "Your Sun sign is how you act. Your Moon sign is how you react. Together they also tell you roughly what the Moon looked like on the night you were born, because the Moon's phase depends on how far apart the two are."
+        ],
+        "table": {
+          "caption": "Scorpio Moon combined with each Sun sign",
+          "head": [
+            "Sun sign",
+            "Moon phase at birth, roughly",
+            "How the two work together"
+          ],
+          "rows": [
+            [
+              "Aries Sun",
+              "Just past full",
+              "Bold outside, guarded inside. You act fast and forgive slowly"
+            ],
+            [
+              "Taurus Sun",
+              "Full Moon",
+              "Calm surface, strong currents. You want peace and the truth"
+            ],
+            [
+              "Gemini Sun",
+              "Nearly full",
+              "Chatty in company, then silent about what matters"
+            ],
+            [
+              "Cancer Sun",
+              "Between half and full",
+              "All water. Loving, protective, easily flooded"
+            ],
+            [
+              "Leo Sun",
+              "Half Moon, growing",
+              "Warm on stage, private at home"
+            ],
+            [
+              "Virgo Sun",
+              "Growing crescent",
+              "Careful, helpful and very observant"
+            ],
+            [
+              "Libra Sun",
+              "Thin new crescent",
+              "Charming and fair, with opinions you keep quiet"
+            ],
+            [
+              "Scorpio Sun",
+              "New Moon",
+              "The same sign twice. Focused, loyal, hard to read"
+            ],
+            [
+              "Sagittarius Sun",
+              "Last thin crescent",
+              "Open and funny, with one locked room"
+            ],
+            [
+              "Capricorn Sun",
+              "Shrinking crescent",
+              "Strong, serious and dependable. Rest is hard"
+            ],
+            [
+              "Aquarius Sun",
+              "Half Moon, shrinking",
+              "Free with ideas, careful with feelings"
+            ],
+            [
+              "Pisces Sun",
+              "Past full, shrinking",
+              "Tender and intuitive. Needs good boundaries"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "houses",
+        "short": "In each house",
+        "h": "Moon in Scorpio in each house",
+        "p": [
+          "The house shows where in life this Moon is most active. You need your birth time to know it."
+        ],
+        "table": {
+          "caption": "Scorpio Moon through the twelve houses",
+          "head": [
+            "House",
+            "Where the feelings go"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "They show on your face, even when you say nothing"
+            ],
+            [
+              "2nd house",
+              "Money is security, and you watch it closely"
+            ],
+            [
+              "3rd house",
+              "Words matter. You remember exactly what was said"
+            ],
+            [
+              "4th house",
+              "Family history runs deep, and home must be private"
+            ],
+            [
+              "5th house",
+              "You love, create and play with full intensity"
+            ],
+            [
+              "6th house",
+              "Stress and moods show up in your routine"
+            ],
+            [
+              "7th house",
+              "You need one deeply loyal partner"
+            ],
+            [
+              "8th house",
+              "Trust, intimacy and shared money carry strong emotion"
+            ],
+            [
+              "9th house",
+              "You search for a truth you can live by"
+            ],
+            [
+              "10th house",
+              "People sense your intensity in public or at work"
+            ],
+            [
+              "11th house",
+              "A few friends for life, not a crowd"
+            ],
+            [
+              "12th house",
+              "Feelings are hidden, sometimes even from you"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "rare",
+        "short": "Is it rare?",
+        "h": "Is a Scorpio Moon rare?",
+        "p": [
+          "No. We calculated the Moon's position every six hours from 1950 to 2010. It was in Scorpio 8.3 percent of the time, which is one twelfth, the same as every other sign within a few hundredths of a percent.",
+          "So about one person in twelve has this Moon. No Moon sign is rare. If you read that yours is the rarest, the writer did not check.",
+          "It feels rare for another reason. People with this placement tend to keep it quiet."
+        ]
+      },
+      {
+        "id": "no-birth-time",
+        "short": "No birth time?",
+        "h": "Can you know your Moon sign without a birth time?",
+        "p": [
+          "Often, yes. The Moon stays in a sign for about two and a quarter days. In our calculation it changed sign during 44 percent of days and stayed in one sign for the other 56 percent.",
+          "So check the Moon at the start and the end of your birthday, in the city where you were born. If both are in Scorpio, you have a Scorpio Moon whatever the time was. If they differ, you need the birth time to be sure, and until then you can read both signs."
+        ]
+      },
+      {
+        "id": "dates-2027",
+        "short": "2027 dates",
+        "h": "When is the Moon in Scorpio in 2027?",
+        "p": [
+          "The Moon returns to Scorpio about every 27 days and stays for a little over two days. If you were born with this Moon, these are your monthly lunar return days, a good time to rest and to look at what you have been avoiding. Everyone else may notice a more serious mood.",
+          "Two of these visits include a full moon: 20 April and 20 May 2027. Usually there is only one full moon in Scorpio each year. The new moon in Scorpio is on 29 October 2027."
+        ],
+        "table": {
+          "caption": "Moon in Scorpio dates for 2027, in US Eastern Time",
+          "head": [
+            "Moon enters Scorpio",
+            "Moon leaves Scorpio",
+            "Worth noting"
+          ],
+          "rows": [
+            [
+              "1 January, 5:16 am",
+              "3 January, 3:57 pm",
+              "The longest visit of the year. Waning crescent"
+            ],
+            [
+              "28 January, 12:22 pm",
+              "30 January, 10:14 pm",
+              "Waning Moon, near half"
+            ],
+            [
+              "24 February, 9:25 pm",
+              "27 February, 5:53 am",
+              "Bright waning Moon"
+            ],
+            [
+              "24 March, 8:19 am",
+              "26 March, 3:44 pm",
+              "Just past full"
+            ],
+            [
+              "20 April, 5:21 pm",
+              "23 April, 12:38 am",
+              "Full moon in Scorpio, 20 April"
+            ],
+            [
+              "18 May, 12:34 am",
+              "20 May, 8:28 am",
+              "Second full moon in Scorpio, 20 May"
+            ],
+            [
+              "14 June, 6:18 am",
+              "16 June, 2:54 pm",
+              "Bright growing Moon"
+            ],
+            [
+              "11 July, 11:55 am",
+              "13 July, 8:33 pm",
+              "Growing Moon, just past half"
+            ],
+            [
+              "7 August, 6:53 pm",
+              "10 August, 2:36 am",
+              "Growing Moon, near half"
+            ],
+            [
+              "4 September, 3:45 am",
+              "6 September, 10:02 am",
+              "Growing crescent"
+            ],
+            [
+              "1 October, 1:46 pm",
+              "3 October, 6:56 pm",
+              "Thin new crescent"
+            ],
+            [
+              "28 October, 11:23 pm",
+              "31 October, 4:25 am",
+              "New moon in Scorpio, 29 October"
+            ],
+            [
+              "25 November, 6:11 am",
+              "27 November, 12:01 pm",
+              "Last thin crescent"
+            ],
+            [
+              "22 December, 12:01 pm",
+              "24 December, 6:51 pm",
+              "Waning crescent"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "famous",
+        "short": "Famous Scorpio Moons",
+        "h": "Famous people with a Scorpio Moon",
+        "p": [
+          "We checked these birthdays from midnight to midnight in the city of birth. The Moon was in Scorpio all day, so no birth time is needed.",
+          "Beyonce, Lady Gaga, Will Smith, Ben Affleck, Katy Perry, Mark Zuckerberg, Bjork, Whoopi Goldberg, Elizabeth Taylor, Alfred Hitchcock and Jimmy Carter.",
+          "Look at that list again. A president, a thriller director, a tech founder and several pop stars. They share a Moon sign and very little else. That is a fair reminder that one placement is a single thread, not the whole cloth."
+        ]
+      },
+      {
+        "id": "evidence",
+        "short": "Does it really fit?",
+        "h": "Why this description may feel so accurate",
+        "p": [
+          "In a study published in 1949, the psychologist Bertram Forer gave 39 students a personality test and then handed each of them a personal result. They rated it about 4.3 out of 5 for accuracy. In fact everyone had received the same text, which he had put together from an astrology book.",
+          "Lines such as you feel more than you show fit a great many people. So test this page properly. Read the Taurus or Gemini Moon description on our Moon sign page as if it were yours. If that one fits just as well, take all of it lightly. If Scorpio fits clearly better, keep the parts that help.",
+          "We do not know of any good study showing that Moon signs predict personality. What they can offer is a vocabulary for feelings that are hard to name, and that has value of its own."
+        ]
+      },
+      {
+        "id": "take-care",
+        "short": "Living with it",
+        "h": "How to live well with a Scorpio Moon",
+        "p": [
+          "Give feelings somewhere to go. Writing, music, running, therapy or one honest friend all work better than a locked box.",
+          "Separate what you saw from what you concluded. Write both down. You will often find that the first is solid and the second is a guess.",
+          "Say when you need time. I need tonight to think, I will call you tomorrow is much kinder than silence.",
+          "Let one thing go each month. The new moon in Scorpio season, late October to mid November, is a natural time for a larger clear out.",
+          "If your moods feel too heavy to manage, please do not leave it to astrology. Talk to a doctor, a therapist or someone you trust."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean to have a Moon in Scorpio?",
+        "a": "Your emotions are strong, private and long lasting. You need loyalty and honesty to feel safe, and you trust slowly."
+      },
+      {
+        "q": "Why are Scorpio Moons so intense?",
+        "a": "Scorpio is a fixed water sign ruled by Mars. Water feels, fixed holds on, and Mars adds force. The feelings are not only strong, they also stay."
+      },
+      {
+        "q": "Is the Scorpio Moon rare?",
+        "a": "No. The Moon spends one twelfth of its time in each sign, so about 1 person in 12 has it."
+      },
+      {
+        "q": "Who is a Scorpio Moon's soulmate?",
+        "a": "No sign is guaranteed. Cancer and Pisces Moons are usually the easiest, Virgo and Capricorn bring steadiness, and Taurus is the magnetic opposite. Honesty matters more than any of them."
+      },
+      {
+        "q": "What is the hardest Moon sign to have?",
+        "a": "Tradition names Scorpio, where the Moon is in fall, and Capricorn, where it is in detriment. Both ask for more effort with feelings, and both can become very strong."
+      },
+      {
+        "q": "Are Scorpio Moons jealous?",
+        "a": "They can be, mostly when they feel shut out or lied to. Clear answers and consistent behavior calm it."
+      },
+      {
+        "q": "How do Scorpio Moons show love?",
+        "a": "Through loyalty, protection, close attention and physical affection in private. They remember small things you said long ago."
+      },
+      {
+        "q": "Do Scorpio Moons forgive?",
+        "a": "Yes, but slowly, and only when they believe that they have heard the whole truth. They seldom forget."
+      },
+      {
+        "q": "Is a Scorpio Moon the same as a Scorpio Sun?",
+        "a": "No. The Sun describes identity and purpose. The Moon describes feelings and needs. A Scorpio Moon can belong to any Sun sign."
+      },
+      {
+        "q": "What is a full moon in Scorpio?",
+        "a": "It happens when the Sun is in Taurus and the Moon is opposite in Scorpio, in late April or May. In 2027 there are two, on 20 April and 20 May."
+      },
+      {
+        "q": "What careers suit a Scorpio Moon?",
+        "a": "Work that needs trust, depth or calm in a crisis: medicine, counseling, research, investigation, finance or the arts. Your whole chart, and what you enjoy, matter more."
+      },
+      {
+        "q": "Are Scorpio Moons psychic?",
+        "a": "They are often very observant, which can look like it. Noticing small signals is a skill, and it can also be wrong. Check before you act."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Barnum effect: why horoscopes feel personal",
+        "by": "SciTechDaily, on Bertram Forer's experiment, published in 1949",
+        "href": "https://scitechdaily.com/the-barnum-effect-why-horoscopes-are-so-popular/"
+      },
+      {
+        "title": "Moon positions, dates and phases",
+        "by": "AskOrb: calculated with the Swiss Ephemeris, tropical zodiac, every six hours from 1950 to 2010, and to the minute for 2027"
+      }
+    ],
+    "related": [
+      "/moon-sign",
+      "/big-3",
+      "/moon-phase-calendar",
+      "/lunar-return-calculator",
+      "/compatibility-calculator"
+    ],
+    "cta": [
+      "soulmate",
+      "compat",
+      "pastlife"
+    ],
+    "ctaTitle": "See what your whole chart says about love",
+    "ctaSub": "Your Moon is one part. These reports read it together with Venus, Mars, your Descendant and, if you like, another person's chart."
+  },
+  {
+    "slug": "8th-house-astrology",
+    "section": "guides",
+    "title": "8th House in Astrology: Trust, Money and Change",
+    "description": "The 8th house in astrology covers shared money, intimacy, trust, loss and change. See what each sign and planet means there, and why it is not a bad house.",
+    "keywords": [
+      "8th house astrology",
+      "8th house in astrology",
+      "eighth house astrology",
+      "8th house meaning",
+      "planets in 8th house",
+      "venus in 8th house",
+      "saturn in 8th house",
+      "sun in 8th house",
+      "moon in 8th house",
+      "jupiter in 8th house",
+      "mars in 8th house",
+      "pluto in 8th house",
+      "stellium in 8th house",
+      "empty 8th house",
+      "8th house synastry",
+      "8th house profection year"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "12 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 8th house in astrology is the part of your birth chart that describes what you share so closely with another person that it is no longer only yours: joint money, debts, inheritance, sex, secrets and trust. It also describes endings, and who you become after them.",
+      "It has a frightening reputation, because old books call it the house of death. Most people with planets here live perfectly ordinary lives. What they tend to share is a low tolerance for pretending.",
+      "This guide explains the house in plain words. You will find how to find yours, tables for all twelve signs and rulers, every planet, what an empty 8th house means, and what research says about sharing money with a partner."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What exactly is the 8th house in astrology?",
+        "p": [
+          "Think of it as the house of what is ours. The 7th house is where you agree to be with someone. The 8th house is what happens after the agreement: the shared account, the mortgage, the bed, the password, the thing you told only one person.",
+          "In practical life it covers a partner's money, joint savings, loans, taxes, insurance, inheritance, divorce settlements and investments made with others. In emotional life it covers intimacy, jealousy, power, grief and the fear of depending on somebody.",
+          "The idea is older than modern psychology. William Lilly's textbook of 1647 uses this house for questions about death, but also for a wife's portion and for legacies. In other words, it was already the house of money that comes through other people.",
+          "Modern astrologers link the house with Scorpio, the eighth sign, and with Mars and Pluto. That is a helpful association. It does not mean that your own 8th house is in Scorpio."
+        ]
+      },
+      {
+        "id": "not-this-house",
+        "short": "Which house is it?",
+        "h": "8th house or another house? Money, sex and endings",
+        "p": [
+          "Many guides put everything intense into this house. Here is a cleaner split."
+        ],
+        "table": {
+          "caption": "Which house describes which subject",
+          "head": [
+            "The subject",
+            "House",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Your salary and what you own",
+              "2nd",
+              "It is yours alone"
+            ],
+            [
+              "A joint account, a loan, an inheritance",
+              "8th",
+              "Someone else is involved"
+            ],
+            [
+              "Flirting, dating, sex for fun",
+              "5th",
+              "Pleasure and play"
+            ],
+            [
+              "Sex as deep closeness",
+              "8th",
+              "You are fully seen"
+            ],
+            [
+              "Marriage and contracts",
+              "7th",
+              "The promise itself"
+            ],
+            [
+              "Therapy, secrets, facing a fear",
+              "8th",
+              "Something hidden comes out"
+            ],
+            [
+              "Rest, solitude, hidden worries",
+              "12th",
+              "It stays private"
+            ],
+            [
+              "Bonuses and your employer's money",
+              "11th",
+              "What your career brings in"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 8th house?",
+        "p": [
+          "Calculate a free birth chart with your birth date, exact time and city. The 8th house sits in the upper right part of the wheel, just above the 7th house, which begins at the Descendant.",
+          "In Whole Sign houses you can count from your rising sign. Call the rising sign one and count forward to eight. For Leo rising that is Pisces. For Libra rising it is Taurus.",
+          "House systems do not always agree. In our New York sample, Placidus and Whole Sign gave a different sign on the 8th house in 24 percent of charts, and in London in 36 percent. If yours differs, read both signs and keep the one that sounds like you."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "8th house signs: how you trust, share and let go",
+        "p": [
+          "The sign on this house shows what you do when closeness becomes serious. The last column is one sentence that people with that sign often need to say out loud."
+        ],
+        "table": {
+          "caption": "8th house signs, the rising sign and ruler for each, and a sentence worth saying",
+          "head": [
+            "Sign on the 8th house",
+            "Ruler",
+            "How you share and trust",
+            "How you handle change",
+            "Worth saying"
+          ],
+          "rows": [
+            [
+              "Aries (Virgo rising)",
+              "Mars",
+              "All in or all out, quickly",
+              "You act first and grieve later",
+              "I need a day before I decide"
+            ],
+            [
+              "Taurus (Libra rising)",
+              "Venus",
+              "Slowly, with proof",
+              "You hold on until you are sure",
+              "I am scared of losing this"
+            ],
+            [
+              "Gemini (Scorpio rising)",
+              "Mercury",
+              "By talking everything through",
+              "You explain it before you feel it",
+              "I do not have the words yet"
+            ],
+            [
+              "Cancer (Sagittarius rising)",
+              "Moon",
+              "Like family, with memory",
+              "You protect everyone, then yourself",
+              "I need looking after too"
+            ],
+            [
+              "Leo (Capricorn rising)",
+              "Sun",
+              "Proudly and generously",
+              "You keep your head up in public",
+              "This hurt more than I showed"
+            ],
+            [
+              "Virgo (Aquarius rising)",
+              "Mercury",
+              "With lists, facts and care",
+              "You fix details to stay calm",
+              "I cannot fix this one"
+            ],
+            [
+              "Libra (Pisces rising)",
+              "Venus",
+              "Fairly, sometimes too politely",
+              "You look for balance, avoid the fight",
+              "Actually, that is not fair"
+            ],
+            [
+              "Scorpio (Aries rising)",
+              "Mars, Pluto",
+              "Completely, with very few people",
+              "You go straight to the center of it",
+              "I am testing you, and I am sorry"
+            ],
+            [
+              "Sagittarius (Taurus rising)",
+              "Jupiter",
+              "Openly, with room to breathe",
+              "You look for meaning, then a ticket",
+              "I am joking because it is hard"
+            ],
+            [
+              "Capricorn (Gemini rising)",
+              "Saturn",
+              "Carefully, on clear terms",
+              "You carry it alone and carry it well",
+              "Can you take half of this?"
+            ],
+            [
+              "Aquarius (Cancer rising)",
+              "Saturn, Uranus",
+              "Honestly, from a small distance",
+              "You step back to understand it",
+              "I am still here, I need space"
+            ],
+            [
+              "Pisces (Leo rising)",
+              "Jupiter, Neptune",
+              "Without counting",
+              "You feel all of it, then forgive",
+              "Where did our money go?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 8th house ruler",
+        "h": "The 8th house ruler: where sharing happens in your life",
+        "p": [
+          "Find the planet that rules the sign on your 8th house, then see which house it is in. This matters more than whether you have planets in the 8th itself.",
+          "For example, Virgo rising often has Aries on the 8th house, so Mars is the ruler. If that Mars is in the 10th house, shared money and hard changes tend to be tied to career. If it is in the 4th, they tend to be tied to family and property."
+        ],
+        "table": {
+          "caption": "What the 8th house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Shared matters often come through",
+            "A practical step"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Your own choices and body",
+              "Decide what stays private, and say so"
+            ],
+            [
+              "2nd house",
+              "Income, debt, what is mine and ours",
+              "Write down who owns what"
+            ],
+            [
+              "3rd house",
+              "Talks, siblings, paperwork",
+              "Read the contract aloud before signing"
+            ],
+            [
+              "4th house",
+              "Family property and history",
+              "Ask about wills while everyone is well"
+            ],
+            [
+              "5th house",
+              "Love affairs, children, creative risk",
+              "Set a limit before you invest"
+            ],
+            [
+              "6th house",
+              "Work, health, daily stress",
+              "Automate the bills"
+            ],
+            [
+              "7th house",
+              "A partner's money or problems",
+              "Hold one money talk every month"
+            ],
+            [
+              "8th house",
+              "Intense bonds, investments, therapy",
+              "Have one adviser who is not family"
+            ],
+            [
+              "9th house",
+              "Law, study, foreign countries",
+              "Pay for proper legal advice"
+            ],
+            [
+              "10th house",
+              "Career, companies, public trust",
+              "Keep a clean record of decisions"
+            ],
+            [
+              "11th house",
+              "Friends, groups, shared funds",
+              "Never lend what you cannot give"
+            ],
+            [
+              "12th house",
+              "Hidden costs, old grief",
+              "Open the envelopes you avoid"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 8th",
+        "h": "Planets in the 8th house",
+        "p": [
+          "A planet here works below the surface. You may notice it mainly in close relationships or in hard times.",
+          "Sun in the 8th house. You become yourself through deep experiences, not easy ones. People bring you their real problems. Try not to believe that life has to be difficult to be meaningful.",
+          "Moon in the 8th house. You sense the mood behind the words, and strangers tell you their secrets. Your own feelings stay hidden, sometimes even from your partner. Closeness is comfort for you, once it is safe.",
+          "Mercury in the 8th house. You ask the question that everyone else is avoiding. This suits research, psychology, investigation and finance. Watch for reading too much into a short text message.",
+          "Venus in the 8th house. This is one of the most searched placements in this house. Love is deep, private and rarely casual. Money can come through partners or shared projects. The lesson is to tell the difference between giving and paying.",
+          "Mars in the 8th house. Strong desire and strong survival skills. You handle emergencies well. Arguments about who owes what are seldom only about the money, so ask what else is in there.",
+          "Jupiter in the 8th house. Often read as luck with other people's resources, support in hard times and a hopeful view of life's big questions. It is not a promise of an inheritance, and it can make debt look smaller than it is.",
+          "Saturn in the 8th house. You are careful with trust, sex and debt, and you hate to owe anyone. It may take years to learn that accepting help is not weakness. Many people with this placement become the one whom others trust with their affairs.",
+          "Uranus in the 8th house. Shared finances may change suddenly, in either direction, so keep a buffer. You need honesty and freedom together.",
+          "Neptune in the 8th house. You merge easily and give without counting. Beautiful in love, risky in contracts. Let a second person check anything you sign.",
+          "Pluto in the 8th house. Modern astrologers see Pluto as very strong here. You know how power works and may have lived through a complete rebuild. Use that knowledge to protect, not to control.",
+          "Other points. Chiron here often describes trust that was broken once, and later a talent for helping others through the same. The North Node here suggests growing by letting people in. The South Node here suggests you already know crisis well, and could learn calm. Lilith here can show desire that refuses to be ashamed."
+        ]
+      },
+      {
+        "id": "strong",
+        "short": "Strong placements",
+        "h": "Which planet is powerful in the 8th house? What counts as a strong placement",
+        "p": [
+          "Pluto and Mars are called powerful here, because they are linked with Scorpio. In older astrology the answer is different. The 8th is one of the houses that cannot see the Ascendant, so planets in it were said to be working out of sight, not more strongly.",
+          "Both views can be true at once. The planet may feel intense to you and stay invisible to others.",
+          "A placement counts as strong when several things repeat. The Sun, Moon or your chart ruler is here. The planet is in its own sign. Or the 8th house ruler sits next to the Ascendant or the Midheaven. One planet alone is a theme, not a destiny."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 8th house",
+        "h": "Empty 8th house: what it means",
+        "p": [
+          "Nothing is missing. In our sample of 60,000 births, 46 to 50 percent of charts had none of the ten planets in the 8th house. You can have deep love, an inheritance and a complete change of life with an empty 8th house.",
+          "Read the sign on the house and then its ruler. If you are asking about intimacy, add Venus, Mars and the 7th house."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "8th house stellium",
+        "p": [
+          "Three or more planets here is a stellium. About 6 to 8 percent of our charts had one.",
+          "Life may keep pulling you into situations that others only read about: complicated money, intense love, caring for someone, starting again. You are strong in them. The difficulty is ordinary weeks, when nothing is wrong.",
+          "The opposite house, the 2nd, is your balance. It is the house of simple, solid things that are yours. A savings account in your own name, a good meal and an early night are proper medicine for this stellium."
+        ]
+      },
+      {
+        "id": "money",
+        "short": "Shared money",
+        "h": "8th house money: what research says about joint accounts",
+        "p": [
+          "Here is a question on which astrology and research meet. Should a couple pool their money?",
+          "In a study published in 2023, researchers followed 230 couples who were engaged or newly married and new to sharing money. Some were assigned at random to open a joint account, others to keep separate accounts, and a third group chose for themselves. Two years later the joint account group reported clearly better relationships than the couples with separate accounts.",
+          "There are limits. These were couples at the start of a first marriage, and a joint account is not safe with someone who controls or hides money. In that case, an account in your own name matters more than any study.",
+          "A middle way works for many people. Keep one shared account for shared bills, one personal account each, and one monthly talk with the numbers on the table."
+        ]
+      },
+      {
+        "id": "death",
+        "short": "Does it predict death?",
+        "h": "Does the 8th house predict death?",
+        "p": [
+          "No. Please do not look for a date in your chart, and be careful with anyone who offers you one, especially for a fee.",
+          "Claims about birth and death have been tested. A 1993 study reported that Chinese Americans were more vulnerable to the diseases linked with their birth years. A later analysis, published in 2006 with more years of California records, did not find the effect again.",
+          "What this house can describe is your relationship with loss. Some people plan every detail. Some cannot open the drawer. If you want to do something kind with an 8th house afternoon, write a simple will and tell someone where it is.",
+          "If you are grieving, or if thoughts about death are frightening you or following you around, please talk to someone you trust or to a doctor. That is a job for people, not for a chart."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "8th house synastry: when their planets fall in your 8th house",
+        "p": [
+          "When you compare two charts and somebody's Venus, Mars, Sun or Moon lands in your 8th house, the connection often feels magnetic, private and a little out of control. You may tell them things on the third date that your friends do not know.",
+          "Strong is not the same as safe. Look for steadiness elsewhere in the comparison: contacts to your Moon, a kind Saturn, planets in the 7th or 4th house. And watch behavior before chemistry. Someone good for you will respect a slow pace."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "8th house transits in 2027 and profection years",
+        "p": [
+          "A slow planet crossing this house is a good time to sort out debts, agreements and old feelings. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 8th house for Capricorn rising. It then moves to Virgo, the 8th for Aquarius rising, until 24 August 2028. Support may be easier to find, so ask.",
+          "Saturn is in Aries until 13 April 2028, the 8th house for Virgo rising. This is the time to pay down what you owe and be clear about what you can carry.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 8th for Scorpio rising. Keep an emergency fund. Pluto is in Aquarius until the 2040s, the 8th for Cancer rising, which means slow and thorough change.",
+          "In the yearly method called profections, the 8th house leads at ages 7, 19, 31, 43, 55, 67 and 79. These are often years of clearing out. They are not dangerous years."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 8th house mean in astrology?",
+        "a": "It describes what you share deeply with others: joint money, debts, inheritance, intimacy, trust and secrets. It also covers endings and starting again."
+      },
+      {
+        "q": "Is the 8th house bad?",
+        "a": "No. Traditional astrology treats it as a difficult house, because its subjects are hard to control. Many people with planets here are calm in a crisis and very trustworthy."
+      },
+      {
+        "q": "Which planet is powerful in the 8th house?",
+        "a": "Modern astrologers usually say Pluto, followed by Mars. In your own chart, the planet that rules the sign on your 8th house matters most."
+      },
+      {
+        "q": "How do I find my 8th house?",
+        "a": "Calculate your chart with date, exact time and place of birth. In Whole Sign houses, count eight signs forward and call your rising sign number one."
+      },
+      {
+        "q": "What are strong 8th house placements?",
+        "a": "The Sun, the Moon or your chart ruler in the 8th house, a planet there in its own sign, or three or more planets together."
+      },
+      {
+        "q": "What does Venus in the 8th house mean?",
+        "a": "Deep, private and loyal love, and money that often moves through partners. Casual dating rarely satisfies."
+      },
+      {
+        "q": "What does Saturn in the 8th house mean?",
+        "a": "Caution with trust, intimacy and debt. With time it often becomes real reliability in shared matters."
+      },
+      {
+        "q": "What does an empty 8th house mean?",
+        "a": "Nothing bad. About half of all charts have one. Read the sign on the house and its ruler."
+      },
+      {
+        "q": "Is the 8th house about sex or is it the 5th?",
+        "a": "The 5th house is pleasure, dating and play. The 8th is intimacy that changes you and requires trust."
+      },
+      {
+        "q": "Does the 8th house mean I will inherit money?",
+        "a": "It is the house where astrologers look for inheritance, but no placement guarantees one. Do not plan your finances around it."
+      },
+      {
+        "q": "What does 8th house synastry feel like?",
+        "a": "Intense, private and magnetic. It can be wonderful, but it needs trust and steady behavior to last."
+      },
+      {
+        "q": "What happens in an 8th house profection year?",
+        "a": "It is a year for sorting out shared money, letting something go or deepening a bond. It comes at ages 7, 19, 31, 43, 55, 67 and 79."
+      },
+      {
+        "q": "Which sign rules the 8th house?",
+        "a": "Scorpio is linked with it in general. In your chart it is the sign that sits on your own 8th house."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Merging bank accounts and newlyweds, 2023",
+        "by": "Olson, Rick, Small and Finkel, Journal of Consumer Research, summary by Yale",
+        "href": "https://som.yale.edu/node/274161"
+      },
+      {
+        "title": "Re-test of birth years and mortality, 2006",
+        "by": "PubMed: a wider analysis that did not replicate the 1993 result",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/16448306/"
+      },
+      {
+        "title": "Questions of the eighth house",
+        "by": "William Lilly, An Introduction to Astrology, first published in 1647",
+        "href": "https://sacred-texts.com/astro/aia/aia34.htm"
+      },
+      {
+        "title": "Our 8th house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/compatibility-calculator",
+      "/guides/7th-house-astrology",
+      "/guides/moon-in-scorpio"
+    ],
+    "cta": [
+      "marriage",
+      "soulmate",
+      "compat"
+    ],
+    "ctaTitle": "Read the 8th house as part of the whole story",
+    "ctaSub": "These reports look at your 7th and 8th houses together with Venus, Mars and the Moon, because trust never depends on one placement."
+  },
+  {
+    "slug": "2nd-house-astrology",
+    "section": "guides",
+    "title": "2nd House in Astrology: Money, Values and Worth",
+    "description": "The 2nd house in astrology covers your income, possessions, values and self worth. See what each sign and planet means there, and what an empty one says.",
+    "keywords": [
+      "2nd house astrology",
+      "2nd house in astrology",
+      "second house astrology",
+      "2nd house meaning",
+      "planets in 2nd house",
+      "venus in 2nd house",
+      "saturn in 2nd house",
+      "jupiter in 2nd house",
+      "pluto in 2nd house",
+      "moon in 2nd house",
+      "mars in 2nd house",
+      "leo in 2nd house",
+      "scorpio in 2nd house",
+      "stellium in 2nd house",
+      "empty 2nd house",
+      "money houses in astrology"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "11 min read",
+    "tag": "Houses",
+    "intro": [
+      "The 2nd house in astrology is the part of your birth chart that describes your own money, your possessions and what you value. It shows how you like to earn, what you spend on without guilt, and how much security you need before you can relax.",
+      "It answers a plain question: what do I have to live on? That includes cash and belongings, but also skills, time and energy, since those are what most of us exchange for money.",
+      "It cannot tell you how rich you will be. It can show you your habits with surprising clarity, and habits are the part you can change."
+    ],
+    "sections": [
+      {
+        "id": "what-it-rules",
+        "short": "What it rules",
+        "h": "What does the 2nd house represent?",
+        "p": [
+          "It represents the things that belong to you and support you. Income you earn yourself. Savings. Clothes, tools, furniture, the good coffee machine. Food, comfort and the senses. And the skills you can sell.",
+          "It also represents values, meaning what you will pay for, work for and refuse to sell. If you want to know somebody's real values, a bank statement is more honest than a speech.",
+          "Whether it also rules self worth is debated. Many modern astrologers say yes. Others say that confidence belongs to the 1st house and that this is simply the money house. We take a middle view: this house shows how closely you tie your worth to what you have, which is a different and very useful thing to know.",
+          "Modern astrologers link the house with Taurus, the second sign, and with Venus. In traditional body symbolism it is connected with the neck and throat. That is symbolism only, not a sign of illness."
+        ]
+      },
+      {
+        "id": "money-houses",
+        "short": "The money houses",
+        "h": "The money houses in astrology: 2nd, 6th, 8th, 10th and 11th",
+        "p": [
+          "No single house shows your whole financial life. Read them like this."
+        ],
+        "table": {
+          "caption": "The five houses connected with money",
+          "head": [
+            "House",
+            "The money it describes",
+            "A question to ask"
+          ],
+          "rows": [
+            [
+              "2nd",
+              "What you earn and keep yourself",
+              "What do I spend on when I am tired?"
+            ],
+            [
+              "6th",
+              "The daily work that pays you",
+              "Is this job worth its hours?"
+            ],
+            [
+              "8th",
+              "Shared money, debt, taxes, inheritance",
+              "What do I owe, and to whom?"
+            ],
+            [
+              "10th",
+              "Career, reputation, earning level",
+              "What do I want to be known for?"
+            ],
+            [
+              "11th",
+              "Bonuses, contacts, support from others",
+              "Who could help me, if I asked?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "find-yours",
+        "short": "Find yours",
+        "h": "How do I find my 2nd house in astrology?",
+        "p": [
+          "Calculate a free birth chart with your birth date, exact time and city. The 2nd house is on the left side of the wheel, below the horizon, just after the 1st house.",
+          "In Whole Sign houses it is even easier. The 2nd house is the sign right after your rising sign. Gemini rising has Cancer there. Virgo rising has Libra.",
+          "With other house systems it can differ. In our sample, Placidus and Whole Sign gave a different sign on the 2nd house in 24 percent of New York charts, 36 percent of London charts and 19 percent of Sydney charts."
+        ]
+      },
+      {
+        "id": "signs",
+        "short": "The 12 signs",
+        "h": "2nd house signs: how you earn, spend and save",
+        "p": [
+          "Find the sign on your 2nd house. The rising sign that usually goes with it is in brackets."
+        ],
+        "table": {
+          "caption": "2nd house signs, with the rising sign and ruler for each, and one habit that helps",
+          "head": [
+            "Sign on the 2nd house",
+            "Ruler",
+            "How you earn",
+            "How you spend",
+            "A habit that helps"
+          ],
+          "rows": [
+            [
+              "Aries (Pisces rising)",
+              "Mars",
+              "Fast, alone, by starting things",
+              "On impulse",
+              "Wait 24 hours before buying"
+            ],
+            [
+              "Taurus (Aries rising)",
+              "Venus",
+              "Steadily, with patience",
+              "On quality and comfort",
+              "Raise your savings once a year"
+            ],
+            [
+              "Gemini (Taurus rising)",
+              "Mercury",
+              "Two or more income streams",
+              "On books, gadgets, small things",
+              "Track the small payments"
+            ],
+            [
+              "Cancer (Gemini rising)",
+              "Moon",
+              "By caring, feeding, housing people",
+              "On home and family",
+              "Name each savings pot"
+            ],
+            [
+              "Leo (Cancer rising)",
+              "Sun",
+              "Through talent and visibility",
+              "Generously, on gifts and style",
+              "Set a fun budget and enjoy it"
+            ],
+            [
+              "Virgo (Leo rising)",
+              "Mercury",
+              "By skill and accuracy",
+              "Carefully, after research",
+              "Charge what the work is worth"
+            ],
+            [
+              "Libra (Virgo rising)",
+              "Venus",
+              "With partners, clients, good taste",
+              "On beauty and being fair",
+              "Decide alone at least once"
+            ],
+            [
+              "Scorpio (Libra rising)",
+              "Mars, Pluto",
+              "With focus, often in private",
+              "Nothing, then a great deal",
+              "Tell one person the real numbers"
+            ],
+            [
+              "Sagittarius (Scorpio rising)",
+              "Jupiter",
+              "Through knowledge, travel, big ideas",
+              "On experiences",
+              "Save on payday, not at month end"
+            ],
+            [
+              "Capricorn (Sagittarius rising)",
+              "Saturn",
+              "Through time and responsibility",
+              "Sensibly, sometimes too little",
+              "Plan one treat you do not have to earn"
+            ],
+            [
+              "Aquarius (Capricorn rising)",
+              "Saturn, Uranus",
+              "In unusual or technical ways",
+              "On causes and technology",
+              "Keep a boring safety fund"
+            ],
+            [
+              "Pisces (Aquarius rising)",
+              "Jupiter, Neptune",
+              "Through art, care or intuition",
+              "Without noticing",
+              "Make every bill automatic"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ruler",
+        "short": "The 2nd house ruler",
+        "h": "The 2nd house ruler: where your money tends to come from",
+        "p": [
+          "This is the step that many people skip, and it is the most useful one. Take the planet that rules the sign on your 2nd house and see which house it stands in.",
+          "For example, Cancer rising has Leo on the 2nd house, so the Sun is the ruler. If the Sun is in the 9th house, income may be linked with teaching, publishing or other countries. If it is in the 12th, with quiet work behind the scenes."
+        ],
+        "table": {
+          "caption": "What the 2nd house ruler means in each house",
+          "head": [
+            "Ruler in the",
+            "Income is often linked with",
+            "Try this"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "You, your name, your initiative",
+              "Put your own name on your work"
+            ],
+            [
+              "2nd house",
+              "Finance, food, objects, craft",
+              "Get very good at one skill"
+            ],
+            [
+              "3rd house",
+              "Writing, selling, teaching, transport",
+              "Turn what you explain into a service"
+            ],
+            [
+              "4th house",
+              "Property, family business, home work",
+              "Learn how your family handled money"
+            ],
+            [
+              "5th house",
+              "Art, children, sport, entertainment",
+              "Separate the hobby budget from rent"
+            ],
+            [
+              "6th house",
+              "Health, service, steady employment",
+              "Ask for the raise with evidence"
+            ],
+            [
+              "7th house",
+              "Clients, partners, consulting",
+              "Put every agreement in writing"
+            ],
+            [
+              "8th house",
+              "Investment, insurance, other people's money",
+              "Understand it before you buy it"
+            ],
+            [
+              "9th house",
+              "Education, law, travel, publishing",
+              "Look beyond your local market"
+            ],
+            [
+              "10th house",
+              "Career rank and reputation",
+              "Choose the job that builds a name"
+            ],
+            [
+              "11th house",
+              "Networks, groups, technology",
+              "Tell people what you are looking for"
+            ],
+            [
+              "12th house",
+              "Hospitals, research, art, remote work",
+              "Check for money leaking quietly"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Planets in the 2nd",
+        "h": "Planets in the 2nd house",
+        "p": [
+          "A planet here colors how you earn, spend and feel about money.",
+          "Sun in the 2nd house. You like to build something solid and to pay your own way. Pride and income are close together, so a bad month can feel personal. It is not.",
+          "Moon in the 2nd house. Money equals safety. Spending rises and falls with your mood, and you may keep objects because of memories. An emergency fund calms you more than most things.",
+          "Mercury in the 2nd house. You earn with words, numbers or ideas, and you probably know the price of everything. Watch for doing research forever instead of deciding.",
+          "Venus in the 2nd house. Venus is comfortable here. You have an eye for quality and may earn through beauty, people or art. The risk is spending to feel loved.",
+          "Mars in the 2nd house. You work hard for what you want and hate to wait for it. Good for commission, sport, trades and running your own business. Risky with a credit card at midnight.",
+          "Jupiter in the 2nd house. Traditionally a helpful place: confidence, generosity and chances to earn. It also says there will always be more, which is not a budget.",
+          "Saturn in the 2nd house. One of the most searched placements here, usually by worried people. It often shows an early lesson about not having enough, and later real skill with money. It does not mean poverty. Learn to notice when you are already safe.",
+          "Uranus in the 2nd house. Income changes shape: freelance work, new technology, sudden jumps. Average your income over a year and live on less than that.",
+          "Neptune in the 2nd house. You may earn through imagination or care, and have no idea where the money went. Written numbers are your best friend.",
+          "Pluto in the 2nd house. Money feels like power, and you may go from nothing to a lot, or start again completely. The work is to own things without being owned by them.",
+          "Other points. Chiron here can show an old wound about value that makes you undercharge. The North Node here suggests growing by building your own resources. The South Node here suggests loosening your grip and learning to share."
+        ]
+      },
+      {
+        "id": "best-planets",
+        "short": "Good planets",
+        "h": "What planets are good in the 2nd house?",
+        "p": [
+          "Venus and Jupiter are the two traditional favorites, because astrologers call them the benefics. Mercury is considered useful for trade. Saturn is slow, but excellent at keeping what you earn.",
+          "No planet guarantees money, and none takes it away. Country, family, education, health and luck count for far more than a birth chart. We know of no reliable study that links 2nd house planets with wealth."
+        ]
+      },
+      {
+        "id": "empty",
+        "short": "Empty 2nd house",
+        "h": "Empty 2nd house: will I be poor?",
+        "p": [
+          "No. In our sample of 60,000 births, 46 to 48 percent of charts had none of the ten planets in the 2nd house. If that meant poverty, almost half of the world's best paid people would be unexplained.",
+          "Look at the sign on the house and then at its ruler. Some guides tell everyone with an empty 2nd house to read Venus instead. Read Venus only if Taurus or Libra is on your 2nd house. Otherwise use your own ruler."
+        ]
+      },
+      {
+        "id": "stellium",
+        "short": "Three or more planets",
+        "h": "Stellium in the 2nd house",
+        "p": [
+          "Three or more planets here is usually called a stellium. We found one in 6 to 9 percent of charts, depending on the city.",
+          "Security, work and ownership become a main theme of your life. You can build something lasting. You can also stay in a job, a house or a relationship too long because it is paid for.",
+          "The 8th house opposite is your balance. It asks you to trust, to share and sometimes to let go."
+        ]
+      },
+      {
+        "id": "self-worth",
+        "short": "Money and self worth",
+        "h": "When money becomes your worth: what a study found",
+        "p": [
+          "Some people treat money as a tool. Others feel that it proves what kind of person they are. Psychologists have studied the difference.",
+          "In 2017, Lora Park and her colleagues published several studies about people who base their self worth on financial success. Those people compared their finances with others more, felt more stress and anxiety, and had less sense of being free to choose. One result is hopeful. When they first thought about their personal strengths, a money worry did not reduce that sense of freedom.",
+          "So here is a small 2nd house exercise. Write down three things that you are proud of and that nobody can buy. Do it before you check your account, not after."
+        ]
+      },
+      {
+        "id": "checkup",
+        "short": "Use it",
+        "h": "A 20 minute 2nd house money check",
+        "p": [
+          "Five minutes: open your last month of spending and mark each payment as need, joy or habit. Joy is fine. Habit is where the money is hiding.",
+          "Five minutes: look at your sign in the table above and pick only the one habit in the last column.",
+          "Five minutes: find the ruler of your 2nd house and write down one way to earn that fits the house it is in.",
+          "Five minutes: decide on one number, the amount that would let you sleep well. Most people have never written it down.",
+          "This page is for reflection. It is not financial advice. If debt is worrying you, a free debt charity or a nonprofit credit counselor can help more than any chart."
+        ]
+      },
+      {
+        "id": "synastry",
+        "short": "Someone else's planets",
+        "h": "When someone's planets fall in your 2nd house",
+        "p": [
+          "In a comparison of two charts, a person whose planets land here affects your sense of security. They may help you earn, teach you to enjoy things, or make you value yourself more.",
+          "They may also cost you money. Venus or Jupiter here tends to feel generous. Saturn can feel like a strict accountant. Before you live together, talk about spending. It is less romantic than a candle, and lasts longer."
+        ]
+      },
+      {
+        "id": "transits",
+        "short": "2027 and timing",
+        "h": "2nd house transits in 2027 and profection years",
+        "p": [
+          "When a slow planet moves through this house, your income and priorities tend to get attention. These dates are for Whole Sign houses.",
+          "Jupiter is in Leo until 26 July 2027, the 2nd house for Cancer rising. It then enters Virgo, the 2nd house for Leo rising, until 24 August 2028. Growth is possible, and so is overspending.",
+          "Saturn is in Aries until 13 April 2028, the 2nd house for Pisces rising. It is a time for budgets, patience and fair pay.",
+          "Uranus is in Gemini until May 2033, apart from a short break in late 2032. That is the 2nd house for Taurus rising, so income may change form. Pluto is in Aquarius until the 2040s, the 2nd house for Capricorn rising, which means a slow, deep change in what you value.",
+          "In the yearly method called profections, the 2nd house leads at ages 1, 13, 25, 37, 49, 61 and 73. Astrologers read it as a year to work on earning and saving."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does the 2nd house mean in astrology?",
+        "a": "It describes your own income, possessions, values and sense of security. It shows how you earn, spend and save."
+      },
+      {
+        "q": "What planets are good in the 2nd house?",
+        "a": "Venus and Jupiter are the traditional favorites. Saturn is slow but good at keeping money. No planet guarantees wealth."
+      },
+      {
+        "q": "How do I find my 2nd house in astrology?",
+        "a": "Calculate your chart with date, exact time and place of birth. In Whole Sign houses it is the sign right after your rising sign."
+      },
+      {
+        "q": "Which body part does the 2nd house represent?",
+        "a": "The neck and throat, in traditional symbolism. It says nothing about your actual health."
+      },
+      {
+        "q": "Is the 2nd house good or bad?",
+        "a": "It is considered a supportive house, because it describes what sustains you. Like every house, it depends on how you use it."
+      },
+      {
+        "q": "What does an empty 2nd house mean?",
+        "a": "Nothing bad. Almost half of all charts have one. Read the sign on the house and the planet that rules it."
+      },
+      {
+        "q": "What does Saturn in the 2nd house mean?",
+        "a": "Caution, hard work and often an early worry about not having enough. It tends to improve with time and planning."
+      },
+      {
+        "q": "What does Venus in the 2nd house mean?",
+        "a": "A love of quality and comfort, and sometimes income through people, art or beauty. Watch for spending to feel better."
+      },
+      {
+        "q": "What does Pluto in the 2nd house mean?",
+        "a": "Money and power are linked for you. You may rebuild your finances completely at least once."
+      },
+      {
+        "q": "What is the difference between the 2nd and 8th house?",
+        "a": "The 2nd is what is mine. The 8th is what is ours: joint accounts, debts, taxes and inheritance."
+      },
+      {
+        "q": "Does the 2nd house show my career?",
+        "a": "Not directly. Career is the 10th house and daily work is the 6th. The 2nd shows how you turn work into income."
+      },
+      {
+        "q": "Which sign rules the 2nd house?",
+        "a": "Taurus is linked with it in general, and Venus with it. In your chart it is the sign that sits on your own 2nd house."
+      },
+      {
+        "q": "What does a 2nd house profection year mean?",
+        "a": "A year when money, skills and values ask for attention. It comes at ages 1, 13, 25, 37, 49, 61 and 73."
+      }
+    ],
+    "sources": [
+      {
+        "title": "It's All About the Money (For Some), 2017",
+        "by": "Park, Ward and Naragon-Gainey, Personality and Social Psychology Bulletin",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/28903640/"
+      },
+      {
+        "title": "Our 2nd house sample",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, ten planets, Placidus unless stated"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/venus-sign",
+      "/guides/8th-house-astrology",
+      "/guides/6th-house-astrology"
+    ],
+    "cta": [
+      "pastlife",
+      "soulmate"
+    ],
+    "ctaTitle": "See what else your chart values",
+    "ctaSub": "The Past Life Report reads your nodes and Saturn, where old patterns about worth often show. The Soulmate Report reads Venus and what you look for in love."
+  },
+  {
+    "slug": "stellium-astrology",
+    "section": "guides",
+    "title": "What Is a Stellium in Astrology? Meaning by Sign",
+    "description": "A stellium is three or more planets in one sign or house. See what yours means by sign and house, how to find it, and how rare it is in 60,000 charts.",
+    "keywords": [
+      "stellium",
+      "stellium meaning",
+      "what is a stellium",
+      "stellium astrology",
+      "stellium calculator",
+      "stellium in scorpio",
+      "stellium in capricorn",
+      "stellium in virgo",
+      "stellium in 8th house",
+      "stellium in 11th house",
+      "stellium in 7th house",
+      "stellium in 6th house",
+      "are stelliums rare",
+      "aquarius stellium",
+      "aries stellium",
+      "famous people with a stellium"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "11 min read",
+    "tag": "Chart Patterns",
+    "intro": [
+      "A stellium is a group of three or more planets in the same zodiac sign or the same house of a birth chart. It shows where a lot of your energy goes, so the traits of that sign, or the subjects of that house, tend to speak louder in your life.",
+      "It is the reason why some people do not feel like their Sun sign. A Gemini Sun with four planets in Cancer will often recognize Cancer first.",
+      "You will often read that a stellium is rare. We counted, and it is not. This guide gives you the real numbers, shows you how to find yours in a minute, and explains all twelve signs and all twelve houses."
+    ],
+    "sections": [
+      {
+        "id": "definition",
+        "short": "The rules",
+        "h": "How many planets make a stellium?",
+        "p": [
+          "Three is the most common rule today. Some astrologers ask for four, and some want the planets close together, for example within ten degrees. No authority decides this, so the honest answer is that there are several definitions.",
+          "The rule you choose changes everything. Here is what happened when we calculated 20,000 random birth moments between 1950 and 2010 for New York, using the Sun, the Moon and the eight planets."
+        ],
+        "table": {
+          "caption": "How often each definition of a stellium appears, New York births 1950 to 2010",
+          "head": [
+            "Definition",
+            "Share of charts"
+          ],
+          "rows": [
+            [
+              "3 or more planets in one sign",
+              "68 percent"
+            ],
+            [
+              "4 or more planets in one sign",
+              "21 percent"
+            ],
+            [
+              "5 or more planets in one sign",
+              "4 percent"
+            ],
+            [
+              "3 or more planets in one house, Placidus",
+              "70 percent"
+            ],
+            [
+              "4 or more planets in one house, Placidus",
+              "24 percent"
+            ],
+            [
+              "3 or more in a sign or in a house",
+              "81 percent"
+            ],
+            [
+              "3 or more in one sign, Sun to Saturn only",
+              "43 percent"
+            ],
+            [
+              "3 or more in one sign, Sun to Mars only",
+              "27 percent"
+            ],
+            [
+              "Two separate sign stelliums",
+              "14 percent"
+            ],
+            [
+              "3 planets within 10 degrees of each other",
+              "35 percent"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "rare",
+        "short": "Is it rare?",
+        "h": "Is a stellium rare?",
+        "p": [
+          "By the usual rule of three, no. About two out of three people have one by sign. London and Sydney gave almost the same result, at 69 and 68 percent.",
+          "There is a simple reason. Mercury never appears more than about 28 degrees from the Sun, and Venus never more than about 48. So the three of them often share a sign. Add one slow planet, and you have a stellium.",
+          "Five or more planets in one sign is a different matter. That is about 1 chart in 26. If you have one of those, you can call it unusual with a clear conscience.",
+          "We think that the best test is four planets, or three that include the Sun or the Moon. Otherwise the word loses its meaning."
+        ]
+      },
+      {
+        "id": "find",
+        "short": "Find yours",
+        "h": "How do I know what my stellium is? A one minute check",
+        "p": [
+          "First, calculate your birth chart. Any date works for signs, but for houses you need the exact birth time and city.",
+          "Second, count the planets in each sign: Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto. Leave out the Ascendant, the nodes, Chiron and the asteroids. They can add color, but they do not count toward three.",
+          "Third, do the same for houses. The house system can change the answer here, so do not be surprised if two calculators disagree.",
+          "Fourth, look at which planets they are. A group with the Sun, Moon, Mercury, Venus or Mars is personal. A group made only of Uranus, Neptune and Pluto, with Saturn or Jupiter, is shared by many people born around the same time."
+        ]
+      },
+      {
+        "id": "generation",
+        "short": "Your birth decade",
+        "h": "Were you born in a stellium decade?",
+        "p": [
+          "The slow planets change the odds. In the 1980s they stood close together, so a sign stellium was much more common than in the 1970s. If all of your school friends have one too, this is why."
+        ],
+        "table": {
+          "caption": "Share of charts with a sign stellium, by decade of birth, New York",
+          "head": [
+            "Born in",
+            "3 or more planets in a sign",
+            "4 or more planets in a sign"
+          ],
+          "rows": [
+            [
+              "1950s",
+              "64 percent",
+              "18 percent"
+            ],
+            [
+              "1960s",
+              "69 percent",
+              "20 percent"
+            ],
+            [
+              "1970s",
+              "63 percent",
+              "17 percent"
+            ],
+            [
+              "1980s",
+              "83 percent",
+              "27 percent"
+            ],
+            [
+              "1990s",
+              "66 percent",
+              "24 percent"
+            ],
+            [
+              "2000s",
+              "64 percent",
+              "19 percent"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "signs",
+        "short": "By sign",
+        "h": "Stellium by sign: what it means in all 12 signs",
+        "p": [
+          "The sign tells you how the group behaves. Read across for the gift, the cost and a way to balance it, borrowed from the opposite sign."
+        ],
+        "table": {
+          "caption": "What a stellium means in each zodiac sign",
+          "head": [
+            "Stellium in",
+            "The gift",
+            "The cost",
+            "What balances it"
+          ],
+          "rows": [
+            [
+              "Aries",
+              "You begin things, and people follow",
+              "Unfinished projects, short patience",
+              "Ask one person before you act"
+            ],
+            [
+              "Taurus",
+              "Steady, sensual, hard to shake",
+              "Staying too long",
+              "Change one small thing a month"
+            ],
+            [
+              "Gemini",
+              "Quick, curious, good with words",
+              "Too many open tabs",
+              "Finish one book, one plan"
+            ],
+            [
+              "Cancer",
+              "You make people feel at home",
+              "Moods, and old hurts",
+              "Set a limit before you are tired"
+            ],
+            [
+              "Leo",
+              "Warmth, courage, creative fire",
+              "Needing applause",
+              "Do one good thing in secret"
+            ],
+            [
+              "Virgo",
+              "Skill, care, an eye for errors",
+              "Worry and self criticism",
+              "Leave one thing imperfect on purpose"
+            ],
+            [
+              "Libra",
+              "Fair, charming, a born mediator",
+              "Losing your own opinion",
+              "Decide something alone each week"
+            ],
+            [
+              "Scorpio",
+              "Depth, loyalty, focus",
+              "Control and suspicion",
+              "Enjoy something that has no meaning"
+            ],
+            [
+              "Sagittarius",
+              "Humor, faith, a wide view",
+              "Promises you cannot keep",
+              "Check the facts, then speak"
+            ],
+            [
+              "Capricorn",
+              "Discipline, patience, real results",
+              "Work instead of feelings",
+              "Go home on time and be looked after"
+            ],
+            [
+              "Aquarius",
+              "Original, fair, ahead of your time",
+              "Distance from people close to you",
+              "Say I, not people in general"
+            ],
+            [
+              "Pisces",
+              "Compassion, imagination, art",
+              "No edges, tired by other people",
+              "A list, a clock, a closed door"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "most-common-signs",
+        "short": "Which sign is most common?",
+        "h": "Scorpio, Capricorn or Virgo: which stellium is most common?",
+        "p": [
+          "For births from 1950 to 2010, Sagittarius, Capricorn and Virgo came first, each in between 10 and 11 percent of New York charts. Libra and Scorpio followed at about 10 percent. Aries and Taurus were the least common, at around 3 percent.",
+          "This is not a fact about the signs. It is a fact about the years. The slow planets moved through Virgo, Libra, Scorpio, Sagittarius and Capricorn during that time. In 1989 and 1990, Saturn, Uranus and Neptune were all in Capricorn, so every single person born in those two years has a Capricorn stellium. Children born in the next decades will have a very different pattern, with more groups in Aries, Gemini and Aquarius."
+        ]
+      },
+      {
+        "id": "houses",
+        "short": "By house",
+        "h": "Stellium by house: where it plays out",
+        "p": [
+          "The house shows the part of life that keeps asking for your attention.",
+          "Some houses have a full guide with every planet and sign: the 2nd house of money, the 6th house of work and the 7th house of partners.",
+          "There is also one for the 8th house of trust and one for the 11th house of friends."
+        ],
+        "table": {
+          "caption": "What a stellium means in each house",
+          "head": [
+            "Stellium in the",
+            "Life keeps returning to",
+            "Remember to"
+          ],
+          "rows": [
+            [
+              "1st house",
+              "Identity, body, doing it your way",
+              "Let others matter too"
+            ],
+            [
+              "2nd house",
+              "Earning, owning, feeling secure",
+              "Share, and take some risks"
+            ],
+            [
+              "3rd house",
+              "Talking, learning, siblings, local life",
+              "Look at the bigger picture"
+            ],
+            [
+              "4th house",
+              "Home, family, roots",
+              "Be seen outside the house"
+            ],
+            [
+              "5th house",
+              "Love affairs, children, art, play",
+              "Join something larger"
+            ],
+            [
+              "6th house",
+              "Work, routine, health habits",
+              "Rest without earning it"
+            ],
+            [
+              "7th house",
+              "Partners, clients, open rivals",
+              "Know what you want alone"
+            ],
+            [
+              "8th house",
+              "Shared money, intimacy, big changes",
+              "Enjoy simple comforts"
+            ],
+            [
+              "9th house",
+              "Travel, study, belief, the law",
+              "Notice your own street"
+            ],
+            [
+              "10th house",
+              "Career, reputation, duty",
+              "Protect your private life"
+            ],
+            [
+              "11th house",
+              "Friends, groups, future plans",
+              "Do something only for yourself"
+            ],
+            [
+              "12th house",
+              "Rest, solitude, the inner world",
+              "Keep a routine and ask for help"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "planets",
+        "short": "Which planets",
+        "h": "The planets in your stellium matter more than the number",
+        "p": [
+          "Think of a dinner table. The sign is the room, and the planets are the guests. Three talkative guests in a quiet room are not the same as three quiet ones.",
+          "With the Sun, the group is close to your sense of self. With the Moon, it runs your moods and needs. With Mercury, you think and talk about it all the time. With Venus, it shapes love and taste. With Mars, it becomes drive, and sometimes conflict.",
+          "Jupiter makes everything in the group larger. Saturn makes it serious and slow, and often better with age. Uranus adds surprise, Neptune adds dreams and fog, and Pluto adds intensity.",
+          "Mercury was the most frequent member in our charts. It was part of a sign stellium in 43 percent of them, followed by the Sun with 42 and Venus with 33."
+        ]
+      },
+      {
+        "id": "ruler",
+        "short": "The planet in charge",
+        "h": "Find the planet in charge: the stellium ruler",
+        "p": [
+          "Here is a step that turns a crowd into a story. Every sign has a ruling planet. The ruler of your stellium sign is the host of the whole group, wherever it stands.",
+          "Say that you have the Sun, Mercury and Mars in Capricorn. The ruler is Saturn. If your Saturn is in the 5th house, all of that Capricorn effort is looking for something creative to build. If it is in the 9th, it is looking for knowledge or a wider world.",
+          "Then check the tightest pair inside the group. Two planets within three degrees of each other act almost like one. That pair is usually the loudest voice."
+        ]
+      },
+      {
+        "id": "in-out",
+        "short": "Sign and house",
+        "h": "My stellium is in one sign but two houses. Does it count?",
+        "p": [
+          "Yes. A sign stellium that crosses two houses has one style and two areas of life. Three planets in Leo across the 9th and 10th houses may be proud of both study and career.",
+          "The opposite also happens. Three planets in one house but in two signs share a subject and disagree about how to handle it. That can feel like an argument with yourself. Neither version is weaker."
+        ]
+      },
+      {
+        "id": "big-years",
+        "short": "Famous sky stelliums",
+        "h": "The biggest stelliums in modern skies",
+        "p": [
+          "Sometimes so many planets gather that a whole group of babies shares the pattern. The best known is February 1962, when all seven traditional planets stood in Aquarius at the same time."
+        ],
+        "table": {
+          "caption": "Large sign stelliums since 1962, including the one coming in 2028",
+          "head": [
+            "When",
+            "Sign",
+            "How many planets"
+          ],
+          "rows": [
+            [
+              "Early February 1962",
+              "Aquarius",
+              "Up to 7, from the Sun to Saturn"
+            ],
+            [
+              "Late August 1968",
+              "Virgo",
+              "Up to 7"
+            ],
+            [
+              "Late December 1993 to mid January 1994",
+              "Capricorn",
+              "Up to 7"
+            ],
+            [
+              "Late November 1995",
+              "Sagittarius",
+              "Up to 7"
+            ],
+            [
+              "1 to 4 May 2000",
+              "Taurus",
+              "Up to 7"
+            ],
+            [
+              "10 to 11 February 2021",
+              "Aquarius",
+              "6"
+            ],
+            [
+              "16 to 17 April 2026",
+              "Aries",
+              "6"
+            ],
+            [
+              "June 2028",
+              "Gemini",
+              "6, the next one of this size we found"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "sky-2027",
+        "short": "2027",
+        "h": "Stelliums in the sky in 2027",
+        "p": [
+          "You also feel stelliums that are in the sky now, especially if they fall on your own planets. Leaving out the Moon, these are the main ones in 2027.",
+          "From 9 to 19 April, the Sun, Mercury, Saturn and Neptune are together in Aries. It is a good time for a serious beginning. From 13 to 22 July, the Sun, Mercury and Venus are in Cancer, and from 2 to 16 August the same three are in Leo.",
+          "From 23 August to 2 September, the Sun, Mercury, Venus and Jupiter are together in Virgo. That is a helpful week and a half for organizing, health habits and practical help.",
+          "To find out where this lands for you, look at which house holds that sign in your birth chart."
+        ]
+      },
+      {
+        "id": "famous",
+        "short": "Famous people",
+        "h": "Famous people with a stellium",
+        "p": [
+          "We calculated these from the date and city of birth, and counted only planets that stayed in one sign all day. So no birth time is needed."
+        ],
+        "table": {
+          "caption": "Well known people with a sign stellium",
+          "head": [
+            "Person",
+            "Stellium",
+            "Planets"
+          ],
+          "rows": [
+            [
+              "Garth Brooks, Sheryl Crow, Axl Rose",
+              "Aquarius, all born in February 1962",
+              "Sun, Mercury, Venus, Mars, Jupiter, Saturn"
+            ],
+            [
+              "Beyonce",
+              "Libra",
+              "Mercury, Venus, Jupiter, Saturn, Pluto"
+            ],
+            [
+              "Timothee Chalamet",
+              "Capricorn",
+              "Sun, Mercury, Mars, Uranus, Neptune"
+            ],
+            [
+              "Pink",
+              "Virgo",
+              "Sun, Mercury, Venus, Saturn"
+            ],
+            [
+              "Angela Merkel",
+              "Cancer",
+              "Sun, Mercury, Jupiter, Uranus"
+            ],
+            [
+              "Anne Hathaway",
+              "Scorpio, and a second one in Libra",
+              "Sun, Mercury, Venus, Jupiter"
+            ],
+            [
+              "Ryan Gosling",
+              "Libra, and a second one in Scorpio",
+              "Venus, Jupiter, Saturn, Pluto"
+            ],
+            [
+              "Taylor Swift",
+              "Capricorn",
+              "Mercury, Saturn, Uranus, Neptune"
+            ],
+            [
+              "Harry Styles",
+              "Aquarius",
+              "Sun, Venus, Mars"
+            ],
+            [
+              "David Bowie",
+              "Capricorn",
+              "Sun, Mercury, Mars"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "live",
+        "short": "Live with it",
+        "h": "How to live well with a stellium",
+        "p": [
+          "Use it. This is where practice comes easily, so choose at least one serious thing in that area and get good at it.",
+          "Feed the opposite side. A chart with everything in one corner has a wide empty space across from it. Look up the sign or house opposite your stellium and do one small thing there every week.",
+          "Expect busy periods. When a slow planet crosses your stellium, it touches several planets in a row. That can mean a year or two in which one part of life gets most of the news.",
+          "And do not make it an excuse. I have a Scorpio stellium explains a habit. It does not settle an argument."
+        ]
+      },
+      {
+        "id": "limits",
+        "short": "What it cannot tell",
+        "h": "What a stellium cannot tell you",
+        "p": [
+          "It does not measure talent, luck or importance. It does not make you a stronger or a weaker person than somebody whose planets are spread out. An even chart often belongs to people who are good at many things.",
+          "We know of no study which shows that people with a stellium differ from others. Given that about two thirds of people have one, it would be surprising if they did. Use it as a way of asking where your attention goes, and whether you like the answer."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does having a stellium mean?",
+        "a": "Three or more of your planets are in the same sign or house, so that sign or part of life gets extra emphasis."
+      },
+      {
+        "q": "Is a stellium rare?",
+        "a": "No, not with three planets. In our sample, 68 percent of charts had one by sign. Four planets appeared in 21 percent, and five or more in 4 percent."
+      },
+      {
+        "q": "How do I know what my stellium is?",
+        "a": "Calculate your birth chart and count the ten planets in each sign and each house. Any group of three or more is a stellium."
+      },
+      {
+        "q": "Is there a stellium calculator?",
+        "a": "You can use our free birth chart calculator. It lists every planet with its sign and house, so you can count them in seconds."
+      },
+      {
+        "q": "Does the Ascendant count in a stellium?",
+        "a": "Usually not. Most astrologers count only the Sun, the Moon and the planets. The Ascendant in the same sign makes the theme more visible."
+      },
+      {
+        "q": "Do Chiron, Lilith or the North Node count?",
+        "a": "Not toward the three. If they are there as well, they add detail."
+      },
+      {
+        "q": "Is a stellium good or bad?",
+        "a": "Neither. It is focus. Focus can bring skill, and it can also leave other parts of life undernourished."
+      },
+      {
+        "q": "Can you have two stelliums?",
+        "a": "Yes. About 14 percent of our charts had two sign stelliums."
+      },
+      {
+        "q": "What does a Scorpio stellium mean?",
+        "a": "Depth, loyalty and strong focus, with a need for control and privacy. Lightness and simple pleasure are good balance."
+      },
+      {
+        "q": "What does a Capricorn stellium mean?",
+        "a": "Discipline, ambition and patience, often with a habit of putting duty before feelings. It is especially common among people born from 1988 to 1996."
+      },
+      {
+        "q": "What does an 8th house stellium mean?",
+        "a": "Shared money, intimacy and big changes keep returning as themes. You are often calm in a crisis."
+      },
+      {
+        "q": "Does a stellium override my Sun sign?",
+        "a": "No, but it can be louder. If it is in another sign, people may guess that sign before your Sun sign."
+      },
+      {
+        "q": "What is the luckiest placement in astrology?",
+        "a": "Tradition points to Jupiter, to Venus and to the 5th and 11th houses. No placement has been shown to bring luck."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Our stellium count",
+        "by": "AskOrb: 60,000 random births, 1950 to 2010, New York, London and Sydney, Swiss Ephemeris, tropical zodiac, ten planets"
+      },
+      {
+        "title": "Historic and future stelliums, and birthdays of well known people",
+        "by": "AskOrb: calculated day by day with the Swiss Ephemeris, birth dates from public biographies"
+      }
+    ],
+    "related": [
+      "/birth-chart",
+      "/house-calculator",
+      "/guides/8th-house-astrology",
+      "/guides/11th-house-astrology",
+      "/guides/moon-in-scorpio"
+    ],
+    "cta": [
+      "pastlife",
+      "soulmate"
+    ],
+    "ctaTitle": "See what your busiest corner is asking for",
+    "ctaSub": "These reports read your whole chart, including the planets that sit together and the empty space across from them."
+  },
+  {
     "slug": "6th-house-astrology",
     "section": "guides",
     "title": "6th House in Astrology: Work, Health and Daily Life",
@@ -2110,6 +4692,416 @@ export const GUIDES: Guide[] = [
     "ctaSub": "Describe the person, what happened and how it felt. AskOrb asks the questions that matter and gives you a personal reading."
   },
   {
+    "slug": "spider-dream-meaning",
+    "section": "dreams",
+    "title": "Spider Dream Meaning: Bites, Webs, Colors, Luck",
+    "description": "Spider dreams often point to a worry that is creeping closer, a feeling of being caught, or something you are patiently building. See what each one means.",
+    "keywords": [
+      "spider dream meaning",
+      "dream about spiders",
+      "spiders in dreams",
+      "dreaming of spiders",
+      "spider bite dream meaning",
+      "black widow dream meaning",
+      "big spider dream meaning",
+      "black spider dream meaning",
+      "white spider dream meaning",
+      "red spider dream meaning",
+      "killing a spider in a dream",
+      "spider web dream meaning",
+      "tarantula dream meaning",
+      "spiritual meaning of spiders in dreams",
+      "spider dream meaning biblical"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "13 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "A spider in a dream usually means one of three things: a worry that is creeping closer, a situation or person that makes you feel caught, or something you are building with a lot of patience. How you felt about the spider tells you which. Fear points to the first two. Calm or curiosity points to the third.",
+      "It is not a warning that something bad will happen, and it does not prove that somebody is lying to you.",
+      "Spiders are special among dream animals because they come with a second symbol, the web. So the most useful question is often not what the spider means, but whose web it is. Below you will find bites, colors, sizes, places and the web itself, plus one thing few guides mention: why some people see a spider on the wall just after waking up."
+    ],
+    "sections": [
+      {
+        "id": "quick-guide",
+        "short": "At a glance",
+        "h": "Spider dream meaning at a glance",
+        "p": [
+          "Find the line closest to your dream, then read the section below it."
+        ],
+        "table": {
+          "caption": "What different spider dreams often mean",
+          "head": [
+            "In the dream",
+            "It often points to",
+            "Ask yourself"
+          ],
+          "rows": [
+            [
+              "One spider, sitting still",
+              "A worry you are watching but not touching",
+              "What am I waiting for it to do?"
+            ],
+            [
+              "A spider crawling on you",
+              "Someone or something in your personal space",
+              "Whose behavior makes my skin crawl?"
+            ],
+            [
+              "A spider biting you",
+              "A sharp remark, or a small thing that hurt",
+              "What stung me this week?"
+            ],
+            [
+              "Many spiders",
+              "Small tasks or worries, all at once",
+              "What are the five smallest ones?"
+            ],
+            [
+              "A giant spider",
+              "A fear that has grown by being avoided",
+              "How big is it really?"
+            ],
+            [
+              "Stuck in a web",
+              "An obligation or relationship that holds you",
+              "Which thread could I cut first?"
+            ],
+            [
+              "Watching a spider spin",
+              "A project that needs patience",
+              "What am I making, thread by thread?"
+            ],
+            [
+              "Killing a spider",
+              "Taking back control, or acting too fast",
+              "Do I feel relief or regret?"
+            ],
+            [
+              "A spider dropping from above",
+              "Something hanging over your head",
+              "What do I think about in bed?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "good-or-bad",
+        "short": "Good or bad?",
+        "h": "Are spider dreams good or bad luck?",
+        "p": [
+          "Neither, as far as anyone has shown. Folklore, though, is kinder to spiders than most people expect. In Britain, a tiny spider that lands on you is called a money spider and is said to bring luck. An old rhyme says that if you wish to live and thrive, you should let a spider run alive.",
+          "Other traditions are more careful. In Japan, a spider in the morning is said to be good luck and a spider at night bad luck.",
+          "Use your own feeling as the guide. The same animal can be a visitor to one dreamer and an intruder to the next."
+        ]
+      },
+      {
+        "id": "how-common",
+        "short": "How common?",
+        "h": "How common are dreams about spiders?",
+        "p": [
+          "Very common. In a study of 1,181 Canadian university students, published in 2003, 34 percent said that they had dreamed of insects or spiders at some time in their lives. It was 37 percent of the women and 26 percent of the men. The survey put insects and spiders together, so we cannot say how many were spiders alone.",
+          "For comparison, 22 percent of the same students reported snake dreams. So if a crawling creature visited you last night, you are in large company."
+        ]
+      },
+      {
+        "id": "why",
+        "short": "Why spiders?",
+        "h": "Why do I dream about spiders?",
+        "p": [
+          "The simplest reason is that you met one. A spider in the bath, a film, a photo on your phone: dreams borrow pictures from the last few days.",
+          "The second reason is old. Human attention seems to be quick to notice spiders. In a 2017 study, the pupils of six month old babies grew wider when they saw pictures of spiders than when they saw flowers, long before they could have learned any scary stories. The researchers read this as a stress response. It does not mean that we are born with a phobia, only that spiders catch the eye.",
+          "The third reason is the feeling. The mind picks an image that fits a mood, and a spider fits several: something small that you cannot ignore, something silent, something that waits. If you have been feeling watched, stuck or uneasy, it is an obvious choice.",
+          "If you are afraid of spiders while awake, your dream may simply be about spiders. Not every dream is a code."
+        ]
+      },
+      {
+        "id": "bite",
+        "short": "Spider bite",
+        "h": "Spider bite dream meaning",
+        "p": [
+          "A bite in a dream is often a comment, a criticism or a small betrayal that hurt more than you admitted. Bites are quick. You may have laughed it off at the time.",
+          "The place can add something. A bite on the hand may be about work or something you are handling. On the neck or throat, about words you held back. On the foot, about a step you are unsure of. On the back, about something said behind it. Treat these as questions, not as rules.",
+          "Sometimes the body helps to write the dream. An itch, a tingling arm or a real insect bite can turn into a spider. If you wake with a mark that spreads, blisters or hurts more each hour, see a doctor. That has nothing to do with dreams."
+        ]
+      },
+      {
+        "id": "crawling",
+        "short": "Crawling on you",
+        "h": "Spiders crawling on you in a dream",
+        "p": [
+          "This is a dream about space. Someone may be too close, a request may be hard to refuse, or a worry may be following you from room to room.",
+          "Notice what you did. If you froze, you may be putting up with something out of politeness. If you brushed it off, you already know how to deal with it.",
+          "A spider in your hair often goes with thoughts that you cannot shake off. A spider in your mouth often goes with words that you regret, or that you are afraid to say."
+        ]
+      },
+      {
+        "id": "web",
+        "short": "The web",
+        "h": "Spider web dream meaning",
+        "p": [
+          "The web is the part of this dream that people forget to mention, and it often holds the answer. Decide which side of it you were on.",
+          "If you were caught in it, look for a tie that was easy to enter and is hard to leave: a contract, a favor, a debt, a story you have to keep up. Struggling makes a web worse. One clear cut works better.",
+          "If you were watching it, you may be noticing how things are connected: who talks to whom, how one choice pulls on another. If you were spinning it, you are building something. Webs take patience, and they are often rebuilt after damage.",
+          "Old dusty cobwebs are different. They tend to stand for something you have left alone: a room, a skill, a friendship, a feeling."
+        ]
+      },
+      {
+        "id": "size",
+        "short": "Big, small, many",
+        "h": "Big spiders, small spiders and many spiders",
+        "p": [
+          "A giant spider is usually a fear that has been fed by not looking at it. If it was huge but did nothing, that is worth noticing. The size came from your fear, not from its actions.",
+          "A small spider is often a detail that bothers you. You may think that it is too silly to raise. Raise it while it is still small.",
+          "Many spiders, or a nest of baby spiders, tend to appear when you have too many small demands. No single one is serious. Together they are too much. Write them down and deal with the easiest three."
+        ]
+      },
+      {
+        "id": "colors",
+        "short": "Colors",
+        "h": "Black, white, red and other spider colors in dreams",
+        "p": [
+          "Colors are among the most searched parts of this dream. No research links a color to a fixed meaning, so read these as traditions and ask what the color means to you."
+        ],
+        "table": {
+          "caption": "Common readings of spider colors in dreams",
+          "head": [
+            "Color",
+            "Traditional reading",
+            "A better question"
+          ],
+          "rows": [
+            [
+              "Black",
+              "The unknown, or a fear without a name",
+              "What do I not know yet?"
+            ],
+            [
+              "White",
+              "Something new, clean or unusually calm",
+              "What feels delicate right now?"
+            ],
+            [
+              "Red",
+              "Anger, attraction or an alarm",
+              "What is urgent, and is it really?"
+            ],
+            [
+              "Brown",
+              "Home, routine, plain matters",
+              "What at home needs attention?"
+            ],
+            [
+              "Green",
+              "Growth, envy or healing",
+              "What is growing slowly?"
+            ],
+            [
+              "Yellow or gold",
+              "Money, confidence or caution",
+              "What am I hoping will pay off?"
+            ],
+            [
+              "Blue",
+              "Calm on top, sadness below",
+              "What have I not said?"
+            ],
+            [
+              "Purple",
+              "Imagination and the spiritual",
+              "What inspires me lately?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "types",
+        "short": "Black widow, tarantula",
+        "h": "Black widow, tarantula and other kinds of spider",
+        "p": [
+          "If you could name the spider, your mind chose something specific.",
+          "A black widow often stands for a relationship that is attractive and feels risky, or for a person whose charm you do not trust. The name comes from the belief that the female eats her mate. It is a story about power, not about women.",
+          "A tarantula looks dangerous, but most species are not a serious threat to people. In a dream it can be a problem that looks far worse than it is.",
+          "A jumping spider tends to be about surprise. A house spider is about home and habits. A funnel web or any spider you know to be dangerous where you live points to a real threat, or to the news."
+        ]
+      },
+      {
+        "id": "places",
+        "short": "Where it was",
+        "h": "Where was the spider? Bed, house, wall, work",
+        "p": [
+          "In your bed: rest, privacy or a close relationship. Ask what is keeping you awake, and who.",
+          "In your house: something in your private life has gone unnoticed for a while. A spider in the kitchen may be about family. In the bathroom, about privacy. In the attic or basement, about the past.",
+          "Coming down from the ceiling: a deadline or a decision that hangs over you.",
+          "At work: a tense atmosphere, office politics or a project full of small traps. On your food or in your cup: something that you are being asked to accept and do not like."
+        ]
+      },
+      {
+        "id": "kill",
+        "short": "Killing or dead",
+        "h": "Killing a spider, or seeing a dead spider",
+        "p": [
+          "Killing a spider is often read as ending a worry, and if you felt relief, that is probably right. You are ready to deal with something directly.",
+          "If you felt guilty, think again. The spider may have been harmless, or useful. You may be about to reject an idea, a person or a slow plan too quickly.",
+          "A dead spider usually means that something no longer has power over you. One that comes back to life is a problem you thought was finished. Letting a spider go, or carrying it outside in a glass, is one of the kindest versions. It suggests that you can live with something you do not love."
+        ]
+      },
+      {
+        "id": "wall",
+        "short": "Seen after waking",
+        "h": "I woke up and saw a spider on the wall. Was it a dream?",
+        "p": [
+          "This is more common than people think, and it can be frightening. You open your eyes, a large spider is on the wall or coming down from the ceiling, you turn on the light, and it is gone.",
+          "It has a name. Images that appear while you are waking up are called hypnopompic hallucinations. For a few moments, a piece of the dream is laid over your real room. The Sleep Foundation says that more than 12 percent of people have hallucinations of this kind, and that they are usually nothing to worry about.",
+          "What helps: turn on a light, touch something solid, and say out loud what you see in the room. Regular sleep and less stress may make them rarer.",
+          "Talk to a doctor if they happen often, if you see things during the day, if you cannot move, if you are very sleepy during the day, or if they started with a new medicine."
+        ]
+      },
+      {
+        "id": "spiritual",
+        "short": "Spiritual meaning",
+        "h": "What is the spiritual meaning of a spider in a dream?",
+        "p": [
+          "In many cultures the spider is a maker. In Hopi and Navajo tradition, Spider Grandmother or Spider Woman is a wise helper linked with creation and weaving. In West Africa, Anansi the spider owns all stories and wins by being clever. In Greek myth, Arachne weaves so well that a goddess turns her into a spider.",
+          "In Islam, the Quran calls the spider's house the frailest of houses, and a well loved tradition tells how a web across a cave entrance hid the Prophet Muhammad from his enemies. So the same web can be weak and protective.",
+          "If you read dreams spiritually, a calm spider can be an invitation to patience and creation. Make one thing, a little each day, from what you already have inside you."
+        ]
+      },
+      {
+        "id": "biblical",
+        "short": "Biblical meaning",
+        "h": "What is the biblical meaning of dreaming of spiders?",
+        "p": [
+          "The Bible never explains a dream about a spider. It uses the spider's web as an image of something that cannot hold weight.",
+          "Job 8:14 compares the trust of the godless to a spider's web. Isaiah 59:5 speaks of people who weave the spider's web, and the next verse says that such webs will not become clothing. The message is about false security and empty plans.",
+          "Many websites add Proverbs 30:28, in which the King James Version has a spider living in kings' palaces. Most modern translations say lizard, because the Hebrew word is a different one. So be careful with teachings built on that verse.",
+          "A Christian reading might ask: what am I leaning on, and will it hold? If the dream troubles you, pray about it or speak to a pastor. The dream does not prove a curse or an attack."
+        ]
+      },
+      {
+        "id": "freud",
+        "short": "What Freud's circle said",
+        "h": "What psychoanalysis said about spider dreams",
+        "p": [
+          "In a paper that appeared in English in 1923, Karl Abraham, a close colleague of Freud, wrote about the spider as a dream symbol. He linked it with a powerful mother who surrounds and traps. Many later dream books repeat the idea without saying where it came from.",
+          "It can fit, if somebody in your life is loving and controlling at the same time. It is one doctor's theory from a hundred years ago, though, not a finding. If it does not ring true, leave it."
+        ]
+      },
+      {
+        "id": "read-yours",
+        "short": "Read your own",
+        "h": "How to read your own spider dream in three steps",
+        "p": [
+          "Step one, the feeling. Write one word: afraid, disgusted, curious, proud, guilty. Then ask where else you felt that this week.",
+          "Step two, the web. Was there one? Were you in it, near it or making it? If there was none, the dream is probably about the spider itself, meaning a person or a worry.",
+          "Step three, the ending. Did it get away, bite, die or simply sit there? The ending often shows how you expect the real situation to go. Then ask if that is the only way it could go.",
+          "Here is an example. You dream that a spider is spinning a web across your office door, and you are too polite to break it. The feeling is irritation. The web is across your way out. The ending is that you stay. That is a clear picture of saying yes too often at work."
+        ]
+      },
+      {
+        "id": "recurring",
+        "short": "If it repeats",
+        "h": "Recurring spider nightmares: what to do",
+        "p": [
+          "Recurring dreams usually repeat because the feeling behind them has not changed. Try changing the script. While awake, write the dream down, give it a new ending that feels better, and picture the new version for ten minutes a day. This is called imagery rehearsal, and it is a recognized treatment for nightmares.",
+          "If you are truly afraid of spiders, treatment works well. Therapists use gradual exposure at your own pace, and it often helps within a few sessions.",
+          "Get support if nightmares make you afraid to sleep, or if they began after something frightening happened. A doctor or therapist can help."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about spiders?",
+        "a": "Usually a creeping worry, a feeling of being trapped, or patient creative work. Your feeling in the dream tells you which one fits."
+      },
+      {
+        "q": "Are spider dreams good luck?",
+        "a": "In some folklore, yes. British tradition links small spiders with money. There is no evidence that a dream brings luck, good or bad."
+      },
+      {
+        "q": "Is seeing a spider a good or bad omen?",
+        "a": "It depends on the tradition. In Japan, a morning spider is lucky and an evening one is not. A calm dream is usually a gentle one."
+      },
+      {
+        "q": "What is the spiritual meaning of a spider?",
+        "a": "Creation, patience, fate and connection. Many cultures tell of a spider who weaves the world or its stories."
+      },
+      {
+        "q": "What is the biblical meaning of dreaming of spiders?",
+        "a": "The Bible does not explain such dreams. It uses the web in Job 8:14 and Isaiah 59:5 as a picture of weak support and false security."
+      },
+      {
+        "q": "What does a spider bite mean in a dream?",
+        "a": "Often a hurtful remark, a criticism or a small betrayal that you have not dealt with."
+      },
+      {
+        "q": "What does it mean to dream of a big spider?",
+        "a": "A fear or problem that has grown because it was avoided. If the spider did nothing, the problem may be smaller than it feels."
+      },
+      {
+        "q": "What does a black widow mean in a dream?",
+        "a": "A relationship or person that attracts you and also feels unsafe. It can also be about power inside a couple."
+      },
+      {
+        "q": "What does it mean to kill a spider in a dream?",
+        "a": "Taking control of a worry, if you felt relief. If you felt guilty, you may be rejecting something too quickly."
+      },
+      {
+        "q": "What does a white spider mean in a dream?",
+        "a": "Traditionally something new, pure or calm. Ask what the color white means to you."
+      },
+      {
+        "q": "Why do I see spiders when I wake up?",
+        "a": "It is probably a hypnopompic hallucination, a dream image that lasts a few seconds into waking. It is usually harmless. See a doctor if it happens often or comes with other symptoms."
+      },
+      {
+        "q": "Why do I keep dreaming about spiders?",
+        "a": "Usually because the same worry is still there, or because you are afraid of spiders. Look for the feeling that repeats, not the animal."
+      },
+      {
+        "q": "Does dreaming of spiders mean someone is lying to me?",
+        "a": "No. A web can remind you of a lie, but a dream is not evidence. If you doubt someone, talk to them."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The typical dreams of Canadian university students",
+        "by": "Nielsen and colleagues, Dreaming, 2003",
+        "href": "https://dreamscience.ca/en/documents/publications/_2003_Nielsen_Reprint_D_13_211-235_TDQ.pdf"
+      },
+      {
+        "title": "Itsy bitsy spider: infants react to spiders and snakes",
+        "by": "Hoehl and colleagues, Frontiers in Psychology, 2017",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5651927"
+      },
+      {
+        "title": "Hypnopompic hallucinations",
+        "by": "Sleep Foundation",
+        "href": "https://www.sleepfoundation.org/hypnopompic-hallucinations"
+      },
+      {
+        "title": "Spider in Bible dictionaries",
+        "by": "Bible Hub: Job 8:14, Isaiah 59:5 and Proverbs 30:28",
+        "href": "https://biblehub.com/topical/s/spider.htm"
+      },
+      {
+        "title": "The spider as a dream symbol",
+        "by": "Karl Abraham, International Journal of Psychoanalysis, 1923",
+        "href": "https://pep-web.org/search/document/IJP.004.0313A"
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/snake-dream-meaning",
+      "/dreams/dream-about-being-chased",
+      "/dreams/recurring-dreams-meaning"
+    ],
+    "cta": [],
+    "ctaTitle": "Tell us about the spider in your dream",
+    "ctaSub": "What it did, where it was and how you felt. AskOrb asks the questions that matter and gives you a personal reading."
+  },
+  {
     "slug": "snake-dream-meaning",
     "section": "dreams",
     "title": "Snake Dream Meaning: Bites, Colors, House and More",
@@ -2596,6 +5588,7 @@ export const GUIDES: Guide[] = [
     ],
     "related": [
       "/dream",
+      "/dreams/spider-dream-meaning",
       "/dreams/dream-about-being-chased",
       "/dreams/recurring-dreams-meaning",
       "/dreams/dream-about-someone"

@@ -66,7 +66,7 @@ export default function Angel888Content() {
           </table>
         </div>
         <p className={P}>
-          In Western astrology, Scorpio is the eighth sign and the 8th house of the birth chart rules shared money, debts, investments, inheritance and deep bonds. That is a close match for 888&apos;s themes of karmic return and the money other people bring into your life. In tarot, card 8 is Strength in most modern decks and Justice in the older Marseille deck: inner power on one side, cause and effect on the other. Your <Link className={A} href="/house-calculator">8th house placements</Link> show where these themes sit in your own chart.
+          In Western astrology, Scorpio is the eighth sign and the 8th house of the birth chart rules shared money, debts, investments, inheritance and deep bonds. That is a close match for 888&apos;s themes of karmic return and the money other people bring into your life. In tarot, card 8 is Strength in most modern decks and Justice in the older Marseille deck: inner power on one side, cause and effect on the other. Your <Link className={A} href="/guides/8th-house-astrology">8th house placements</Link> show where these themes sit in your own chart.
         </p>
       </section>
 

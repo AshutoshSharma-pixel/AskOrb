@@ -218,7 +218,7 @@ export default function BigThreeContent() {
           <li><strong className="text-white">Scorpio Sun, Scorpio Moon, Libra Rising:</strong> driven by depth, needs privacy and total trust, and people first meet charm and good manners. The intensity is a second impression.</li>
         </ul>
         <h3 className="mt-8 font-display text-xl">When your Big 3 contradict each other</h3>
-        <p className={P}>Most people have at least one odd one out, and it is not a mistake in the chart. Give each part its own place instead of choosing the real you. Let the Sun decide what you aim for, the Moon decide how you rest and who you confide in, and the Rising sign decide how you walk into a room. A Leo Sun with a Scorpio Moon can love a stage and still need a locked door afterwards.</p>
+        <p className={P}>Most people have at least one odd one out, and it is not a mistake in the chart. Give each part its own place instead of choosing the real you. Let the Sun decide what you aim for, the Moon decide how you rest and who you confide in, and the Rising sign decide how you walk into a room. A Leo Sun with a <Link className={A} href="/guides/moon-in-scorpio">Scorpio Moon</Link> can love a stage and still need a locked door afterwards.</p>
         <p className={P}>A practical test: pick one thing this week for each. Something that makes you proud for the Sun, something that calms you for the Moon, and one new situation approached in the style of your Rising sign. If one of the three feels foreign, check the birth time first, then give it time. Many people say they grow into their Sun sign with age.</p>
       </section>
 

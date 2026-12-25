@@ -237,7 +237,7 @@ export default function HouseCalcContent() {
       <section id="by-hand">
         <h2 className={H2}>How to find your houses without a calculator</h2>
         <p className={P}>
-          You can get a rough picture by hand if you know your Ascendant sign. In Whole Sign, write your rising sign as the 1st house and go through the zodiac in order: if you have Libra rising, Scorpio is the 2nd house, Sagittarius the 3rd, and so on. Then place each planet by its sign. This takes a few minutes and is exact for Whole Sign.
+          You can get a rough picture by hand if you know your Ascendant sign. In Whole Sign, write your rising sign as the 1st house and go through the zodiac in order: if you have Libra rising, Scorpio is the <Link className={A} href="/guides/2nd-house-astrology">2nd house</Link>, Sagittarius the 3rd, and so on. Then place each planet by its sign. This takes a few minutes and is exact for Whole Sign.
         </p>
         <p className={P}>
           On a chart wheel, the Ascendant sits at the 9 o clock position and houses count counterclockwise below the horizon line, so the 2nd house is just under the Ascendant and the 7th is opposite at 3 o clock. Placidus cannot be done by hand in a practical way, because it needs trigonometry and your exact local star time. That is the job of the calculator.

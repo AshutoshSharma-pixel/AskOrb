@@ -186,7 +186,7 @@ export default function AspectCalcContent() {
       <section id="patterns">
         <h2 className={H2}>Aspect patterns: grand trines, T-squares and more</h2>
         <p className={P}>
-          When aspects link up, they can form a pattern. A grand trine joins three planets with three trines. A T-square is an opposition with a third planet squaring both ends. A grand cross is two oppositions linked by four squares. A stellium is three or more planets in one sign.
+          When aspects link up, they can form a pattern. A grand trine joins three planets with three trines. A T-square is an opposition with a third planet squaring both ends. A grand cross is two oppositions linked by four squares. A <Link className={A} href="/guides/stellium-astrology">stellium</Link> is three or more planets in one sign.
         </p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[480px] text-left text-sm">

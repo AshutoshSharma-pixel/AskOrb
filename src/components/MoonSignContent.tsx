@@ -246,7 +246,7 @@ export default function MoonSignContent() {
 
       <section id="dignity" className="mt-12">
         <h2 className={H2}>Essential dignity of the Moon</h2>
-        <p className={P}>Traditional astrology grades a planet by how comfortable it is in a sign. The Moon is strongest in Cancer, the sign it rules, and exalted in Taurus, where it is traditionally strongest at 3 degrees. It is in detriment in Capricorn, the sign opposite Cancer, and in fall in Scorpio, the sign opposite Taurus. In the other eight signs it has no special dignity. This is a technique for reading how easily the Moon expresses itself, not a measure of how good a person is.</p>
+        <p className={P}>Traditional astrology grades a planet by how comfortable it is in a sign. The Moon is strongest in Cancer, the sign it rules, and exalted in Taurus, where it is traditionally strongest at 3 degrees. It is in detriment in Capricorn, the sign opposite Cancer, and in fall in Scorpio, the sign opposite Taurus. Our guide to the <Link className={A} href="/guides/moon-in-scorpio">Moon in Scorpio</Link> explains what that means in daily life. In the other eight signs it has no special dignity. This is a technique for reading how easily the Moon expresses itself, not a measure of how good a person is.</p>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[420px] text-sm">
             <thead><tr className="text-left text-[var(--muted)]"><th className="py-2 pr-3 font-normal">Condition</th><th className="pr-3 font-normal">Sign</th><th className="font-normal">What it means</th></tr></thead>

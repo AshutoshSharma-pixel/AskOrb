@@ -125,7 +125,7 @@ export default function ChironContent() {
 
       <section id="by-house" className="mt-12" aria-label="Chiron in each house">
         <h2 className={H2}>Chiron in the 12 houses</h2>
-        <p className={P}>The sign is the flavour of the sore spot, and the house is the room it lives in. Chiron in Virgo reads differently in the <Link className={A} href="/guides/6th-house-astrology">6th house</Link> of work and health than in the 8th house of trust and shared resources. Houses depend on your birth time and place, so the calculator above needs both before it can show yours. If you do not know your time, the <Link className={A} href="/rising-sign">rising sign calculator</Link> is a useful first step, and the <Link className={A} href="/house-calculator">house calculator</Link> shows every house at once.</p>
+        <p className={P}>The sign is the flavour of the sore spot, and the house is the room it lives in. Chiron in Virgo reads differently in the <Link className={A} href="/guides/6th-house-astrology">6th house</Link> of work and health than in the <Link className={A} href="/guides/8th-house-astrology">8th house</Link> of trust and shared resources. Houses depend on your birth time and place, so the calculator above needs both before it can show yours. If you do not know your time, the <Link className={A} href="/rising-sign">rising sign calculator</Link> is a useful first step, and the <Link className={A} href="/house-calculator">house calculator</Link> shows every house at once.</p>
         <ul className="mt-4 space-y-3 leading-[1.7] text-[#d8d3e6]">
           {HOUSES.map(([h, t]) => (
             <li key={h}><strong className="text-white">Chiron in the {h}:</strong> {t}</li>

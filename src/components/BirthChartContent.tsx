@@ -77,7 +77,7 @@ export default function BirthChartContent() {
         <p className={P}>We also calculated 20,000 random births to see what a normal chart looks like:</p>
         <ul className={UL}>
           <li>The average chart has <strong>5.7 empty houses</strong>. Yours are not a problem.</li>
-          <li><strong>68%</strong> of people have a stellium, which means three or more planets in one sign. It is common, not rare.</li>
+          <li><strong>68%</strong> of people have a <Link className={A} href="/guides/stellium-astrology">stellium</Link>, which means three or more planets in one sign. It is common, not rare.</li>
           <li>If your birth time is <strong>15 minutes</strong> wrong, at least one planet changes house in 73% of charts.</li>
           <li>All ten planets stay in the same ten signs for only <strong>42 hours</strong> on average.</li>
         </ul>

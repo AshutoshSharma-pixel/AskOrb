@@ -19,6 +19,12 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "will-my-ex-come-back-astrology": ["dream-about-your-ex", "dream-about-cheating", "dream-about-your-crush"],
     "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
     "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
+    "11th-house-astrology": ["dream-about-someone-you-havent-seen-in-years", "dream-about-someone"],
+    "moon-in-scorpio": ["recurring-dreams-meaning", "dream-about-your-ex", "dream-about-cheating"],
+    "8th-house-astrology": ["dream-about-someone-who-died", "snake-dream-meaning"],
+    "2nd-house-astrology": ["dream-about-teeth-falling-out", "recurring-dreams-meaning"],
+    "spider-dream-meaning": ["moon-in-scorpio", "8th-house-astrology"],
+    "stellium-astrology": ["recurring-dreams-meaning"],
     "6th-house-astrology": ["recurring-dreams-meaning", "dream-about-teeth-falling-out", "dream-about-being-chased"],
     "7th-house-astrology": ["dream-about-your-ex", "dream-about-your-crush", "dream-about-cheating"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
@@ -36,6 +42,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   };
   // Astrology reports shown next to the Dream Report on each dream page.
   const DREAM_REPORTS: Record<string, ReportKind[]> = {
+    "spider-dream-meaning": ["pastlife", "soulmate"],
     "snake-dream-meaning": ["pastlife", "soulmate"],
     "dream-about-someone": ["soulmate", "compat"],
     "dream-about-your-ex": ["soulmate", "compat"],
@@ -50,6 +57,11 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   };
   // Tool box shown after the intro of each astrology guide.
   const GUIDE_BOX: Record<string, { title: string; text: string; href: string; label: string }> = {
+    "11th-house-astrology": { title: "What is in your 11th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 11th house" },
+    "moon-in-scorpio": { title: "Is your Moon in Scorpio?", text: "Check it free with your birth date, or ask the chart chat one question.", href: "/moon-sign", label: "Check my Moon sign" },
+    "8th-house-astrology": { title: "What is in your 8th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 8th house" },
+    "2nd-house-astrology": { title: "What is in your 2nd house?", text: "Calculate it free, or ask the chart chat one question about money.", href: "/house-calculator", label: "Find my 2nd house" },
+    "stellium-astrology": { title: "Do you have a stellium?", text: "Get your free chart and count the planets in each sign and house, or ask the chart chat to do it.", href: "/birth-chart", label: "Check my chart" },
     "6th-house-astrology": { title: "What is in your 6th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 6th house" },
     "7th-house-astrology": { title: "What is in your 7th house?", text: "Calculate it free, or ask the chart chat one question about it.", href: "/house-calculator", label: "Find my 7th house" },
   };
