@@ -1052,6 +1052,501 @@ export const GUIDES: Guide[] = [
     "ctaSub": "Describe the person, what happened and how it felt. AskOrb asks the questions that matter and gives you a personal reading."
   },
   {
+    "slug": "snake-dream-meaning",
+    "section": "dreams",
+    "title": "Snake Dream Meaning: Bites, Colors, House and More",
+    "description": "Snake dreams usually point to a hidden worry, a person you do not trust, or a change under way. See what bites, colors, places and numbers can mean.",
+    "keywords": [
+      "snake dream meaning",
+      "dream about snakes",
+      "dreaming of snakes",
+      "snakes in dreams",
+      "snake bite dream meaning",
+      "dream of snake biting me",
+      "black snake dream meaning",
+      "green snake dream meaning",
+      "white snake dream meaning",
+      "yellow snake dream meaning",
+      "rattlesnake dream meaning",
+      "dead snake dream meaning",
+      "spiritual meaning of snakes in dreams",
+      "biblical meaning of snakes in dreams"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "18 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "A snake in a dream usually stands for one of three things: a worry you have not named, a person or situation you do not fully trust, or a change that is already under way. Which one fits depends on what the snake did and how you felt, not on the snake alone. It is not a sign that something bad is about to happen.",
+      "That is why two people can have a snake dream on the same night and need opposite readings. A snake striking from under the bed and a snake shedding its skin in the sun share an animal and almost nothing else.",
+      "Below you will find what each version tends to mean, from bites and colors to snakes in your house, plus what researchers have counted, what older traditions said, and a short method for reading your own dream."
+    ],
+    "sections": [
+      {
+        "id": "quick-guide",
+        "short": "What the snake did",
+        "h": "Snake dream meaning at a glance",
+        "p": [
+          "Find the row closest to your dream, then use the question on the right. If your answer comes quickly, trust it over the general meaning."
+        ],
+        "table": {
+          "caption": "Snake dream meanings by what the snake was doing",
+          "head": [
+            "In the dream",
+            "What it often points to",
+            "Ask yourself"
+          ],
+          "rows": [
+            [
+              "It bit you",
+              "Hurtful words, a shock, or a problem that has finally reached you",
+              "What got through to me lately?"
+            ],
+            [
+              "It chased you",
+              "Something you keep putting off",
+              "What am I hoping will go away by itself?"
+            ],
+            [
+              "It watched or lay still",
+              "A worry you know is there but have not touched",
+              "What am I keeping an eye on?"
+            ],
+            [
+              "It wrapped around you",
+              "Pressure, control, or closeness that feels tight",
+              "Where do I have too little room?"
+            ],
+            [
+              "It was in your house or bed",
+              "Trouble or tension in your private life",
+              "What has come too close to home?"
+            ],
+            [
+              "It shed its skin",
+              "Outgrowing a role, habit or relationship",
+              "What no longer fits me?"
+            ],
+            [
+              "You killed it",
+              "A wish to end something, or proof you can",
+              "What do I want finished?"
+            ],
+            [
+              "It was dead",
+              "A fear or conflict that has lost its power",
+              "What am I still tense about that is over?"
+            ],
+            [
+              "There were many",
+              "Too many demands, or a group you do not trust",
+              "Is it one problem or several?"
+            ],
+            [
+              "You were calm or held it",
+              "Confidence with something that used to scare you",
+              "What can I handle now?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "good-or-bad",
+        "short": "Good or bad?",
+        "h": "Is it good or bad to dream about snakes?",
+        "p": [
+          "Neither. A snake dream is not an omen, and no study has shown that it predicts betrayal, illness, money or death. What it can do is show you the mood you are carrying, and that mood can be good or bad.",
+          "The feeling is the best guide. Fear usually goes with a threat, real or imagined. Disgust often goes with a person or habit you want distance from. Curiosity tends to go with change you are ready for. Calm suggests that something which once worried you no longer does.",
+          "If the dream was unpleasant, it helps to remember that a frightening dream is not a more important dream. It is only a louder one."
+        ]
+      },
+      {
+        "id": "why-snakes",
+        "short": "Why snakes?",
+        "h": "Why do we dream about snakes at all?",
+        "p": [
+          "Snakes grab attention early in life. In a small 2017 study, researchers showed six month old babies pictures of snakes and of fish matched for size and color. In one test there was no difference. In the second, the babies who saw snakes had wider pupils, a sign that they were more alert, though not necessarily afraid.",
+          "One popular idea is that humans evolved a special ability to spot snakes, because snakes were a danger to our ancestors for millions of years. It is still argued about. A 2019 review pointed out that this skill shows up in laboratories far more clearly than in the wild, where even snake experts often miss a snake lying close by.",
+          "Either way, the snake arrives in your dream already loaded. It is quiet, it hides, it moves without legs, it can hurt you suddenly, and it leaves its old skin behind. If your sleeping mind needs a picture for hidden, sudden, untrustworthy or changing, a snake does the job in one image.",
+          "There are plainer reasons too. A nature show, a news story, a hike, a pet shop or a friend's tattoo can put a snake in your head for a night. If you saw one yesterday, start there."
+        ]
+      },
+      {
+        "id": "how-common",
+        "short": "How common?",
+        "h": "How common are snake dreams?",
+        "p": [
+          "Common, but less than most websites claim. When 1,181 Canadian university students were asked about typical dreams, 22 percent said they had dreamed of snakes at some point: 24 percent of women and 16 percent of men. In the same survey, 82 percent had dreamed of being chased and 34 percent had dreamed of insects or spiders.",
+          "On any single night they are rare. An Italian study that collected dreams from 1,546 people aged 8 to 70 found snakes in roughly one dream in 200.",
+          "So why does it feel as if everyone has them? Probably because they are hard to forget. A dull dream about an office is gone by breakfast. A snake on the pillow is not."
+        ]
+      },
+      {
+        "id": "bite",
+        "short": "Snake bites",
+        "h": "Snake bite dream meaning",
+        "p": [
+          "When a snake bites you in a dream, something has stopped being a worry in the distance and has touched you. The most common waking matches are a cutting remark, a let down by someone you trusted, unexpected news, or the moment you admit a problem is real.",
+          "The strongest clue is what happened next. If you panicked and nobody helped, look at where you feel alone with something. If you treated the bite and carried on, your mind may be showing you that you can cope. If it did not hurt at all, the thing you have been dreading may be smaller than you expected.",
+          "Some traditions read the bite as medicine, because venom has long been linked with cures. That is a comforting idea and you are free to use it. Just do not treat a dream bite as a health test. It cannot tell you that you are ill or that you are healing, and a real symptom deserves a real doctor.",
+          "Where you were bitten can narrow it down. These associations are symbolic, so keep the ones that ring true and drop the rest."
+        ],
+        "table": {
+          "caption": "Snake bite dream meaning by body part",
+          "head": [
+            "Bitten on",
+            "Often linked to",
+            "Example from waking life"
+          ],
+          "rows": [
+            [
+              "Hand or arm",
+              "What you do, make, give or reach for",
+              "A favor that backfired, or criticism of your work"
+            ],
+            [
+              "Foot or leg",
+              "Moving forward, standing your ground",
+              "A move or decision you keep delaying"
+            ],
+            [
+              "Neck or throat",
+              "Speaking up",
+              "Words you swallowed, or wish you had"
+            ],
+            [
+              "Face or head",
+              "How you are seen, too much thinking",
+              "Embarrassment, gossip, a busy mind"
+            ],
+            [
+              "Back",
+              "What you cannot see",
+              "Feeling talked about or let down"
+            ],
+            [
+              "Chest",
+              "Affection and hurt",
+              "A strained or ending relationship"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "bite-someone-else",
+        "short": "Bitten: someone else",
+        "h": "A snake biting someone else",
+        "p": [
+          "If the snake bit your child, partner or friend, the dream is often about protectiveness. You may see a risk that they do not, or feel guilty that you cannot shield them. It does not mean they are in danger.",
+          "If you felt relieved that it was not you, or even a little pleased, do not be alarmed. Dreams are allowed to be petty. It may simply mean you are angry with that person and have not said so."
+        ]
+      },
+      {
+        "id": "chasing",
+        "short": "Chased or attacked",
+        "h": "Snake chasing or attacking you",
+        "p": [
+          "A snake that chases you usually stands for something you are avoiding: a bill, a conversation, an exam result, a feeling. Snakes in dreams are often faster than real ones, which is what avoidance feels like. The longer you leave it, the quicker it seems to move.",
+          "An attack without a chase is more about surprise. You may feel that criticism or trouble came out of nowhere. If the snake lunged and missed, you may be bracing for something that has not happened yet.",
+          "The chase itself has its own patterns, such as heavy legs and hiding places. Our guide to dreams about being chased covers those in detail."
+        ]
+      },
+      {
+        "id": "colors",
+        "short": "Colors",
+        "h": "Snake colors in dreams: black, green, white, yellow, red",
+        "p": [
+          "Color is where dream dictionaries disagree most. We compared how popular guides read each color, and for green, yellow and red they gave opposite answers about the same snake. That does not make color useless. It means the color matters through your own associations, not through a fixed code.",
+          "The table gives two readings for each color, so you can see which one matches your dream."
+        ],
+        "table": {
+          "caption": "Snake color meanings in dreams, with two readings for each",
+          "head": [
+            "Color",
+            "One common reading",
+            "Another reading",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Black",
+              "Fear, the unknown, something hidden",
+              "The start of a deep change",
+              "Was it hard to see, or just dark?"
+            ],
+            [
+              "Green",
+              "Growth, nature, new beginnings",
+              "Jealousy, yours or someone else's",
+              "Did it blend in, or stand out?"
+            ],
+            [
+              "White",
+              "A fresh start, clarity, healing",
+              "Something unsettling that looks harmless",
+              "Did it feel peaceful or eerie?"
+            ],
+            [
+              "Yellow",
+              "Joy, wisdom, instinct",
+              "Fear or caution",
+              "Was it bright like sunshine or like a warning sign?"
+            ],
+            [
+              "Red",
+              "Passion, energy",
+              "Danger, anger, a red flag",
+              "What was heated this week?"
+            ],
+            [
+              "Brown",
+              "Being grounded, everyday life",
+              "Something ordinary that hides a risk",
+              "Did you nearly step on it?"
+            ],
+            [
+              "Blue",
+              "Calm, honest talk",
+              "Sadness or distance",
+              "Who did you want to talk to?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "types",
+        "short": "Type of snake",
+        "h": "What kind of snake was it?",
+        "p": [
+          "If you recognized the species, use what you know about it. The behavior of the real animal is usually the point.",
+          "Rattlesnake. It warns before it strikes. This dream often fits when you have already noticed a red flag, in a person, a job or your own habits, and have been explaining it away.",
+          "Python or boa. It squeezes rather than poisons. Look for slow pressure: money, a controlling relationship, a workload that tightens a little each week.",
+          "Cobra. It rises, spreads its hood and faces you. This one is often about confrontation and power, such as a boss, a parent or a rival.",
+          "Garter snake, grass snake or a pet. Harmless snakes suit worries that look bigger than they are. Perhaps you misjudged someone, or the thing you feared turned out fine.",
+          "Two headed snake. You are being pulled in two directions, or getting two different messages from the same person.",
+          "Giant snake. The size usually matches how big the problem feels, not how big it is.",
+          "Baby snakes. Small problems that could grow, or several new worries at once. They can also stand for something young that you feel nervous about looking after."
+        ]
+      },
+      {
+        "id": "house",
+        "short": "House, bed, water",
+        "h": "Where was the snake? House, bed, water and work",
+        "p": [
+          "In your house. The home in a dream is often your private life, so a snake inside suggests that tension has crossed the doorstep. The room helps. A kitchen can point to family and daily care, a bathroom to privacy, a hallway or door to someone coming and going. If you could not find the snake but knew it was there, you may sense a problem that nobody at home is mentioning.",
+          "In your bed. This is where you are least guarded. The dream can be about trust, intimacy, a secret, or simply poor rest. If you share the bed, ask what you would like to say to that person. If you do not, ask what keeps you awake.",
+          "In water. Water often goes with emotion. A snake you can see in clear water is a feeling you already know about. One moving under a dark surface is a feeling you suspect but have not looked at.",
+          "At work or school. Think about competition, gossip and people whose friendliness you doubt.",
+          "In grass or on a path. This is the natural place for a snake, and the mildest version. It often means go carefully, not go back."
+        ]
+      },
+      {
+        "id": "many",
+        "short": "Many or two snakes",
+        "h": "Dreaming of multiple snakes, or two snakes",
+        "p": [
+          "Many snakes usually mean many demands. Count your open worries. If there are more than five, the dream may be nothing more than an honest picture of your week. A pit or a room full of snakes can also stand for a group in which you never quite relax.",
+          "Check whether the snakes were identical. If they were, it may be one problem that keeps appearing in different places. If they were all different, you are probably dealing with separate things that need separate answers.",
+          "Two snakes often go with a choice, a rivalry or a pair of people. If they were fighting, notice which one you wanted to win.",
+          "One of the oldest snake dreams on record has two of them. Around 664 BC the Kushite king Tanutamani dreamed of a snake on his right and a snake on his left. He was told that it meant he would rule both halves of Egypt, and he had the story carved in stone. It is a good reminder that snakes have not always been read as bad news."
+        ]
+      },
+      {
+        "id": "killing",
+        "short": "Killing or dead snake",
+        "h": "Killing a snake, or seeing a dead snake",
+        "p": [
+          "Killing a snake in a dream often shows a wish to finish something: end an argument, quit a habit, cut contact. Pay attention to the moment afterwards. Relief suggests that you are ready. Regret or sadness suggests that you want the problem gone but not the person.",
+          "If you tried to kill it and it kept coming back, the method may be wrong. Something you are fighting may need to be talked about, or accepted.",
+          "A dead snake that you simply find is usually calmer. The threat is over, even if your body has not caught up yet. If you were still afraid of it, ask what you are guarding against out of habit."
+        ]
+      },
+      {
+        "id": "positive",
+        "short": "Shedding, calm, talking",
+        "h": "Snakes shedding skin, talking, or letting you hold them",
+        "p": [
+          "Shedding is the friendliest snake image. A snake does not lose its skin because something went wrong. It has grown, and the old one no longer fits. This dream often shows up around a new job, a move, a breakup, recovery or a change in how you see yourself.",
+          "Holding a snake calmly, or keeping one as a pet, tends to mean that you have made peace with something others find alarming, perhaps your own anger, ambition or desire.",
+          "If the snake spoke, write down the exact words before they fade. Then read them as if you had said them, because you did. They are often blunter than anything you would say aloud."
+        ]
+      },
+      {
+        "id": "pregnancy",
+        "short": "While pregnant",
+        "h": "Dreaming of snakes while pregnant",
+        "p": [
+          "Vivid dreams are common in pregnancy, partly because sleep is broken more often and you wake in the middle of dreams. A snake can stand for worry about the baby, a body that is changing fast, or advice coming at you from every side.",
+          "Culture shapes this one strongly. In Korea, a dream that announces a pregnancy is called a taemong, and snakes are among the animals that traditionally appear. The Greek writer Artemidorus, in the second century, also collected snake dreams of expectant mothers and gave them quite different meanings.",
+          "These are traditions, not tests. A snake dream cannot tell you that you are pregnant, or anything about the baby's sex or health. If a dream leaves you anxious, tell your midwife or doctor. If the dream was about the pregnancy itself, our guide to pregnancy dreams may help more."
+        ]
+      },
+      {
+        "id": "spiritual",
+        "short": "Spiritual meaning",
+        "h": "Spiritual meaning of snakes in dreams",
+        "p": [
+          "Across spiritual traditions the snake has two faces: danger and renewal. Many people read a snake dream as a sign of awakening, protection, hidden wisdom or energy rising. Others read it as a prompt to be careful about who they let close.",
+          "The healing side has a long history. In ancient Greece, sick people slept in the temples of Asclepius, the god of medicine, hoping to be cured or advised in a dream. Harmless snakes were kept there as sacred animals, and in some of the recorded cures it is a snake that does the healing. His staff, with one snake around it, is still a symbol of medicine.",
+          "In many Islamic dream books, by contrast, a snake usually stands for an enemy, and the details describe how strong that enemy is. Neither view is more correct than the other. If you belong to a tradition, its reading may matter to you more than any general guide.",
+          "A balanced way to use the spiritual meaning is to ask two questions. What am I being invited to leave behind? And what do I need to protect?"
+        ]
+      },
+      {
+        "id": "biblical",
+        "short": "Biblical meaning",
+        "h": "Biblical meaning of snakes in dreams",
+        "p": [
+          "The Bible does not give a set meaning for snakes in dreams. Readers build one from the snakes elsewhere in scripture, and those point in more than one direction.",
+          "The best known is the serpent in Genesis 3, linked with temptation and deception. In Revelation 12:9 the ancient serpent is named as the devil. But in Numbers 21, people who had been bitten looked at a bronze snake that Moses raised on a pole, and lived. In John 3:14, Jesus compares himself to that raised snake. And in Matthew 10:16 he tells his followers to be as wise as snakes and as innocent as doves.",
+          "So a Christian reading can be a warning about temptation or a dishonest person, but it can also be about healing, faith or good judgment. If the dream troubles you, prayer and a conversation with someone you trust in your church will help more than a list of symbols."
+        ]
+      },
+      {
+        "id": "psychology",
+        "short": "Freud and Jung",
+        "h": "What Freud and Jung said about snake dreams",
+        "p": [
+          "Sigmund Freud counted the snake among the symbols of male sexuality. That reading can fit when the dream has a clear sexual charge or comes at a time of worry about intimacy. As a rule for every snake dream, it does not hold up.",
+          "Carl Jung saw the snake as a picture of the deep, instinctive part of the mind, able to harm and to heal. For him, meeting a snake could mean that something you have pushed down is asking to be noticed. The question he leaves you with is a useful one: what do I know that I have been refusing to know?",
+          "Current dream research is more modest. It finds that dreams tend to reflect the concerns and feelings of waking life. No study has found that a snake carries one meaning for everybody."
+        ]
+      },
+      {
+        "id": "money",
+        "short": "Money and luck",
+        "h": "Do snake dreams mean money or good luck?",
+        "p": [
+          "In some folk traditions, yes. Certain dream books link snakes with wealth, harvest or a powerful position, and others link them with loss. There is no evidence for either.",
+          "If money is what came to mind as you woke up, take that seriously in a different way. You may be worried about it. Check the bill or the balance you have been avoiding. That will tell you more than the snake can."
+        ]
+      },
+      {
+        "id": "read-your-own",
+        "short": "Read your dream",
+        "h": "How to read your own snake dream",
+        "p": [
+          "Start with your real life feelings about snakes. If you keep them as pets or have a phobia, that comes before any symbol.",
+          "Next, describe the snake in three words without using the word snake. Quiet, close, waiting. Then ask who or what in your life those three words describe. This one step solves more snake dreams than any list.",
+          "Then look at the distance. Far away is a concern. In the room is a problem. On your body is something already affecting you.",
+          "Finally, notice what you did. Froze, ran, fought, watched, asked for help. That is often how you are dealing with the real thing, and the dream may be suggesting that you try another way.",
+          "Here is a made up example. A woman dreams that a green snake lies on her desk while her coworkers chat as if nothing is wrong. Her three words are smooth, ignored, close. She thinks at once of a friendly colleague who has started taking credit for her work. The dream did not reveal a secret. It put in one picture what she had been telling herself was not a big deal.",
+          "If you want help with yours, describe it to the free dream interpreter, or put one question to the dream chat."
+        ]
+      },
+      {
+        "id": "after",
+        "short": "What to do next",
+        "h": "What should you do after a snake dream?",
+        "p": [
+          "First, let your body settle. Turn on a light, look around the room, drink some water. Then write two lines about the dream and one line about yesterday. The link is often in that third line.",
+          "Do not accuse anyone because of a dream. If a person came to mind, list what they have actually done while you were both awake. If the list is empty, the dream may be about your fear and not about them.",
+          "If you keep having the same snake dream, treat it as a repeated reminder. Deal with the thing you avoid, even in a small way, and see whether the dream changes. Our guide to recurring dreams explains why they repeat and how to ease them. You can also practice a new ending while you are awake: picture the snake leaving, or yourself opening a door for it.",
+          "Talk to a doctor or therapist if snake nightmares wake you often, make you dread sleep, or go back to a real bite or another frightening event. The same is true if a fear of snakes limits your daily life. Both nightmares and phobias respond well to treatment."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does it mean when you dream about snakes?",
+        "a": "Most often a hidden worry, someone or something you do not fully trust, or a change that is already happening. What the snake did and how you felt decide which one fits."
+      },
+      {
+        "q": "Is it good or bad to dream of snakes?",
+        "a": "Neither. It is not an omen. A frightening snake dream usually reflects stress or mistrust, while a calm one often reflects growth or confidence."
+      },
+      {
+        "q": "What should I do after having a snake dream?",
+        "a": "Write down what the snake did, how you felt and what happened the day before. Pick one small action on the worry it brings up. You do not need to warn or accuse anyone."
+      },
+      {
+        "q": "What does it mean when a snake bites you in a dream?",
+        "a": "Something has got through to you: a hurtful comment, a let down, a shock, or a problem you can no longer ignore. It does not predict an injury or illness."
+      },
+      {
+        "q": "Do snake dreams mean money?",
+        "a": "Some folk traditions say so, but there is no evidence for it. If money came to mind when you woke, the dream may reflect a worry about it."
+      },
+      {
+        "q": "Is it good luck to see snakes in a dream?",
+        "a": "In some cultures snakes stand for luck, wisdom or healing, and in others for enemies. No research shows that dreaming of one changes your luck."
+      },
+      {
+        "q": "What is the spiritual meaning of a snake in a dream?",
+        "a": "Usually renewal, healing or hidden wisdom, because snakes shed their skin, with a second meaning of caution about people or temptation."
+      },
+      {
+        "q": "What do dreams about snakes mean biblically?",
+        "a": "The Bible sets no fixed meaning. Snakes there stand for temptation and deceit in Genesis, healing in Numbers 21, and good judgment in Matthew 10:16."
+      },
+      {
+        "q": "What does it mean when you dream of multiple snakes?",
+        "a": "Often that you feel overloaded, or uneasy in a group. Identical snakes suggest one problem that keeps showing up, and different snakes suggest several separate ones."
+      },
+      {
+        "q": "Does dreaming of a snake mean someone is betraying me?",
+        "a": "A dream cannot tell you what another person has done. It can show that you feel unsure of someone. Look at how they behave while you are awake."
+      },
+      {
+        "q": "What does a black snake mean in a dream?",
+        "a": "Commonly fear, the unknown or something hidden. Some people read it as the start of a deep change. Your own feeling about the snake is the better guide."
+      },
+      {
+        "q": "What does it mean to dream of a snake in your house?",
+        "a": "The house often stands for your private life, so the dream may point to tension at home, a crossed boundary, or a problem nobody is mentioning."
+      },
+      {
+        "q": "Why do I dream about snakes when I am not afraid of them?",
+        "a": "Then the snake probably stands for something other than fear, such as change, instinct, curiosity, or simply something you saw recently."
+      },
+      {
+        "q": "Why do I keep having dreams about snakes?",
+        "a": "The feeling behind them has not been dealt with yet, or snakes are on your mind for an ordinary reason. Note what the dreams share and what was happening each time."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The typical dreams of Canadian university students",
+        "by": "Nielsen and colleagues, Dreaming, 2003",
+        "href": "https://dreamscience.ca/en/documents/publications/_2003_Nielsen_Reprint_D_13_211-235_TDQ.pdf"
+      },
+      {
+        "title": "Typical dreams across the life cycle",
+        "by": "Maggiolini and colleagues, International Journal of Dream Research, 2020",
+        "href": "https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/download/61558/65535/200563"
+      },
+      {
+        "title": "Infants react with increased arousal to spiders and snakes",
+        "by": "Hoehl and colleagues, Frontiers in Psychology, 2017",
+        "href": "https://uscholar.univie.ac.at/detail/o:869177.pdf"
+      },
+      {
+        "title": "Are humans prepared to detect, fear and avoid snakes?",
+        "by": "Frontiers in Psychology, 2019",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6749087/"
+      },
+      {
+        "title": "Healings by Asclepius in Epidaurus",
+        "by": "Axon, Ca' Foscari University of Venice, 2017",
+        "href": "https://edizionicafoscari.unive.it/en/edizioni/riviste/axon/2017/2/guarigioni-di-asclepio-a-epidauro/"
+      },
+      {
+        "title": "What is a conception dream?",
+        "by": "Korea JoongAng Daily, on taemong",
+        "href": "https://www.koreajoongangdaily.com/kjd-special/why-what-is-a-conception-dream-and-why-is-it-so-common-in-korea/12715578"
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-being-chased",
+      "/dreams/recurring-dreams-meaning",
+      "/dreams/dream-about-someone"
+    ],
+    "cta": [],
+    "ctaTitle": "Tell us about the snake in your dream",
+    "ctaSub": "What it did, where it was and how you felt. AskOrb asks the questions that matter and gives you a personal reading."
+  },
+  {
     slug: "dream-about-your-ex",
     section: "dreams",
     title: "Dreaming About Your Ex: What It Really Means (and When It Isn't About Them)",
@@ -1833,7 +2328,7 @@ export const GUIDES: Guide[] = [
           "A stranger. An unknown pursuer usually represents a threat you feel but cannot name: general anxiety, an uneasy sense that something is wrong, or a worry you have not looked at directly. People who feel safe in their daily life but still have this dream often find the stranger stands for a vague, unfocused stress.",
           "Someone you know. If you recognise the chaser, ask what that person stands for in your life. It could be a real conflict with them, or a quality you associate with them such as criticism, control or anger. A boss often points to performance pressure, a parent to expectation or judgement, a partner to relationship tension.",
           "An ex. Being chased by a former partner often concerns unfinished business, guilt or a pattern you are afraid of repeating. It does not necessarily mean you want them back. Our guide to dreaming about your ex explores this in depth.",
-          "An animal. Animals tend to stand for instinct, anger or something raw. A dog may link to loyalty or conflict, a snake to a hidden worry or someone you do not trust, a bear or lion to a powerful pressure you feel is too big to handle.",
+          "An animal. Animals tend to stand for instinct, anger or something raw. A dog may link to loyalty or conflict, a snake to a hidden worry or someone you do not trust (see our guide to snake dreams), a bear or lion to a powerful pressure you feel is too big to handle.",
           "A monster or shadowy figure. Faceless or monstrous chasers usually represent a feeling, not a person: fear itself, shame, grief, an anxiety you have not named. These dreams are common in childhood and during stressful times.",
           "A crowd or a group. Being chased by many people often points to social pressure, fear of judgement, or feeling overwhelmed by demands from several directions.",
           "Yourself. Occasionally the chaser turns out to be you, or a version of you. This is often read as running from a part of yourself you do not accept, or from a change you know you need to make."

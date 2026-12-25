@@ -13,6 +13,7 @@ const RULES: { re: RegExp; href: string }[] = [
   { re: /dream(?:s|ing)? (?:about|of) (?:your|a|an old) crush|crush dreams?/i, href: "/dreams/dream-about-your-crush" },
   { re: /someone you haven't seen in years|dream(?:s|ing)? (?:about|of) someone from your past/i, href: "/dreams/dream-about-someone-you-havent-seen-in-years" },
   { re: /dream(?:s|ing)? about someone\b(?! (?:who|you|else|from|cheating))/i, href: "/dreams/dream-about-someone" },
+  { re: /snake dreams?\b|dream(?:s|ing)? (?:about|of) (?:a )?snakes?\b/i, href: "/dreams/snake-dream-meaning" },
   { re: /free (?:AskOrb )?dream interpreter/i, href: "/dream" },
   { re: /dream chat/i, href: "/ask?mode=dream" },
   { re: /free (?:online )?birth chart(?: tool| calculator)?|birth chart (?:tool|calculator)|natal chart calculator/i, href: "/birth-chart" },

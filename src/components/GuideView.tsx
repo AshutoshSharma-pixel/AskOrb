@@ -20,6 +20,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
     "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
+    "snake-dream-meaning": ["saturn-return-astrology", "north-node-astrology-soul-purpose"],
     "dream-about-someone": ["will-my-ex-come-back-astrology", "north-node-astrology-soul-purpose"],
     "dream-about-your-ex": ["will-my-ex-come-back-astrology"],
     "dream-about-cheating": ["will-my-ex-come-back-astrology"],
@@ -33,6 +34,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
   };
   // Astrology reports shown next to the Dream Report on each dream page.
   const DREAM_REPORTS: Record<string, ReportKind[]> = {
+    "snake-dream-meaning": ["pastlife", "soulmate"],
     "dream-about-someone": ["soulmate", "compat"],
     "dream-about-your-ex": ["soulmate", "compat"],
     "dream-about-your-crush": ["soulmate", "compat"],
