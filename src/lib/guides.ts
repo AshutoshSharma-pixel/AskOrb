@@ -1,6 +1,7 @@
 import type { ReportKind } from "@/lib/reports";
 
-export type GuideSection = { id: string; h: string; p: string[] };
+export type GuideTable = { caption: string; head: string[]; rows: string[][] };
+export type GuideSection = { id: string; h: string; p: string[]; table?: GuideTable };
 export type Guide = {
   slug: string;
   section?: "guides" | "dreams";
@@ -14,6 +15,7 @@ export type Guide = {
   intro: string[];
   sections: GuideSection[];
   faq: { q: string; a: string }[];
+  sources?: { label: string; href?: string }[];
   related: string[];
   cta: ReportKind[];
   ctaTitle: string;
@@ -700,6 +702,348 @@ export const GUIDES: Guide[] = [
     cta: ["marriage", "pastlife"],
     ctaTitle: "See where Saturn sits in your own chart",
     ctaSub: "The reports read your real Saturn, Nodes and 7th house from your birth details.",
+  },
+  {
+    "slug": "dream-about-someone",
+    "section": "dreams",
+    "title": "What Does It Mean When You Dream About Someone?",
+    "description": "Dreaming about someone usually reflects your feelings, not theirs. See what it means by person, whether they are thinking of you, and why it keeps happening.",
+    "keywords": [
+      "what does it mean when you dream about someone",
+      "dreaming about someone",
+      "dream about someone",
+      "what does it mean when someone dreams about you",
+      "why do i keep dreaming about the same person",
+      "if you dream about someone are they thinking of you",
+      "does dreaming about someone mean they miss you",
+      "dream about a stranger",
+      "dream about a friend",
+      "dream about a coworker"
+    ],
+    "date": "2026-12-25",
+    "updated": "2026-12-25",
+    "read": "18 min read",
+    "tag": "Dream Meanings",
+    "intro": [
+      "When you dream about someone, it usually means that person, or something they remind you of, is active in your own mind. Dreams are built from your memories, feelings and recent days, so the dream tells you about your side of the relationship. It is not evidence that they are thinking about you, missing you or about to get in touch.",
+      "That is the short answer. The longer one depends on who it was, what happened between you, and how you felt when you woke up. A stranger, a boss and a best friend do not turn up for the same reasons, and a warm dream about a person can point somewhere quite different from a frightening one.",
+      "This guide covers all of it: what sleep research has measured about the people in our dreams, what each kind of person tends to stand for, what it means when somebody says they dreamed about you, why one person can keep coming back, and a simple way to read your own dream."
+    ],
+    "sections": [
+      {
+        "id": "quick-guide",
+        "h": "Dreaming about someone: a quick guide by person",
+        "p": [
+          "Use this table as a starting point, not a verdict. The third column matters most, because the same person can mean different things to two different dreamers."
+        ],
+        "table": {
+          "caption": "What dreaming about someone often points to, by person",
+          "head": [
+            "Who you dreamed about",
+            "What it often points to",
+            "Ask yourself"
+          ],
+          "rows": [
+            [
+              "Partner or spouse",
+              "Everyday closeness, or a worry you have not said out loud",
+              "Did the dream feel like us, or like something I fear?"
+            ],
+            [
+              "Ex",
+              "An old feeling or pattern that has been stirred up",
+              "What did that relationship teach me to expect?"
+            ],
+            [
+              "Crush",
+              "Attention, hope and nerves",
+              "What am I hoping will happen?"
+            ],
+            [
+              "Friend",
+              "Support, loyalty, or a small unspoken tension",
+              "Have I been a good friend lately, or needed one?"
+            ],
+            [
+              "Parent or sibling",
+              "Care, approval, old family roles",
+              "Where do I feel like a child again?"
+            ],
+            [
+              "Boss or coworker",
+              "Pressure, being judged, unfinished work",
+              "What at work is following me home?"
+            ],
+            [
+              "Stranger",
+              "A mood or situation with no face of its own yet",
+              "What was this person doing, and who does that in my life?"
+            ],
+            [
+              "Celebrity",
+              "A quality you admire, or simply what you watched",
+              "Which part of their life do I want?"
+            ],
+            [
+              "Someone you dislike",
+              "A boundary, a grudge, or a trait that bothers you",
+              "What did they get away with in the dream?"
+            ],
+            [
+              "Someone who has died",
+              "Grief, love and memory",
+              "What did I want to say or hear?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "thinking-about-you",
+        "h": "If you dream about someone, are they thinking about you?",
+        "p": [
+          "No, not as far as anyone has been able to show. Your dream is made by your sleeping brain from material that is already in your head. Nothing about the other person's thoughts is needed to explain why they were in it.",
+          "The idea has been tested. From the 1960s to the 1970s, a laboratory at Maimonides Medical Center in New York ran experiments in which one person tried to send an image to another who was asleep. Some sessions looked promising, but later attempts did not repeat the results reliably, and mainstream science does not treat dream telepathy as established. A few parapsychology researchers still argue for a small effect, so the fair summary is: interesting history, not proof.",
+          "Why does it feel so convincing, then? Because hits are memorable and misses are not. If you dream about an old colleague and they message you that afternoon, you will tell that story for years. The many mornings when you dreamed about somebody and heard nothing leave no trace. Add the fact that we mostly dream about people who are already in our lives, and a few coincidences are guaranteed.",
+          "Does dreaming about someone mean they miss you? The same answer applies. It may well mean that you miss them. If you want to know how they feel, the only reliable source is awake and has a phone."
+        ]
+      },
+      {
+        "id": "why-that-person",
+        "h": "Why did you dream about that person?",
+        "p": [
+          "Researchers call the main explanation the continuity hypothesis: dreams tend to carry on with whatever fills your waking life. The people you spend time with, worry about and argue with in your head are the people most likely to appear. In practice there are five common triggers.",
+          "You saw them, or something of theirs, recently. A photo, a name in a group chat or a voice in a crowd is enough. Traces of the previous day are so common in dreams that they have a name, day residue.",
+          "Something happened about a week ago. Several studies have found that events also resurface in dreams roughly five to seven days later, an effect known as the dream lag. So if you cannot link the dream to yesterday, look at last weekend. The studies are small and the effect does not show up in every one, but it is a useful place to search.",
+          "You were trying not to think about them. In a study led by Daniel Wegner, around 300 college students spent five minutes writing before bed. Those told not to think about a particular person went on to dream about them more often, about one in three, compared with about one in four in the other groups. Pushing somebody out of your mind can hold the door open.",
+          "A feeling matched. You start a new job, feel out of your depth, and dream about the teacher who once made you feel the same way. The emotion is current even though the face is old.",
+          "No clear reason. Sleep mixes scraps of memory in odd ways, and some guest appearances are just that. A brief, flat dream about somebody you barely know does not need a theory."
+        ]
+      },
+      {
+        "id": "numbers",
+        "h": "Who do people actually dream about?",
+        "p": [
+          "Mostly people they know. In a study published in the Journal of Sleep Research in 2000, 33 adults recorded 320 dreams and answered questions about every character. Named people the dreamer knew made up 48 percent of characters. Another 35 percent were known only by role, such as a policeman or a friend of a friend. Only 16 percent were completely new.",
+          "The same study explains one of the strangest parts of dreaming about someone: they did not look like themselves, yet you were sure who it was. Dreamers said they recognised known characters by face 45 percent of the time, and 44 percent of the time by simply knowing. So a dream in which your sister has a stranger's face is ordinary. Go with who you knew it was, not who it looked like.",
+          "Closeness counts as well. In 1,612 dreams from 425 volunteers, most of them psychology students, a partner appeared in about 17 percent of dreams and an ex in about 5 percent. Other research has found that the more time couples spend together, the more often they dream about each other. That sample was young and mostly female, so treat the exact figures as a guide.",
+          "You may also have read that the brain cannot invent a face, so every stranger in a dream is someone you once passed in the street. Nobody has shown that, and it is hard to see how they could. Harvard psychologist Deirdre Barrett points to dream reports of faces that could not exist in waking life as evidence against it."
+        ]
+      },
+      {
+        "id": "partner",
+        "h": "Dreaming about your partner",
+        "p": [
+          "For people in a relationship this is one of the most common versions, and usually the least mysterious. You share a bed, a kitchen and a calendar, so of course they appear. Ordinary dreams about a partner are a sign of a shared life more than a message.",
+          "Pay more attention when the feeling is out of proportion. Dreams of being left, ignored or replaced often track insecurity or distance, and they say more about your fear than about your partner's behaviour. If betrayal was the theme, our guide to dreams about cheating goes through it properly.",
+          "These dreams can leak into the day. Psychologist Dylan Selterman and colleagues followed 61 students in relationships for two weeks and found that dreams of arguing or jealousy were followed by more conflict the next day, even after allowing for how the day before had gone. The study cannot prove that the dreams caused the rows. Still, before you are short with someone over breakfast, check whether they did anything while awake."
+        ]
+      },
+      {
+        "id": "friends-family",
+        "h": "Dreaming about a friend or family member",
+        "p": [
+          "A friend in a dream often stands for the kind of support they give you. The friend who always says yes may turn up when you are being too cautious, and the one who tells you the truth may turn up when you are avoiding it. If you argued in the dream, ask whether something small went unsaid recently. If nothing did, the argument may be with yourself.",
+          "Romantic or sexual dreams about a friend are common and embarrassing in equal measure. They can reflect attraction, but they can also reflect plain closeness, curiosity, or the fact that this person makes you feel accepted. One dream is not a confession. If the same feeling shows up in daylight, that is the version worth thinking about.",
+          "Family dreams tend to carry roles more than events. Parents often appear around questions of approval, permission and safety, and siblings around fairness and comparison. It is normal to be your adult self in your childhood bedroom, arguing about something from last Tuesday."
+        ]
+      },
+      {
+        "id": "coworker-boss",
+        "h": "Dreaming about a coworker or boss",
+        "p": [
+          "Work people take up a lot of waking hours, so they take up dream space too. A boss is a ready made symbol for being judged. If yours was angry, disappointed or oddly kind in the dream, look at how you have been judging yourself.",
+          "A coworker you barely speak to is often standing in for the job itself: the deadline, the meeting, the unanswered email. When these dreams come in a run, it can simply mean you are not getting a proper break between work and sleep. Try writing tomorrow's list before you leave your desk instead of carrying it to bed."
+        ]
+      },
+      {
+        "id": "stranger",
+        "h": "Dreaming about a stranger",
+        "p": [
+          "A stranger is a blank space, which makes the action more important than the identity. Ask what they were doing. A stranger who helps may show that you want support and do not know who to ask. A stranger who follows you may be a worry you have not named yet, and our guide to dreams about being chased covers that one in detail.",
+          "In the tradition that comes from Carl Jung, unknown figures can represent parts of yourself that you have not got to know, such as anger you hide or confidence you do not use. This is a way of interpreting, not a laboratory finding, but it often leads to a good question: if this person were a side of me, which side would they be?",
+          "Dreaming of falling in love with a stranger is a popular search, and it rarely means that a specific person is on the way. More often it is the feeling itself, being chosen and understood, that your mind was trying out."
+        ]
+      },
+      {
+        "id": "dislike-celebrity",
+        "h": "Dreaming about someone you dislike, or a celebrity",
+        "p": [
+          "Few things are more annoying than giving a good night's sleep to somebody you cannot stand. Dislike is a strong emotion, though, and strong emotions are what dreams tend to use. The dream may be replaying a boundary they crossed, or picking up a similar situation now with a different person in the role.",
+          "If they hurt you, dreaming about them does not mean you have forgiven them, miss them or owe them a conversation. It means your mind is still working on something that mattered. You can let the dream pass without doing anything about it.",
+          "Celebrities and fictional people are simpler. Sometimes you watched three episodes before bed. When there is more to it, look at the one quality you connect with them, such as fame, courage or ease, and ask where you want more of it."
+        ]
+      },
+      {
+        "id": "past-people",
+        "h": "Dreaming about an ex, a crush, or someone from your past",
+        "p": [
+          "These versions are common enough that each has its own full guide on AskOrb, so here is only the one line answer for each.",
+          "Dreams about your ex usually reach for a feeling or a pattern, and are not a sign that you should get back together. Dreams about your crush mostly show how much attention you are giving them.",
+          "Dreams about someone from your past often use a familiar face to talk about a stage of life. And dreams about someone who has died are a normal part of grief, sometimes years later, and many people find them comforting."
+        ]
+      },
+      {
+        "id": "what-happened",
+        "h": "What happened in the dream matters as much as who",
+        "p": [
+          "Once you know who it was, look at the plot. The same person can carry opposite meanings depending on what they did.",
+          "They ignored you or walked away. This tends to touch on feeling unseen or unimportant. Check whether it fits the person in the dream or someone else entirely.",
+          "You argued. Dream arguments often say what politeness stops you saying. Write down your best line from the fight. It may be the sentence you need, in a gentler form.",
+          "They were in danger or ill. This is usually worry about losing them or not being able to protect them. It is not a forecast. If it leaves you uneasy, call them because you care, not because of the dream.",
+          "You kissed or slept together. Physical closeness in dreams can stand for attraction, but also for trust, admiration or wanting to be closer to a quality they have.",
+          "They hugged you or helped you. Notice what you felt: relief, safety, being forgiven. That feeling is often what you are short of at the moment.",
+          "They were not themselves. A gentle person who turns cruel in a dream often reflects your own doubt or fear, and tells you nothing new about their character."
+        ]
+      },
+      {
+        "id": "someone-dreams-about-you",
+        "h": "What does it mean when someone dreams about you?",
+        "p": [
+          "It means you are somewhere in their mind, for the same ordinary reasons that people turn up in yours: they saw you, talked about you, worry about you, like you, or connect you with a feeling. The dream belongs to the person who had it. What you did in it is their brain's writing, so you do not need to apologise for how you behaved.",
+          "Does it mean they like you? It can, but the dream alone will not tell you. The more useful clue is that they chose to mention it. Telling someone about a dream is a small act of closeness, and sometimes a way of testing the water. Look at the tone and at how they treat you the rest of the week.",
+          "How should you reply when someone says they dreamed about you? If you are comfortable, be curious: \"Oh no, what did I do?\" or \"I hope I was on good form.\" If you like them, try \"Good dream or strange dream?\" and let them lead. If it makes you uncomfortable, \"Ha, dreams are odd\" closes the subject politely, and you are allowed to say more firmly that you would prefer not to hear it.",
+          "If they had a bad dream about you, it is not a warning. They may be worried about you, or about losing you. A simple \"I'm fine, thanks for checking\" is all it needs."
+        ]
+      },
+      {
+        "id": "same-person",
+        "h": "Why do you keep dreaming about the same person?",
+        "p": [
+          "Because whatever they represent has not settled yet, or because they are still a daily part of your life. Repetition means the topic is live. It does not mean the person is sending you anything.",
+          "Start with the simple causes. Do you see them every day, check their profile, or go over old conversations at night? Do you make an effort not to think about them? Either habit can keep a person in your dreams. The rebound effect described above is a good reason to stop fighting the thought and give it ten minutes on paper instead.",
+          "Then compare the dreams with each other. If the plot changes but the feeling stays the same, the feeling is the subject. If the plot repeats too, you may be dealing with a true recurring dream, which has its own causes and its own ways of easing.",
+          "A run of dreams about one person often fades once something is decided: the apology is made, the grief is spoken, the job is left, the question is asked. It can also fade when you accept that there will be no answer."
+        ]
+      },
+      {
+        "id": "spiritual",
+        "h": "The spiritual meaning of dreaming about someone",
+        "p": [
+          "Many traditions see dreams about a person as a meeting. Some people understand them as a soul connection, a message, a visit from someone who has died, or a nudge to pray for or contact somebody. If that is part of your faith or practice, the dream can be meaningful to you without a laboratory agreeing.",
+          "It helps to keep two things apart. What a dream means to you is yours to decide. What another person thinks, feels or will do is a fact about them, and a dream cannot confirm it. Be careful with anyone who tells you that a dream proves someone is your twin flame, or who offers to bring a person back for a fee.",
+          "A gentle way to use the spiritual reading is to act on the kindest version of it. Light a candle, say a prayer, send good wishes, or write the message you would want them to receive. None of that needs the dream to be a prediction."
+        ]
+      },
+      {
+        "id": "read-your-own",
+        "h": "How to read your own dream in five steps",
+        "p": [
+          "One. Write it down before you look at your phone, including who was there, where you were and what happened last. Two or three lines are enough.",
+          "Two. Name the strongest feeling in one word. Not the story, the feeling.",
+          "Three. Finish this sentence quickly: this person is the one who always... Your first answer is usually more useful than your clever one.",
+          "Four. Take their name out and read it again. If the note says \"someone I respect was disappointed and I could not explain\", ask where that is true this week, with anybody.",
+          "Five. Choose the smallest helpful action. It might be a text to a friend, an early night, a conversation you have delayed, or nothing at all.",
+          "Here is a made up example. You dream that a former flatmate locks you out and laughs. The feeling is humiliation. She is the one who always left you out of plans. Without her name, the note reads: I was shut out and nobody took it seriously. That matches Thursday's meeting, where a decision was made without you. The dream was never about the flatmate.",
+          "If you would like a second opinion, describe the dream to our free dream interpreter. It asks about the person and the feeling before it offers a reading."
+        ]
+      },
+      {
+        "id": "tell-them",
+        "h": "Should you tell someone you dreamed about them?",
+        "p": [
+          "If the dream was kind or funny and you are on good terms, go ahead. Sharing dreams can bring people closer. In a small 2019 study led from Swansea University, with 27 pairs of friends or partners, people who listened to and discussed the other person's dream felt more empathy for them afterwards.",
+          "Think twice in three cases. If the dream was sexual, telling the person may put them in an awkward position, especially at work. If they die or are hurt in the dream, you may hand them a worry they did not need. And if you are really using the dream to say something else, such as \"I miss you\" or \"I am angry\", it is braver and clearer to say that directly.",
+          "There is an old saying that telling a dream makes it come true, and another that a bad dream should never be told. Both are folklore. For many people, saying a bad dream out loud is what takes the sting out of it."
+        ]
+      },
+      {
+        "id": "stop",
+        "h": "How to stop dreaming about someone",
+        "p": [
+          "You cannot choose your dreams, but you can change what feeds them. Give the person a set time earlier in the evening: write what you think about them, then close the notebook. Keep their photos and profiles out of the last hour before sleep. Do not order yourself to forget them, for the reasons above.",
+          "If the dream is unpleasant and keeps repeating, try rewriting it while you are awake. Change the ending to one you can live with and picture the new version for a few minutes each day. Therapists use a structured form of this, called imagery rehearsal, for nightmares.",
+          "Speak to a doctor or therapist if dreams about a person regularly wake you, make you afraid to sleep, or replay something frightening that really happened. That is a common and treatable problem, and you do not have to solve it alone. If the person in the dream is someone who frightens you now, put your safety while awake first and tell somebody you trust."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is it true that if you dream about someone, they are thinking about you?",
+        "a": "There is no reliable evidence for it. Your dream is made from your own memories, feelings and recent experiences. If they happen to contact you afterwards, coincidence is the likeliest explanation."
+      },
+      {
+        "q": "Does dreaming about someone mean they miss you?",
+        "a": "No. It may mean that you miss them, or miss how you felt around them. Only the other person can tell you whether they miss you."
+      },
+      {
+        "q": "Do dreams show your true feelings?",
+        "a": "They can highlight feelings you have been too busy to notice, but they also exaggerate, mix people up and invent. Treat a dream as a question about your feelings, and check the answer against how you feel when awake."
+      },
+      {
+        "q": "What triggers a dream about someone?",
+        "a": "Common triggers are seeing or hearing about them in the last day or week, strong feelings about them, trying not to think about them, or a current situation that feels like one you shared with them."
+      },
+      {
+        "q": "What does it mean when you dream about someone repeatedly?",
+        "a": "The person, or what they stand for, is still a live topic for you. Look for the feeling that stays the same in each dream and ask where else it appears in your life now."
+      },
+      {
+        "q": "What does it mean when someone tells you they dreamed about you?",
+        "a": "You are on their mind in some way, which could be affection, worry, habit or a passing reminder. The dream is about their inner world. The fact that they told you may say more than the dream does."
+      },
+      {
+        "q": "How do you respond when someone says they dreamed about you?",
+        "a": "Keep it light and curious if you are comfortable, for example: good dream or strange dream? If you would rather not talk about it, a short friendly reply and a change of subject is enough."
+      },
+      {
+        "q": "Can a dream about someone be a warning?",
+        "a": "Dreams are not known to predict events. A worrying dream can still reflect something you noticed and brushed aside, so check in with the person or the situation if it makes sense while you are awake."
+      },
+      {
+        "q": "Why do I dream about someone I barely know?",
+        "a": "Brief contact can be enough, and they may stand for a mood, a place or a type of person. Often it means very little."
+      },
+      {
+        "q": "What does it mean to dream about someone you do not talk to anymore?",
+        "a": "It usually points to a memory, a stage of life or an ending that something recent has stirred up. It is not an instruction to get back in touch."
+      },
+      {
+        "q": "Can two people have the same dream about each other?",
+        "a": "People do report it, mostly couples and close friends who share the same days, places and worries, which gives them similar material to dream with. Shared dreaming in the literal sense has not been demonstrated."
+      },
+      {
+        "q": "Why did the person in my dream look different?",
+        "a": "That is common. In one study, dreamers recognised known characters by simply knowing who they were almost as often as by their face. Go by who you felt it was."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kahn, Stickgold, Pace-Schott and Hobson (2000), Dreaming and waking consciousness: a character recognition study, Journal of Sleep Research 9, 317 to 325"
+      },
+      {
+        "label": "Schredl and Wood (2021), partners and ex-partners in dreams: a diary study",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8161826/"
+      },
+      {
+        "label": "Wegner, Wenzlaff and Kozak (2004), Dream rebound, Psychological Science, reported by Science News",
+        "href": "https://www.sciencenews.org/article/suppressed-thoughts-rebound-dreams"
+      },
+      {
+        "label": "Blagrove and colleagues (2011), the dream-lag effect in REM sleep, PLoS ONE",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202556/"
+      },
+      {
+        "label": "Selterman and colleagues (2014), Dreaming of You, summarised by the British Psychological Society",
+        "href": "https://www.bps.org.uk/research-digest/be-careful-while-you-sleep-dreams-jealousy-and-infidelity-spell-relationship"
+      },
+      {
+        "label": "Blagrove and colleagues (2019), dream sharing and empathy, Frontiers in Psychology",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6596280/"
+      },
+      {
+        "label": "Discover Magazine, interview with Deirdre Barrett on faces in dreams",
+        "href": "https://www.discovermagazine.com/are-the-faces-we-see-in-dreams-borrowed-from-real-life-48460"
+      }
+    ],
+    "related": [
+      "/dream",
+      "/dreams/dream-about-your-ex",
+      "/dreams/dream-about-someone-who-died",
+      "/dreams/recurring-dreams-meaning"
+    ],
+    "cta": [],
+    "ctaTitle": "Tell us who you dreamed about",
+    "ctaSub": "Describe the person, what happened and how it felt. AskOrb asks the questions that matter and gives you a personal reading."
   },
   {
     slug: "dream-about-your-ex",
@@ -2107,7 +2451,7 @@ export const GUIDES: Guide[] = [
         "id": "thinking-of-you",
         "h": "Does dreaming about someone mean they are thinking about you?",
         "p": [
-          "This is the most searched question on the topic, and the honest answer is no. There is no evidence that dreaming of a person means they are thinking of you, missing you, or dreaming of you. Your dream is produced entirely by your own brain.",
+          "This is the most searched question on the topic, and the honest answer is no. There is no evidence that dreaming of a person means they are thinking of you, missing you, or dreaming of you. Your dream is produced entirely by your own brain. We go through the telepathy experiments in our guide to dreaming about someone.",
           "The belief is popular because it is comforting and because we remember the occasions when a dream and a real contact happened to coincide and forget the thousands where they did not. Coincidence at that scale is expected.",
           "The real meaning is closer to home: you are the one thinking about them, whether you noticed or not."
         ]
@@ -2397,4 +2741,4 @@ export const bySlugGuide = (slug: string, section: "guides" | "dreams" = "guides
 export const guidePath = (g: Guide) => `/${g.section || "guides"}/${g.slug}`;
 export const guidesIn = (section: "guides" | "dreams") => GUIDES.filter((g) => (g.section || "guides") === section);
 export const guideWords = (g: Guide) =>
-  [...g.intro, ...g.sections.flatMap((s) => [s.h, ...s.p]), ...g.faq.flatMap((f) => [f.q, f.a])].join(" ").split(/\s+/).filter(Boolean).length;
+  [...g.intro, ...g.sections.flatMap((s) => [s.h, ...s.p, ...(s.table ? [...s.table.head, ...s.table.rows.flat()] : [])]), ...g.faq.flatMap((f) => [f.q, f.a])].join(" ").split(/\s+/).filter(Boolean).length;

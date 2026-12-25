@@ -19,6 +19,7 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
     "when-will-i-get-lucky-astrology": ["dream-about-your-crush", "dream-about-someone-you-havent-seen-in-years"],
     "north-node-astrology-soul-purpose": ["recurring-dreams-meaning", "dream-about-someone-you-havent-seen-in-years"],
     "saturn-return-astrology": ["recurring-dreams-meaning", "dream-about-being-chased"],
+    "dream-about-someone": ["will-my-ex-come-back-astrology", "north-node-astrology-soul-purpose"],
     "dream-about-your-ex": ["will-my-ex-come-back-astrology"],
     "dream-about-cheating": ["will-my-ex-come-back-astrology"],
     "dream-about-your-crush": ["when-will-i-get-lucky-astrology"],
@@ -66,6 +67,22 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
               <p key={i} className="text-[17px] leading-[1.9] text-[#d8d3e6]">{linkify(t, self, used)}</p>
             ))}
           </div>
+          {s.table && (
+            <div className="mt-5 overflow-x-auto">
+              <table className="w-full min-w-[540px] text-sm leading-relaxed text-[#d8d3e6]">
+                <caption className="sr-only">{s.table.caption}</caption>
+                <thead><tr className="text-left text-[var(--muted)]">{s.table.head.map((h) => <th key={h} scope="col" className="py-2 pr-4 font-normal">{h}</th>)}</tr></thead>
+                <tbody>
+                  {s.table.rows.map((r) => (
+                    <tr key={r[0]} className="border-t border-white/10 align-top">
+                      <th scope="row" className="py-3 pr-4 text-left font-medium">{r[0]}</th>
+                      {r.slice(1).map((c, i) => <td key={i} className="py-3 pr-4">{c}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
         </section>
       ))}
 
@@ -97,13 +114,24 @@ export default function GuideView({ slug, section }: { slug: string; section: "g
         </div>
       </section>
 
+      {g.sources && (
+        <section id="sources" className="mt-12">
+          <h2 className="font-display text-xl">Research mentioned in this guide</h2>
+          <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--muted)]">
+            {g.sources.map((x) => (
+              <li key={x.label}>{x.href ? <a href={x.href} target="_blank" rel="noopener" className="underline underline-offset-4 hover:text-white">{x.label}</a> : x.label}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <p className="mt-12 text-xs leading-relaxed text-[var(--muted)]">
         AskOrb readings are for reflection and entertainment. They are not medical, legal, financial or mental health advice and cannot predict another person's choices.
       </p>
 
       <div className="mt-12 flex flex-wrap gap-3 text-sm">
         {g.related.map((r) => (
-          <Link key={r} href={r} className="glass px-4 py-2 hover:border-white/25">{r.replace("/", "").replace("reports/", "").replace(/-/g, " ") || "home"}</Link>
+          <Link key={r} href={r} className="glass px-4 py-2 hover:border-white/25">{r.replace("/", "").replace("reports/", "").replace("dreams/", "").replace(/-/g, " ") || "home"}</Link>
         ))}
       </div>
 
